@@ -1,5 +1,7 @@
 'use strict';
 // Run on an isolated copy of the release or the canonical origin with Playwright.
+const { createHash } = require('node:crypto');
+const { execFileSync } = require('node:child_process');
 const assert = require('node:assert/strict'),
   fs = require('node:fs'),
   path = require('node:path');
@@ -34,6 +36,20 @@ module.exports = async function smoke(browser, origin, out) {
   await context.grantPermissions(['clipboard-read', 'clipboard-write'], { origin });
   await p.goto(origin + '/');
   await p.evaluate(() => document.fonts.ready);
+  const config = JSON.parse(await p.locator('#config').textContent());
+  function verifyBundle(name, platform, chosen) {
+    const target = config.release.binaries.find((b) => b.id === platform);
+    const zip = path.join(dir, name);
+    const extract = (entry) =>
+      execFileSync('unzip', ['-p', zip, entry], { maxBuffer: 32 * 1024 * 1024 });
+    execFileSync('unzip', ['-tq', zip]);
+    const names = execFileSync('unzip', ['-Z1', zip], { encoding: 'utf8' }).trim().split('\n');
+    assert.equal(names.length, new Set(names).size);
+    const exe = extract(platform.startsWith('windows') ? 'sovereign.exe' : 'sovereign');
+    assert.equal(createHash('sha256').update(exe).digest('hex'), target.digest);
+    const inside = JSON.parse(extract('sovereign-plan.json'));
+    assert.deepEqual(inside, { format: 1, catalog: config.sha256, groups: chosen });
+  }
   assert.equal(await p.locator('#planned').textContent(), '22.30 TB');
   assert.equal(await p.locator('#duration').textContent(), '4d 3h');
   assert.equal(await p.locator('#filters button').count(), 7);
@@ -55,6 +71,19 @@ module.exports = async function smoke(browser, origin, out) {
   await p.locator('#file-search').fill('.gguf');
   assert.equal(await p.locator('.file-row').count(), 1);
   assert.match(await p.locator('.file-hash').textContent(), /9465e63a/);
+  const issueUrl = new URL(await p.locator('.file-row .report').getAttribute('href'));
+  assert.equal(
+    issueUrl.origin + issueUrl.pathname,
+    'https://github.com/v-e-r-n-e/sovereign/issues/new',
+  );
+  assert.deepEqual([...issueUrl.searchParams.keys()], ['template', 'version', 'collection']);
+  assert.equal(issueUrl.searchParams.get('template'), 'broken-file.yml');
+  assert.equal(
+    issueUrl.searchParams.get('collection'),
+    await p.locator('.file-top strong').textContent(),
+  );
+  assert.match(issueUrl.searchParams.get('version'), /^1[.]0[.]0 [(]2026[.]12[)]$/);
+  assert.equal(await p.locator('#contribute a').count(), 2);
   await shot('files');
   await p.locator('#files .close').click();
   await p.locator('.check input').first().uncheck();
@@ -92,12 +121,41 @@ module.exports = async function smoke(browser, origin, out) {
   await save('[data-export="csv"]', 'plan.csv');
   await save('[data-export="sha"]', 'plan.sha256');
   await shot('advanced');
+  // A bad upstream response must fail closed without saving an archive.
+  let unexpected = false;
+  const watchDownload = () => {
+    unexpected = true;
+  };
+  p.on('download', watchDownload);
+  const linuxURL = new URL(config.release.binaries.find((b) => b.id === 'linux-amd64').url, origin)
+    .href;
+  await p.route(linuxURL, (route) => route.fulfill({ body: 'deliberately incorrect fixture' }), {
+    times: 1,
+  });
+  await p.locator('#download').click();
+  await p.getByText('Checksum mismatch.', { exact: false }).waitFor();
+  assert.ok(await p.locator('#download').isEnabled());
+  p.off('download', watchDownload);
+  assert.equal(unexpected, false);
   await save('#download', 'custom.zip');
+  verifyBundle('custom.zip', 'linux-amd64', plan.groups);
+  assert.match(fs.readFileSync(path.join(dir, 'plan.csv'), 'utf8'), /paperback\/devdocs_en_python/);
+  assert.match(
+    fs.readFileSync(path.join(dir, 'plan.sha256'), 'utf8'),
+    /^[a-f0-9]{64}  paperback\//,
+  );
   await p.locator('#bundle .close').click();
   await p.locator('#trial').click();
   assert.equal(await p.locator('#bundle-total').textContent(), '843 MB');
   await shot('trial');
-  await save('#download', 'trial.zip');
+  const trialIds = config.groups.filter((g) => g.trial).map((g) => g.id);
+  assert.equal(config.release.binaries.length, 6);
+  for (const binary of config.release.binaries) {
+    await p.locator('#os').selectOption(binary.id);
+    const name = binary.id === 'linux-amd64' ? 'trial.zip' : 'trial-' + binary.id + '.zip';
+    await save('#download', name);
+    verifyBundle(name, binary.id, trialIds);
+  }
   await p.locator('#post').waitFor();
   await p.locator('#bundle .close').click();
   await p.goto(origin + '/?size=extra-large');
@@ -110,6 +168,12 @@ module.exports = async function smoke(browser, origin, out) {
   assert.equal(await p.locator('#bundle-files').textContent(), '8,736');
   await p.locator('#os').selectOption('darwin-arm64');
   await save('#download', 'ultra-mac.zip');
+  verifyBundle(
+    'ultra-mac.zip',
+    'darwin-arm64',
+    config.groups.map((g) => g.id),
+  );
+  console.log('Six platform ZIPs, program digests, embedded plans and checksum rejection passed');
   await p.locator('#bundle .close').click();
   console.log(
     'Plans, all three presets, search, hashes, multi-select, clipboard, share link and ZIPs passed',
@@ -144,6 +208,14 @@ module.exports = async function smoke(browser, origin, out) {
   await shot('modal375');
   assert.equal(await p.locator('#bundle').evaluate((el) => el.scrollWidth <= el.clientWidth), true);
   await p.locator('#bundle .close').click();
+  await p.locator('#filter-menu').focus();
+  await p.keyboard.press('Enter');
+  await p.keyboard.press('Tab');
+  await p.keyboard.press('Escape');
+  assert.equal(await p.locator('#filters').isVisible(), false);
+  assert.ok(
+    await p.locator('#filter-menu').evaluate((button) => document.activeElement === button),
+  );
   await p.locator('#filter-menu').click();
   await p.locator('#filters [data-key="reference"]').click();
   assert.equal(await p.locator('#filters').isVisible(), false);

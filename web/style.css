@@ -210,7 +210,8 @@ select{width:100%;display:block;color:var(--paper);height:46px;background:#0a0c1
 .file-top span{font:400 13px/1.6 var(--mono);white-space:nowrap}
 .file-hash{margin-top:8px;font:400 12px/1.5 var(--mono);color:var(--dim)}
 .file-hash code{color:inherit;user-select:all;font-size:12px}
-.file-actions{gap:18px;font-size:14px;color:var(--link);margin-top:9px}
+.contribute{font-size:14px;margin-top:23px}
+.file-actions{flex-wrap:wrap;gap:10px 18px;font-size:14px;color:var(--link);margin-top:9px}
 #toast{position:fixed;bottom:100px;max-width:90%;left:50%;transform:translateX(-50%);z-index:9;font-size:14px;border:1px solid #405776;background:#132237;color:#d0e4ff;box-shadow:0 5px 36px #000b;border-radius:9px;padding:11px 18px}
 @media(min-width:1740px){:root{--page:1270px}}
 @media(max-width:1110px){
@@ -365,6 +366,9 @@ main{overflow-x:clip}
 #release-hash{white-space:pre-wrap}
 #filters button{min-height:40px}
 .expanded a,.file-actions a{overflow-wrap:anywhere}
+.file-actions .report{color:var(--muted)}
+.file-actions .report:hover{color:var(--paper)}
+.file-actions .ic{width:15px;height:15px;margin-left:3px}
 #groups{scroll-margin-bottom:100px}
 .row button,.row input{scroll-margin-bottom:110px}
 /* Field guide, source notes and release information */

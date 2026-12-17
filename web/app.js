@@ -233,6 +233,17 @@
       try{await navigator.clipboard.writeText(f.sha256);copy.textContent='Copied'}catch{copy.textContent='Select the hash above'}
      });
      actions.append(external('Download '+bytes(f.size),f.url),copy);
+     if(!offline){
+      // Pass the public catalog path only. A local drive and plan stay private.
+      const params=new URLSearchParams({
+       template:'broken-file.yml',
+       version:release.version+' ('+edition+')',
+       collection:f.path
+      });
+      const report=external('Report a problem','https://github.com/v-e-r-n-e/sovereign/issues/new?'+params);
+      report.className='report';
+      actions.append(report);
+     }
      item.append(top,hash,actions);$('file-rows').append(item);
     }
     $('next-files').hidden=found.length<=limit;

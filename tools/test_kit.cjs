@@ -58,6 +58,7 @@ async function test(b, origin) {
   await p.locator('.expand').first().click();
   await p.locator('.actions button').first().click();
   await p.locator('.file-row').first().waitFor();
+  assert.equal(await p.locator('.file-row .report').count(), 0);
   console.log(
     'Offline picker',
     local.groups.length,
