@@ -1,0 +1,117 @@
+<h1>Field guide</h1>
+<p class="lede">A drive is ready when you can turn off the network, ask a local model a question, and find the original source yourself. Start with a small test you can repeat.</p>
+<nav class="toc" aria-label="Guide contents">
+<a href="#choose">Choose a plan</a><a href="#trust">Verify the builder</a><a href="#download">Download</a><a href="#offline">Go offline</a><a href="#papers">Read papers</a><a href="#adapt">Use the data</a><a href="#recover">Recovery</a>
+</nav>
+<div class="copy">
+<section id="choose">
+<h2>What to put on a drive</h2>
+<p>For one computer, keep a small model that runs today, its runtime, and references you can search directly. If you want to preserve future options, add original weights and the software needed to load them. A server checkpoint can occupy more space than the books you use every week.</p>
+<div class="note"><h3>Start with the 843 MB trial</h3>
+<p>Get a small Qwen model, llama.cpp, the Kiwix readers, a Python manual and 991 sample papers. The trial is part of every plan. You can keep the files when you upgrade.</p><a class="primary" href="/#trial">Get the trial →</a></div>
+<h3>Size and time</h3>
+<p>These are approximate minimum times for the selected bytes at a constant line rate. Connection quality, publisher limits, disk speed and verification can add hours or days. Check any data cap.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Plan</th><th>Files</th><th>100 Mbps</th><th>1 Gbps</th></tr></thead>
+<tbody><tr><td><a href="/?size=large">large</a></td><td>910 GB</td><td>20 h 14 m</td><td>2 h 1 m</td></tr>
+<tr><td><a href="/?size=extra-large">extra large</a></td><td>7.51 TB</td><td>6 d 23 h</td><td>16 h 42 m</td></tr>
+<tr><td><a href="/?size=ultra">ultra</a></td><td>22.30 TB</td><td>20 d 16 h</td><td>2 d 2 h</td></tr></tbody>
+</table></div>
+<p>Drive makers use decimal units. One TB is 1,000,000,000,000 bytes. A 24 TB disk holds about 21.83 TiB before formatting. Ultra uses about 20.28 TiB. Allow for other files, backups, temporary work and indexes. The builder’s <code>plan</code> command checks free space and file sizes before any transfers.</p>
+<h3>Hardware matters more than drive size</h3>
+<ul>
+<li><strong>Ordinary computer</strong> — start with the 639 MB Qwen3 model and use the CPU. The 2.5 GB Qwen3 4B model is a useful next step. Close other apps and start with a short context.</li>
+<li><strong>More memory</strong> — try the coding, vision and translation models. Use only the matching vision projector. A compressed model’s file size is a starting point. Leave room for the operating system, runtime, context and cache.</li>
+<li><strong>Preservation</strong> — original weights can occupy hundreds of gigabytes or more. Save the tokenizer, configuration, license and any separately required runtime. Some models need a cluster. Remove Original weights in the picker if you have no use for those copies.</li>
+</ul>
+<p>The drive can hold the collection even if the computer cannot run every model. If practical, copy only an active model and the indexes you use most to an SSD. Keep the library on the larger disk.</p>
+</section>
+<section id="trust">
+<h2>Verify the program first</h2>
+<p>Sovereign is a portable command-line program. The public site offers unsigned builds. Read the <a href="/downloads/">source or hash list</a> before trusting a new executable. Compare the extracted file’s SHA-256 with the program hash for your exact system.</p>
+<h3>Windows PowerShell</h3>
+<pre>Get-FileHash .\sovereign.exe -Algorithm SHA256</pre>
+<h3>macOS</h3>
+<pre>shasum -a 256 ./sovereign</pre>
+<h3>Linux</h3>
+<pre>sha256sum ./sovereign</pre>
+<p>Matching a hash confirms the bytes agree with this release. The hash and program share a publishing channel. For a stronger check, review the source independently and rebuild with a trusted compiler. Do not disable system protections. If your computer blocks the program, use a reviewed source build or an approved computer. See <a href="https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac">Apple’s guidance</a> and <a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash">Microsoft’s hash instructions</a>.</p>
+</section>
+<section id="download">
+<h2>Download to the right place</h2>
+<ol>
+<li>Pick a size or <a href="/#collections">select individual collections</a>. Review the source terms. Choose the operating system of the computer that will run the builder. Phones can save plans to transfer to a computer.</li>
+<li>Extract the ZIP into a short, writable folder on the destination drive. Keep the program and <code>sovereign-plan.json</code> together. Choose a filesystem that supports files larger than 4 GiB. Avoid FAT32. No formatting is part of this process.</li>
+<li>Open a terminal in the extracted folder. On Windows, use PowerShell and replace <code>./sovereign</code> with <code>.\sovereign.exe</code> throughout. On macOS or Linux, if your verified program lost its executable permission during extraction, restore it with <code>chmod u+x ./sovereign</code>.</li>
+<li>Preview the totals. Check that the displayed folder really is on the intended drive. If a disk is missing, mount it first. Run the transfer and type <code>DOWNLOAD</code> when ready.</li>
+</ol>
+<pre>./sovereign plan
+./sovereign fetch</pre>
+<p>The program creates a folder called <code>Library</code> beside itself. If you keep the program elsewhere, pass the same existing destination folder to every command. For example, on a Mac with an archive volume mounted at <code>/Volumes/Archive</code> you can run the following.</p>
+<pre>./sovereign plan --dir "/Volumes/Archive"
+./sovereign fetch --dir "/Volumes/Archive" --jobs 2
+./sovereign verify --dir "/Volumes/Archive"</pre>
+<h3>Pause or upgrade</h3>
+<p>Press Ctrl+C and wait for the program to finish before ejecting a drive. Run the same command to resume. Keep <code>.part</code> files. The builder rechecks the partial data and requests the remainder where supported. A server that ignores byte ranges may send the file again.</p>
+<p>To expand a trial, use the same version and destination. Save the new plan as <code>expanded.json</code> beside the program and run <code>./sovereign fetch --plan expanded.json</code>. Use the same <code>--plan</code> option when verifying. Or choose a standard profile with <code>--profile large</code>, <code>--profile extra-large</code> or <code>--profile ultra</code>.</p>
+<h3>Verify what arrived</h3>
+<pre>./sovereign verify</pre>
+<p>Fetch keeps a local record of successful checks using path, size, hash and modification time. A fresh verification ignores that record and reads the files from disk. Expect a full read of a 22 TB library to take a long time. The printed START page and CSV describe the selection even if a transfer is incomplete.</p>
+</section>
+<section id="offline">
+<h2>Prove it works offline</h2>
+<p>While still connected, install any required drivers and save missing packages. Extract runtime archives onto a native system disk so symbolic links work. Then turn off Wi-Fi and unplug Ethernet. Try a fresh user profile that has no cached models.</p>
+<h3>01　Ask a small model</h3>
+<p>In <code>Library/runners/llama.cpp</code>, extract the matching CPU or Apple silicon archive. Open a terminal in the extracted folder containing <code>llama-server</code>. Replace the example path with the full location of the model on your disk.</p>
+<pre>./llama-server --host 127.0.0.1 --port 8182 --cors-origins localhost -ngl 0 -c 2048 -m "/path/to/Library/first/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q8_0.gguf"</pre>
+<p>On Windows use <code>.\llama-server.exe</code> and your own Windows path. Keep the terminal open, visit <code>http://127.0.0.1:8182/</code> in the same computer’s browser, and try <code>Calculate 12 + 7. /no_think</code>. Expect 19. Stop with Ctrl+C. Keep tools and network exposure disabled. This local model has no automatic access to your papers or books.</p>
+<h3>02　Look up a manual</h3>
+<p>Open <code>Library/paperback/devdocs_en_python_2026-10.zim</code> in Kiwix. On Windows or Linux you can also extract the matching kiwix-tools archive from <code>Library/readers/kiwix</code> and run the command below in its folder. On Windows the executable is <code>.\kiwix-serve.exe</code>.</p>
+<pre>./kiwix-serve --address=127.0.0.1 --port=8181 "/path/to/Library/paperback/devdocs_en_python_2026-10.zim"</pre>
+<p>Visit <code>http://127.0.0.1:8181/</code> and search for <strong>dictionary</strong>. Look for “Dictionary objects”. The same reader opens maps and books from the larger plans. Stop with Ctrl+C.</p>
+<h3>03　Recover an answer yourself</h3>
+<p>Find a fact in a reference, then paste a short excerpt into the local model and ask it to answer using only that passage. Keep the book title, page, edition and any citation beside the answer. Check for errors. Larger collections can be indexed separately with embeddings and reranking, but simple lookup works first.</p>
+</section>
+
+<section id="papers">
+<h2>Find a paper without unpacking the archive</h2>
+<p>Back in the folder containing Sovereign, search the trial sample. A search for <strong>multiprojective space</strong> should find <code>0707.3139</code>. The text command checks its recorded hash and writes a plain text file to <code>Library/Exports</code>.</p>
+<pre>./sovereign papers "multiprojective space"
+./sovereign text 0707.3139</pre>
+<p>With the full index, search titles or include abstracts. All search words must occur. The PDF command looks for the newest version held locally and checks the row digest before writing the file.</p>
+<pre>./sovereign papers --abstract --limit 5 "solar cells"
+./sovereign pdf 0705.1101</pre>
+<p>Large includes the 1.64 GB index. Extra large adds about 70 GB of TeX. Ultra adds about 8.65 TB of PDFs with diagrams and page layout. The index covers more papers than the PDF and text collections. Use an ID without a version suffix. Some files need a lot of memory.</p>
+<p>Treat source documents as untrusted. Leave TeX as text unless you have reviewed it. A preprint may be unreviewed, obsolete, corrected or withdrawn. Check <a href="/sources/#papers">coverage and licensing</a> for the version you rely on.</p>
+</section>
+<section id="adapt">
+<h2>When training data is useful</h2>
+<p>Begin with a few tasks you actually care about. Keep a separate set of questions with known good answers. Compare candidate models on those questions before adding retrieval or changing the model.</p>
+<ol>
+<li><strong>Missing facts</strong> — search a local reference, include a relevant passage, and compare the answer with the original. Save useful citations and indexes.</li>
+<li><strong>Wrong format or behavior</strong> — try prompt examples first. If needed, use a small rights-cleared dataset to train an adapter. Keep the base revision, adapter, chat template and test set together.</li>
+<li><strong>Research</strong> — compare OLMo’s base and instruction checkpoints. Review the Dolci data and training recipes. Keep evaluation data out of the tuning set. The Common Pile and FinePDFs collections are optional for experiments.</li>
+</ol>
+<p>The builder downloads data and tools. It does not prepare a training environment. Python, GPU support libraries and model runtimes depend on your computer. For a tested Python environment, start with an exact dependency lock for that OS, architecture and Python version. Include any custom wheel source your setup needs. Rehearse the restore in a fresh environment.</p>
+<pre>python -m pip download --only-binary=:all: -r requirements.txt -d wheels
+python -m pip install --no-index --find-links=wheels -r requirements.txt</pre>
+<p>If a package has no wheel, save a compatible build separately. Test model loading from a local folder with <code>HF_HUB_OFFLINE=1</code> and <code>local_files_only=True</code> where supported. Avoid enabling remote code without reviewing it. See <a href="https://pip.pypa.io/en/stable/cli/pip_download/">pip download</a>, <a href="https://huggingface.co/docs/transformers/installation#offline-mode">Transformers offline mode</a> and <a href="https://huggingface.co/docs/peft/index">PEFT</a>.</p>
+</section>
+<section id="recover">
+<h2>Make a second copy you can restore</h2>
+<p>Keep a <a href="/downloads/#recovery">recovery pack</a> with the archive. It includes a local copy of the picker, the catalog, all six builders and their source. Extract the ZIP, switch the network off and open <code>START.html</code> to test it. The pack is separate from the library files.</p>
+<p>With two 24 TB drives, a useful arrangement is one working library and one independently verified, disconnected copy. That gives you a 24 TB library with a separate recovery copy. A two-drive RAID 1 mirror also provides about 24 TB before formatting and keeps working after a single disk fails, but deletions reach both copies. Conventional four-drive RAID 10 is a different layout. See <a href="https://www.seagate.com/manuals/network-storage/business-storage-nas-os/raid-modes/">Seagate’s RAID guide</a>.</p>
+<ul>
+<li>Save your program, plan, checksum list and a readable guide with each copy. Copy important personal documents, working software and any encryption recovery information through your own secure backup process.</li>
+<li>Keep one copy separate from the primary computer. Verify both drives after copying. Rehearse restoring a model, reader and document on a second system.</li>
+<li>Give new editions their own location. Compare the old and new manifests before replacing anything. Retain known-working versions until the replacements pass an offline test.</li>
+</ul>
+<h3>If something stops working</h3>
+<details><summary>A file disappeared or downloads are limited</summary><p>Wait for any publisher limit to expire and retry with <code>--jobs 1</code>. Unavailable revisions are reported. Completed files stay in place. Recover a missing file from a trusted backup with the same SHA-256. A newer edition needs its own verified plan.</p></details>
+<details><summary>A checksum or size does not match</summary><p>Move the affected file to a separate location. Keep any <code>.rejected-</code> copies until you understand the failure. Fetch again and run verify. Check the disk and cable if the same files repeatedly change.</p></details>
+<details><summary>My model tries to access the internet</summary><p>Use a local filename and a matching local runtime. Check tokenizer files, the projector, prompt templates, libraries and the model’s card. Test in a fresh user profile. A successful run in a cached environment can hide missing dependencies.</p></details>
+<details><summary>My offline page lists a file I cannot open</summary><p>The page is your plan. It is written before the transfers finish. Run verify with the corresponding plan to find missing or incomplete files. The program prints the matching guide filename at the beginning of each fetch.</p></details>
+</section>
+</div>
+<a class="primary" href="/#collections">Choose collections →</a>
+

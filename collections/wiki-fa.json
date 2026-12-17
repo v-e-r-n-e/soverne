@@ -1,0 +1,99 @@
+{
+  "id": "wiki-fa",
+  "title": "Persian reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Persian with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "wikibooks_fa_all wikipedia_fa_all wikisource_fa_all wikivoyage_fa_all wiktionary_fa_all ویکی‌سفر ویکی‌نبشته ویکی‌واژه ویکی‌پدیا ویکی‌کتاب",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikivoyage",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikivoyage/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_fa_all_maxi_2026-10.zim"
+      ],
+      "name": "ویکی‌کتاب",
+      "path": "wiki-fa/wikibooks_fa_all_maxi_2026-10.zim",
+      "sha256": "b7270d34c07c97da5528afd2f598a364d05077abf5512949b36b8ac289dffe3b",
+      "size": 60599635,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_fa_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_fa_all_maxi_2026-11.zim"
+      ],
+      "name": "ویکی‌پدیا",
+      "path": "wiki-fa/wikipedia_fa_all_maxi_2026-11.zim",
+      "sha256": "f150054097279c3519fea10039359b3fffaa7a4b6c2bfbc32302b7f8eeadff09",
+      "size": 15267231161,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_fa_all_maxi_2026-11.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_fa_all_maxi_2026-10.zim"
+      ],
+      "name": "ویکی‌نبشته",
+      "path": "wiki-fa/wikisource_fa_all_maxi_2026-10.zim",
+      "sha256": "ce5815e785eed5a85a8825756329b863567277e0b45f1086655ceec0b7d29c20",
+      "size": 181283106,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_fa_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikivoyage/wikivoyage_fa_all_maxi_2026-12.zim"
+      ],
+      "name": "ویکی‌سفر",
+      "path": "wiki-fa/wikivoyage_fa_all_maxi_2026-12.zim",
+      "sha256": "8d0745c900f749d979577d11fb50bb8b08abc0d352d1180e5496687ac9996e93",
+      "size": 42092779,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wikivoyage/wikivoyage_fa_all_maxi_2026-12.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_fa_all_nopic_2026-10.zim"
+      ],
+      "name": "ویکی‌واژه",
+      "path": "wiki-fa/wiktionary_fa_all_nopic_2026-10.zim",
+      "sha256": "d8d7c0a64c360b7aff6ac09179b6e7d7c9ea71aa4848b552ab6a887692157f90",
+      "size": 86870200,
+      "source": 4,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_fa_all_nopic_2026-10.zim"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "version": "1.0.0",
+  "catalog": "fb677db4dabdd6544b5265155a9453c805c3bb224a83711d6b931805ceed31f0",
+  "binaries": [
+    {
+      "id": "darwin-arm64",
+      "label": "macOS · Apple silicon",
+      "url": "/releases/1.0.0/sovereign-darwin-arm64.zip",
+      "sha256": "8407a67062ce2989c3db45230dc90f424e781d73a0339bd4edcda15ae3b3e47d",
+      "size": 6388268,
+      "digest": "bc49b173396be18262a8ef91a5b8b8632b9609dabdd1cd375acfec3459bba36d"
+    },
+    {
+      "id": "darwin-amd64",
+      "label": "macOS · Intel",
+      "url": "/releases/1.0.0/sovereign-darwin-amd64.zip",
+      "sha256": "1d05e3c290c584f2b5377229dfda5ef688580efb01f768f78989c42d3d9b7290",
+      "size": 6921025,
+      "digest": "23490b5d06a723af2ce2b47c4af4b689920d87ebbb64978f3052657235c76a8a"
+    },
+    {
+      "id": "windows-amd64",
+      "label": "Windows · x64",
+      "url": "/releases/1.0.0/sovereign-windows-amd64.zip",
+      "sha256": "abb4295fc07fcd14411cb097e186fbdcda0d993b274278d1c58dea7245ab5c8d",
+      "size": 6973109,
+      "digest": "311364214f45c6ac86c33cc69beeda41f1795da564e9523678e18f87e8943a08"
+    },
+    {
+      "id": "windows-arm64",
+      "label": "Windows · ARM64",
+      "url": "/releases/1.0.0/sovereign-windows-arm64.zip",
+      "sha256": "f32ddb9c58505516cad844d6cf9c0c8b1e4b2e77949c937943ac8ab951fe3e18",
+      "size": 6233995,
+      "digest": "d1b0a093c29bed1f5ff287d5d6742e7ce4ff2ba89f808eb6eb99e980562637de"
+    },
+    {
+      "id": "linux-amd64",
+      "label": "Linux · x64",
+      "url": "/releases/1.0.0/sovereign-linux-amd64.zip",
+      "sha256": "885958227f01ae5fc0c950071063818467be812c40e2db2b0c4f95f432d69563",
+      "size": 6807197,
+      "digest": "3b1382e7c5d20e61ec098605afa902d1a8892e4a113d66c1a1a2dd6375156e40"
+    },
+    {
+      "id": "linux-arm64",
+      "label": "Linux · ARM64",
+      "url": "/releases/1.0.0/sovereign-linux-arm64.zip",
+      "sha256": "ae6485cd3a81d68a4c4d76bff834f8d399a4f6ca6e068af83cca04cd2c1d3ca5",
+      "size": 6156331,
+      "digest": "e385bbd7db01057a5cd2ba650a4ab936b3f7ddf906fff869116216be9174fb1b"
+    }
+  ],
+  "source": {
+    "url": "/releases/1.0.0/sovereign-source-1.0.0.zip",
+    "sha256": "e6476bf66a8771f30e44224bb9ded5c13047696af53104191a50b8ff52aeb7aa",
+    "size": 4505950
+  }
+}

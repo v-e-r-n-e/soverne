@@ -1,0 +1,40 @@
+{
+  "id": "paper-sample",
+  "title": "arXiv sample",
+  "section": "papers",
+  "tier": 1,
+  "trial": true,
+  "note": "A small collection of papers with titles, abstracts and extracted TeX. Try offline search first.",
+  "use": "Use the included papers command to search titles or export text. Check the paper’s version and license before reuse.",
+  "sources": [
+    {
+      "name": "secemp9/arxiv-complete",
+      "rights": "Per paper and version",
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/tree/cee894837962fede5612cccf2a4c7cacf49b4c3a",
+      "version": "cee894837962fede5612cccf2a4c7cacf49b4c3a"
+    }
+  ],
+  "files": [
+    {
+      "path": "paper-sample/arxiv-complete/LICENSE",
+      "sha256": "9825d415c6dda5e28c4327b64a228f96b033bf0302d245b0e32a9ffe72bd4920",
+      "size": 6418,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/LICENSE"
+    },
+    {
+      "path": "paper-sample/arxiv-complete/README.md",
+      "sha256": "c2c24fb9f12273a071abaa06bd8607ce87fad90a0c91970a09eb36222effe303",
+      "size": 138359,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/README.md"
+    },
+    {
+      "path": "paper-sample/arxiv-complete/sample/train-00000-of-00001.parquet",
+      "sha256": "852481d0883f5d47d18301446647b6b6085631bdd49db67e80311d408b05b32e",
+      "size": 25768799,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/sample/train-00000-of-00001.parquet"
+    }
+  ]
+}

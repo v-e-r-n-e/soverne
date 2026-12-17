@@ -1,0 +1,604 @@
+{
+  "id": "sound-original",
+  "title": "Speech and voice",
+  "section": "weights",
+  "tier": 2,
+  "trial": false,
+  "note": "Whisper, Cohere Transcribe, Qwen3 ASR and a Qwen3 speech synthesis model.",
+  "use": "Keep the source card, tokenizer and configs together. Rehearse with a compatible runtime and your own dependency cache. Downloaded code is never executed by Sovereign.",
+  "sources": [
+    {
+      "name": "openai/whisper-large-v3-turbo",
+      "rights": "mit",
+      "url": "https://huggingface.co/openai/whisper-large-v3-turbo/tree/41f01f3fe87f28c78e2fbf8b568835947dd65ed9",
+      "version": "41f01f3fe87f28c78e2fbf8b568835947dd65ed9"
+    },
+    {
+      "name": "CohereLabs/cohere-transcribe-2.0",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/tree/e7a14c47621a0b2f905fe22e42f601ac0e218201",
+      "version": "e7a14c47621a0b2f905fe22e42f601ac0e218201"
+    },
+    {
+      "name": "Qwen/Qwen3-ASR-1.7B",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/tree/7278e1e70fe206f11671096ffdd38061171dd6e5",
+      "version": "7278e1e70fe206f11671096ffdd38061171dd6e5"
+    },
+    {
+      "name": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/tree/0c0e3051f131929182e2c023b9537f8b1c68adfe",
+      "version": "0c0e3051f131929182e2c023b9537f8b1c68adfe"
+    }
+  ],
+  "files": [
+    {
+      "path": "sound-original/Qwen3-ASR-1.7B/README.md",
+      "sha256": "5058416891bc47a2051557765997e8c42f8eb78a0e33c3e775bd17d4b0ba4d50",
+      "size": 57456,
+      "source": 2,
+      "url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/resolve/7278e1e70fe206f11671096ffdd38061171dd6e5/README.md"
+    },
+    {
+      "path": "sound-original/Qwen3-ASR-1.7B/chat_template.json",
+      "sha256": "75a8cfca24f00de72d796fbfed6858fc9614ef3dabd8696684cc3bc03a9c58ff",
+      "size": 1161,
+      "source": 2,
+      "url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/resolve/7278e1e70fe206f11671096ffdd38061171dd6e5/chat_template.json"
+    },
+    {
+      "path": "sound-original/Qwen3-ASR-1.7B/config.json",
+      "sha256": "2e74a751548b8ad7d7526d29365ad8144c345d8b412b1152d25dc6698452712f",
+      "size": 6194,
+      "source": 2,
+      "url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/resolve/7278e1e70fe206f11671096ffdd38061171dd6e5/config.json"
+    },
+    {
+      "path": "sound-original/Qwen3-ASR-1.7B/generation_config.json",
+      "sha256": "1da527824d81e07118facff437e03f2e24a23311e3bdeb2368973fe77e5f275c",
+      "size": 142,
+      "source": 2,
+      "url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/resolve/7278e1e70fe206f11671096ffdd38061171dd6e5/generation_config.json"
+    },
+    {
+      "path": "sound-original/Qwen3-ASR-1.7B/merges.txt",
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+      "size": 1671853,
+      "source": 2,
+      "url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/resolve/7278e1e70fe206f11671096ffdd38061171dd6e5/merges.txt"
+    },
+    {
+      "path": "sound-original/Qwen3-ASR-1.7B/model.safetensors.index.json",
+      "sha256": "f994739fe38e5210b9e3e8ce6c6307315e2ceac3cb630e7b7414d69dce520f60",
+      "size": 64821,
+      "source": 2,
+      "url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/resolve/7278e1e70fe206f11671096ffdd38061171dd6e5/model.safetensors.index.json"
+    },
+    {
+      "path": "sound-original/Qwen3-ASR-1.7B/preprocessor_config.json",
+      "sha256": "45e120a4eda2c20c5d7f2ea9354e63536bf35e27aa573fb7cdf78017b378770d",
+      "size": 330,
+      "source": 2,
+      "url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/resolve/7278e1e70fe206f11671096ffdd38061171dd6e5/preprocessor_config.json"
+    },
+    {
+      "path": "sound-original/Qwen3-ASR-1.7B/tokenizer_config.json",
+      "sha256": "4942d005604266809309cabc9f4e9cb89ce855d59b14681fdc0e1cc62ea26c4c",
+      "size": 12487,
+      "source": 2,
+      "url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/resolve/7278e1e70fe206f11671096ffdd38061171dd6e5/tokenizer_config.json"
+    },
+    {
+      "path": "sound-original/Qwen3-ASR-1.7B/vocab.json",
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "size": 2776833,
+      "source": 2,
+      "url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/resolve/7278e1e70fe206f11671096ffdd38061171dd6e5/vocab.json"
+    },
+    {
+      "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/README.md",
+      "sha256": "64f65e809b51cc0c35f393fbbfcc2d735c0cb3fdbbc6f3fdc4a5e6ce55e9d088",
+      "size": 57846,
+      "source": 3,
+      "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/0c0e3051f131929182e2c023b9537f8b1c68adfe/README.md"
+    },
+    {
+      "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/config.json",
+      "sha256": "17a07f527a1c25ea30b4e023a184482a23d3e279d697b1dc81b1bde498d29cf9",
+      "size": 4908,
+      "source": 3,
+      "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/0c0e3051f131929182e2c023b9537f8b1c68adfe/config.json"
+    },
+    {
+      "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/generation_config.json",
+      "sha256": "f1b90b4513f3b34c62851049e2492d7b4c5940daf1276f89c82b8ef04127f3aa",
+      "size": 245,
+      "source": 3,
+      "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/0c0e3051f131929182e2c023b9537f8b1c68adfe/generation_config.json"
+    },
+    {
+      "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/merges.txt",
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "size": 1671839,
+      "source": 3,
+      "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/0c0e3051f131929182e2c023b9537f8b1c68adfe/merges.txt"
+    },
+    {
+      "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/preprocessor_config.json",
+      "sha256": "efdde1022ea9d76928bf7a9cd53139138f5ba2e466e837f08f6105ab1af1c119",
+      "size": 127,
+      "source": 3,
+      "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/0c0e3051f131929182e2c023b9537f8b1c68adfe/preprocessor_config.json"
+    },
+    {
+      "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/speech_tokenizer/config.json",
+      "sha256": "ee65bb901c876664ab8707c487157aa1a6ee57c65969b28fb5ec9dc211e68167",
+      "size": 2336,
+      "source": 3,
+      "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/0c0e3051f131929182e2c023b9537f8b1c68adfe/speech_tokenizer/config.json"
+    },
+    {
+      "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/speech_tokenizer/configuration.json",
+      "sha256": "6bc26d64eb5024b4d1dab5a52371958b429256d6c9d59787f1f5294a54e0cebd",
+      "size": 76,
+      "source": 3,
+      "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/0c0e3051f131929182e2c023b9537f8b1c68adfe/speech_tokenizer/configuration.json"
+    },
+    {
+      "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/speech_tokenizer/preprocessor_config.json",
+      "sha256": "fcb3805e597e786d4067706e602f6688524640f8d3396790e2e09b5942fcbdfb",
+      "size": 234,
+      "source": 3,
+      "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/0c0e3051f131929182e2c023b9537f8b1c68adfe/speech_tokenizer/preprocessor_config.json"
+    },
+    {
+      "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/tokenizer_config.json",
+      "sha256": "dc3c31c3bdaedd5016382bb3cbe07323026775ad51f5a4fb564505992ae4a670",
+      "size": 7344,
+      "source": 3,
+      "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/0c0e3051f131929182e2c023b9537f8b1c68adfe/tokenizer_config.json"
+    },
+    {
+      "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/vocab.json",
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "size": 2776833,
+      "source": 3,
+      "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/0c0e3051f131929182e2c023b9537f8b1c68adfe/vocab.json"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/README.md",
+      "sha256": "7767af78604a230f54d4743f21a3ec6b1ea5314ccbf5082b9a554877358b185a",
+      "size": 38367,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/README.md"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/alignment_tokenizer/tokenizer.json",
+      "sha256": "f8cc0473d6eddf38289a2084c3a12bbf211911ff95819fe5f3ee43c113bb1587",
+      "size": 1639617,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/alignment_tokenizer/tokenizer.json"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/alignment_tokenizer/tokenizer_config.json",
+      "sha256": "0c661b8af99274bf302673793b8e85ae90050d330a8be42cf121f61c64c75f68",
+      "size": 269,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/alignment_tokenizer/tokenizer_config.json"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/assets/human_eval.png",
+      "sha256": "8b9f249237cb33387fa02a29a4ef81450002f855333eebd96cdebc1921cafacb",
+      "size": 380600,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/assets/human_eval.png"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/assets/lid_length.png",
+      "sha256": "eff43ab3af6eb1d45e5f77e355fc45624ca195d58c19021912f7fc9df95ccfaa",
+      "size": 99807,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/assets/lid_length.png"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/assets/pareto.png",
+      "sha256": "a2562f00398c06ffd2cf2adf0e2310eeba69ac936c30e56abe83bd24298f7193",
+      "size": 291404,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/assets/pareto.png"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/assets/summary.png",
+      "sha256": "f6a3a80cb7969b7eb91d3591090cc426bca8c1fd80282ef1cb7f1773c5297912",
+      "size": 643642,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/assets/summary.png"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/assets/vllm_rtfx.png",
+      "sha256": "3a1c3024f8b30da95eee373532409e8ca0232be3796df2780277f25fbd9b11c1",
+      "size": 269809,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/assets/vllm_rtfx.png"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/chat_template.jinja",
+      "sha256": "54a355aeca36937a3152140f93316847497717c68bdcbd534ec0db154812746c",
+      "size": 1921,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/chat_template.jinja"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/config.json",
+      "sha256": "ef82fbeab78cb16d616784ca68a0b718c1fefde75bb22de1703fb7a9fa006a68",
+      "size": 1938,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/config.json"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/fp8_scales.safetensors",
+      "sha256": "26f02a1ba8e685b6323d0baeaa712b15e2ae6630ed3c3ede747b74d77f10aa26",
+      "size": 37400,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/fp8_scales.safetensors"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/generation_config.json",
+      "sha256": "66f1c7bee7c16a0ec29b660a9c178693aa3aebc527b5b49491eae5485f947bf4",
+      "size": 250,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/generation_config.json"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/processor_config.json",
+      "sha256": "c6b8badb39b4621af0348edf9c2fca088ff178d8b6e664933c5023ced493b773",
+      "size": 1187,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/processor_config.json"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/special_tokens_map.json",
+      "sha256": "d385b32b139031cd70ae6d5010b6ad47803e4e5e672418a8e2a10353eddb09bf",
+      "size": 4086,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/special_tokens_map.json"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/ar_eg-1672__row_000408.wav",
+      "sha256": "d5c8303190eba255f28bbcd7f2dcf2b952972975ab57e1ee4accd0a41e2bb3d7",
+      "size": 320684,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/ar_eg-1672__row_000408.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/ar_eg-1795__row_000336.wav",
+      "sha256": "c1ecf6ba3b0b2fff7742a256dd5a4e8e7e5562c49f159b003845ba71cfa0d4ba",
+      "size": 789804,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/ar_eg-1795__row_000336.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/cmn_hans_cn-1759__row_000709.wav",
+      "sha256": "ca730da966181d835e944d0bff60492a44ef476acb65445f1e4fa4baa21b5399",
+      "size": 800684,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/cmn_hans_cn-1759__row_000709.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/cmn_hans_cn-1972__row_000562.wav",
+      "sha256": "094b126d2768b1e7fa3d4c60cdb7b80befec5a5db99db3778c4fb4941178d2b1",
+      "size": 320044,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/cmn_hans_cn-1972__row_000562.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/de_de-1756__row_000453.wav",
+      "sha256": "ed737ddb7c2da00db9d7a5ba56dc83294387d7652900b87d02812ba5770fda1c",
+      "size": 320684,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/de_de-1756__row_000453.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/de_de-1919__row_000298.wav",
+      "sha256": "f53d0f3bb1cbf32cabe82d52607bf6b9091d0d0d6429ef6ac5f3beee673e55be",
+      "size": 804524,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/de_de-1919__row_000298.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/el_gr-1716__row_000235.wav",
+      "sha256": "c5e10441508bf52b3254a33bfa6ba56c09ea91035e8c7ff242afd5f1112ba53d",
+      "size": 806444,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/el_gr-1716__row_000235.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/el_gr-1752__row_000511.wav",
+      "sha256": "68f350a61e5d8d5c5160203c99626f3901030c8ced19153843e44ff1667b3596",
+      "size": 320684,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/el_gr-1752__row_000511.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/en_us-1671__row_000110.wav",
+      "sha256": "5463a41f2bee3e2283d053153f07f411d9c81f6c80528781a53027400e180afb",
+      "size": 320684,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/en_us-1671__row_000110.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/en_us-1852__row_000300.wav",
+      "sha256": "f9dbd1282c3e26246abb4b1e90c617fbfb2505561081b5acc872a2d698aa2039",
+      "size": 821804,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/en_us-1852__row_000300.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/es_419-1664__row_000265.wav",
+      "sha256": "33eb8b3e3a0dc9c150a60e172b424efe92775544a4db7297991d606f7bea673c",
+      "size": 320684,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/es_419-1664__row_000265.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/es_419-1729__row_000047.wav",
+      "sha256": "9ca157655ce559f7cef553ab3367a4755cefb81a5d38a142c55f405dcb5d4988",
+      "size": 798764,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/es_419-1729__row_000047.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/fr_fr-1735__row_000425.wav",
+      "sha256": "40a78fa80117196abcb6c616557381669826918ac567e995bead43f839f1dbf5",
+      "size": 758444,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/fr_fr-1735__row_000425.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/fr_fr-1765__row_000184.wav",
+      "sha256": "a12825e8fbf4db24341261f27f69e08d1497e1baa191c61442609d5cb5bb8d49",
+      "size": 318764,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/fr_fr-1765__row_000184.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/it_it-1694__row_000233.wav",
+      "sha256": "5b4a623644498ce40795c8c2fc92567db90d31f5a2c66e4af5254967860931dc",
+      "size": 320684,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/it_it-1694__row_000233.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/it_it-1842__row_000443.wav",
+      "sha256": "6ed7a9e0401047d5d326fffca6d015f60eceefb730a6c090f8b800d729778567",
+      "size": 800684,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/it_it-1842__row_000443.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/ja_jp-1744__row_000641.wav",
+      "sha256": "9c8102a292195b484d915d52adc708843777a27ed89f948431b396e401310004",
+      "size": 320684,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/ja_jp-1744__row_000641.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/ja_jp-1961__row_000592.wav",
+      "sha256": "cba6f10f122de2081e967752131890497163706d162bd60c55156b5094ebe995",
+      "size": 791084,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/ja_jp-1961__row_000592.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/ko_kr-1670__row_000138.wav",
+      "sha256": "4a5d8cf7075f74f90019db1e1dee20ab26febc8b9dc810beb8f632f74f1743ae",
+      "size": 825644,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/ko_kr-1670__row_000138.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/ko_kr-1679__row_000071.wav",
+      "sha256": "e149b09d617316cbb525e2579bacb94e186ff732e54915af7fb42b64d22fed1e",
+      "size": 320684,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/ko_kr-1679__row_000071.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/nl_nl-1689__row_000342.wav",
+      "sha256": "444c6125074df854274e6254b3ca7316ba735e8c536e4f90704bbe07c4e4b627",
+      "size": 320684,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/nl_nl-1689__row_000342.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/nl_nl-1937__row_000351.wav",
+      "sha256": "1c456de392a230d1e45aad9c8a3ae0d82295919aa55826f0d15f69d6b62f4816",
+      "size": 758444,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/nl_nl-1937__row_000351.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/pl_pl-1735__row_000378.wav",
+      "sha256": "8015f056f4ed1df7f2338f4aa33f397d473519890e35c62f78860c9d1bc6b305",
+      "size": 783404,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/pl_pl-1735__row_000378.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/pl_pl-1769__row_000040.wav",
+      "sha256": "7af1ffe28348316d1b165ddce304893f5d5e0949268fe68e8c2765f9c64bf0b2",
+      "size": 320684,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/pl_pl-1769__row_000040.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/pt_br-1797__row_000323.wav",
+      "sha256": "e687695e38543f8c1f1bba354498164f2fcb0c502bca7e2957734165429e64d0",
+      "size": 320684,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/pt_br-1797__row_000323.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/pt_br-1829__row_000739.wav",
+      "sha256": "4db489a5d2f440faf6e6c86b5f0adc6ed706e7e3395a13b5ed29c261976a26e2",
+      "size": 800684,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/pt_br-1829__row_000739.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/vi_vn-1675__row_000005.wav",
+      "sha256": "c53a5d0f12047eb53704301be76da3fd7b89c85cabdf099d1dd042567d337d06",
+      "size": 320684,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/vi_vn-1675__row_000005.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/audio/vi_vn-1813__row_000347.wav",
+      "sha256": "677b0818440f745e31470cd769e1547921772959aa6de6ff4f8549d88ad41380",
+      "size": 802604,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/vi_vn-1813__row_000347.wav"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tests/samples.json",
+      "sha256": "f02ad9be20851e401001b6888a99c61c57e8501ee2633519d53c672c80acee4b",
+      "size": 422744,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/samples.json"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tokenizer.json",
+      "sha256": "e1d0e811976d86979b8d4320d26b52c626b45588b1d9bb39846613bdb054fee5",
+      "size": 1816684,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tokenizer.json"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/tokenizer_config.json",
+      "sha256": "9acb489676f6933e83f121cb0974d1f055b283dca5b7bf7c99cc647c7942abc3",
+      "size": 4238,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tokenizer_config.json"
+    },
+    {
+      "path": "sound-original/whisper-large-v3-turbo/README.md",
+      "sha256": "aaef74a740faca90fa1899c4233ebe17f2093b9846d0acf16d9131bf650e9585",
+      "size": 21196,
+      "source": 0,
+      "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/README.md"
+    },
+    {
+      "path": "sound-original/whisper-large-v3-turbo/added_tokens.json",
+      "sha256": "3c51f66c4c21f9e126970078f11ae77a78c74aee8df606ee9daba86e467108e0",
+      "size": 34648,
+      "source": 0,
+      "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/added_tokens.json"
+    },
+    {
+      "path": "sound-original/whisper-large-v3-turbo/config.json",
+      "sha256": "c5b526b3e3cd64cd8940dabb45e8ba726629e22d8ed389c29b552f9140daf04a",
+      "size": 1256,
+      "source": 0,
+      "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/config.json"
+    },
+    {
+      "path": "sound-original/whisper-large-v3-turbo/generation_config.json",
+      "sha256": "cce11bfe3aaa6ae9e072ea2637caaec8795e68d9b67e655a5af16ee509681a4c",
+      "size": 3772,
+      "source": 0,
+      "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/generation_config.json"
+    },
+    {
+      "path": "sound-original/whisper-large-v3-turbo/merges.txt",
+      "sha256": "2df2990a395e35e8dfbc7511e08c12d56018d8d04691e0133e5d63b21e154dc6",
+      "size": 493869,
+      "source": 0,
+      "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/merges.txt"
+    },
+    {
+      "path": "sound-original/whisper-large-v3-turbo/normalizer.json",
+      "sha256": "bf1c507dc8724ca9cf9903640dacfb69dae2f00edee4f21ceba106a7392f26dd",
+      "size": 52666,
+      "source": 0,
+      "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/normalizer.json"
+    },
+    {
+      "path": "sound-original/whisper-large-v3-turbo/preprocessor_config.json",
+      "sha256": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711",
+      "size": 340,
+      "source": 0,
+      "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/preprocessor_config.json"
+    },
+    {
+      "path": "sound-original/whisper-large-v3-turbo/special_tokens_map.json",
+      "sha256": "baea4ea09372eb4fca86b4e4346139fd73cb807d5087e9de0948e971739c3e74",
+      "size": 2186,
+      "source": 0,
+      "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/special_tokens_map.json"
+    },
+    {
+      "path": "sound-original/whisper-large-v3-turbo/tokenizer.json",
+      "sha256": "297b13372ac43916285644fb9687add3cc62ee2a1adb60da3dc25cc94c1871fd",
+      "size": 2710337,
+      "source": 0,
+      "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/tokenizer.json"
+    },
+    {
+      "path": "sound-original/whisper-large-v3-turbo/tokenizer_config.json",
+      "sha256": "844b642c73a91359722f47b35705f7174686df33d252695d8572cf9ac03a6389",
+      "size": 282843,
+      "source": 0,
+      "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/tokenizer_config.json"
+    },
+    {
+      "path": "sound-original/whisper-large-v3-turbo/vocab.json",
+      "sha256": "e2aa043ef015641d363d8288e7c241c85e36a5c761fb303598e0710233344387",
+      "size": 1036558,
+      "source": 0,
+      "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/vocab.json"
+    },
+    {
+      "path": "sound-original/Qwen3-ASR-1.7B/model-00001-of-00002.safetensors",
+      "sha256": "a4cd1f1a04d90b757dc7f7dd26254e69a013b19e80efe590a83c6a3bde8608d6",
+      "size": 4220320824,
+      "source": 2,
+      "url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/resolve/7278e1e70fe206f11671096ffdd38061171dd6e5/model-00001-of-00002.safetensors"
+    },
+    {
+      "path": "sound-original/Qwen3-ASR-1.7B/model-00002-of-00002.safetensors",
+      "sha256": "6e0b9d9e09e2e0238e7ef3cc8a484ab387e91b90f1900bedf88bc92d7929ccfc",
+      "size": 478200688,
+      "source": 2,
+      "url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/resolve/7278e1e70fe206f11671096ffdd38061171dd6e5/model-00002-of-00002.safetensors"
+    },
+    {
+      "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/model.safetensors",
+      "sha256": "38b1d5971bdbd982b561cccec982669a53b0537c3cf5e9bd4778ed07bb2f5137",
+      "size": 3833402552,
+      "source": 3,
+      "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/0c0e3051f131929182e2c023b9537f8b1c68adfe/model.safetensors"
+    },
+    {
+      "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/speech_tokenizer/model.safetensors",
+      "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258",
+      "size": 682293092,
+      "source": 3,
+      "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/0c0e3051f131929182e2c023b9537f8b1c68adfe/speech_tokenizer/model.safetensors"
+    },
+    {
+      "path": "sound-original/cohere-transcribe-2.0/model.safetensors",
+      "sha256": "fa297096a0ca09110b7d21c89a8987ed5e8bfbd377809221dd45f0da11319e30",
+      "size": 4294823566,
+      "source": 1,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/model.safetensors"
+    },
+    {
+      "path": "sound-original/whisper-large-v3-turbo/model.safetensors",
+      "sha256": "542566a422ae4f3fd23f1ba11add198fca01bbf82e66e6a2857b3f608b1eb9d1",
+      "size": 1617824864,
+      "source": 0,
+      "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/model.safetensors"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "wiki-th",
+  "title": "Thai reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Thai with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "Wiktionary wikibooks_th_all wikipedia_th_all wikisource_th_all wiktionary_th_all วิกิซอร์ซ วิกิตำราภาษาไทย วิกิพีเดีย",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_th_all_maxi_2026-10.zim"
+      ],
+      "name": "วิกิตำราภาษาไทย",
+      "path": "wiki-th/wikibooks_th_all_maxi_2026-10.zim",
+      "sha256": "ed5e91fc7ea63b03b6f794d4d823c908d98cbae6499b77583d3715ce065c0c4d",
+      "size": 26113328,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_th_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_th_all_maxi_2025-10.zim"
+      ],
+      "name": "วิกิพีเดีย",
+      "path": "wiki-th/wikipedia_th_all_maxi_2025-10.zim",
+      "sha256": "0e3af92a40af786897ec0d24f099ca809421fc9c168de0eb3812ed6735a07e9a",
+      "size": 3592947167,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_th_all_maxi_2025-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_th_all_maxi_2026-10.zim"
+      ],
+      "name": "วิกิซอร์ซ",
+      "path": "wiki-th/wikisource_th_all_maxi_2026-10.zim",
+      "sha256": "587b8c6416dd64cb11fcf69f1e4c4896552030b29420db62bcacaedbd27e07df",
+      "size": 94521702,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_th_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_th_all_nopic_2026-10.zim"
+      ],
+      "name": "Wiktionary",
+      "path": "wiki-th/wiktionary_th_all_nopic_2026-10.zim",
+      "sha256": "81a7411d23d382b13e93b501676e548015c2ac1794525b39903ce34915b4fbbb",
+      "size": 1220453659,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_th_all_nopic_2026-10.zim"
+    }
+  ]
+}

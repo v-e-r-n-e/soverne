@@ -1,0 +1,214 @@
+{
+  "id": "schools",
+  "title": "Open textbooks",
+  "section": "reference",
+  "tier": 1,
+  "trial": false,
+  "note": "LibreTexts, Milne, Open Textbook Library and PhET simulations across school and university subjects.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "Biology LibreTexts Business LibreTexts Chemistry LibreTexts Engineering LibreTexts Geosciences LibreTexts Humanities LibreTexts K-12 Education LibreTexts Mathematics LibreTexts Medicine LibreTexts Milne Open Textbooks Open Textbook Library PhET Interactive Simulations Physics LibreTexts Social Sciences LibreTexts Statistics LibreTexts Workforce LibreTexts libretexts.org_en_bio libretexts.org_en_biz libretexts.org_en_chem libretexts.org_en_eng libretexts.org_en_geo libretexts.org_en_human libretexts.org_en_k12 libretexts.org_en_math libretexts.org_en_med libretexts.org_en_phys libretexts.org_en_socialsci libretexts.org_en_stats libretexts.org_en_workforce milneopentextbooks.org_en_all open-textbook-library_en_all phet_en_all",
+  "sources": [
+    {
+      "name": "Kiwix / libretexts",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/libretexts/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / zimit",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/zimit/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / other",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/other/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / phet",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/phet/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/libretexts/libretexts.org_en_bio_2025-01.zim"
+      ],
+      "name": "Biology LibreTexts",
+      "path": "schools/libretexts.org_en_bio_2025-01.zim",
+      "sha256": "aa914c19a690429b5d41ccbc91ba8cf7bc2980211b998c8a4a82ef3a21375321",
+      "size": 2240946728,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/libretexts/libretexts.org_en_bio_2025-01.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/libretexts/libretexts.org_en_biz_2026-01.zim"
+      ],
+      "name": "Business LibreTexts",
+      "path": "schools/libretexts.org_en_biz_2026-01.zim",
+      "sha256": "1c969499cb8b800999921270a48b69af6f615e5d7d748fe1e26cbe532eaedfa3",
+      "size": 839753856,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/libretexts/libretexts.org_en_biz_2026-01.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/libretexts/libretexts.org_en_chem_2025-01.zim"
+      ],
+      "name": "Chemistry LibreTexts",
+      "path": "schools/libretexts.org_en_chem_2025-01.zim",
+      "sha256": "83ba2fbfe36d72abe919661de5548103bb6674749bc26531cd61f83d8a825764",
+      "size": 2182916266,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/libretexts/libretexts.org_en_chem_2025-01.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/libretexts/libretexts.org_en_eng_2025-01.zim"
+      ],
+      "name": "Engineering LibreTexts",
+      "path": "schools/libretexts.org_en_eng_2025-01.zim",
+      "sha256": "3d4b25d03082172f4793625163b366a7d21655a5f8868d0758a9c3649ce9d5c2",
+      "size": 678394631,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/libretexts/libretexts.org_en_eng_2025-01.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/libretexts/libretexts.org_en_geo_2026-01.zim"
+      ],
+      "name": "Geosciences LibreTexts",
+      "path": "schools/libretexts.org_en_geo_2026-01.zim",
+      "sha256": "ffceff9d0d14dbd2e154c6734658257daf301bde18962ee0d87aa1dd0d5cfaef",
+      "size": 1188116861,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/libretexts/libretexts.org_en_geo_2026-01.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/libretexts/libretexts.org_en_human_2026-07.zim"
+      ],
+      "name": "Humanities LibreTexts",
+      "path": "schools/libretexts.org_en_human_2026-07.zim",
+      "sha256": "c172268bbcc37b0d3dd21e462c6f5e308edb7ad5d76e5c11fa2bbd1b11027cd8",
+      "size": 4433682987,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/libretexts/libretexts.org_en_human_2026-07.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/libretexts/libretexts.org_en_k12_2026-01.zim"
+      ],
+      "name": "K-12 Education LibreTexts",
+      "path": "schools/libretexts.org_en_k12_2026-01.zim",
+      "sha256": "101d5b54aba8ff5c6c63c263b2da6ef1a60eda3d5a600a4182bf55c6bc853895",
+      "size": 369809249,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/libretexts/libretexts.org_en_k12_2026-01.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/libretexts/libretexts.org_en_math_2026-01.zim"
+      ],
+      "name": "Mathematics LibreTexts",
+      "path": "schools/libretexts.org_en_math_2026-01.zim",
+      "sha256": "7a07f9a4c7ad1ca51c300d573bc74df27a5556f7c4c6fe9407bc337ad9b7b4c8",
+      "size": 830646230,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/libretexts/libretexts.org_en_math_2026-01.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/libretexts/libretexts.org_en_med_2025-01.zim"
+      ],
+      "name": "Medicine LibreTexts",
+      "path": "schools/libretexts.org_en_med_2025-01.zim",
+      "sha256": "1def4fb3c76d347cfd2af9eabd8f8edefd24086cc17b476130f710214a5bbc1e",
+      "size": 1192567339,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/libretexts/libretexts.org_en_med_2025-01.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/libretexts/libretexts.org_en_phys_2026-01.zim"
+      ],
+      "name": "Physics LibreTexts",
+      "path": "schools/libretexts.org_en_phys_2026-01.zim",
+      "sha256": "ace498581e085093cc86383439342d9ff5a4604bd87f6b82448c019e1264830f",
+      "size": 559554453,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/libretexts/libretexts.org_en_phys_2026-01.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/libretexts/libretexts.org_en_socialsci_2025-01.zim"
+      ],
+      "name": "Social Sciences LibreTexts",
+      "path": "schools/libretexts.org_en_socialsci_2025-01.zim",
+      "sha256": "ab5473ec0d662d14394a681d4c0a725fe768ff14cdefc9d99cd71d0a968e6151",
+      "size": 2046178905,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/libretexts/libretexts.org_en_socialsci_2025-01.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/libretexts/libretexts.org_en_stats_2026-01.zim"
+      ],
+      "name": "Statistics LibreTexts",
+      "path": "schools/libretexts.org_en_stats_2026-01.zim",
+      "sha256": "39697d1ef60ee5ae24c5b54514e0e1b8f2255ed7d12ef273af825a7f2ed5c5e7",
+      "size": 215779148,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/libretexts/libretexts.org_en_stats_2026-01.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/libretexts/libretexts.org_en_workforce_2026-01.zim"
+      ],
+      "name": "Workforce LibreTexts",
+      "path": "schools/libretexts.org_en_workforce_2026-01.zim",
+      "sha256": "95a383e7ea4733c7bd37c19ff53a42614943e3eec9b832e78908264b3b7e7c67",
+      "size": 513663835,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/libretexts/libretexts.org_en_workforce_2026-01.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/zimit/milneopentextbooks.org_en_all_2026-11.zim"
+      ],
+      "name": "Milne Open Textbooks",
+      "path": "schools/milneopentextbooks.org_en_all_2026-11.zim",
+      "sha256": "035c3ca2c0763fe689e8e7b50c6aa833bff4a9877ecab81dd00ada3fa0703e09",
+      "size": 1630353553,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/zimit/milneopentextbooks.org_en_all_2026-11.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/other/open-textbook-library_en_all_2026-11c.zim"
+      ],
+      "name": "Open Textbook Library",
+      "path": "schools/open-textbook-library_en_all_2026-11c.zim",
+      "sha256": "f2c7984e12e62e3a4777f42a793629c3065ff8990e93bddb214931b9320fe324",
+      "size": 3356542613,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/other/open-textbook-library_en_all_2026-11c.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/phet/phet_en_all_2026-11.zim"
+      ],
+      "name": "PhET Interactive Simulations",
+      "path": "schools/phet_en_all_2026-11.zim",
+      "sha256": "25ce14ab54c0ad3169f6962f8d01b377754fee4ce7b3b655dd4dd5a1a96061b2",
+      "size": 114909149,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/phet/phet_en_all_2026-11.zim"
+    }
+  ]
+}

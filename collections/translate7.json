@@ -1,0 +1,47 @@
+{
+  "id": "translate7",
+  "title": "Hy-MT2 · 7B",
+  "section": "models",
+  "tier": 2,
+  "trial": false,
+  "note": "A higher-capacity translation model for longer documents and language work.",
+  "use": "Use llama.cpp with one GGUF at a time. Budget memory above the file size for context, the runtime and your OS. Check architecture support first.",
+  "sources": [
+    {
+      "name": "tencent/Hy-MT2-7B-GGUF",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/tencent/Hy-MT2-7B-GGUF/tree/0924f827befbb4f3db4cea8a07dc74fa94024662",
+      "version": "0924f827befbb4f3db4cea8a07dc74fa94024662"
+    }
+  ],
+  "files": [
+    {
+      "path": "translate7/Hy-MT2-7B-GGUF/LICENSE.txt",
+      "sha256": "746750afa6af28fe4f8b326751ad2a40c700d2e5c459c0a1f6a2e76d99ace224",
+      "size": 11635,
+      "source": 0,
+      "url": "https://huggingface.co/tencent/Hy-MT2-7B-GGUF/resolve/0924f827befbb4f3db4cea8a07dc74fa94024662/LICENSE.txt"
+    },
+    {
+      "path": "translate7/Hy-MT2-7B-GGUF/README.md",
+      "sha256": "a26a497d39c536a6cf10ff033ae2ba2baf7edf23f37a92cb259519602ef21d5e",
+      "size": 15549,
+      "source": 0,
+      "url": "https://huggingface.co/tencent/Hy-MT2-7B-GGUF/resolve/0924f827befbb4f3db4cea8a07dc74fa94024662/README.md"
+    },
+    {
+      "path": "translate7/Hy-MT2-7B-GGUF/README_CN.md",
+      "sha256": "32c6815cd59f325ac2efa6e1aad025d73316c4d62f93728a411e4429f030b5b2",
+      "size": 14709,
+      "source": 0,
+      "url": "https://huggingface.co/tencent/Hy-MT2-7B-GGUF/resolve/0924f827befbb4f3db4cea8a07dc74fa94024662/README_CN.md"
+    },
+    {
+      "path": "translate7/Hy-MT2-7B-GGUF/Hy-MT2-7B-Q4_K_M.gguf",
+      "sha256": "9f96256500f3fc1ab4d64336b58f52a949a95ad7516b0c229476eef782f9f77b",
+      "size": 4624648896,
+      "source": 0,
+      "url": "https://huggingface.co/tencent/Hy-MT2-7B-GGUF/resolve/0924f827befbb4f3db4cea8a07dc74fa94024662/Hy-MT2-7B-Q4_K_M.gguf"
+    }
+  ]
+}

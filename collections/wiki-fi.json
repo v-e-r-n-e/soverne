@@ -1,0 +1,99 @@
+{
+  "id": "wiki-fi",
+  "title": "Finnish reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Finnish with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "Wikiaineisto Wikikirjasto Wikimatkat Wikipedia Wikisanakirja wikibooks_fi_all wikipedia_fi_all wikisource_fi_all wikivoyage_fi_all wiktionary_fi_all",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikivoyage",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikivoyage/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_fi_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikikirjasto",
+      "path": "wiki-fi/wikibooks_fi_all_maxi_2026-10.zim",
+      "sha256": "22940970a117c530755288a1038be6f1e71e3afdad7bd0181659ad6c8b3ab84e",
+      "size": 65833069,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_fi_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_fi_all_maxi_2026-09.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "wiki-fi/wikipedia_fi_all_maxi_2026-09.zim",
+      "sha256": "2e03b13f9d1d790a200d051fe5095390d8f1e8dd69d81c1aaa3adf612f6a4cf5",
+      "size": 7930528079,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_fi_all_maxi_2026-09.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_fi_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikiaineisto",
+      "path": "wiki-fi/wikisource_fi_all_maxi_2026-10.zim",
+      "sha256": "323d88726736640aa0ec099fe992a02698e01e7a5e7f13a929a62a6323da89fa",
+      "size": 61732910,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_fi_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikivoyage/wikivoyage_fi_all_maxi_2026-12.zim"
+      ],
+      "name": "Wikimatkat",
+      "path": "wiki-fi/wikivoyage_fi_all_maxi_2026-12.zim",
+      "sha256": "0a577a06181d8e42f56a9fed4ccd00b4dfb3f54d036dd83d99928a18b55bc76d",
+      "size": 25756146,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wikivoyage/wikivoyage_fi_all_maxi_2026-12.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_fi_all_nopic_2026-10.zim"
+      ],
+      "name": "Wikisanakirja",
+      "path": "wiki-fi/wiktionary_fi_all_nopic_2026-10.zim",
+      "sha256": "5c0724f685441b1436d59b045dff5a63257a2308cb153edf7580f8fb57505b54",
+      "size": 526776900,
+      "source": 4,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_fi_all_nopic_2026-10.zim"
+    }
+  ]
+}

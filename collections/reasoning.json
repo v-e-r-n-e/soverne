@@ -1,0 +1,2999 @@
+{
+  "id": "reasoning",
+  "title": "Math and code reasoning",
+  "section": "learning",
+  "tier": 2,
+  "trial": false,
+  "note": "NVIDIA OpenMathReasoning and OpenCodeReasoning, plus OpenR1 Math for comparison.",
+  "use": "Inspect the data card, provenance and licenses before use. Filter for your task and rights. Keep a held-out set to evaluate any change.",
+  "sources": [
+    {
+      "name": "nvidia/OpenMathReasoning",
+      "rights": "cc-by-4.0",
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/tree/d3d08664755704f422af97d43a7ff0ded4bd95df",
+      "version": "d3d08664755704f422af97d43a7ff0ded4bd95df"
+    },
+    {
+      "name": "nvidia/OpenCodeReasoning-2",
+      "rights": "cc-by-4.0",
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/tree/eadf535931451525f3e5621d0f960c240bc62fd9",
+      "version": "eadf535931451525f3e5621d0f960c240bc62fd9"
+    },
+    {
+      "name": "open-r1/OpenR1-Math-220k",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/tree/e4e141ec9dea9f8326f4d347be56105859b2bd68",
+      "version": "e4e141ec9dea9f8326f4d347be56105859b2bd68"
+    }
+  ],
+  "files": [
+    {
+      "path": "reasoning/OpenCodeReasoning-2/README.md",
+      "sha256": "41342603f3f2562dcb9355a59d7bb809c16097fc926e7befc7f05f5d6d9df809",
+      "size": 8555,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/README.md"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/README.md",
+      "sha256": "976666d0a4848732990c96e3b1111ec4938f215b212b3ee8231ad10052d905e6",
+      "size": 10992,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/README.md"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/results.png",
+      "sha256": "a8115e5e3cebce5d165e72dc1ea1dde8ba7cf0af837c57f137c891159f5a8176",
+      "size": 218591,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/results.png"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/README.md",
+      "sha256": "87a0390ba632618254d50c1614feb6a5a7803a28710118e1705bab18bda5e64e",
+      "size": 5131,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/README.md"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00000-of-00059.parquet",
+      "sha256": "007f55eb29ba98da72df27a30516de71a880d3f25b7ce875846a0891f8e15493",
+      "size": 572990330,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00000-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00001-of-00059.parquet",
+      "sha256": "29fd55e6c78647e7d05942a42f2d787623fb7e5d016c6b8fdd490564f6a6336d",
+      "size": 455697930,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00001-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00002-of-00059.parquet",
+      "sha256": "f851f59ab32e377443bdcd44478218a5cb5ff7c0d0c6e38d67c7da704771c31f",
+      "size": 381666101,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00002-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00003-of-00059.parquet",
+      "sha256": "82e99357a573bdda53d018785c4252147fa8ecbec3dd65047a8afb0f92c7dbfc",
+      "size": 382509417,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00003-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00004-of-00059.parquet",
+      "sha256": "5fc456f4b9c0b53537dcaf03f746479f475d4e16551b97cbfc44a1f080227fa2",
+      "size": 385135300,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00004-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00005-of-00059.parquet",
+      "sha256": "ff76d2c1d233104ed2796d887c283555550fc11fddf9720d3ae6f9b8ca4b9dc1",
+      "size": 383232805,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00005-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00006-of-00059.parquet",
+      "sha256": "589f9e93f1c80a175054a6c99a0a913262b2898ed287bdd74c1a4bb05bbf07d8",
+      "size": 388784472,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00006-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00007-of-00059.parquet",
+      "sha256": "a33c0180d3c31b849fade53fa3cc20806c18bde933a3ff6aa2e19860e9861167",
+      "size": 384069067,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00007-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00008-of-00059.parquet",
+      "sha256": "1357d533263ce40cf9879e1e6233cdb09c9aa454eee3ea3204b7d162b38bca2b",
+      "size": 382663251,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00008-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00009-of-00059.parquet",
+      "sha256": "a0142bd0cd00f166674836bfaa47c9c1bf19eb0649b38466e888ff8f4223102b",
+      "size": 383466603,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00009-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00010-of-00059.parquet",
+      "sha256": "35ed699c7cca6d3072a06d65911b955f3bde00f1aa3d77c9418afc16fc65cd53",
+      "size": 382310898,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00010-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00011-of-00059.parquet",
+      "sha256": "a0c0b820779675c501fbd7dade0dc31609eb8c68db1eee3c20b9eb16e7cff6d1",
+      "size": 383864973,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00011-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00012-of-00059.parquet",
+      "sha256": "1f9d11c2f9da178c52f8eb5ecf07ac7588ab36073b4d6ee28e1d67fa0ac37079",
+      "size": 382447965,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00012-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00013-of-00059.parquet",
+      "sha256": "f0de649681529ad634a80ea0d4306e0d0ce0e7deed5f5be2cbd51b1c66df9ef4",
+      "size": 372585770,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00013-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00014-of-00059.parquet",
+      "sha256": "91be854de6921d60b5b437ec8ff7b78d56144830cf8803d149d4b0c1444e5fbb",
+      "size": 346401652,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00014-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00015-of-00059.parquet",
+      "sha256": "b27bbe54e5e73e241f0024e004bfa315395befd9bd84d2314846b0f2bdbfc067",
+      "size": 297590052,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00015-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00016-of-00059.parquet",
+      "sha256": "2f4fda47e52d7f167b8d71016f78beef7ceca0028becf81fdac46542e4d2e302",
+      "size": 296492789,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00016-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00017-of-00059.parquet",
+      "sha256": "00f57e7f9b2913644c2fbdfc672d88cfeabd6b7ba90db462c337ef141f151daf",
+      "size": 298610234,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00017-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00018-of-00059.parquet",
+      "sha256": "58ff9c22a84f41ce665d308a774cd621f267c5c615a3513cb784ff729183ac43",
+      "size": 294899829,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00018-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00019-of-00059.parquet",
+      "sha256": "ef663127367f7e43c0335ab7edaa18b226e12aea132dfaea8ee08ce8b19151d7",
+      "size": 285818586,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00019-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00020-of-00059.parquet",
+      "sha256": "93cb0df5ceed1a2ae3cd191feb544aacc87bdd49ab68ca4fe10937a32683e94c",
+      "size": 304451598,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00020-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00021-of-00059.parquet",
+      "sha256": "033afefa18e29f468fcad6e3cc085a383162da863c0ddbb69edf1da6fb7edb25",
+      "size": 297120911,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00021-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00022-of-00059.parquet",
+      "sha256": "72f57a7dded79cd2216d341e7bfc4b2a4851d02cffcd2c97f7790a2b147e104d",
+      "size": 295091206,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00022-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00023-of-00059.parquet",
+      "sha256": "0317b080f1da26563b6afebe405c335c8652529b2ae2f7ddf22899b28f315963",
+      "size": 296194461,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00023-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00024-of-00059.parquet",
+      "sha256": "ea2258578b540ff82e72f7272db2991ddb8c4cf5e20b9773f0a4952d22b2c0f3",
+      "size": 300573567,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00024-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00025-of-00059.parquet",
+      "sha256": "e9a529dc113b7da047f2079333445e30f72bd0855f0638da57d974fd3625385c",
+      "size": 298358303,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00025-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00026-of-00059.parquet",
+      "sha256": "2d29109394b37426c4b33c68714b7d78f496c3c7a6e8482085773a47dcd8b13e",
+      "size": 300471976,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00026-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00027-of-00059.parquet",
+      "sha256": "65f281f9c242e0ee43b4f2d8c383af32f310149d0a617b36c690dc30d132b3c1",
+      "size": 297565570,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00027-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00028-of-00059.parquet",
+      "sha256": "474e167e77c2353f6f9af62998364b53b25395b893b4fd7b3bdd0b886afb47ca",
+      "size": 299473539,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00028-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00029-of-00059.parquet",
+      "sha256": "3388291fc96f67d991e6a59b1443b467ada16ff17ec37d3f8c4b34091a4d8143",
+      "size": 299505136,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00029-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00030-of-00059.parquet",
+      "sha256": "de604a1c1d38068d1081482eed4d4008dafea5b580c8be191c39cf99201df667",
+      "size": 298465045,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00030-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00031-of-00059.parquet",
+      "sha256": "2cc01c496e71cdb1487a6dd1ee7ba2f3a6c267bbf8ddcbc785eab6cad708c00b",
+      "size": 300471637,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00031-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00032-of-00059.parquet",
+      "sha256": "783db1f907d105f9a896fcf08d83e5f1047f87b48a68cac319472f99a709da5c",
+      "size": 297689961,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00032-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00033-of-00059.parquet",
+      "sha256": "3b1b316bb6f2db554a638c6428906a5c55f43ea2f5c55551378c37f82cebcc4a",
+      "size": 301558197,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00033-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00034-of-00059.parquet",
+      "sha256": "5a78e0ca66b52c5a7dffed64a3ceaf18abe7f3497c9d7b80bc789fb18b730d42",
+      "size": 298575948,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00034-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00035-of-00059.parquet",
+      "sha256": "ddb6002c92c93d4c628a20daacfcd14b1bfea3b0cb4dd0bc58a69c9f5253be52",
+      "size": 299170750,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00035-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00036-of-00059.parquet",
+      "sha256": "04ed5d5479f06f080dedfc7019e629030a72afb696d9ac09511a7775d4be8563",
+      "size": 297287901,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00036-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00037-of-00059.parquet",
+      "sha256": "e9e1a39a92db6ebf6f2ea6fb37c1267aba185801c7239c473606131a0ca691e6",
+      "size": 300367029,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00037-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00038-of-00059.parquet",
+      "sha256": "4f56c7c25976e48a7d259708b3c24e9a3dd7a85467d4fd0307ff069bb34941af",
+      "size": 298164567,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00038-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00039-of-00059.parquet",
+      "sha256": "76fdbbc6f427da0033adc66584af83584bb5fdc789eb040923ad71bdf93c902a",
+      "size": 299327185,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00039-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00040-of-00059.parquet",
+      "sha256": "f08c861800eef3557c2da8d2bb931d32288ea56426375a0320a62472569f19ba",
+      "size": 299718029,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00040-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00041-of-00059.parquet",
+      "sha256": "81ec0f42ad8d480542812bfbbdbc1fe485f341fd4f7895481dcae9130c4cad24",
+      "size": 299056918,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00041-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00042-of-00059.parquet",
+      "sha256": "9b32263f170260db6781bad6eea9979cc26d39a5f6f203d13c13b3eaf6883481",
+      "size": 298360024,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00042-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00043-of-00059.parquet",
+      "sha256": "52b1e7812b5bfc5b4d28c94d6711b1e70b7d46a86da317914ed291ba2a4329e1",
+      "size": 297591443,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00043-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00044-of-00059.parquet",
+      "sha256": "d8638d8d933033d90f577c789ab7ad442c14460f4861c4bb2ff5806f2a0e074f",
+      "size": 298721664,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00044-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00045-of-00059.parquet",
+      "sha256": "a379702c35e7b8c805b2f5c9e93e41f44aaf08980b480c1616d49f12c3012419",
+      "size": 297993724,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00045-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00046-of-00059.parquet",
+      "sha256": "6faebc4a27d378395241f6a59dbd3ae27c8718875d5a1d3424cda59f3d87a3ba",
+      "size": 299430065,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00046-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00047-of-00059.parquet",
+      "sha256": "f85d8ba1892b896026a8864776336897da0288563b25225e999f6826c2ca8757",
+      "size": 298706241,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00047-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00048-of-00059.parquet",
+      "sha256": "bf1e286c7049e7476146b1e89d5efc121e7ef0e8ff45dbe088f10ab1c67b8f62",
+      "size": 299825340,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00048-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00049-of-00059.parquet",
+      "sha256": "039272e24ac149f122f8cdcf04df825ad2be85984d5bfdbd721eb1e34f78dcea",
+      "size": 297409214,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00049-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00050-of-00059.parquet",
+      "sha256": "41f995211c3243fd7ed5fd94321b3d2b45f7f4c0760c8e9948add70ce110f151",
+      "size": 303214261,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00050-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00051-of-00059.parquet",
+      "sha256": "227326a85df2c14a93dd9745af616b942b5fa2043ab4960d2f49a66ef1952a37",
+      "size": 291990319,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00051-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00052-of-00059.parquet",
+      "sha256": "b6a9242869853df0640dc8e5720dc1d4d5acdf0de5c891e0558dcd719f1a94bf",
+      "size": 305439813,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00052-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00053-of-00059.parquet",
+      "sha256": "a7a3d1825e7a6fac621fcfb90f4110376e7ad786b10102a3f120214bec35bb70",
+      "size": 294123858,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00053-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00054-of-00059.parquet",
+      "sha256": "c7bfb50987c84e3ab343bb1522f1831768b3acca9b8ebb3753366b1a8f4a5f4a",
+      "size": 302961527,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00054-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00055-of-00059.parquet",
+      "sha256": "6bb846a31d9a889b60aa347f369e551019b9fdaae2c0a451d26d06513e275ea6",
+      "size": 294394669,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00055-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00056-of-00059.parquet",
+      "sha256": "b7a84bb79ee973f993ce9017dc16d6c20d424b42c3e21cc7f9ce14c2d8a47dc0",
+      "size": 299597623,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00056-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00057-of-00059.parquet",
+      "sha256": "ae92d0d803ea5c6ef329f50fc67e1ee6bccec476858991d9e7f4fe858644e5c0",
+      "size": 297508212,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00057-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/cpp/train-00058-of-00059.parquet",
+      "sha256": "52469f2bd65fcd0011c2a4dfa683535ce949b27996065256186a4bc562af9f98",
+      "size": 217797892,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/cpp/train-00058-of-00059.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00000-of-00070.parquet",
+      "sha256": "18f09c9b93a41d1b5c405e653889b4bf30e9a9bf18de3849c0986989a9c1f28f",
+      "size": 366930945,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00000-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00001-of-00070.parquet",
+      "sha256": "21f5d72fb28af7c80b6ab4fdbcb1c8dcab98cbf0eafc2af19732bf72559a422b",
+      "size": 366805860,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00001-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00002-of-00070.parquet",
+      "sha256": "170c6b7e5c5faf2d7ebf8dca0182d7a5e218069573098f7ec7768630528aecd7",
+      "size": 364609954,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00002-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00003-of-00070.parquet",
+      "sha256": "8e94cc67a354c259cc00accd332dbf189ed2772930e9ceaa306618a77694b10a",
+      "size": 365946586,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00003-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00004-of-00070.parquet",
+      "sha256": "9858a3f09093812247feb0a94dd8e5051630f9baa0b0afc5fd3f8c7230559994",
+      "size": 366885601,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00004-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00005-of-00070.parquet",
+      "sha256": "2f7b26c7562ed766b1546100a6d7b7851982895a41528d83865a0a3d5ac1f771",
+      "size": 366220299,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00005-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00006-of-00070.parquet",
+      "sha256": "b1021fd8748f15c3459057e1125ac3caeb41e98d07c134b00dd3e30b706d21a9",
+      "size": 366486595,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00006-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00007-of-00070.parquet",
+      "sha256": "93b5fa54bce4532700e464b0cf4e8d4b9d06f73960b5fc3d26fa2804a501faf2",
+      "size": 366760704,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00007-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00008-of-00070.parquet",
+      "sha256": "ec18f5d85b9cfe2298176546d62545ee631ce0e2c37b062a5ee038bb39760481",
+      "size": 365745765,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00008-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00009-of-00070.parquet",
+      "sha256": "fecc7db6e26b5adf91eeacd0bea692945f236c3882c0c673b36c63f489d7e87a",
+      "size": 366508760,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00009-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00010-of-00070.parquet",
+      "sha256": "399a7b93630251fe2bbe96274645cb49d55240f7f530d85920b2c8450fdd02b7",
+      "size": 366362950,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00010-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00011-of-00070.parquet",
+      "sha256": "b2b0737e12657af3da190609abf0906201010d6cea2ba83a09954f7192f6957e",
+      "size": 366685327,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00011-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00012-of-00070.parquet",
+      "sha256": "b999120ca52356564b9969f8c021562da78f25fcb09df964ace8663dc250fff4",
+      "size": 437803854,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00012-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00013-of-00070.parquet",
+      "sha256": "dff8ab1b88f69f84cd3b1032f4ba245600e65947bd5c41ef76f0d798e35a697b",
+      "size": 570965957,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00013-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00014-of-00070.parquet",
+      "sha256": "adbcda9d05d2995249e0a498a456d44a0ea1e011a12264fd7398b35efe3efdf4",
+      "size": 496722006,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00014-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00015-of-00070.parquet",
+      "sha256": "544f2a81c711ecccf7eed4e2dce110277aaa6011d6856f815a91445a954c590d",
+      "size": 395234332,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00015-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00016-of-00070.parquet",
+      "sha256": "a01c1323959be789e455c0c3d96677dae174dd03a25648a9bf63fbb7eee2227a",
+      "size": 282344205,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00016-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00017-of-00070.parquet",
+      "sha256": "ad63ed8f5f96ee7ca71a1765c40d93859ccd65e3f4ad7d2a6bacb5b1f751f876",
+      "size": 277049880,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00017-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00018-of-00070.parquet",
+      "sha256": "efcbccf8e834a2a68229fa2d88896e87f98232a933afbd23365cf9a8123f4d24",
+      "size": 292295797,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00018-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00019-of-00070.parquet",
+      "sha256": "0d0a2dbf16312ec4af0440deb3078654a3b668e7a3030bbef4747fb185f21176",
+      "size": 287962657,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00019-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00020-of-00070.parquet",
+      "sha256": "8c787743927471507039711dda7853203ec97ff4043b1c683650440854b04b05",
+      "size": 281373978,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00020-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00021-of-00070.parquet",
+      "sha256": "85ffe9470887aa87d33378902ccefebd46de7bcc30a7fe74b1869dd6f378db57",
+      "size": 288810096,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00021-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00022-of-00070.parquet",
+      "sha256": "58a9f018189cc966fffee6aa3db4ac71b64ead265dc7366534734c2a45ce3b7f",
+      "size": 316468171,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00022-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00023-of-00070.parquet",
+      "sha256": "cd62525fbd8c856f9d10337a9d4b6f5c72f994599fb21e7483d5254ecad811d5",
+      "size": 313749323,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00023-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00024-of-00070.parquet",
+      "sha256": "34e35f131d86bc0478058a378f9723912c6008a3c0b7c2b87b40d561939e52cc",
+      "size": 279771657,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00024-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00025-of-00070.parquet",
+      "sha256": "552c82056de5abdad6a0825e58d2099ecd8989a922eb286a23ee462ebaee514a",
+      "size": 291211177,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00025-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00026-of-00070.parquet",
+      "sha256": "7ea205e53da1e670052e517ca5a4fda6e240f87c8907ab18c4c57ae7a65e34d2",
+      "size": 327135971,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00026-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00027-of-00070.parquet",
+      "sha256": "d8b7281ada69ccd3b843484b0be69e9359eefcba2d91b5119ae5743f2445ea01",
+      "size": 573042774,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00027-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00028-of-00070.parquet",
+      "sha256": "f19c612027e1e4376acef076b6635b4c0118d27e976e133cc144d11810a54cc8",
+      "size": 571085408,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00028-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00029-of-00070.parquet",
+      "sha256": "4324ad9f29deed8eb7a620255c9d6c77660afd3552387d381f30afa57c3595ef",
+      "size": 419121017,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00029-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00030-of-00070.parquet",
+      "sha256": "1642ed4365236c5f97cfedfcd77a4746da8b71d55ddddca594e5d0af043a87d2",
+      "size": 512078674,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00030-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00031-of-00070.parquet",
+      "sha256": "ca9827b8d728a0c8cb60b62ab7b0dd79eab47693dee8fe2e3227aad52d6d91c3",
+      "size": 415901772,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00031-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00032-of-00070.parquet",
+      "sha256": "c08a4d4b09f1bd0b47f676ee614b42b1ea6218ab780178014c77709ed2068fd0",
+      "size": 491280176,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00032-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00033-of-00070.parquet",
+      "sha256": "b4c7f5ded7e620c26f5c00aad3500520952ab6cb326119c8dc9b41ac9e883501",
+      "size": 456437720,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00033-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00034-of-00070.parquet",
+      "sha256": "e8f7b84154a62e6a0b0a100961958a83f59f720191ea641cc1708eb7299d2264",
+      "size": 470260599,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00034-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00035-of-00070.parquet",
+      "sha256": "f22a5fa90b113ddbaaf8215263fa04fce2448749da2cb12aecc1494d6a94e861",
+      "size": 445600212,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00035-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00036-of-00070.parquet",
+      "sha256": "a6099aeff6ee2156940d6f50a0d3193e664f26fd199aed31b44672fa36930106",
+      "size": 453684005,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00036-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00037-of-00070.parquet",
+      "sha256": "4faac95d152a12c0aab31729c67d8d2f3189fa584598be106ce4d4a9f3f6284a",
+      "size": 467364253,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00037-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00038-of-00070.parquet",
+      "sha256": "f8aa8bbc3d17276a977ea9ea3c065c64c0f417cc64f20eb8d4720bcd977f29b4",
+      "size": 450121904,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00038-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00039-of-00070.parquet",
+      "sha256": "4797613b701fa33627f38ad8b043cf200bc9d24f39e586ca5722120409eae751",
+      "size": 464745117,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00039-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00040-of-00070.parquet",
+      "sha256": "e6c8933a509d890c720a1c2998aa19bbead1adf67668de4a40407fec94b9a99e",
+      "size": 472743458,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00040-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00041-of-00070.parquet",
+      "sha256": "bf6b284c78736275b456303043b4a64bbe911bd3314635dc188afc37bac321b5",
+      "size": 453345919,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00041-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00042-of-00070.parquet",
+      "sha256": "8812c77777ea23358719ccbb5bbd17d043687cf0323fb34573d78a882ba70232",
+      "size": 369126403,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00042-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00043-of-00070.parquet",
+      "sha256": "fcec544165c8cc315849df22f33dd67bebb0d4a5152e629c29e6e0a18e00614c",
+      "size": 487584295,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00043-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00044-of-00070.parquet",
+      "sha256": "a89f2d284cd4d71ca8c9bafcde2af2dfc7a9950e4c34f20fe55c7dfc9095f23d",
+      "size": 460762428,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00044-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00045-of-00070.parquet",
+      "sha256": "a25f003cff028b0d9dfaa434a04e64b4d2b54486df0ef6052629c368a4b31c53",
+      "size": 482586218,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00045-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00046-of-00070.parquet",
+      "sha256": "a0e5821ad36ead47898569dac157f92b35b2997ba86756c41fec318c61680b92",
+      "size": 467488031,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00046-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00047-of-00070.parquet",
+      "sha256": "18c6a47cd1a4e4ba84689345e71b6066fdc8116f1ce088e484eed21891ec303d",
+      "size": 470728778,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00047-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00048-of-00070.parquet",
+      "sha256": "62932f91c2bbfb0b657b4bd782f9e3f33ff26bfeafb11c02071de15c299c9173",
+      "size": 474027930,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00048-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00049-of-00070.parquet",
+      "sha256": "2bab875a4a23f5441dfb1822c73ad8f9abff3ca586ef0809b69ef059975c15ba",
+      "size": 422485186,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00049-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00050-of-00070.parquet",
+      "sha256": "5ac1c0a5bbd499b44e930e8d08d7e96a263e57e8854c342e22cbb1ee49c928d6",
+      "size": 378099902,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00050-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00051-of-00070.parquet",
+      "sha256": "137733e4e295b04ccc9e1b6d2093de02f5a4f0af41f97ec9034469538019a73b",
+      "size": 559308771,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00051-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00052-of-00070.parquet",
+      "sha256": "065cfae9468dd4e72ae7f99f446eb19b3cd14d46d09182f15f8e2c0da01400d8",
+      "size": 514006466,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00052-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00053-of-00070.parquet",
+      "sha256": "b375a91842da70b6f1c1f9d48a18ea96da229ab542f173ee436a9648833bb970",
+      "size": 512323969,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00053-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00054-of-00070.parquet",
+      "sha256": "9984b7b25f2195c9a050de9fe93fd05391bc512a19039a259e8e5bf7bf4f8311",
+      "size": 511236831,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00054-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00055-of-00070.parquet",
+      "sha256": "850f09ca966555f07eb079fa9ae49e907027c8114af0f5e118b04a692324aff0",
+      "size": 517267397,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00055-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00056-of-00070.parquet",
+      "sha256": "662d48a2ac399b1d485035ffb1e3eb9f6d0aae56a8289736e57b05ea0dda9f6e",
+      "size": 510856510,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00056-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00057-of-00070.parquet",
+      "sha256": "b178839fb70485f90e234729a53001a074c810a7890ae2c03d8207a5721b67e1",
+      "size": 516292662,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00057-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00058-of-00070.parquet",
+      "sha256": "acde2f59c1d5827085221cd40320a8ee1f478ab89a1f079f846d0fbbfa360765",
+      "size": 515576832,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00058-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00059-of-00070.parquet",
+      "sha256": "5f30c4f6f7bd4442e10ca0b979963400f1ee76b62b60f715907f3ed0695e95bb",
+      "size": 511263090,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00059-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00060-of-00070.parquet",
+      "sha256": "adb23ca09235e3f2b37ee1c5f12fc41afa67e294eb79fed25c57202334cb3355",
+      "size": 515407363,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00060-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00061-of-00070.parquet",
+      "sha256": "cd4ba414babc269af5268974045a9b4d35f6a7a73b54de65ef02a29e5dd26f5f",
+      "size": 509990219,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00061-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00062-of-00070.parquet",
+      "sha256": "4f9601890e0ec69c2d21e0bc1c1acabb29ae971515a721c63197d54179977b9f",
+      "size": 510027443,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00062-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00063-of-00070.parquet",
+      "sha256": "561edbeb71f5633f048294a3747577ad8f61d464ed141101878d165b8fbefd7a",
+      "size": 513573377,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00063-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00064-of-00070.parquet",
+      "sha256": "12a1cabbbc976b42cddfa9375a65b27e03b8a2fb6d0f81b3b3e41e9fab076611",
+      "size": 512919909,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00064-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00065-of-00070.parquet",
+      "sha256": "fc5342618a49985a4e8128c8ac1eda41a1175dcb79b7f7762bd2ab53895650be",
+      "size": 509386301,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00065-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00066-of-00070.parquet",
+      "sha256": "6a3c4c26ee1c0992fc840cc13f4a9f35d94993614883d218b7dbcfd1d59d2d3c",
+      "size": 512920688,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00066-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00067-of-00070.parquet",
+      "sha256": "cb2152d11d7506fca827d007b806332fd63d87faa220994cb06139102b4ed402",
+      "size": 505138636,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00067-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00068-of-00070.parquet",
+      "sha256": "12388427d8bc0be170b191b9e4a75f01233ef8f63c969adb797fc908cf8ef0e8",
+      "size": 510963560,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00068-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenCodeReasoning-2/train/python/train-00069-of-00070.parquet",
+      "sha256": "77f5a4ffb4219b9bdbf732b9e7f0f8e6d0c3c0559957c4ba742059ff092fc895",
+      "size": 463881280,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/resolve/eadf535931451525f3e5621d0f960c240bc62fd9/train/python/train-00069-of-00070.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/additional_problems-00000-of-00001.parquet",
+      "sha256": "5c5bd7f69efe5d4718f76cd3d5a5e1e6a9f5398c48cfddb0ad64663b2bc428e5",
+      "size": 26105718,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/additional_problems-00000-of-00001.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00000-of-00144.parquet",
+      "sha256": "6640e85f89bb829702a7d30b622acbe2bdb76bb943eb37d77ef20ab145081ddc",
+      "size": 220414147,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00000-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00001-of-00144.parquet",
+      "sha256": "11a74afa30a2acfaee333d217268c47d6f8792a9df404f1dd718db4265636533",
+      "size": 221998437,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00001-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00002-of-00144.parquet",
+      "sha256": "3a2f4fe017d06e7d73cf86cd4bcd88fec6377430874803cc035cbcc6eb15dfc6",
+      "size": 221647098,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00002-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00003-of-00144.parquet",
+      "sha256": "cd478737420d2cc72c43d969dc943b671072a702013bc7dd79007284183de3f9",
+      "size": 222820474,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00003-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00004-of-00144.parquet",
+      "sha256": "0a17a7a6746c552afacd86d1bd4276075e4804afabf0dedcce4454a79cdc4ac5",
+      "size": 219968119,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00004-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00005-of-00144.parquet",
+      "sha256": "29e8c61e1961319c16a3ee0e4c024b77c48b232244d92d1e6250884fbe258d7a",
+      "size": 221131152,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00005-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00006-of-00144.parquet",
+      "sha256": "2d928c49adae45904a7be0f6b2b407891e86248bbaeef116b498f6634966c4d1",
+      "size": 222204796,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00006-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00007-of-00144.parquet",
+      "sha256": "7c4fbca22e4387871a718e357e0e643331b8d3aa8a6e3cc80ad379a75d7ae46c",
+      "size": 221268578,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00007-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00008-of-00144.parquet",
+      "sha256": "c35d496adadc1afd4a45c5e37e484fd8bd2021aa2917ab086b54f11d38179f4a",
+      "size": 220744509,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00008-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00009-of-00144.parquet",
+      "sha256": "58b8c9a2e19ef737049331ef5f9d18845cd84fccd45a707214792ccd7160730f",
+      "size": 219921373,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00009-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00010-of-00144.parquet",
+      "sha256": "c65fae986656e2cbca2746fd2c8341ff5788cc7087b324f23ff2fadbeb3d067a",
+      "size": 221180937,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00010-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00011-of-00144.parquet",
+      "sha256": "a66b554c4fa156caaec73d856eb4d77ad9d387822a1df55459c96fd64e67774e",
+      "size": 220512727,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00011-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00012-of-00144.parquet",
+      "sha256": "f4245f6c869ca0632d75585c3414dfdf5208871c359962a6ebf7cddad58b199f",
+      "size": 220218705,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00012-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00013-of-00144.parquet",
+      "sha256": "5de6d3f11b22c0dfaed647332d3fd0222f33bc6be48dc2fbc71bb57aa5bc32b9",
+      "size": 220316648,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00013-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00014-of-00144.parquet",
+      "sha256": "2849be84886ab6a95608828ae8562c42468ff4a8408da28d51ec803a501857e1",
+      "size": 221651823,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00014-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00015-of-00144.parquet",
+      "sha256": "2317eeb27e0d8060678f64e60eee6233b0dfb5ac37539f16900d69fbd5604e65",
+      "size": 221463205,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00015-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00016-of-00144.parquet",
+      "sha256": "618e15c77a237ea77f3eb5eacaccc89062548eb9eaac607663e4aa13e8f3b588",
+      "size": 221775445,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00016-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00017-of-00144.parquet",
+      "sha256": "a56eea15af569cdb093453f932e97ae656e8f0c945206226a1eda280f99a6e51",
+      "size": 221799886,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00017-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00018-of-00144.parquet",
+      "sha256": "f09e8e42e903268eb89bd00eef71f0f04d0daa7c62203d73188ac495d00957fb",
+      "size": 222206536,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00018-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00019-of-00144.parquet",
+      "sha256": "8c7e0a0d19041d036f41b22eb1a414875a31108e342df0e88d8c23433d16c0f9",
+      "size": 219814522,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00019-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00020-of-00144.parquet",
+      "sha256": "92c4ea2ebdc6cbd1a156c554e6e34426d4aa2654aa77b422dd216683072cef38",
+      "size": 222891123,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00020-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00021-of-00144.parquet",
+      "sha256": "d03f6216ac78a70f6a182bc61a9325a1bd65851f3ef915afd96a3d7f33260f5b",
+      "size": 219907961,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00021-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00022-of-00144.parquet",
+      "sha256": "c523d54d5a1772b65dc493f68a387e55aaf0ab8c6f2c521165df89a628317c65",
+      "size": 221761655,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00022-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00023-of-00144.parquet",
+      "sha256": "d9dc744af2432148e8badd648e690ca5b53999acd7346cf4ba886c3769084dd8",
+      "size": 220352968,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00023-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00024-of-00144.parquet",
+      "sha256": "540e602947b2db8e49c2437b9d545a431a15830bff1556925dd23c8d72f7afcb",
+      "size": 221082471,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00024-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00025-of-00144.parquet",
+      "sha256": "2e5c43cdb5ddd2481f29639ad9518a38f1a0ca3d9e007253db16b655a0b00087",
+      "size": 221844181,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00025-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00026-of-00144.parquet",
+      "sha256": "26015a38bb05dc2359426f17e2324b4818903b3b89390f445b1daae744236497",
+      "size": 220846067,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00026-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00027-of-00144.parquet",
+      "sha256": "7b808cefbc99c756c357dacc55a51663b18ec484d58243827016ae3bca9cbcaf",
+      "size": 220932741,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00027-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00028-of-00144.parquet",
+      "sha256": "31e379cd314ac3a022a5b84709b5a4699cf626161c5f2bf5702d71904aaccf2a",
+      "size": 221296922,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00028-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00029-of-00144.parquet",
+      "sha256": "cc66e2c91b7741e3b9a1166ddd4779d8576012f2ce476151ab9bffeb8f2b5edc",
+      "size": 221668215,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00029-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00030-of-00144.parquet",
+      "sha256": "9d76f6e6c6e01c9d73987335b3479e5b21dea55b70917015c0ea773c0e8cf988",
+      "size": 220293194,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00030-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00031-of-00144.parquet",
+      "sha256": "53192e41fab71c74ceaea5c2fbbc2f0e755895377bbbe80772a880bf5c4fda84",
+      "size": 221301694,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00031-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00032-of-00144.parquet",
+      "sha256": "fe8af1f6a13007e3541721cea70623b7b6820b509e5aa469ec0bdf86afef9cfc",
+      "size": 222326330,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00032-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00033-of-00144.parquet",
+      "sha256": "9b47707cddde932df77cba32f9f9723a0e68ff0dec34238f81274778bd377724",
+      "size": 221781208,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00033-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00034-of-00144.parquet",
+      "sha256": "045f3312ee0eb8b459af3b0ba9f6f366049fa1b8a62e920fae5379944ddf2e07",
+      "size": 221528458,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00034-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00035-of-00144.parquet",
+      "sha256": "c72f6970a7b300fbfece95ca21c4f6ede1f0b8d92bf19849b7944a82899c08b8",
+      "size": 221741329,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00035-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00036-of-00144.parquet",
+      "sha256": "3b857209239f6f44c30a6faf8698869c661659fa8c976d87dfedbef916d76987",
+      "size": 221144463,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00036-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00037-of-00144.parquet",
+      "sha256": "b48309ce3a9a39635ffd2924999d1dc960a96ce8d8ce8c1fdc51f160f1ad9d8b",
+      "size": 221095167,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00037-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00038-of-00144.parquet",
+      "sha256": "632b6e371100ec53af82093d42d3358369e38e4dcd9b22f3db507002bd3b42f2",
+      "size": 220726377,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00038-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00039-of-00144.parquet",
+      "sha256": "a23d9e589d46a0be017436eb5300ed4ad9bc3c2f73ddacbbc8fcaaac78fa31a1",
+      "size": 221897460,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00039-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00040-of-00144.parquet",
+      "sha256": "51cdc65abaa51fd4f371d15e1cfd2080ae6353b65b4095593e2e1275fd1d1053",
+      "size": 220890195,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00040-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00041-of-00144.parquet",
+      "sha256": "9c5303770390a6846b3b29354ff360c2e3b53d1d52c2fdbbbd9e8599840924b7",
+      "size": 221296013,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00041-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00042-of-00144.parquet",
+      "sha256": "ef50aa7913dc2b1185e244c8b0235b5238de3e59b4008cb834c3fef5f88c4295",
+      "size": 221545671,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00042-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00043-of-00144.parquet",
+      "sha256": "7a8c4978c5e42b5125bfaf2d98d1c02c1edc87c0ae02d11703627eda2011631c",
+      "size": 221670934,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00043-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00044-of-00144.parquet",
+      "sha256": "dd2661a4abc209bf627865db3e426cf5323bd7307df6257467aa729f6a200119",
+      "size": 221280949,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00044-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00045-of-00144.parquet",
+      "sha256": "98bbfd4b1275a9b8866664c813c8a96ce05c9ee9006d26aa7ad2aec9c734caa9",
+      "size": 220905201,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00045-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00046-of-00144.parquet",
+      "sha256": "6eda64f728b372bc31e72c7c7212066f15b0a00d133eb4933bd34d5d70451556",
+      "size": 221950060,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00046-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00047-of-00144.parquet",
+      "sha256": "06b4a7e8ce57acff1cdfc05254f26ad7925e07520be88f88ba9f6442caac9be5",
+      "size": 220931995,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00047-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00048-of-00144.parquet",
+      "sha256": "6fd36055a1577160381615f4b91e051bc5ca72059fe32ad3fa288e4f8c9ba37e",
+      "size": 222098892,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00048-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00049-of-00144.parquet",
+      "sha256": "fab4f7b27d20b6cd603ad443ec0fc7e5aeeb71f562ce864e5a519d6a84259a51",
+      "size": 218586011,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00049-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00050-of-00144.parquet",
+      "sha256": "719ba2e2d4a751fb3342915c18483e3834269645a9fa2da2454e318ebff9e8a6",
+      "size": 221774989,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00050-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00051-of-00144.parquet",
+      "sha256": "fc469b58bc4cf47cd4f2102279d4015308797337c750539574ef83278484fce0",
+      "size": 221173930,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00051-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00052-of-00144.parquet",
+      "sha256": "11c81bb9b18504b218b9e54bb666546e7c06898a3cf915eeaee22f299ad2b7bb",
+      "size": 221261367,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00052-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00053-of-00144.parquet",
+      "sha256": "d4dc65229121ca9e5fb8d23f7d1599355f248b3f3915dd86fec2a7ca936c4cf5",
+      "size": 221105707,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00053-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00054-of-00144.parquet",
+      "sha256": "c3eb9f11f59303bb469ad619fa39d6a42e4aec4f9105878d0fe633eb6810962d",
+      "size": 220085776,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00054-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00055-of-00144.parquet",
+      "sha256": "0cb536da29251fafda73ba169c379f9067e5a72430cfde66fb60575b0b16f893",
+      "size": 221495455,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00055-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00056-of-00144.parquet",
+      "sha256": "340eaa6c57213b831b6950ddea84ad404e58230642ac94838d9885e9ad75bfd7",
+      "size": 220314329,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00056-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00057-of-00144.parquet",
+      "sha256": "3b2914e338579c6e197bdcb724205bc7b1b6acabb93dda8259e087eb26f718a6",
+      "size": 220936171,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00057-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00058-of-00144.parquet",
+      "sha256": "4a28788e4554d85bb7bb0195b7dc6cabfd482b18824563d6eac370878c0f025b",
+      "size": 219566286,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00058-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00059-of-00144.parquet",
+      "sha256": "d3789f2338c73693c7bb8f2a3f9af965610a5924d015060fb777b5c1b97c48c2",
+      "size": 220241158,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00059-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00060-of-00144.parquet",
+      "sha256": "46e4d0786e097af3bfb9701e04027ca38a7001f826491787d472e92ce632ebd7",
+      "size": 221159653,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00060-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00061-of-00144.parquet",
+      "sha256": "91d5670d6c0f0d5cac763219b51dbbac32d2c99eee074d16f356654d55a76f7a",
+      "size": 221703893,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00061-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00062-of-00144.parquet",
+      "sha256": "3d999d8a00f69f52a554b969bdb95aab666598f8fb9b5ad1874fb159420ce641",
+      "size": 221166332,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00062-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00063-of-00144.parquet",
+      "sha256": "c16bec0a9405caa248c540c4e6283ded812797d3e121423e067b6f034b05f1a5",
+      "size": 221432740,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00063-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00064-of-00144.parquet",
+      "sha256": "4d47443fc566519ce3c37c769066a336fb18b00f5c5d5fcacc13cbd2742e3e93",
+      "size": 220919265,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00064-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00065-of-00144.parquet",
+      "sha256": "d67730490ec85b76cb7e6f042602abc7c0f8580451d4d7866a3c24941e6e7b27",
+      "size": 221201973,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00065-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00066-of-00144.parquet",
+      "sha256": "c132d64d93da9d5ce128a6fe628741b2a93c239cbbf73f218d41dc4c11564432",
+      "size": 220389421,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00066-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00067-of-00144.parquet",
+      "sha256": "48350e49119713009682a5db6e9cb2931a7912735cdb22585193f3ea57eeeb5c",
+      "size": 220164391,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00067-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00068-of-00144.parquet",
+      "sha256": "ca2c4a1b2d7b71ef7c021f575b1e55394d6a4142ac5d1dd650eff3051dba4aa4",
+      "size": 220437959,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00068-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00069-of-00144.parquet",
+      "sha256": "6fca6deb289ff7247d502cda7779a22b64e9f23ffc8dba255e558ebc922dc95b",
+      "size": 220634510,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00069-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00070-of-00144.parquet",
+      "sha256": "e91f8c064ca08d3ab2114f3e7b580912dc4c77d487a901c13449c7062fd8646e",
+      "size": 221533954,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00070-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00071-of-00144.parquet",
+      "sha256": "690ea03c2bd0c8d557a0d8779fc614fa7435e70e8871009b9e8dce6100c97fa9",
+      "size": 221438093,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00071-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00072-of-00144.parquet",
+      "sha256": "ddc012d2b4b2f36ee5a573674fca14b4e5450216406615e12101249454a12d39",
+      "size": 221785100,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00072-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00073-of-00144.parquet",
+      "sha256": "4287aa8699e3bb4e3013c7e73e4f48967b13895107092496a3e9eb4cde525b12",
+      "size": 220968179,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00073-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00074-of-00144.parquet",
+      "sha256": "9d4edac3371cc396d1b67e122064ab35eae3bb7d94a816a48f6c537a6ee83fbe",
+      "size": 220935614,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00074-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00075-of-00144.parquet",
+      "sha256": "c984b123de2a57abdc320e2116dc1b9e6a12dd7e84d4021f00b30b645fb9ceda",
+      "size": 220470686,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00075-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00076-of-00144.parquet",
+      "sha256": "f06450bdd634dc93e3d6a7d3848d7a42c9951b1dae2fc33868aa15ee47334e48",
+      "size": 222395619,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00076-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00077-of-00144.parquet",
+      "sha256": "4aa11e72fec42ecb4c503df5f937ae9266f52e6dedb156af8d0c4638643c491c",
+      "size": 220261195,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00077-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00078-of-00144.parquet",
+      "sha256": "052b54ed9d1eaf633f0df1de7beef4953c85c7fad0c586e11d0243890fc2ca99",
+      "size": 221697808,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00078-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00079-of-00144.parquet",
+      "sha256": "6fb45efcb817744a03e9af14626a23c0d2e9361cd0f6b6c142211d57ed9bc77e",
+      "size": 221309828,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00079-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00080-of-00144.parquet",
+      "sha256": "f8dbc35d75b0478db2d96c3d020a79f1874f7055e751163bcad9c53325a9e2c8",
+      "size": 220843165,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00080-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00081-of-00144.parquet",
+      "sha256": "04c6336ff0a6e27a0f4ce8a1f45dd3138cf405f41270563b65150e88f1c44e36",
+      "size": 220210814,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00081-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00082-of-00144.parquet",
+      "sha256": "3e1e0bbc67c4124c81914d6ef233bb0f9038ed29bbb102646b4f70be6e9bb866",
+      "size": 221607535,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00082-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00083-of-00144.parquet",
+      "sha256": "39767f78922835af2ab0da5f6f1c5c275bfe912aedc849383f82405ccfe376a2",
+      "size": 222276200,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00083-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00084-of-00144.parquet",
+      "sha256": "42d60b5629eeca90d03fffee9fd1176285265c9ac1db70d09192bc3d703c021d",
+      "size": 222262726,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00084-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00085-of-00144.parquet",
+      "sha256": "3f9767f8e994dfc2e09086b0e38623087a2e06a8ecbc7a820b5450049ec55fdc",
+      "size": 221555537,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00085-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00086-of-00144.parquet",
+      "sha256": "db20f5350d20cf2f27355a4aa378e072c612e11d7bd0de0d1a5535979a55993a",
+      "size": 222195654,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00086-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00087-of-00144.parquet",
+      "sha256": "c7529c7a7d8e4fe3e4889c1a42c872857fb102c86d8ac6d017a686476dbecbfd",
+      "size": 221413837,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00087-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00088-of-00144.parquet",
+      "sha256": "9f6bfd4bd3ffe34939ef95ff6137e52a3c1c9535c96fb8bbab252c87744c5377",
+      "size": 219724848,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00088-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00089-of-00144.parquet",
+      "sha256": "df8c7d84876cdbb9cd536520c38ac03f66ff685de46b09576d222e769b1153a1",
+      "size": 220476202,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00089-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00090-of-00144.parquet",
+      "sha256": "edbb1bc03292a7022f4f182c61b2e4c3fee3d74ff09fcd3deb6e4bc278f9b60e",
+      "size": 221686427,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00090-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00091-of-00144.parquet",
+      "sha256": "4fe3bec36c6ac1f7b23e7278fc46c6fd75ebcc17dc9848458d3a89676405ebd2",
+      "size": 221000130,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00091-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00092-of-00144.parquet",
+      "sha256": "8bdf7ea67772f405073d2f869df3111f8bf1bb0f58ea8ba9f2741d995af5e511",
+      "size": 221701777,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00092-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00093-of-00144.parquet",
+      "sha256": "a9429101ee1c772ddda06a496e53e403cdbe1de2837fc98405ac565949208018",
+      "size": 221715528,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00093-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00094-of-00144.parquet",
+      "sha256": "2f866f6c119a8d3e45f04fd403e1036a72257584a3cf2ad0c06fb9f23893737d",
+      "size": 223680243,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00094-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00095-of-00144.parquet",
+      "sha256": "638b24c377c320c108675e14836c2251e185178cfd5b4cdf36f0acc5ec3fe541",
+      "size": 221891103,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00095-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00096-of-00144.parquet",
+      "sha256": "38d80a18bbcede79c6ab41bacf89d225b1a458a76f1cf925afbe7e1adfc855be",
+      "size": 220721867,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00096-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00097-of-00144.parquet",
+      "sha256": "75f71ebdf31af7f245157a76c05d13f840aee7ff1fe6f3013aba63a16a8ba856",
+      "size": 220885426,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00097-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00098-of-00144.parquet",
+      "sha256": "3a826d5fd63ee9e46b025b8a45f372cc9d0450f4f24f48fdba5804441dce4dc5",
+      "size": 221765071,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00098-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00099-of-00144.parquet",
+      "sha256": "374cd91a8de009809b6a758307fe10cf8a6e1929ec55e518c352d12f7239cc35",
+      "size": 220978417,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00099-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00100-of-00144.parquet",
+      "sha256": "9a7ffc09f625b130fd39b15a6e62e818d1a6eff9ae725fee4149d3c852d08acb",
+      "size": 220868949,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00100-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00101-of-00144.parquet",
+      "sha256": "f28f6171526f194775660d594a928f0439c99165d90c554d276c27eb552b87d9",
+      "size": 221841487,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00101-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00102-of-00144.parquet",
+      "sha256": "7e6adaf15c089bc89abe2c9c62c1912d583eb0c2f6bdeadf907e000f2861e426",
+      "size": 220657922,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00102-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00103-of-00144.parquet",
+      "sha256": "91c874121c3575eae3c8a3d7f9a6c74c32f24da9f9b15f73791336fac8de319f",
+      "size": 219951985,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00103-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00104-of-00144.parquet",
+      "sha256": "88b6cf9a06bd018346792c7258f28594841caf7c2e49efcaef868e5b89fbdc0d",
+      "size": 222683283,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00104-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00105-of-00144.parquet",
+      "sha256": "7ce1d2ac9052a48a2066cf6b63e273b2833bd0fe57f45689107341d63a5689c9",
+      "size": 219896870,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00105-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00106-of-00144.parquet",
+      "sha256": "f748ab8748fa0a9704f1e9c862eaf6127168292579cf613f6a8efbe70b2826b0",
+      "size": 221015629,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00106-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00107-of-00144.parquet",
+      "sha256": "21b22b1d78435e36099ef8761cf9869df04654a3c61e6937bf18487bb12c31cb",
+      "size": 220789706,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00107-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00108-of-00144.parquet",
+      "sha256": "689a4d4f2f59d6829eb2ceabf8df12d860b02bbfe0199506a8007184174fc600",
+      "size": 223641257,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00108-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00109-of-00144.parquet",
+      "sha256": "84eed323ced008117df43b1fe14e3e612e6eeb2b1d9f2e0516fb0eab76c2e36f",
+      "size": 221774839,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00109-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00110-of-00144.parquet",
+      "sha256": "41f8dad3bfc7f1e0df25fb0201afb3cffa5075a02a888438356375153f156940",
+      "size": 220479044,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00110-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00111-of-00144.parquet",
+      "sha256": "ddede4da481ad8ae06a26e2bd51cadb9e13d4590b73c43b698c0063f488fa360",
+      "size": 221206893,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00111-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00112-of-00144.parquet",
+      "sha256": "651aafc25387b7bcabbdf754c3b2f64957c30567cfa882edda5c10f4fb1d79dc",
+      "size": 220927126,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00112-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00113-of-00144.parquet",
+      "sha256": "377b1f3ccd2d9a42b26cf8a9222e4a26a628acb9e7eff6e42c8592ad426faf90",
+      "size": 220118220,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00113-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00114-of-00144.parquet",
+      "sha256": "b24bfaccbe03a413a46e113f1d7e85da51ed6a994654d0a5492f5f65388713a5",
+      "size": 220941307,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00114-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00115-of-00144.parquet",
+      "sha256": "9ba38f0f4ee5db3be89eb8dde711b696021b5578e835f077350e808d6a9eafb9",
+      "size": 220909056,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00115-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00116-of-00144.parquet",
+      "sha256": "f702f1742e75f53cb49fe9c3cea989b7f2a2bf45bbe51cf8ae578aee658c63b7",
+      "size": 221414109,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00116-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00117-of-00144.parquet",
+      "sha256": "ceb6adee85f214fbcbab26121e5f2ff4c88d949c95b6fa6b76846e893a4b2cf3",
+      "size": 220519694,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00117-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00118-of-00144.parquet",
+      "sha256": "9c379e1d927b140122dd7f44d23da92507923429b584b1a21a10418a8f3258b5",
+      "size": 221353511,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00118-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00119-of-00144.parquet",
+      "sha256": "6e36e9c6731872718fba9b045a39f9ebc4cc39a2804e2448cca4adb8655a4a75",
+      "size": 220990605,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00119-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00120-of-00144.parquet",
+      "sha256": "62e09c99ae4d1a97d8502d5c7fab240bc43ff6b2f91be59b804b7cdd94ad14bb",
+      "size": 223013734,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00120-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00121-of-00144.parquet",
+      "sha256": "7496769a56262dda833f96cee26d968d5b583657a9c5f8d8035fb6b16b36da1c",
+      "size": 222478342,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00121-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00122-of-00144.parquet",
+      "sha256": "f85cd4d3d15f8f9b283b3b5a1726ac9f4caf3e73cdbf187e4427caaaaa553208",
+      "size": 220581548,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00122-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00123-of-00144.parquet",
+      "sha256": "6fc3d4d69515eaa1e28b66d7af24f2c371781b9900071f7c18d8356c4e8940c5",
+      "size": 220492948,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00123-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00124-of-00144.parquet",
+      "sha256": "7270bc07d5c4e9035f0e80afc02b0fb966215ebf2d80fb03cff8ab485e63f5a9",
+      "size": 222705746,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00124-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00125-of-00144.parquet",
+      "sha256": "6a70f0b949438bb35ab98afa70bf32a89555f5126df6970ef221d594003297cd",
+      "size": 220452746,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00125-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00126-of-00144.parquet",
+      "sha256": "d42f30938d5218c93fc627b96a2b5e4f59084ccb680fd1b5596f536717a3ad8a",
+      "size": 222196534,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00126-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00127-of-00144.parquet",
+      "sha256": "6b54e423327a696046da69a971869c329af9fce9ea366b85f59f4658bbe25c0d",
+      "size": 221785338,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00127-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00128-of-00144.parquet",
+      "sha256": "c61b2936a2b44eedccdb70d04cb0408e5c4b04eb077017cfced39c092b0641d7",
+      "size": 220679183,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00128-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00129-of-00144.parquet",
+      "sha256": "99858c04d5fc0ed5945737bae18bb5b2ab3cad3c93753fc492b1dbb2f4b705bb",
+      "size": 222338585,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00129-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00130-of-00144.parquet",
+      "sha256": "59e2fa45ee3e6117c2b511a4b5e36937bc989267f2a8974b1be267f528e51372",
+      "size": 220853589,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00130-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00131-of-00144.parquet",
+      "sha256": "e144a9004d4d533b5b0b74633bffccf0c6312eabbadf55c2e4164041ec681d86",
+      "size": 219730659,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00131-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00132-of-00144.parquet",
+      "sha256": "ec61d9963a407e0253a82a04f3bd73ee5f955223bb71289615ff16ff15c5d1d7",
+      "size": 221453963,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00132-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00133-of-00144.parquet",
+      "sha256": "4c1705db7bba76d465fdc7fe1882c298a483ec8dad5420fd7777ab719203d848",
+      "size": 221370678,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00133-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00134-of-00144.parquet",
+      "sha256": "3b4d2741f0ace213195b4bcbb58e0e8000f587f2ec5ab759eb7970fbe9e38c55",
+      "size": 220263563,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00134-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00135-of-00144.parquet",
+      "sha256": "2660f459012d51910e6c825721741c7144d30bb3afb108bfa7afe2e7ac36e5d9",
+      "size": 221070807,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00135-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00136-of-00144.parquet",
+      "sha256": "2ea078b19159be84dc204b520e06946e2821f9a1cc1197b2c2056cf0de138fc2",
+      "size": 221245535,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00136-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00137-of-00144.parquet",
+      "sha256": "5f9eef29414f19ceee05598d839a76c2ea45184c01f6702070b0551cd1e17b60",
+      "size": 219825176,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00137-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00138-of-00144.parquet",
+      "sha256": "24d4c9b9ffb449e7f5c722758b08a425d0422da32a4d75c56e616f17a6d16edf",
+      "size": 222264309,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00138-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00139-of-00144.parquet",
+      "sha256": "c1dc1bba1306894a738b6d2a30092a98195e5a9627725d5fe61be70a0966e33c",
+      "size": 221098918,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00139-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00140-of-00144.parquet",
+      "sha256": "993c9751746dea68277097add3ca93890e6008a3275fd5dffef859a8c260bb00",
+      "size": 221736070,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00140-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00141-of-00144.parquet",
+      "sha256": "10500a4483081a34f416a16849cd71e9e7ea4b01f0c748a0788c5becd86de364",
+      "size": 222064858,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00141-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00142-of-00144.parquet",
+      "sha256": "05894107ae961f7c29f57331226f949fb570478f32f831f069375661b7fce950",
+      "size": 221640821,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00142-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/cot-00143-of-00144.parquet",
+      "sha256": "de488de5032f86e832032c2bd7740fa3ac6db69416c570c6a93bc86a411f12cd",
+      "size": 222493292,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/cot-00143-of-00144.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/genselect-00000-of-00014.parquet",
+      "sha256": "b723c98f1fe2b9af98e1acef950112c8d048da517e0998c849457af58bf832eb",
+      "size": 172378482,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/genselect-00000-of-00014.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/genselect-00001-of-00014.parquet",
+      "sha256": "6e583346e31cdfc142298c7de7f580eabd5609b37e20f3d9c2e4b6bd0ef6d390",
+      "size": 172904172,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/genselect-00001-of-00014.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/genselect-00002-of-00014.parquet",
+      "sha256": "b08ea4cff7b5bb4292d5971da67ad516531c5459a4556391ac7ecb1d7ceabdde",
+      "size": 172700034,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/genselect-00002-of-00014.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/genselect-00003-of-00014.parquet",
+      "sha256": "f84806817f12b81761bbb5b8bd9292423239de355607df31e4bb7809fec60eeb",
+      "size": 172268051,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/genselect-00003-of-00014.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/genselect-00004-of-00014.parquet",
+      "sha256": "6d249005d7d4392ae4f3a3c882246d2d75546d73d4826e1eb206d9c2d02a2f7d",
+      "size": 173703019,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/genselect-00004-of-00014.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/genselect-00005-of-00014.parquet",
+      "sha256": "ff858da8050a95131bb8ebcd2f3219a83ae6113e5fbd024848d24b31d07e184e",
+      "size": 172690257,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/genselect-00005-of-00014.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/genselect-00006-of-00014.parquet",
+      "sha256": "1dbdb7149f1bc25e4040481bd491ec87cbda67110bafc62f6018d40b772619ea",
+      "size": 173266587,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/genselect-00006-of-00014.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/genselect-00007-of-00014.parquet",
+      "sha256": "b7aa94b58b6afb95b3fbcc521b4d0f2106a54e58fd9d24ebb7c38c871a2a3d77",
+      "size": 172831794,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/genselect-00007-of-00014.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/genselect-00008-of-00014.parquet",
+      "sha256": "31d633574a15c3454eb2733ef5084c3cf71d58dbf6f148ac821db3efdc2aa025",
+      "size": 172530659,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/genselect-00008-of-00014.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/genselect-00009-of-00014.parquet",
+      "sha256": "024306fbbb627c47750802d9d1af3298174f1759cab498cadf85aa6f8b4b6903",
+      "size": 173080933,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/genselect-00009-of-00014.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/genselect-00010-of-00014.parquet",
+      "sha256": "8fcffcc9624e8e608b4bcf0c75efa538ef8cd9956c650480b15df9c3f2b0a36a",
+      "size": 173287712,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/genselect-00010-of-00014.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/genselect-00011-of-00014.parquet",
+      "sha256": "83c9f509d87bc1da84c8fc112502c5709045cf4050d38b5fe03a372bcc21b651",
+      "size": 172737998,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/genselect-00011-of-00014.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/genselect-00012-of-00014.parquet",
+      "sha256": "550e850c579d66315e7f2466e9efbe0d06b21689eb2d5c40c70e871ba983a97f",
+      "size": 172859265,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/genselect-00012-of-00014.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/genselect-00013-of-00014.parquet",
+      "sha256": "ece52a2f333aabe43455de8316b8d6528aa4dbaa5aa861bf1fefe898a047117f",
+      "size": 173600983,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/genselect-00013-of-00014.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00000-of-00072.parquet",
+      "sha256": "ed2e761c4fd31d69c3c7bb67d4cd34623a94cebf679cc92cca3758b8ade0abdb",
+      "size": 214713490,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00000-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00001-of-00072.parquet",
+      "sha256": "d27b01c1cdd0aa60cb22a9843efc7a23753cb6d3cca4f863923ef8fe483d076e",
+      "size": 214338827,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00001-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00002-of-00072.parquet",
+      "sha256": "d45a17930fa82fc2e54a850e90f1a22b81f49e2ec30f689936afcfbe139c7ce6",
+      "size": 214450235,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00002-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00003-of-00072.parquet",
+      "sha256": "2c509259a2f25691e80b56efdb093f1dccf8e5ec627c93c0184d599dbb312127",
+      "size": 215390195,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00003-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00004-of-00072.parquet",
+      "sha256": "72fc745d860198602268c6c1917cb8e241d0f99c15d7bc91e188fec7619e5b12",
+      "size": 214715185,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00004-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00005-of-00072.parquet",
+      "sha256": "b2c7d5c3f24cdd2c945286948950e2d2a31a378f20163d4532f3095ebef956e9",
+      "size": 214838622,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00005-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00006-of-00072.parquet",
+      "sha256": "6e6cb519a34ae04f47bbc66c5220f73f9ddda65755b9d48b84f6cf57cb08eae0",
+      "size": 214193983,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00006-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00007-of-00072.parquet",
+      "sha256": "2f4ce69d5ff467f6a40010197bdbd11a3bd34a47f688c0297006c6f089b6367a",
+      "size": 214949950,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00007-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00008-of-00072.parquet",
+      "sha256": "e1e799139a0c4ac7acce6e896c9e5809251794cac2bf1031d290b5dce1e07f45",
+      "size": 215030770,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00008-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00009-of-00072.parquet",
+      "sha256": "9d84bd3e2907a959741adc3d8f6160cfeb3c4cdbf3cb57fec4ec241748757943",
+      "size": 214297568,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00009-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00010-of-00072.parquet",
+      "sha256": "834a818aafa57e6b0e38dbc444d013338fa6aa137c7d5dae254ecd66a5093663",
+      "size": 214940669,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00010-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00011-of-00072.parquet",
+      "sha256": "b6db52ce6f6e066c10fd59226cf19e0c22d9c8a75a979cb8ebbe283d94519e2e",
+      "size": 215555126,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00011-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00012-of-00072.parquet",
+      "sha256": "11a554bf673559859f604dfba5cc38130bbd2d12881df93c2b97db80cf30bf61",
+      "size": 215061389,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00012-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00013-of-00072.parquet",
+      "sha256": "fde55909b7a90ab30550c503bf2d2ef9d60c6f3e2df3cd9d8c850c0fee66a913",
+      "size": 215792707,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00013-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00014-of-00072.parquet",
+      "sha256": "dbd75480fcf83d7ef409963978f9e014036aeb52d2e3a055314a8746d260dacb",
+      "size": 214410671,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00014-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00015-of-00072.parquet",
+      "sha256": "7f0b9e35a6f9adfbd46f8f4c7d9931d5e5aff952b7ace84e601842501b95de50",
+      "size": 217012666,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00015-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00016-of-00072.parquet",
+      "sha256": "6a9f2f701d8cb3fdada7a43ab84d3a9be73301aa887b02712f977c6744ab430a",
+      "size": 216166729,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00016-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00017-of-00072.parquet",
+      "sha256": "95308ff329b9ef792c1407c0ce71890aa10700f1bd1a6e023f943314790b5d0d",
+      "size": 217300210,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00017-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00018-of-00072.parquet",
+      "sha256": "81e8e76cc8c96af405fba3daf78f8800ef051a1073bbfe86eb9157310961292c",
+      "size": 216710224,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00018-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00019-of-00072.parquet",
+      "sha256": "814934850e9558965be1a36c9d6e642c72d2f256c95aac36de9291bb6d0364ab",
+      "size": 215630751,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00019-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00020-of-00072.parquet",
+      "sha256": "4cf41b976073f2e292d3ee5edef78e0edf2eb1501673d212fbe4c4b09408b212",
+      "size": 216114284,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00020-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00021-of-00072.parquet",
+      "sha256": "8aafb0be02c364aec97c278b725bedea88408b0ebf1b86f118361a9025502879",
+      "size": 215856135,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00021-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00022-of-00072.parquet",
+      "sha256": "29108bdb5c47b27738bc0b929ff1c45804b1db850fd841520d7fc90483e6456b",
+      "size": 217340142,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00022-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00023-of-00072.parquet",
+      "sha256": "e4b6423fa663f7deacd724a6f399ece46b952d5e21e1f700fbf7cdf97a1f7884",
+      "size": 216436914,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00023-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00024-of-00072.parquet",
+      "sha256": "3fe4d22cffaf98c097f30583501a467e59173f425d93d432505cc9fcd98f24ec",
+      "size": 217006180,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00024-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00025-of-00072.parquet",
+      "sha256": "f7ca30276986dc2344eb8085f5d617a454900121d3010efe9119c1ba507633c3",
+      "size": 216594600,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00025-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00026-of-00072.parquet",
+      "sha256": "f142861a2c7fa88aec5ab2ad1b938c394858e1b8c653aff61de6a35d2f2e3cbc",
+      "size": 217479961,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00026-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00027-of-00072.parquet",
+      "sha256": "78b99a66844c04bf61fb9c31a7a8141e7bfa3cf8476c8f560820e7d424f6bd4b",
+      "size": 214425101,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00027-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00028-of-00072.parquet",
+      "sha256": "2cf3fdd404ada668c4663d51cf115c1ad57a2fdcda7659d7967bbceae6c8ce6e",
+      "size": 204815789,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00028-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00029-of-00072.parquet",
+      "sha256": "06c5fff38d632a40d0ab888e83c6ac6273f567d49a53b770740bcd31833adbdf",
+      "size": 205369618,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00029-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00030-of-00072.parquet",
+      "sha256": "612537d93e7acf3e5984df76107172a65a0134db3934826546356dd533241a07",
+      "size": 204698625,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00030-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00031-of-00072.parquet",
+      "sha256": "e7eb0ba6907608c81645314e5df77766a1646ba6c4a2683dd6bb65e324f218df",
+      "size": 204758192,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00031-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00032-of-00072.parquet",
+      "sha256": "e5669be90068071a8640f294d9b2f882fdaf94cb1c9eb188fbb5f662c9716170",
+      "size": 205235778,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00032-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00033-of-00072.parquet",
+      "sha256": "b3c48582dfcc47a55f80388b8b6857225fbef61b1bf075f0b8ab7f81bb3d001b",
+      "size": 203215351,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00033-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00034-of-00072.parquet",
+      "sha256": "66ee44fbfdc911e3eb9229fb45a719240a0b40e0ce7a35c3665698cf483cf5a6",
+      "size": 205684222,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00034-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00035-of-00072.parquet",
+      "sha256": "c60ffded0299b3f1b1520544490eecbdb9e02a06bf86274836e847afd3c4d0d2",
+      "size": 204394435,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00035-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00036-of-00072.parquet",
+      "sha256": "68f3a78ffc9ab481c6a93be1f26f17fb47fb036f0204522c8bb9093814fb29d9",
+      "size": 204652842,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00036-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00037-of-00072.parquet",
+      "sha256": "811d506e009448dde35c6704a42d52ded09841b687a6bba035fbbd02b0d41c76",
+      "size": 204057324,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00037-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00038-of-00072.parquet",
+      "sha256": "e18f57e70bfba34d365b512d00d2fc264483449b0b2258125528f8886f1a98e4",
+      "size": 205449307,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00038-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00039-of-00072.parquet",
+      "sha256": "205ea9a55c1cdc0cfb7701a8d2cb8437c072d85cf04f623c2a3aad4d28e1c696",
+      "size": 205176645,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00039-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00040-of-00072.parquet",
+      "sha256": "545d1e3cd2a0488514e1113f4421c5649b8c3dd6897dc3ea91c7b91c36aa8aa8",
+      "size": 204921630,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00040-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00041-of-00072.parquet",
+      "sha256": "2d7a184a69d89c00ca898f3f9e1b182b1bb04ef6b579a896e7024319877ee893",
+      "size": 205647703,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00041-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00042-of-00072.parquet",
+      "sha256": "224321c680a6b01df328ca068f487a82e21db9b6cd181609b2297c6b9a29277a",
+      "size": 211277270,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00042-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00043-of-00072.parquet",
+      "sha256": "62a8ae403fb3a0acb1e6c734d7ae2b92cd3f4d2e5c5b4fe2bda06733d67a9a0f",
+      "size": 211702940,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00043-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00044-of-00072.parquet",
+      "sha256": "06f2837b5c2d50e6aba8e170e87b2420e5f36cc9e45ec66505ee497d7c02b654",
+      "size": 210302739,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00044-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00045-of-00072.parquet",
+      "sha256": "b09705db5c68252987dfdbeaa226b48da9101318735b33384b591ae3326c7d20",
+      "size": 211018902,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00045-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00046-of-00072.parquet",
+      "sha256": "5f3facd038dcf18797c9a4c56f043d9976ac7c8e06c00774c8a69122045e93de",
+      "size": 211605167,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00046-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00047-of-00072.parquet",
+      "sha256": "7047fe0a3f0a9e886cc37dadc769f4d2fabe6d2f578060031aa5bbf7b8d1824e",
+      "size": 211266571,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00047-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00048-of-00072.parquet",
+      "sha256": "a3d40cada5a9175f16004858ff53bc3c0e1e60c4edec9b424ea325d819621bdd",
+      "size": 212230533,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00048-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00049-of-00072.parquet",
+      "sha256": "4c31f9ddff6aaff0fc79e37fbcf94b7f579d6e83339719399975b9ccf0ee4ad7",
+      "size": 210978972,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00049-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00050-of-00072.parquet",
+      "sha256": "f85f33bf86e502e882e0e43b0a18d0677820f8d23fdbd532802df11d00d408eb",
+      "size": 211184189,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00050-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00051-of-00072.parquet",
+      "sha256": "e9d042d5d2cd8a65c17dd2b1023bb6c12f4b33ac39f140640bb1881a4902fb29",
+      "size": 211975514,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00051-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00052-of-00072.parquet",
+      "sha256": "6b26b88efa617bbfadbb2343c10f7ba7e1f0a12274fc33197542604dedd77f24",
+      "size": 210558567,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00052-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00053-of-00072.parquet",
+      "sha256": "6ee4c6e2466962230d1fc663110dd899bee21b8718cd534f601e45cbb92f26c5",
+      "size": 211148818,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00053-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00054-of-00072.parquet",
+      "sha256": "ab0b70333a6a37dce72325667817a9695e1c2a11cf68e91cbf278891f17749ff",
+      "size": 211744661,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00054-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00055-of-00072.parquet",
+      "sha256": "23778e0135a8b5f6c576a9990d8fe38dff48055452c3db55630b21af8a92e969",
+      "size": 211549958,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00055-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00056-of-00072.parquet",
+      "sha256": "06082fa1a1e8bae707b3f8a551c64c9b83a3168d5e008a24d2c024a906a169a0",
+      "size": 210807751,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00056-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00057-of-00072.parquet",
+      "sha256": "9cec42dde6d87125591cbb86575b97affff0af907c60d983446565fd40acb9f8",
+      "size": 210566464,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00057-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00058-of-00072.parquet",
+      "sha256": "9f11b1324219e4a07d8e02977ac310cc2254e91f4799135ae91951049082a387",
+      "size": 210927895,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00058-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00059-of-00072.parquet",
+      "sha256": "e1c92a33b8a24b60ea0d103c243e1fa158df7f1930d356b1f5b807945d76daf6",
+      "size": 212111076,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00059-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00060-of-00072.parquet",
+      "sha256": "0051c458d30e3bc6825804a9d56932e1d4f275c75f13faa04e28889a42149241",
+      "size": 210301709,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00060-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00061-of-00072.parquet",
+      "sha256": "f10230eaa5a3956836a5b975fd3ca81dbc7e97d24820bff843e09dc42af541c5",
+      "size": 210348273,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00061-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00062-of-00072.parquet",
+      "sha256": "d3f3d63ac544487ed6c4946114820201e038a4c9dde0775f3047d273609ebc1d",
+      "size": 210315144,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00062-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00063-of-00072.parquet",
+      "sha256": "45d213dbba025d617ebcd8b2c825b6218fee76e875f6fb46f0eead6916acfe83",
+      "size": 209636137,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00063-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00064-of-00072.parquet",
+      "sha256": "72ef4b819721d69c2a8bcef843d24ace15ede27a1416a9f7d4fee54c74182ab7",
+      "size": 210555309,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00064-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00065-of-00072.parquet",
+      "sha256": "a338cec97b61d5182b7e46a001ba6df861675bd05df48939513d16c56eabcc47",
+      "size": 210394887,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00065-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00066-of-00072.parquet",
+      "sha256": "7b3597ef746be056d505a312ed804319e8a26cec154d216a2081f6c110052f5d",
+      "size": 210430020,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00066-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00067-of-00072.parquet",
+      "sha256": "88350470f2d836c1d54a4fda80fe063d610f44f85dce9daa14762fa1f058219c",
+      "size": 211600429,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00067-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00068-of-00072.parquet",
+      "sha256": "3d4073162e88d42bccf94a9c4afb1696b9faa1a297d6bff535833847a5e3c3c8",
+      "size": 209847592,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00068-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00069-of-00072.parquet",
+      "sha256": "2e24e2744af3b87ced689610db699598cb85a73f31f44d6c7406569d79446a2f",
+      "size": 209977835,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00069-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00070-of-00072.parquet",
+      "sha256": "1bbdb17e65cc1ed132693e03475d3b2a93b5757171cbac26eddd860e02ae2381",
+      "size": 210572077,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00070-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenMathReasoning/data/tir-00071-of-00072.parquet",
+      "sha256": "568bfe188e0cbf687601110a3debf912b417cefb7ef9dbdc473e2dc2b4d69b0c",
+      "size": 201432715,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/resolve/d3d08664755704f422af97d43a7ff0ded4bd95df/data/tir-00071-of-00072.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/default-00000-of-00010.parquet",
+      "sha256": "ccc3a95e4875dc4cff9bec2f0fb1c93e4c9cbb24fb24853fd0b96c416e1a263c",
+      "size": 213636225,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/default-00000-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/default-00001-of-00010.parquet",
+      "sha256": "a7d3eb54d97f7e1237a872947f2246de54a104be224646f62f588abdf6c7db60",
+      "size": 214580713,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/default-00001-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/default-00002-of-00010.parquet",
+      "sha256": "a44a2354bfa752541ab768b62edf01f3df4b9b2a7660774ab1eb6e7f19f0a86b",
+      "size": 214585972,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/default-00002-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/default-00003-of-00010.parquet",
+      "sha256": "dd7d2f0f04d80b3ae08484b706c4f7fd9dd29eeff4038c36257a307c77b877e9",
+      "size": 216773329,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/default-00003-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/default-00004-of-00010.parquet",
+      "sha256": "e358157990d7744643e25f1e692556ac5fd4a2212c008cf67475b14e040861ea",
+      "size": 214835490,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/default-00004-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/default-00005-of-00010.parquet",
+      "sha256": "30254d14d17b63d1f7963488d53a2d26aa22070f71baa2fe601201b081e38060",
+      "size": 214488314,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/default-00005-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/default-00006-of-00010.parquet",
+      "sha256": "b3bce93c06d4dc22788c04d0a1da5cbadb5b3db31046809c59a4ec26e96ebb52",
+      "size": 215593265,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/default-00006-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/default-00007-of-00010.parquet",
+      "sha256": "7def8029cf6d40f7493e9aa4be4b49c251ae7e0cb23b0b117c485e09ff5d5021",
+      "size": 216310260,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/default-00007-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/default-00008-of-00010.parquet",
+      "sha256": "29cf75a663e91039fc92bffd86a9ad845f992302da52d1fb1563b6c41ae777ed",
+      "size": 213801211,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/default-00008-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/default-00009-of-00010.parquet",
+      "sha256": "14df2775196a701b97a71cf0285fa75d97980fbda4db9ec9af9c2a07658ca256",
+      "size": 215293135,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/default-00009-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/extended-00000-of-00010.parquet",
+      "sha256": "f9716086950b4e4a93b00cadbe7cfb82577ad1ab92b4851730b78507ed3441c2",
+      "size": 207471540,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/extended-00000-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/extended-00001-of-00010.parquet",
+      "sha256": "d96a9f53e68ecbad607374469ac6b0d8121334a98a44f1150b5d2a3b5873e5c5",
+      "size": 204500832,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/extended-00001-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/extended-00002-of-00010.parquet",
+      "sha256": "c58b7dd82c4ee45556bf2199e96ea716a25b7ae9431bb2ad151f1f4f59c2a017",
+      "size": 208631075,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/extended-00002-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/extended-00003-of-00010.parquet",
+      "sha256": "2acd199fa543b82259489f85c6f9984463ebb0385af0a039384ca43edc98cd5a",
+      "size": 206171542,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/extended-00003-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/extended-00004-of-00010.parquet",
+      "sha256": "ebcef1d03a8276887170812b0df393cee4cb2053e9f05f8949107eb5535efaa5",
+      "size": 205335618,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/extended-00004-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/extended-00005-of-00010.parquet",
+      "sha256": "6facabc934533d984dc2c012402b6563694ae03186981bf044f4d59f7efaaf6e",
+      "size": 205232944,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/extended-00005-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/extended-00006-of-00010.parquet",
+      "sha256": "9d31ebbaf72439a0610322eb552f99b7763a0ca279537940e096eb983cd98c6d",
+      "size": 207684805,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/extended-00006-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/extended-00007-of-00010.parquet",
+      "sha256": "7d8f224f05f1ba8819b3485c947f5fa6af9c43d8c20fbbea0d26d7a5d98e9035",
+      "size": 205920780,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/extended-00007-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/extended-00008-of-00010.parquet",
+      "sha256": "1e67afba40f4c97ce330f2f008e6d581492e1a4b38284b2f5b6817c5b4f99e6d",
+      "size": 206762109,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/extended-00008-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/extended-00009-of-00010.parquet",
+      "sha256": "ceebbc82c9912d4903c6131bddca79994f7440b2f7dbe026e472914d9b70ee82",
+      "size": 206225212,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/extended-00009-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/train-00000-of-00020.parquet",
+      "sha256": "fc09ca74674fdb9b2586b562ec494b94a80b90a899e3550492b952a213e7e7aa",
+      "size": 210863950,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/train-00000-of-00020.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/train-00001-of-00020.parquet",
+      "sha256": "9c3aa4f99ccc3c3a9a3ca7e9da5d88335fc4a062e1f2972d9099b7cacf56b7ea",
+      "size": 212674157,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/train-00001-of-00020.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/train-00002-of-00020.parquet",
+      "sha256": "c6e1635c97391b65fc82f9e09647ef20f951391bdf9f162168a1dcd588b2a294",
+      "size": 211164839,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/train-00002-of-00020.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/train-00003-of-00020.parquet",
+      "sha256": "9199725eba5ed14d512881c55aa92c265b58016d95fa7bad06359e7b6b0c55a5",
+      "size": 209695389,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/train-00003-of-00020.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/train-00004-of-00020.parquet",
+      "sha256": "360bdb99acefaa4d86fd35281d1f53f5e1bef96ec461866988ba37a86ffd7888",
+      "size": 210178136,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/train-00004-of-00020.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/train-00005-of-00020.parquet",
+      "sha256": "8d0ddce8c0364151041391ae202bf1864b7ce1a44d01eb0adcfc63bc3b88bd5c",
+      "size": 212489589,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/train-00005-of-00020.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/train-00006-of-00020.parquet",
+      "sha256": "4fc1aed02932e6db1c1263684181107fc365984ae4ebbbd218d6994c233aeec1",
+      "size": 211075266,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/train-00006-of-00020.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/train-00007-of-00020.parquet",
+      "sha256": "279f6ca642395300cc24805dea5b63feccf22a0ee8f7c3860d422709380a429e",
+      "size": 210937362,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/train-00007-of-00020.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/train-00008-of-00020.parquet",
+      "sha256": "eef061ae246288112d9d33513a91540cdca55dfc92366cbcf5b3efe1db2587fd",
+      "size": 212081633,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/train-00008-of-00020.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/train-00009-of-00020.parquet",
+      "sha256": "c99427cb7a4e64a2bf6ce529c0fbdcb5caa2db6cf8b0f4e7e039d1a6c5f87cdd",
+      "size": 210917618,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/train-00009-of-00020.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/train-00010-of-00020.parquet",
+      "sha256": "5ead84ce4c979b24afd8e6660b824b6afda12e24a3f1b0078e139238fa443a4b",
+      "size": 211929569,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/train-00010-of-00020.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/train-00011-of-00020.parquet",
+      "sha256": "9407f4646cbb4b4cd42bb38505bc169b20f7299e23cfbe745d2e7f7305278ab2",
+      "size": 212577206,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/train-00011-of-00020.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/train-00012-of-00020.parquet",
+      "sha256": "1b8f1f54bf06a7acdde030df2904f1d68ce8f4ebb310897fe197e1966519318d",
+      "size": 210159926,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/train-00012-of-00020.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/train-00013-of-00020.parquet",
+      "sha256": "b3dbf4d982aa69cc80816fbc773f80c5b7be74f1a2f4e932ce40ab5e1f22fd63",
+      "size": 210086615,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/train-00013-of-00020.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/train-00014-of-00020.parquet",
+      "sha256": "efcc1588926ff6653a8cb6e59a63ec409df96d6f3000a086d7e397fef12b69a7",
+      "size": 209102650,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/train-00014-of-00020.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/train-00015-of-00020.parquet",
+      "sha256": "d532305ac7553237024ff13f6ff38de14443fcfb8b0fa274cb62d9f74c7abaf5",
+      "size": 210763204,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/train-00015-of-00020.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/train-00016-of-00020.parquet",
+      "sha256": "0d5776a238ab97802b151c4b55a27564a9300079ead2f0f252617773c6fec219",
+      "size": 212054292,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/train-00016-of-00020.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/train-00017-of-00020.parquet",
+      "sha256": "1148d77261b95323721503728a376380984206f00bbdca3a246946263bd7e5e8",
+      "size": 212529770,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/train-00017-of-00020.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/train-00018-of-00020.parquet",
+      "sha256": "44c0d751c344c1a9a448047ba04507c64d1a1d9000b27e10021b3e9108403631",
+      "size": 211084306,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/train-00018-of-00020.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/all/train-00019-of-00020.parquet",
+      "sha256": "578fa30d9685b7781904305c3c4f122e86f2ac4e9a9408cb72b6e08c0f53eaa8",
+      "size": 209306590,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/all/train-00019-of-00020.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/data/train-00000-of-00010.parquet",
+      "sha256": "ccc3a95e4875dc4cff9bec2f0fb1c93e4c9cbb24fb24853fd0b96c416e1a263c",
+      "size": 213636225,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/data/train-00000-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/data/train-00001-of-00010.parquet",
+      "sha256": "a7d3eb54d97f7e1237a872947f2246de54a104be224646f62f588abdf6c7db60",
+      "size": 214580713,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/data/train-00001-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/data/train-00002-of-00010.parquet",
+      "sha256": "a44a2354bfa752541ab768b62edf01f3df4b9b2a7660774ab1eb6e7f19f0a86b",
+      "size": 214585972,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/data/train-00002-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/data/train-00003-of-00010.parquet",
+      "sha256": "dd7d2f0f04d80b3ae08484b706c4f7fd9dd29eeff4038c36257a307c77b877e9",
+      "size": 216773329,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/data/train-00003-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/data/train-00004-of-00010.parquet",
+      "sha256": "e358157990d7744643e25f1e692556ac5fd4a2212c008cf67475b14e040861ea",
+      "size": 214835490,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/data/train-00004-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/data/train-00005-of-00010.parquet",
+      "sha256": "30254d14d17b63d1f7963488d53a2d26aa22070f71baa2fe601201b081e38060",
+      "size": 214488314,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/data/train-00005-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/data/train-00006-of-00010.parquet",
+      "sha256": "b3bce93c06d4dc22788c04d0a1da5cbadb5b3db31046809c59a4ec26e96ebb52",
+      "size": 215593265,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/data/train-00006-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/data/train-00007-of-00010.parquet",
+      "sha256": "7def8029cf6d40f7493e9aa4be4b49c251ae7e0cb23b0b117c485e09ff5d5021",
+      "size": 216310260,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/data/train-00007-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/data/train-00008-of-00010.parquet",
+      "sha256": "29cf75a663e91039fc92bffd86a9ad845f992302da52d1fb1563b6c41ae777ed",
+      "size": 213801211,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/data/train-00008-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/data/train-00009-of-00010.parquet",
+      "sha256": "14df2775196a701b97a71cf0285fa75d97980fbda4db9ec9af9c2a07658ca256",
+      "size": 215293135,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/data/train-00009-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/extended/train-00000-of-00010.parquet",
+      "sha256": "f9716086950b4e4a93b00cadbe7cfb82577ad1ab92b4851730b78507ed3441c2",
+      "size": 207471540,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/extended/train-00000-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/extended/train-00001-of-00010.parquet",
+      "sha256": "d96a9f53e68ecbad607374469ac6b0d8121334a98a44f1150b5d2a3b5873e5c5",
+      "size": 204500832,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/extended/train-00001-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/extended/train-00002-of-00010.parquet",
+      "sha256": "c58b7dd82c4ee45556bf2199e96ea716a25b7ae9431bb2ad151f1f4f59c2a017",
+      "size": 208631075,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/extended/train-00002-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/extended/train-00003-of-00010.parquet",
+      "sha256": "2acd199fa543b82259489f85c6f9984463ebb0385af0a039384ca43edc98cd5a",
+      "size": 206171542,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/extended/train-00003-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/extended/train-00004-of-00010.parquet",
+      "sha256": "ebcef1d03a8276887170812b0df393cee4cb2053e9f05f8949107eb5535efaa5",
+      "size": 205335618,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/extended/train-00004-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/extended/train-00005-of-00010.parquet",
+      "sha256": "6facabc934533d984dc2c012402b6563694ae03186981bf044f4d59f7efaaf6e",
+      "size": 205232944,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/extended/train-00005-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/extended/train-00006-of-00010.parquet",
+      "sha256": "9d31ebbaf72439a0610322eb552f99b7763a0ca279537940e096eb983cd98c6d",
+      "size": 207684805,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/extended/train-00006-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/extended/train-00007-of-00010.parquet",
+      "sha256": "7d8f224f05f1ba8819b3485c947f5fa6af9c43d8c20fbbea0d26d7a5d98e9035",
+      "size": 205920780,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/extended/train-00007-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/extended/train-00008-of-00010.parquet",
+      "sha256": "1e67afba40f4c97ce330f2f008e6d581492e1a4b38284b2f5b6817c5b4f99e6d",
+      "size": 206762109,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/extended/train-00008-of-00010.parquet"
+    },
+    {
+      "path": "reasoning/OpenR1-Math-220k/extended/train-00009-of-00010.parquet",
+      "sha256": "ceebbc82c9912d4903c6131bddca79994f7440b2f7dbe026e472914d9b70ee82",
+      "size": 206225212,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/resolve/e4e141ec9dea9f8326f4d347be56105859b2bd68/extended/train-00009-of-00010.parquet"
+    }
+  ]
+}

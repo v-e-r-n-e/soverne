@@ -1,0 +1,65 @@
+{
+  "id": "wiki-ur",
+  "title": "Urdu reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Urdu with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "wikibooks_ur_all wikipedia_ur_all wiktionary_ur_all ویکی لغت ویکی کتب ویکیپیڈیا",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_ur_all_maxi_2026-10.zim"
+      ],
+      "name": "ویکی کتب",
+      "path": "wiki-ur/wikibooks_ur_all_maxi_2026-10.zim",
+      "sha256": "5c823e997ce5e832020d470c24c360c69a9457e3009458db67025bc007a4458c",
+      "size": 3880756,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_ur_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ur_all_maxi_2026-10.zim"
+      ],
+      "name": "ویکیپیڈیا",
+      "path": "wiki-ur/wikipedia_ur_all_maxi_2026-10.zim",
+      "sha256": "70ebd77204c10907b05e4a5772d95d213b854c75c2edbf609e94e3456838795e",
+      "size": 6555201956,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ur_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_ur_all_nopic_2026-10.zim"
+      ],
+      "name": "ویکی لغت",
+      "path": "wiki-ur/wiktionary_ur_all_nopic_2026-10.zim",
+      "sha256": "fd3fec1cb3641afb425e728d33c46a3b7cfb807fb7d2607d06c8b1145ac585b3",
+      "size": 14398838,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_ur_all_nopic_2026-10.zim"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "wiki-he",
+  "title": "Hebrew reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Hebrew with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "wikibooks_he_all wikipedia_he_all wikisource_he_all wikivoyage_he_all wiktionary_he_all ויקיטקסט ויקימילון ויקימסע ויקיספר ויקיפדיה",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikivoyage",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikivoyage/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_he_all_maxi_2026-10.zim"
+      ],
+      "name": "ויקיספר",
+      "path": "wiki-he/wikibooks_he_all_maxi_2026-10.zim",
+      "sha256": "baa4998ddc867a222125932c3a87ddb31146dae8efac6335472678ee3acd4d44",
+      "size": 68503150,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_he_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_he_all_maxi_2026-07.zim"
+      ],
+      "name": "ויקיפדיה",
+      "path": "wiki-he/wikipedia_he_all_maxi_2026-07.zim",
+      "sha256": "01536df3afa5e558af41735037f1e1f0cc15645add29a377f1a6a477ff69867e",
+      "size": 8659616386,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_he_all_maxi_2026-07.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_he_all_maxi_2026-07.zim"
+      ],
+      "name": "ויקיטקסט",
+      "path": "wiki-he/wikisource_he_all_maxi_2026-07.zim",
+      "sha256": "559274a7a714d2871d26b0b16ce588e0cdf0286465550abae5d5789df179c2ee",
+      "size": 1418535568,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_he_all_maxi_2026-07.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikivoyage/wikivoyage_he_all_maxi_2026-12.zim"
+      ],
+      "name": "ויקימסע",
+      "path": "wiki-he/wikivoyage_he_all_maxi_2026-12.zim",
+      "sha256": "7c6a94aeb1c53cbaec25128a5be6a21e6ea16639ee26e642eece7b3532fa1e43",
+      "size": 109776099,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wikivoyage/wikivoyage_he_all_maxi_2026-12.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_he_all_nopic_2026-10.zim"
+      ],
+      "name": "ויקימילון",
+      "path": "wiki-he/wiktionary_he_all_nopic_2026-10.zim",
+      "sha256": "839b1b3b9f2413f422618d187e24754e5232888004b88d25b5d5e2cdbf44b0d3",
+      "size": 46408448,
+      "source": 4,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_he_all_nopic_2026-10.zim"
+    }
+  ]
+}

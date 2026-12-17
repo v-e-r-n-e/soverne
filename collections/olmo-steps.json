@@ -1,0 +1,1575 @@
+{
+  "id": "olmo-steps",
+  "title": "OLMo 3 · training stages",
+  "section": "learning",
+  "tier": 2,
+  "trial": false,
+  "note": "Intermediate instruction tuning and preference optimization checkpoints, plus the Think 7B weights and its three training stages of data.",
+  "use": "Pair with OLMo 3 base and instruct. Use the stages to compare behavior and design a small experiment.",
+  "sources": [
+    {
+      "name": "allenai/Olmo-3-7B-Instruct-SFT",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-SFT/tree/e1452fc572d51966ff4aaeb25118b891eb93e549",
+      "version": "e1452fc572d51966ff4aaeb25118b891eb93e549"
+    },
+    {
+      "name": "allenai/Olmo-3-7B-Instruct-DPO",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-DPO/tree/b33130b7de49f0c2553b5c2b3bc8409ff3e627d1",
+      "version": "b33130b7de49f0c2553b5c2b3bc8409ff3e627d1"
+    },
+    {
+      "name": "allenai/Olmo-3-7B-Think",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Think/tree/d97e442d7cc678210054dbcc9b440894d62c89a4",
+      "version": "d97e442d7cc678210054dbcc9b440894d62c89a4"
+    },
+    {
+      "name": "allenai/Dolci-Think-SFT-7B",
+      "rights": "See source terms",
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/tree/83f618e2fe0aed29ee3440a3658a0326c175d09d",
+      "version": "83f618e2fe0aed29ee3440a3658a0326c175d09d"
+    },
+    {
+      "name": "allenai/Dolci-Think-DPO-7B",
+      "rights": "odc-by",
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-DPO-7B/tree/f27fa9b8e9f315f01fbc25b4d6d7763e0f6e25cb",
+      "version": "f27fa9b8e9f315f01fbc25b4d6d7763e0f6e25cb"
+    },
+    {
+      "name": "allenai/Dolci-Think-RL-7B",
+      "rights": "See source terms",
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-RL-7B/tree/0fb6466d31ef3a9dd16985ef635e6429e05a6491",
+      "version": "0fb6466d31ef3a9dd16985ef635e6429e05a6491"
+    }
+  ],
+  "files": [
+    {
+      "path": "olmo-steps/Dolci-Think-DPO-7B/README.md",
+      "sha256": "ea277501ec3eaeab45a94cf85db34caed7a85c6d3832a14f01631ead29013aa3",
+      "size": 2572,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-DPO-7B/resolve/f27fa9b8e9f315f01fbc25b4d6d7763e0f6e25cb/README.md"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-RL-7B/README.md",
+      "sha256": "896594cce23972723713efeec958fd3c258cf650dc76b104691bed08b9d1f054",
+      "size": 5365,
+      "source": 5,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-RL-7B/resolve/0fb6466d31ef3a9dd16985ef635e6429e05a6491/README.md"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/README.md",
+      "sha256": "8d7be44ade0b44adf5afc7c8a81af58d861666467aec6231c1ed4e35ec71da12",
+      "size": 6305,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/README.md"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-DPO/README.md",
+      "sha256": "03e59490d3a1ffb331d87e26bb5fc517d82eb34d9a3bde5b827baa60d0a54c94",
+      "size": 11704,
+      "source": 1,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-DPO/resolve/b33130b7de49f0c2553b5c2b3bc8409ff3e627d1/README.md"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-DPO/chat_template.jinja",
+      "sha256": "edbb35ef1219ad2273f716feed08f535a868e167be5b5518adc37ab2bcb8afe6",
+      "size": 2638,
+      "source": 1,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-DPO/resolve/b33130b7de49f0c2553b5c2b3bc8409ff3e627d1/chat_template.jinja"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-DPO/config.json",
+      "sha256": "a9a643548644d3a4a102f02d4ecbab1c94e3876b217d239f14120eaef6779804",
+      "size": 1620,
+      "source": 1,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-DPO/resolve/b33130b7de49f0c2553b5c2b3bc8409ff3e627d1/config.json"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-DPO/generation_config.json",
+      "sha256": "72fbe1d5face3c248eaf7ca78fd30b8e2191f546e9d877338d2bbe0d83631cea",
+      "size": 183,
+      "source": 1,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-DPO/resolve/b33130b7de49f0c2553b5c2b3bc8409ff3e627d1/generation_config.json"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-DPO/merges.txt",
+      "sha256": "b6fe424e334903f7fb84d3a106d9730455f4744b9fe3c21ee136d97a00e72502",
+      "size": 916646,
+      "source": 1,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-DPO/resolve/b33130b7de49f0c2553b5c2b3bc8409ff3e627d1/merges.txt"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-DPO/model.safetensors.index.json",
+      "sha256": "23c0a582ed549a8980d4816e774fd9e28498e7aa9c53e99e17d8900d493a4a60",
+      "size": 31065,
+      "source": 1,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-DPO/resolve/b33130b7de49f0c2553b5c2b3bc8409ff3e627d1/model.safetensors.index.json"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-DPO/olmo-instruct.png",
+      "sha256": "9ae64ca9d1e2a551eb275120ec9d4dd8a3276eb10035ff118e566750d80b0435",
+      "size": 105001,
+      "source": 1,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-DPO/resolve/b33130b7de49f0c2553b5c2b3bc8409ff3e627d1/olmo-instruct.png"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-DPO/special_tokens_map.json",
+      "sha256": "78afb564e81264029b25f9caf24bda2521d5bdaeff5cd3fdbc01d3da2e8ce2f2",
+      "size": 581,
+      "source": 1,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-DPO/resolve/b33130b7de49f0c2553b5c2b3bc8409ff3e627d1/special_tokens_map.json"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-DPO/tokenizer_config.json",
+      "sha256": "f7a2753a4ff30657e452c8fef02b9a99a3b900ceb4c65a1e3fbea6a3bfab07a6",
+      "size": 4318,
+      "source": 1,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-DPO/resolve/b33130b7de49f0c2553b5c2b3bc8409ff3e627d1/tokenizer_config.json"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-DPO/vocab.json",
+      "sha256": "d8eb44d0d51f5e39c9b14825ca8bd10a2500f99c438ca81d4462f0263acd3b53",
+      "size": 1611055,
+      "source": 1,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-DPO/resolve/b33130b7de49f0c2553b5c2b3bc8409ff3e627d1/vocab.json"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-SFT/README.md",
+      "sha256": "a7beafa19f6d10b30bdca1acb3cfe0e4c8e0913dea953d2bd794f683fa341c9e",
+      "size": 11739,
+      "source": 0,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-SFT/resolve/e1452fc572d51966ff4aaeb25118b891eb93e549/README.md"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-SFT/chat_template.jinja",
+      "sha256": "edbb35ef1219ad2273f716feed08f535a868e167be5b5518adc37ab2bcb8afe6",
+      "size": 2638,
+      "source": 0,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-SFT/resolve/e1452fc572d51966ff4aaeb25118b891eb93e549/chat_template.jinja"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-SFT/config.json",
+      "sha256": "a9a643548644d3a4a102f02d4ecbab1c94e3876b217d239f14120eaef6779804",
+      "size": 1620,
+      "source": 0,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-SFT/resolve/e1452fc572d51966ff4aaeb25118b891eb93e549/config.json"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-SFT/fix_tokens.py",
+      "sha256": "f9159020a584044ff77a18b0957f381f5cffec20a0c1228678990019d3a9f1d1",
+      "size": 22796,
+      "source": 0,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-SFT/resolve/e1452fc572d51966ff4aaeb25118b891eb93e549/fix_tokens.py"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-SFT/generation_config.json",
+      "sha256": "b966d8eefff113d141791ca20ccfff22bbfbb3b92523081a146e4fd8c7169700",
+      "size": 205,
+      "source": 0,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-SFT/resolve/e1452fc572d51966ff4aaeb25118b891eb93e549/generation_config.json"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-SFT/merges.txt",
+      "sha256": "b6fe424e334903f7fb84d3a106d9730455f4744b9fe3c21ee136d97a00e72502",
+      "size": 916646,
+      "source": 0,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-SFT/resolve/e1452fc572d51966ff4aaeb25118b891eb93e549/merges.txt"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-SFT/model.safetensors.index.json",
+      "sha256": "47a8266860f2a5f95c021fb4d7d3a469a95ee8b445742becbb6b19632cfc6e95",
+      "size": 29630,
+      "source": 0,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-SFT/resolve/e1452fc572d51966ff4aaeb25118b891eb93e549/model.safetensors.index.json"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-SFT/olmo-instruct.png",
+      "sha256": "9ae64ca9d1e2a551eb275120ec9d4dd8a3276eb10035ff118e566750d80b0435",
+      "size": 105001,
+      "source": 0,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-SFT/resolve/e1452fc572d51966ff4aaeb25118b891eb93e549/olmo-instruct.png"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-SFT/special_tokens_map.json",
+      "sha256": "8abae158f82012899936754210d899b34090847e083f6ba6d12e357bf0e85d19",
+      "size": 580,
+      "source": 0,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-SFT/resolve/e1452fc572d51966ff4aaeb25118b891eb93e549/special_tokens_map.json"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-SFT/tokenizer.json",
+      "sha256": "32a022d09976d623e1ac47e7e89162a02e9ffdb65110b8fa4243a79bd215d297",
+      "size": 4237175,
+      "source": 0,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-SFT/resolve/e1452fc572d51966ff4aaeb25118b891eb93e549/tokenizer.json"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-SFT/tokenizer_config.json",
+      "sha256": "f7a2753a4ff30657e452c8fef02b9a99a3b900ceb4c65a1e3fbea6a3bfab07a6",
+      "size": 4318,
+      "source": 0,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-SFT/resolve/e1452fc572d51966ff4aaeb25118b891eb93e549/tokenizer_config.json"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-SFT/vocab.json",
+      "sha256": "aaa9fd60d5dc48da90ea846e058f9dc2d2f50b3f60326c2e50ff1c2fd68e0664",
+      "size": 2012168,
+      "source": 0,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-SFT/resolve/e1452fc572d51966ff4aaeb25118b891eb93e549/vocab.json"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Think/README.md",
+      "sha256": "ed6480fca6463a4cbdde1cbbf340ef36ced4a467a88b2f015d61d26baf05caab",
+      "size": 11835,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Think/resolve/d97e442d7cc678210054dbcc9b440894d62c89a4/README.md"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Think/chat_template.jinja",
+      "sha256": "6d549883b5ed12879e191845c256a30c7dfd4eced0a4f160060a3ea0199d9e3a",
+      "size": 1652,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Think/resolve/d97e442d7cc678210054dbcc9b440894d62c89a4/chat_template.jinja"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Think/config.json",
+      "sha256": "c395e580e9e181b271048bbef57d0316ea7f2aea17761340c7cc6ccec6241119",
+      "size": 1631,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Think/resolve/d97e442d7cc678210054dbcc9b440894d62c89a4/config.json"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Think/generation_config.json",
+      "sha256": "1a9b3935357116c75f806d1defbd9893281a8f4a94aefeca708f31303e94aa7e",
+      "size": 203,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Think/resolve/d97e442d7cc678210054dbcc9b440894d62c89a4/generation_config.json"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Think/merges.txt",
+      "sha256": "b6fe424e334903f7fb84d3a106d9730455f4744b9fe3c21ee136d97a00e72502",
+      "size": 916646,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Think/resolve/d97e442d7cc678210054dbcc9b440894d62c89a4/merges.txt"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Think/model.safetensors.index.json",
+      "sha256": "47a8266860f2a5f95c021fb4d7d3a469a95ee8b445742becbb6b19632cfc6e95",
+      "size": 29630,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Think/resolve/d97e442d7cc678210054dbcc9b440894d62c89a4/model.safetensors.index.json"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Think/olmo-think.png",
+      "sha256": "5e10ba8b7368b81ae8eb772d21b396838833ac03847b7d02ff2f4127dd9a309c",
+      "size": 90654,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Think/resolve/d97e442d7cc678210054dbcc9b440894d62c89a4/olmo-think.png"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Think/special_tokens_map.json",
+      "sha256": "78afb564e81264029b25f9caf24bda2521d5bdaeff5cd3fdbc01d3da2e8ce2f2",
+      "size": 581,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Think/resolve/d97e442d7cc678210054dbcc9b440894d62c89a4/special_tokens_map.json"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Think/tokenizer_config.json",
+      "sha256": "e7ea56bef75ad5257b13dc09bfe3033e8cd742eb42233e9b57726d53be9f7ead",
+      "size": 4319,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Think/resolve/d97e442d7cc678210054dbcc9b440894d62c89a4/tokenizer_config.json"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Think/vocab.json",
+      "sha256": "9e14712c91b37c7aab74b1306baa46ac342d620637a4b44523cdc3aec7d24195",
+      "size": 1611056,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Think/resolve/d97e442d7cc678210054dbcc9b440894d62c89a4/vocab.json"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-DPO-7B/data/train-00000-of-00007.parquet",
+      "sha256": "5a4c4942f8f66e1bc1f01bb0241c3b6f62b87373a5593284e17d90b6e392c0af",
+      "size": 198512174,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-DPO-7B/resolve/f27fa9b8e9f315f01fbc25b4d6d7763e0f6e25cb/data/train-00000-of-00007.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-DPO-7B/data/train-00001-of-00007.parquet",
+      "sha256": "ec712a14e1b586424b25bc53375b4eade6817a1b2ab3cf134aa009f5ab1f4242",
+      "size": 199985045,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-DPO-7B/resolve/f27fa9b8e9f315f01fbc25b4d6d7763e0f6e25cb/data/train-00001-of-00007.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-DPO-7B/data/train-00002-of-00007.parquet",
+      "sha256": "932b6cb12a81b3c8e7dd009f83a041b7810367be10061c70b1e1a2a1c9890bbf",
+      "size": 197992284,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-DPO-7B/resolve/f27fa9b8e9f315f01fbc25b4d6d7763e0f6e25cb/data/train-00002-of-00007.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-DPO-7B/data/train-00003-of-00007.parquet",
+      "sha256": "8adf44a91892ce889c358fbd09d2ffd4ec25bb6ada1e9bcc4e560c5e937533c0",
+      "size": 198753234,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-DPO-7B/resolve/f27fa9b8e9f315f01fbc25b4d6d7763e0f6e25cb/data/train-00003-of-00007.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-DPO-7B/data/train-00004-of-00007.parquet",
+      "sha256": "2397c6643ea26386cdd6b4905c874016f4e3c45b04a55fe1692947d6a6d84d78",
+      "size": 199504400,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-DPO-7B/resolve/f27fa9b8e9f315f01fbc25b4d6d7763e0f6e25cb/data/train-00004-of-00007.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-DPO-7B/data/train-00005-of-00007.parquet",
+      "sha256": "db2d8df5468a524bc6db9e357642865c1999965a5aa9687108912a73db77efa2",
+      "size": 197858620,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-DPO-7B/resolve/f27fa9b8e9f315f01fbc25b4d6d7763e0f6e25cb/data/train-00005-of-00007.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-DPO-7B/data/train-00006-of-00007.parquet",
+      "sha256": "314d5ee201288bc1f54de54d7fc8c5bbfa5815b0d1fb1d683c4af5ce20d49466",
+      "size": 198536616,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-DPO-7B/resolve/f27fa9b8e9f315f01fbc25b4d6d7763e0f6e25cb/data/train-00006-of-00007.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-RL-7B/data/train-00000-of-00009.parquet",
+      "sha256": "afe32ea94a2cbf82092736cab74a346251cf39a792e6ff53b549dacb2a6877d8",
+      "size": 65820417,
+      "source": 5,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-RL-7B/resolve/0fb6466d31ef3a9dd16985ef635e6429e05a6491/data/train-00000-of-00009.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-RL-7B/data/train-00001-of-00009.parquet",
+      "sha256": "3b9ed9e3dbd7f5360e23debc418a6f5d5b7e08c8ad46a6af19055976b857e726",
+      "size": 61876895,
+      "source": 5,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-RL-7B/resolve/0fb6466d31ef3a9dd16985ef635e6429e05a6491/data/train-00001-of-00009.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-RL-7B/data/train-00002-of-00009.parquet",
+      "sha256": "c1dc53f3235d398fbbb9831d371cf7cae06feaadc4a75cdeebcaff0f024de976",
+      "size": 679336771,
+      "source": 5,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-RL-7B/resolve/0fb6466d31ef3a9dd16985ef635e6429e05a6491/data/train-00002-of-00009.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-RL-7B/data/train-00003-of-00009.parquet",
+      "sha256": "2a1402695a79c07fb29c7eb53e598b7a2db00f76103bc0c15fcca564aa6d0a97",
+      "size": 618447994,
+      "source": 5,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-RL-7B/resolve/0fb6466d31ef3a9dd16985ef635e6429e05a6491/data/train-00003-of-00009.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-RL-7B/data/train-00004-of-00009.parquet",
+      "sha256": "776f5bbd08977f2da8e1345748c9c6b6abfdccee793c1b11c2a80ca7c7e8cc1c",
+      "size": 122455200,
+      "source": 5,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-RL-7B/resolve/0fb6466d31ef3a9dd16985ef635e6429e05a6491/data/train-00004-of-00009.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-RL-7B/data/train-00005-of-00009.parquet",
+      "sha256": "d7a8e9511969aefaa6407351952c835d44527f4a29017ee6255e645a64a17da9",
+      "size": 128597657,
+      "source": 5,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-RL-7B/resolve/0fb6466d31ef3a9dd16985ef635e6429e05a6491/data/train-00005-of-00009.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-RL-7B/data/train-00006-of-00009.parquet",
+      "sha256": "02359aab1452b239c44e890714669897989600c8239db7f5e0a77566d7aa3b94",
+      "size": 126948654,
+      "source": 5,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-RL-7B/resolve/0fb6466d31ef3a9dd16985ef635e6429e05a6491/data/train-00006-of-00009.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-RL-7B/data/train-00007-of-00009.parquet",
+      "sha256": "33e1ee5646f283f3bcce6f64bc4aeb1e1461f1fac25b895651d410f39350c290",
+      "size": 53221941,
+      "source": 5,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-RL-7B/resolve/0fb6466d31ef3a9dd16985ef635e6429e05a6491/data/train-00007-of-00009.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-RL-7B/data/train-00008-of-00009.parquet",
+      "sha256": "c41094a76784c9812512ae1ab4d602456b7fa4c304713233e35aa565897a9364",
+      "size": 37077528,
+      "source": 5,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-RL-7B/resolve/0fb6466d31ef3a9dd16985ef635e6429e05a6491/data/train-00008-of-00009.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00000-of-00156.parquet",
+      "sha256": "ba26ccb770dfa64bab823c6e6c54b9dc36f184a5b19b9a71475972b2e20cf5da",
+      "size": 102625535,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00000-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00001-of-00156.parquet",
+      "sha256": "04921953b95b2311fa18b19268d553b82fc71bc4e0f040c4495673eaf0dd5b43",
+      "size": 103697225,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00001-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00002-of-00156.parquet",
+      "sha256": "65db01fa669cca37c8fa8d25d2fee485775726f0ea7b6aa2f161fab44a97f071",
+      "size": 103740622,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00002-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00003-of-00156.parquet",
+      "sha256": "2c848cbde91f7bf4ee9bd5b4467233e64a83b550f55d0676658ed90cca3427fb",
+      "size": 103915940,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00003-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00004-of-00156.parquet",
+      "sha256": "6123eae9e5aadfaf0007c796a01450a19c9ee35e4211b24cc21f56918f72bcbb",
+      "size": 104415393,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00004-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00005-of-00156.parquet",
+      "sha256": "48b544cedd214b469cd399879a437f20635af6c06ca21848ffa43fe5a02852c2",
+      "size": 158653343,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00005-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00006-of-00156.parquet",
+      "sha256": "d4b9345066270adc43ef4908e84e12b72d8f64b647000328ffad6aab5cfb4619",
+      "size": 294779745,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00006-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00007-of-00156.parquet",
+      "sha256": "41f6a853b273158db1833cb922bdba1f70444e3f4103b23a48bf9b54b98ad149",
+      "size": 295116325,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00007-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00008-of-00156.parquet",
+      "sha256": "647d39adb71ca6cd6f8bb6d662dcae8d9cbfcb915c5ff56f03f8ff6120db3035",
+      "size": 293357574,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00008-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00009-of-00156.parquet",
+      "sha256": "ccc6e768477344b642e15540f1b8e58e3c73f3d7e18f801f5dc8d5d70957ccc8",
+      "size": 294252520,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00009-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00010-of-00156.parquet",
+      "sha256": "0774074da8185e58da7b0809619686c89e9021e185d83dcc66557c25ae012716",
+      "size": 294751224,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00010-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00011-of-00156.parquet",
+      "sha256": "3fd9022387a57534028676d591d81bae36e3841fcadea0f127d49b9d1dc2f1a5",
+      "size": 293530091,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00011-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00012-of-00156.parquet",
+      "sha256": "c77750bc2b6dc3c36cfd26769ee7756b501efa0d49ecbbbd3e6c87e64e75e042",
+      "size": 294200358,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00012-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00013-of-00156.parquet",
+      "sha256": "93de49568764d6a4894908261175dbaef5a20e5169944d2854b599a4ddf32db4",
+      "size": 294323459,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00013-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00014-of-00156.parquet",
+      "sha256": "f029ded6648051f3daf2bd448c1653a13deeaeb31146d5430a30448a072da832",
+      "size": 293886322,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00014-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00015-of-00156.parquet",
+      "sha256": "05bf9dc28aec24fad92e815a074da2258754290e86cfc9ab025bc4be1293f9f8",
+      "size": 294425454,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00015-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00016-of-00156.parquet",
+      "sha256": "2a83ace27e2079f655402e572f90e654e8bf23653ab669616ea9dc9dd1c54a77",
+      "size": 293730575,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00016-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00017-of-00156.parquet",
+      "sha256": "be3145c3d2e39d9c69399be61e83d8c424c1f7f9f820df84764f45b274b11b14",
+      "size": 293765090,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00017-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00018-of-00156.parquet",
+      "sha256": "77d0860525a78638fd06f5d6ed946c1d74820664c4d705ae83f86d18bb6806d9",
+      "size": 294414552,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00018-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00019-of-00156.parquet",
+      "sha256": "8765b5359ad6e8e2bd67f70e1561dd65c3ecd0793094fc9a420edb5935a09152",
+      "size": 293038634,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00019-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00020-of-00156.parquet",
+      "sha256": "91abd8e9dd8dfdb6b7ef4293009e8963e0021df7a9f1e421761dc2ca6cc3568f",
+      "size": 292889118,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00020-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00021-of-00156.parquet",
+      "sha256": "88a8a674acaa513c87b8e3fb9b1cc99e92e1647de65424802215e2173fe8b576",
+      "size": 293881403,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00021-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00022-of-00156.parquet",
+      "sha256": "4a625b1866d7ee123ff6b1d14196e050064cd21227c042c75d01539af7147ead",
+      "size": 293919302,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00022-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00023-of-00156.parquet",
+      "sha256": "eaa95065c92b639ccaa319a1735cd2127fa3abf61779d79524796b215893deb6",
+      "size": 486654886,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00023-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00024-of-00156.parquet",
+      "sha256": "87bcb96293be3800d2a71807432351ce3a0800121857aac10e11f9b5564483d5",
+      "size": 495229283,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00024-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00025-of-00156.parquet",
+      "sha256": "418b4bead735e36bc8b2257d1cefc4f752407287444355b48f2771b22504469e",
+      "size": 495839007,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00025-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00026-of-00156.parquet",
+      "sha256": "50fa4ba75adb92f8f3a0a5afffa75c1e5e48eb30209537c3517a8d78e42ebde8",
+      "size": 493869080,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00026-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00027-of-00156.parquet",
+      "sha256": "25750faed146aaf03c09abdd527c044c0bae93458f6b3aa9d6e4431fc15636e0",
+      "size": 493300413,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00027-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00028-of-00156.parquet",
+      "sha256": "c8eaf36e23ff457abfe3f486a17efec94e6d832850913b7cbe3a50ac6689801f",
+      "size": 496127099,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00028-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00029-of-00156.parquet",
+      "sha256": "9069fd9987b24b166fdb02e2459653c6ef51489d672ee1a9dd9877465b9b64c6",
+      "size": 495154782,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00029-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00030-of-00156.parquet",
+      "sha256": "458bea9ef37f4b749d2a3164934a3d811c0b71fdc03653791ecba8879d0a22f4",
+      "size": 493412122,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00030-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00031-of-00156.parquet",
+      "sha256": "c21bae1b9bcc18d25c1b01ecbf8988d0e70dd6c42500151cf0d7b536265d02e2",
+      "size": 493553129,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00031-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00032-of-00156.parquet",
+      "sha256": "3d1a068b14ecde5f7807bec5a45b30767adb24e400bfbd464946aed429f6e247",
+      "size": 494751925,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00032-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00033-of-00156.parquet",
+      "sha256": "a2a3bd84ba2f7e7862eda6256b3ea26ba7dc121e6ad5d7963076f44cecbb34ee",
+      "size": 493476307,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00033-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00034-of-00156.parquet",
+      "sha256": "98bd307db9e5fb7b22d38fb320dee2da5a7f3df7698fb128e328c9f24d363343",
+      "size": 493558938,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00034-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00035-of-00156.parquet",
+      "sha256": "c5820655ec93698455f7b94c2622c30c2beb8f3252be6f12b6d35e878f3f47f7",
+      "size": 495767023,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00035-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00036-of-00156.parquet",
+      "sha256": "fdade79f62dd46fcb7f0f76529bd5ec6acd78c8a337e9c6fca07a2831de7c296",
+      "size": 495216447,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00036-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00037-of-00156.parquet",
+      "sha256": "2f4c272fb84f3eef9bd2f147d1dfcdcc5c30f5a4264922108152c221b188601b",
+      "size": 495143117,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00037-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00038-of-00156.parquet",
+      "sha256": "9b67939a6f0793b1f521d0d34e8654e96a80a14921a1c16db7a84955542add4d",
+      "size": 494863176,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00038-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00039-of-00156.parquet",
+      "sha256": "f693c64d615ee6f9b1c2cd2062a0fac4b31d406e288501bd9f021858c2fca754",
+      "size": 494356405,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00039-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00040-of-00156.parquet",
+      "sha256": "3468d8451d0f62baf9ec535d05fe894111b47da224018e47b77fba4b75e61784",
+      "size": 495696902,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00040-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00041-of-00156.parquet",
+      "sha256": "dd9918b8d8fc1405a62a0edda10da2c2f3290805cbcff2bb5903fb6ccfcd55a8",
+      "size": 495041366,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00041-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00042-of-00156.parquet",
+      "sha256": "6a482055c17a9edc4bafbd566d5bee8e9f480c6fb674ce8b8166e68d6ae4cf99",
+      "size": 494878432,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00042-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00043-of-00156.parquet",
+      "sha256": "f92078567a3a1f6e6762e1c4fd55989c50edd93fd2f1a0d11d49ac89ea1cc7e0",
+      "size": 494367123,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00043-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00044-of-00156.parquet",
+      "sha256": "9b422ac022b317f847dd79b7f56550071c34adb158170e26f775b49fcb10050d",
+      "size": 493796227,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00044-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00045-of-00156.parquet",
+      "sha256": "2311ba4e1fbc5636e3ac69cd775c6b668b14b2c2c6e2be52baaa0ea12e55bb99",
+      "size": 495600157,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00045-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00046-of-00156.parquet",
+      "sha256": "247688d802b3d1872da986d12e2cd810aeab61af54246d3838c234016c008419",
+      "size": 494420558,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00046-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00047-of-00156.parquet",
+      "sha256": "589f5b9d452afff388b00d03452763994afefddd3d91642519db0a5257fdb4d8",
+      "size": 495964893,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00047-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00048-of-00156.parquet",
+      "sha256": "171869d0bc0b3b8a48f6d5a9ac254cd7047923e02397135c46c677eb7347c3f1",
+      "size": 495232060,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00048-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00049-of-00156.parquet",
+      "sha256": "315440df9a2afbd8eda2551c92fb84a74b14ce0eee77ae889d6f3b62f4bd5b2c",
+      "size": 494219052,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00049-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00050-of-00156.parquet",
+      "sha256": "fd392a5cc0a4aea4122be67de32b4c8817ca4a9c462e621ce813f8538e8173cb",
+      "size": 494944849,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00050-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00051-of-00156.parquet",
+      "sha256": "4dc33ab6be1b1629255200e87bbafda95c32eb9286a068c67a4bbb6fb078bf78",
+      "size": 494466778,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00051-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00052-of-00156.parquet",
+      "sha256": "bcd29e6149367c26062709c584be2730a43a4f53d03d10cf005378c7a2498a73",
+      "size": 495072261,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00052-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00053-of-00156.parquet",
+      "sha256": "5bfb03fc24cc589c932bd20c83442c33af7b81c7ae1cdf7d15d3000d98605b8c",
+      "size": 495862240,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00053-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00054-of-00156.parquet",
+      "sha256": "03c02b285bff4ae16b7367851d2cd8edb4d593026b0e1c02feb7273f19d793eb",
+      "size": 494740044,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00054-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00055-of-00156.parquet",
+      "sha256": "4feef6f2e2dc949e7e3ae31ae3c58c84a4c34041753b0b6b9130d600b73fa0f7",
+      "size": 493488213,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00055-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00056-of-00156.parquet",
+      "sha256": "eb5002e963b415424d8e3c1969756a22824362a1c44b1315b38a940870966b28",
+      "size": 494248118,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00056-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00057-of-00156.parquet",
+      "sha256": "bda48c71ce55229c071f17d0e37856e2aba0a8a404dc46847635f6def3c5c38c",
+      "size": 345323316,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00057-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00058-of-00156.parquet",
+      "sha256": "dccab05d50cf953be390eecf1f715060f944256e495b10cbc6434ae658b096d2",
+      "size": 196364923,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00058-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00059-of-00156.parquet",
+      "sha256": "67c16b7d74e07e11defdbbd182aff5cbe4eeb080f4143450733af8a8dd52fa49",
+      "size": 196556875,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00059-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00060-of-00156.parquet",
+      "sha256": "02e97b70466e08d95a395597064a6ff0bc5f375a6a3ccd5ce61255bcafbe0a56",
+      "size": 195892655,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00060-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00061-of-00156.parquet",
+      "sha256": "a7e24b4a384c1f01e8b0fc28ffd8f64a8ab717b8ef7f67399b39d96cf921b0b5",
+      "size": 198790040,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00061-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00062-of-00156.parquet",
+      "sha256": "6688e94cabb744e2dc646e6140d5dec034afca81f2c95f3fff832c4e3286b701",
+      "size": 196407064,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00062-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00063-of-00156.parquet",
+      "sha256": "69e926e0e725570df5c950347f18f79e4c4f2129f518f0bede663bc6bdf1b760",
+      "size": 309199190,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00063-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00064-of-00156.parquet",
+      "sha256": "5c99ebdae3d3e800f2b2848a93c8abbf76556bdd3ef4afa912c83e67a769e507",
+      "size": 390481416,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00064-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00065-of-00156.parquet",
+      "sha256": "83d3abe74a82e548a5ad360f56a67e56085d49b075b18994f5768592be748301",
+      "size": 367950301,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00065-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00066-of-00156.parquet",
+      "sha256": "743eea63687fcce4f3e3a4e20ffe59f2f1cac84b74180f493fef99e8fb6c1d3e",
+      "size": 378888843,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00066-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00067-of-00156.parquet",
+      "sha256": "e67f02d49820d2f5760ffb60a0e162a1d049a9ea31b8beadb969f4d83ab90f45",
+      "size": 448686198,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00067-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00068-of-00156.parquet",
+      "sha256": "327e125b45823c0af9df217c5b0250617da15bb898b4fa40e3185463174f9545",
+      "size": 605884602,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00068-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00069-of-00156.parquet",
+      "sha256": "9eaa2efff6bcf702dbf5dbd39074b36d9ba02a7db428c10a20f019ec0aa5315a",
+      "size": 590597681,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00069-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00070-of-00156.parquet",
+      "sha256": "18c537a4dc9122d91a34d0d0e50c914d19bad1aa6ea066c8b8acae56fc1634b2",
+      "size": 277832927,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00070-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00071-of-00156.parquet",
+      "sha256": "712645c6b75a08ad8585caa75769a294511f5a534a7bc3b8a53bc7065f430788",
+      "size": 38191186,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00071-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00072-of-00156.parquet",
+      "sha256": "4737a118c4a212cda661d1be80b8c3eab5a75cd23c0384c5808e75511baf706c",
+      "size": 47579542,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00072-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00073-of-00156.parquet",
+      "sha256": "a61adb1919ccb7d335597250c521ef9e54bcc45590db6e3d5e76657143b111a4",
+      "size": 47612349,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00073-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00074-of-00156.parquet",
+      "sha256": "ea9468206242e7d22378f0c0a6445f0b1538446e7b20963bf7a78602577a2560",
+      "size": 48772614,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00074-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00075-of-00156.parquet",
+      "sha256": "42b31ef1ef85c37c5247e2ba6e637e0f9ca36d3f0c34f9f47dd20edc6a14b969",
+      "size": 48193062,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00075-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00076-of-00156.parquet",
+      "sha256": "2b61d22ed66575456e17ac7d3294863183416615821125cc38d0db309d903924",
+      "size": 48168279,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00076-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00077-of-00156.parquet",
+      "sha256": "2084bee3e20789abafa59c73e5ac55bcef38667302438b7307b47c72334b230d",
+      "size": 47827241,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00077-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00078-of-00156.parquet",
+      "sha256": "0262dd59c1412ef831317da065b5b95b510b035a0e7a578aea5477121d34cd2f",
+      "size": 47394196,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00078-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00079-of-00156.parquet",
+      "sha256": "998bfb62eef7fcc8e623c9e7ab65547a2f3e4d78e357aa9d4ca3a4ac264d46f7",
+      "size": 48014068,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00079-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00080-of-00156.parquet",
+      "sha256": "d21ec428675859246f4d012e33b5fb4ae2cd3ef8ee68b258e1a474edcc276b28",
+      "size": 41725050,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00080-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00081-of-00156.parquet",
+      "sha256": "f37dbd637186742894252543d6d7f45dc35b0c8a77cf95571b4467ad2ed62bbb",
+      "size": 41383680,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00081-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00082-of-00156.parquet",
+      "sha256": "fe13184d3875f77d88954b697701cde2f671f6598ef27aced8ca78e9d8bbb7a5",
+      "size": 41002654,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00082-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00083-of-00156.parquet",
+      "sha256": "d76f2567c1e08ef2822811f5b480ce9a94733c4928834acd930cac2271d34510",
+      "size": 41446056,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00083-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00084-of-00156.parquet",
+      "sha256": "3fd16101641736566307a519de137e6e032acd08f06f08504690131495ef4a82",
+      "size": 41883455,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00084-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00085-of-00156.parquet",
+      "sha256": "00b9b024a11a112f0742da637fe3d70f6c6c2c4beab87045a94b32afdf0c98cb",
+      "size": 41565488,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00085-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00086-of-00156.parquet",
+      "sha256": "fea542ea2ae047a4910ffb83eb1805227ac02581fa5f7d001fc38ea80807d7d9",
+      "size": 42817706,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00086-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00087-of-00156.parquet",
+      "sha256": "9945347f7376b17e0a1fb27afa8758eeb752fedb64e73eee156cbc8057b24f5a",
+      "size": 84935824,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00087-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00088-of-00156.parquet",
+      "sha256": "9549d058946bd91ba0507e8f9c66b70bc5dcef083c823a3c5d2c9a7bbcc05818",
+      "size": 86173097,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00088-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00089-of-00156.parquet",
+      "sha256": "c372d7d33d588503ad45a7c48527af3be96940d684e5877b5b73694d90731c61",
+      "size": 85415853,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00089-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00090-of-00156.parquet",
+      "sha256": "1f1dd476e16456ea5c00c970cdd8ad8b5873ea0a80cbc3a363bab0dacd3a18d3",
+      "size": 85951026,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00090-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00091-of-00156.parquet",
+      "sha256": "e8d5a953a5a9b50901e7e7cf136fd69196269122ff22785345e14fa38eb60d8c",
+      "size": 85908768,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00091-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00092-of-00156.parquet",
+      "sha256": "66643dc0f2b906cfafc8dff8233762b0135b9e0ed4177c825b66cf79c0044bd7",
+      "size": 85580381,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00092-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00093-of-00156.parquet",
+      "sha256": "acebd1f700b8bc2f53cb88156c5a3d85f89774b525ccb859e3b209213addcdca",
+      "size": 85306378,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00093-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00094-of-00156.parquet",
+      "sha256": "42beb7dfe5658d5f41a4e946adf5f394f31ac29c2b40ba644fb23e09ad088c5f",
+      "size": 85288521,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00094-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00095-of-00156.parquet",
+      "sha256": "49f9e0e5d0682d2432fda1e6355be516315a1d770ab57a638512530f39b434bb",
+      "size": 85187972,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00095-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00096-of-00156.parquet",
+      "sha256": "ea1d2bc69ee7a4b0a7796d9af0769f50c394bbcb6797121d1cb8c748165c5636",
+      "size": 49731574,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00096-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00097-of-00156.parquet",
+      "sha256": "e102a5c99c6811e65a42c6468b173270b66d752e787c1925894ee9dd27d5f27a",
+      "size": 33709207,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00097-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00098-of-00156.parquet",
+      "sha256": "c7a9dd5b68f105873fed7f8e47f82be7ad3344424f9eecc4e45f94197b4aec54",
+      "size": 33217657,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00098-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00099-of-00156.parquet",
+      "sha256": "b98b28cef02bf74e5518d1e1f34bfa654f30d0683d5c80bf518bd8be248f129f",
+      "size": 25982846,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00099-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00100-of-00156.parquet",
+      "sha256": "83a1ac486c837e7dd1924a66355a51e873f91f37a0fc41a8d4177de8a02b13c5",
+      "size": 26213408,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00100-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00101-of-00156.parquet",
+      "sha256": "000798a7812aa46672c7705c8adb9a6878c41271008ce67686b2194a7327eaf0",
+      "size": 92648440,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00101-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00102-of-00156.parquet",
+      "sha256": "18c7f8c042b749094e4e786ed72ca17bdbc8b629f0a67951d041646753c4b6c5",
+      "size": 247846468,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00102-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00103-of-00156.parquet",
+      "sha256": "cc9623c7c0b1959529838559257f939c8d5fcc173d2ae2c34a11e27b5a9dc896",
+      "size": 162842369,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00103-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00104-of-00156.parquet",
+      "sha256": "7ea28f89d8202d85454c60f10b8fa4f48b340e55a523f1686186b43ebc2214a8",
+      "size": 163135074,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00104-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00105-of-00156.parquet",
+      "sha256": "30d3917d9052a4972945956580458caf2020f03474fc36a1a36574db6be5522b",
+      "size": 165008709,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00105-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00106-of-00156.parquet",
+      "sha256": "e435127ebe7c48fd33439827bb858e6a327ee9466dd6c64db2ed96d4fed77945",
+      "size": 96949091,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00106-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00107-of-00156.parquet",
+      "sha256": "11694277e160eceaf841f0d99c39709d436d302a41cf259173c0b72d005af4b0",
+      "size": 77242912,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00107-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00108-of-00156.parquet",
+      "sha256": "b48f788eccca8b43cd9cf90d605d0c21c414b4ef2be8578edbb67eebee34f033",
+      "size": 153555327,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00108-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00109-of-00156.parquet",
+      "sha256": "967f68350c54e0c52c21a611c4bb049511143773ca2b52e531486168379e6fca",
+      "size": 37605601,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00109-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00110-of-00156.parquet",
+      "sha256": "19373370f82fe1d421c0d9f2422440fcd097c3e1f3185e4e430c1664279082a8",
+      "size": 37525501,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00110-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00111-of-00156.parquet",
+      "sha256": "c7dc0822dfe345855c0794be1a6d347f13a06c20cdb2d68c6e8740f377df2b02",
+      "size": 37271070,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00111-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00112-of-00156.parquet",
+      "sha256": "6f26ad3063b9968f82d5895c3d5b8f73d6735e0722bf056b5c188df7b4d742b8",
+      "size": 37528093,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00112-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00113-of-00156.parquet",
+      "sha256": "211832171c2d9c42fa45db462d00b6606d1460ad4731fa9b4ed1352f9a5d809d",
+      "size": 37612188,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00113-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00114-of-00156.parquet",
+      "sha256": "f861357d20c225805017dde694044c8383a42d2e09f6a5378f7f7dc890630e2f",
+      "size": 37610420,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00114-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00115-of-00156.parquet",
+      "sha256": "20cb55098b911e30f86b5eeace480dd2c99530502ddc41e5cf8058752bbc88ef",
+      "size": 38553414,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00115-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00116-of-00156.parquet",
+      "sha256": "6aee1e8d90c1b934bb5523300dd1ed87545471a8d8a0f7b98a6516ba971fc72a",
+      "size": 265544393,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00116-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00117-of-00156.parquet",
+      "sha256": "660a07e5d5152d2767402f3b2056e7d4c7db00fa6c0646d2579f89f26d7f71cb",
+      "size": 279628415,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00117-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00118-of-00156.parquet",
+      "sha256": "de2e5fc9717cc34b826efbeb8444959eb9a5f63639f744ca1dd3dfff5c72aafc",
+      "size": 279553878,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00118-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00119-of-00156.parquet",
+      "sha256": "ea86e4bc1c2c9d5fb4fe26c935ea824dd24247641c292f93337f6ec357d2060c",
+      "size": 282561466,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00119-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00120-of-00156.parquet",
+      "sha256": "41c0a754fbd9bd270fc97a1437351a0100cab8cfa2bddb1b26b430d55d726e8c",
+      "size": 282386162,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00120-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00121-of-00156.parquet",
+      "sha256": "bcd99ac8faeef71e01c92f7801d4c33c384be8ee8f8a8f8b9f55aa8c4ec9b844",
+      "size": 279797432,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00121-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00122-of-00156.parquet",
+      "sha256": "9151e04f2e7378c02e654de77228c20d70f89263cb33ede02c94145559f94a9e",
+      "size": 282145477,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00122-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00123-of-00156.parquet",
+      "sha256": "f4950bea17faaa2bcfee76db191e68f8662f6af933c38d4441c5f208787a7d24",
+      "size": 266868867,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00123-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00124-of-00156.parquet",
+      "sha256": "4817d00de3810096b5b3158e4e71b4d1982eef4875f8e9062f40db53de220998",
+      "size": 114323685,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00124-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00125-of-00156.parquet",
+      "sha256": "6e9ef894e26bcf11ab74e2478920eac67d5087cd425e8765dd9520e3d2fa76e4",
+      "size": 114429734,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00125-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00126-of-00156.parquet",
+      "sha256": "e07c6fe0ec54b38bbaf989def4b6c8542d15460bdf2af85c27901656aae3ce25",
+      "size": 114214957,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00126-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00127-of-00156.parquet",
+      "sha256": "7d18acb14fa283648cc163b9ea0e0580b1bda5e5d2c1c69c157af535d308f47e",
+      "size": 113328334,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00127-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00128-of-00156.parquet",
+      "sha256": "49e2abf3f5a5c31ed834d5551ab6525bf976ccd8ac33fefbe6f22984450f0bd0",
+      "size": 115045460,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00128-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00129-of-00156.parquet",
+      "sha256": "f322cb9760f9e1a68c127fab18d9e61eeae02c68f4c0cbb23a10d947b9c0b21b",
+      "size": 115145579,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00129-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00130-of-00156.parquet",
+      "sha256": "2d01661dbefd0028e4d2d66354140159981e1d1134667872d15a2f0f3496a1b9",
+      "size": 113374159,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00130-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00131-of-00156.parquet",
+      "sha256": "9c9fb88b97e319842f0338d1fdbb902ee1b58d1eebfde9f1d52f1029c6f99de7",
+      "size": 114737687,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00131-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00132-of-00156.parquet",
+      "sha256": "f1f41f3766739b69f1ee436ca96991ea753b4ad8918503fb6907e20cafc22020",
+      "size": 113577246,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00132-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00133-of-00156.parquet",
+      "sha256": "688282f11aaf35177c883c3661f5fefe760f0048b308b76aac9469c42a66e7c6",
+      "size": 115027319,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00133-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00134-of-00156.parquet",
+      "sha256": "72ac9b7c1280178d03414f96ccb2a0fe9984107935c3e55a244a94875245df04",
+      "size": 114104990,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00134-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00135-of-00156.parquet",
+      "sha256": "0f12c850968caff03533a9792a52d3a0a2f3d5cfd910f627b5d591225dadd24a",
+      "size": 114150658,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00135-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00136-of-00156.parquet",
+      "sha256": "4074f6bac6b7668194a3d329a20cf2140f081ca869e03e9f4b9710dee758ab0b",
+      "size": 114039073,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00136-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00137-of-00156.parquet",
+      "sha256": "a92106c227deb1116577f15da5489a6545a1d753c57e7d98a446c2f7a3175ad8",
+      "size": 114811239,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00137-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00138-of-00156.parquet",
+      "sha256": "034947258b843bc63d412a3b9ef9d765165fd0ad8a80f115c0bc54c09bd97324",
+      "size": 114425962,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00138-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00139-of-00156.parquet",
+      "sha256": "82ee4529b1e4cb5fbc6316464cfd2f3631cd9f1f991be12f3955ab6c96093b4c",
+      "size": 114499443,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00139-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00140-of-00156.parquet",
+      "sha256": "55c997b4ab53b221f185d10de1b1f40127b279cfb206a6183638b121a19d4389",
+      "size": 115124830,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00140-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00141-of-00156.parquet",
+      "sha256": "9f7d5b9d35d355aa418e1b431757d98005409b498c1698d5dbe2835520cc2c61",
+      "size": 113895136,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00141-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00142-of-00156.parquet",
+      "sha256": "982db746311197a18bc6752ee16e4e8d48813a41d20b17f99e0ebf59e7480852",
+      "size": 112610299,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00142-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00143-of-00156.parquet",
+      "sha256": "ac7a4283d6a24a4a66919b6d1010d7113faa20a1ba6177882214d22e01af5fe6",
+      "size": 114432232,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00143-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00144-of-00156.parquet",
+      "sha256": "6529c22fdc307cf6d8374a9f556eb4ee741704e59c80732a11d1c7203a839100",
+      "size": 114929837,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00144-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00145-of-00156.parquet",
+      "sha256": "65e833efbf25f091866684245af6eb2dc4f07e28444927a86840cc45b3245b17",
+      "size": 115202333,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00145-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00146-of-00156.parquet",
+      "sha256": "083b7ecc431925d0f7ec4e0f6fba09c3805c16a51069915a8ba5903b9682a6c4",
+      "size": 114628128,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00146-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00147-of-00156.parquet",
+      "sha256": "6861d5a4685e65b50e405b36f4613f48616d1670346bde2cb685bb2c1491712f",
+      "size": 114301421,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00147-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00148-of-00156.parquet",
+      "sha256": "a47ac62ec4e6dd1b192bb0ea14e2e9d3f804d47b3cc328a6ee75d46f4e15b779",
+      "size": 114821535,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00148-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00149-of-00156.parquet",
+      "sha256": "6c37d68d2d8ea12eade3add7677467fbe89c04f067abe9858199f9215e84678d",
+      "size": 113422392,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00149-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00150-of-00156.parquet",
+      "sha256": "d68a22981f9abb8b12266e6013317e9b3a52ac703062d829248dfbdd66ea8a8a",
+      "size": 113250991,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00150-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00151-of-00156.parquet",
+      "sha256": "6629b35d276b0c6137d4fc28dd582a6fb81a75c463594ebbfe0739d1d725299b",
+      "size": 114282995,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00151-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00152-of-00156.parquet",
+      "sha256": "9e0cab997e22f7ff6a0e45bdada34c97ed84212161de20f313edb551ebb75c7f",
+      "size": 115109248,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00152-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00153-of-00156.parquet",
+      "sha256": "dd750dccf5515441c19695cbd9123d6f2aca02b29e275f45631de056a6b1022d",
+      "size": 115336513,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00153-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00154-of-00156.parquet",
+      "sha256": "6a831b9bb420338762ccb021df8e597bdd05d4d0e5f725a4f756135d10428a1e",
+      "size": 113679037,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00154-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Dolci-Think-SFT-7B/data/train-00155-of-00156.parquet",
+      "sha256": "4daaa996ff3e3e6abe34225f1ae9b82b7e1434960a882c71cd8e1c826afc558f",
+      "size": 115006335,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B/resolve/83f618e2fe0aed29ee3440a3658a0326c175d09d/data/train-00155-of-00156.parquet"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-DPO/model-00001-of-00003.safetensors",
+      "sha256": "bd41d0d49c4ecb22246b6c6b6432d1676c802ee73352ae2dcc4c9be04c900e06",
+      "size": 4969984976,
+      "source": 1,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-DPO/resolve/b33130b7de49f0c2553b5c2b3bc8409ff3e627d1/model-00001-of-00003.safetensors"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-DPO/model-00002-of-00003.safetensors",
+      "sha256": "2adebe0ef71958243770442b181ccf510ab555fdbba7681c9734a5641f16ceaa",
+      "size": 4981161496,
+      "source": 1,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-DPO/resolve/b33130b7de49f0c2553b5c2b3bc8409ff3e627d1/model-00002-of-00003.safetensors"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-DPO/model-00003-of-00003.safetensors",
+      "sha256": "e1f8543516719c9655d2d6669f933a46aca9fcf9bf47f7b5b517d44aa9354ef9",
+      "size": 4644917240,
+      "source": 1,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-DPO/resolve/b33130b7de49f0c2553b5c2b3bc8409ff3e627d1/model-00003-of-00003.safetensors"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-DPO/tokenizer.json",
+      "sha256": "7738a25c46a6043a0e2e605138851baa450269ce9d800af6ca9bf6192e45510c",
+      "size": 7137175,
+      "source": 1,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-DPO/resolve/b33130b7de49f0c2553b5c2b3bc8409ff3e627d1/tokenizer.json"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-SFT/model-00001-of-00003.safetensors",
+      "sha256": "49cd7d9a8a969beee963bf1c8426957554f1dadd2e1387d2236f22cbd09748fb",
+      "size": 4969984976,
+      "source": 0,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-SFT/resolve/e1452fc572d51966ff4aaeb25118b891eb93e549/model-00001-of-00003.safetensors"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-SFT/model-00002-of-00003.safetensors",
+      "sha256": "27cefb8d0a06efdcf505583c73651ef9ce42eef8cf35e5d6bd97cf639dd82b57",
+      "size": 4981161496,
+      "source": 0,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-SFT/resolve/e1452fc572d51966ff4aaeb25118b891eb93e549/model-00002-of-00003.safetensors"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Instruct-SFT/model-00003-of-00003.safetensors",
+      "sha256": "6575e1df5be1fcc08f40b29ca0f8dacf08ee93efc36974b17abfb41a6ae86710",
+      "size": 4644917240,
+      "source": 0,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-SFT/resolve/e1452fc572d51966ff4aaeb25118b891eb93e549/model-00003-of-00003.safetensors"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Think/model-00001-of-00003.safetensors",
+      "sha256": "611c266f99a1e0575ba9f595e2f44e103aaa03a0c83b244725d6598aee934a7d",
+      "size": 4969984976,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Think/resolve/d97e442d7cc678210054dbcc9b440894d62c89a4/model-00001-of-00003.safetensors"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Think/model-00002-of-00003.safetensors",
+      "sha256": "a032a27f1768184ad0d955752e3564c14b7d1c673d1630f0df7429a439da4f41",
+      "size": 4981161496,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Think/resolve/d97e442d7cc678210054dbcc9b440894d62c89a4/model-00002-of-00003.safetensors"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Think/model-00003-of-00003.safetensors",
+      "sha256": "50ba91f88796c1ed04cacdb9271fa02d213722734dffe05d399eb27bcff7129b",
+      "size": 4644917240,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Think/resolve/d97e442d7cc678210054dbcc9b440894d62c89a4/model-00003-of-00003.safetensors"
+    },
+    {
+      "path": "olmo-steps/Olmo-3-7B-Think/tokenizer.json",
+      "sha256": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca",
+      "size": 7137177,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Think/resolve/d97e442d7cc678210054dbcc9b440894d62c89a4/tokenizer.json"
+    }
+  ]
+}

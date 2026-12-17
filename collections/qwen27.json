@@ -1,0 +1,47 @@
+{
+  "id": "qwen27",
+  "title": "Qwen3.8 · 27B",
+  "section": "models",
+  "tier": 2,
+  "trial": false,
+  "note": "Unsloth’s workstation quantization with a separate vision projector.",
+  "use": "Use llama.cpp with one GGUF at a time. Budget memory above the file size for context, the runtime and your OS. Check architecture support first.",
+  "sources": [
+    {
+      "name": "unsloth/Qwen3.8-27B-GGUF",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/tree/4af51b3542f775b0a8e4b310bfb3f17e01c306c9",
+      "version": "4af51b3542f775b0a8e4b310bfb3f17e01c306c9"
+    }
+  ],
+  "files": [
+    {
+      "path": "qwen27/Qwen3.8-27B-GGUF/README.md",
+      "sha256": "68884946cd5043f191733b0acf7714dc6a1aeb055ee911ec4c487515178b69a2",
+      "size": 6945,
+      "source": 0,
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/README.md"
+    },
+    {
+      "path": "qwen27/Qwen3.8-27B-GGUF/config.json",
+      "sha256": "45d9009888b40b71af58ac82f7151393c113b4eabb870ca3c3bbd237667d18cc",
+      "size": 3760,
+      "source": 0,
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/config.json"
+    },
+    {
+      "path": "qwen27/Qwen3.8-27B-GGUF/Qwen3.8-27B-UD-Q4_K_M.gguf",
+      "sha256": "1bce504dfecd84153666928a41d8a66706f0158d3a317bc5196b72819d7dc529",
+      "size": 16564259744,
+      "source": 0,
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/Qwen3.8-27B-UD-Q4_K_M.gguf"
+    },
+    {
+      "path": "qwen27/Qwen3.8-27B-GGUF/mmproj-F16.gguf",
+      "sha256": "cbb841a9ee0636b2ec172f5bb8df2ea8dfeb01e90fe7c6126581d662a0b4e43e",
+      "size": 927607488,
+      "source": 0,
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/mmproj-F16.gguf"
+    }
+  ]
+}

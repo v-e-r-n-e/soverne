@@ -1,0 +1,82 @@
+{
+  "id": "wiki-hi",
+  "title": "Hindi reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Hindi with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "wikibooks_hi_all wikipedia_hi_all wikivoyage_hi_all wiktionary_hi_all विकिपीडिया विकिपुस्तक विकियात्रा विक्षनरी",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikivoyage",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikivoyage/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_hi_all_maxi_2026-10.zim"
+      ],
+      "name": "विकिपुस्तक",
+      "path": "wiki-hi/wikibooks_hi_all_maxi_2026-10.zim",
+      "sha256": "4ed3ea78d8069ce7b266fef2a67746a4a13c1f98bcf1628c9536b33ea4ebe700",
+      "size": 23330614,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_hi_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_hi_all_maxi_2026-10.zim"
+      ],
+      "name": "विकिपीडिया",
+      "path": "wiki-hi/wikipedia_hi_all_maxi_2026-10.zim",
+      "sha256": "da421177ebfe944aac56ca435f1aa1a23c007e194dcf0aa5764ed9f565192d87",
+      "size": 1920491500,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_hi_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikivoyage/wikivoyage_hi_all_maxi_2026-10.zim"
+      ],
+      "name": "विकियात्रा",
+      "path": "wiki-hi/wikivoyage_hi_all_maxi_2026-10.zim",
+      "sha256": "067c84d891fc751972680744f93196e71de12c166f561ca6a33dcf94e439fe20",
+      "size": 5947780,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikivoyage/wikivoyage_hi_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_hi_all_nopic_2026-10.zim"
+      ],
+      "name": "विक्षनरी",
+      "path": "wiki-hi/wiktionary_hi_all_nopic_2026-10.zim",
+      "sha256": "e6d67362dce765b32ef7f42be11610682c409caac5dbe05dea1142027d7f8b2d",
+      "size": 107510708,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_hi_all_nopic_2026-10.zim"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "history",
+  "title": "Primary sources and mathematics",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikisource, history, philosophy, music theory, mathematical proofs and the Stacks project.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "American Women’s History Art of Problem Solving Astronomy Picture of the Day CIA World Factbook - 2020 Encyclopedia of Philosophy Open Music Theory ProofWiki The Stacks project Wikisource apod.nasa.gov_en_all artofproblemsolving_en_all internet-encyclopedia-philosophy_en_all openmusictheory.com_en_all proofwiki.org_en_all stacks.math.columbia.edu_en_all theworldfactbook_en_all wikisource_en_all womenshistory.si.edu_en_all",
+  "sources": [
+    {
+      "name": "Kiwix / zimit",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/zimit/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / other",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/other/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/zimit/apod.nasa.gov_en_all_2026-08.zim"
+      ],
+      "name": "Astronomy Picture of the Day",
+      "path": "history/apod.nasa.gov_en_all_2026-08.zim",
+      "sha256": "0715eb68ea8947d2b7d592a2e21b42ca4f8504fed5b887669e5d3602186fe00c",
+      "size": 16678603210,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/zimit/apod.nasa.gov_en_all_2026-08.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/other/artofproblemsolving_en_all_maxi_2021-03.zim"
+      ],
+      "name": "Art of Problem Solving",
+      "path": "history/artofproblemsolving_en_all_maxi_2021-03.zim",
+      "sha256": "78440e5118b86befadad4a8352cc57e50996dfb46a3b3f6c05069f22049428eb",
+      "size": 205349447,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/other/artofproblemsolving_en_all_maxi_2021-03.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/zimit/internet-encyclopedia-philosophy_en_all_2026-11.zim"
+      ],
+      "name": "Encyclopedia of Philosophy",
+      "path": "history/internet-encyclopedia-philosophy_en_all_2026-11.zim",
+      "sha256": "91b48f1a12fca05eaedd8f2c14470f0a2ce469a1952e8409cc0bbfd35d44cb91",
+      "size": 123599851,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/zimit/internet-encyclopedia-philosophy_en_all_2026-11.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/zimit/openmusictheory.com_en_all_2026-12.zim"
+      ],
+      "name": "Open Music Theory",
+      "path": "history/openmusictheory.com_en_all_2026-12.zim",
+      "sha256": "b8cc559524d6f5fc106ed9ed48e3d72647c4ed79a835ac1b5a4bc48e943c4e79",
+      "size": 77277571,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/zimit/openmusictheory.com_en_all_2026-12.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/other/proofwiki.org_en_all_maxi_2026-09.zim"
+      ],
+      "name": "ProofWiki",
+      "path": "history/proofwiki.org_en_all_maxi_2026-09.zim",
+      "sha256": "0ffdb265986a7c5c6e1b2a5373e5c29408e222b77ba5d681327d6c8ae2a28aa2",
+      "size": 189164646,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/other/proofwiki.org_en_all_maxi_2026-09.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/zimit/stacks.math.columbia.edu_en_all_2025-06.zim"
+      ],
+      "name": "The Stacks project",
+      "path": "history/stacks.math.columbia.edu_en_all_2025-06.zim",
+      "sha256": "383c5824416767caa5a24ad3ef931f58a94730443dadb533204659f5179659bb",
+      "size": 154073478,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/zimit/stacks.math.columbia.edu_en_all_2025-06.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/other/theworldfactbook_en_all_2026-02.zim"
+      ],
+      "name": "CIA World Factbook - 2020",
+      "path": "history/theworldfactbook_en_all_2026-02.zim",
+      "sha256": "61d559d4e4e62f667697f38223f38e1e6a58a881c824733f71e924233d7ce76f",
+      "size": 407350139,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/other/theworldfactbook_en_all_2026-02.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_en_all_maxi_2026-09.zim"
+      ],
+      "name": "Wikisource",
+      "path": "history/wikisource_en_all_maxi_2026-09.zim",
+      "sha256": "e708fde1d8f69f40caba4c6840e7a8dcccbd20a0eedc9a84b461108aae096a74",
+      "size": 8615937017,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_en_all_maxi_2026-09.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/zimit/womenshistory.si.edu_en_all_2025-03.zim"
+      ],
+      "name": "American Women’s History",
+      "path": "history/womenshistory.si.edu_en_all_2025-03.zim",
+      "sha256": "588ec9b4e2b5ca6e8c8f58d32b5dac2dc0df3f1b0f38c06ddb647edbc521d437",
+      "size": 4960310792,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/zimit/womenshistory.si.edu_en_all_2025-03.zim"
+    }
+  ]
+}

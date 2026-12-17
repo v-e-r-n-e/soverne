@@ -1,0 +1,31 @@
+{
+  "id": "paperback",
+  "title": "Python pocket manual",
+  "section": "reference",
+  "tier": 1,
+  "trial": true,
+  "note": "A small offline DevDocs edition. Look up “dictionary” to test your reader.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "Python Docs devdocs_en_python",
+  "sources": [
+    {
+      "name": "Kiwix / devdocs",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/devdocs/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_python_2026-10.zim"
+      ],
+      "name": "Python Docs",
+      "path": "paperback/devdocs_en_python_2026-10.zim",
+      "sha256": "f9ac72bb99c0b29f57ddff1c686e83b63b35568d35dc58b63bdd7ef554a83009",
+      "size": 4775641,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_python_2026-10.zim"
+    }
+  ]
+}

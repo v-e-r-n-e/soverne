@@ -1,0 +1,99 @@
+{
+  "id": "wiki-pt",
+  "title": "Portuguese reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Portuguese with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "Wikcionário Wikilivros Wikipédia Wikisource Wikivoyage wikibooks_pt_all wikipedia_pt_all wikisource_pt_all wikivoyage_pt_all wiktionary_pt_all",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikivoyage",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikivoyage/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_pt_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikilivros",
+      "path": "wiki-pt/wikibooks_pt_all_maxi_2026-10.zim",
+      "sha256": "593c562922149d05ba8b08a42265c66ea647f2b507f6ff3f1366923b8947c731",
+      "size": 169410254,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_pt_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_pt_all_maxi_2026-05.zim"
+      ],
+      "name": "Wikipédia",
+      "path": "wiki-pt/wikipedia_pt_all_maxi_2026-05.zim",
+      "sha256": "7958dc5c24a2b188ae0123d602a929030a235835883b5ac05c9fbc0076b2921f",
+      "size": 20641394954,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_pt_all_maxi_2026-05.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_pt_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikisource",
+      "path": "wiki-pt/wikisource_pt_all_maxi_2026-10.zim",
+      "sha256": "ee923f07b47f7ef7001702c63c4e3177862d0e7ef85664938bc9cb4f59e93007",
+      "size": 1716089366,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_pt_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikivoyage/wikivoyage_pt_all_maxi_2026-12.zim"
+      ],
+      "name": "Wikivoyage",
+      "path": "wiki-pt/wikivoyage_pt_all_maxi_2026-12.zim",
+      "sha256": "5fb948952d07f859e722a58509a812b7b5c2759139856664950bb9dec80b6174",
+      "size": 56639173,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wikivoyage/wikivoyage_pt_all_maxi_2026-12.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_pt_all_nopic_2026-09.zim"
+      ],
+      "name": "Wikcionário",
+      "path": "wiki-pt/wiktionary_pt_all_nopic_2026-09.zim",
+      "sha256": "d5e2f31bdb2fa846f25b65b82f15de0109a50972886a2c1d7cd1c1b3bb75982e",
+      "size": 370108841,
+      "source": 4,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_pt_all_nopic_2026-09.zim"
+    }
+  ]
+}

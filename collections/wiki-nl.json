@@ -1,0 +1,99 @@
+{
+  "id": "wiki-nl",
+  "title": "Dutch reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Dutch with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "WikiWoordenboek Wikibooks Wikipedia Wikisource Wikivoyage wikibooks_nl_all wikipedia_nl_all wikisource_nl_all wikivoyage_nl_all wiktionary_nl_all",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikivoyage",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikivoyage/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_nl_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikibooks",
+      "path": "wiki-nl/wikibooks_nl_all_maxi_2026-10.zim",
+      "sha256": "e722ae271e4c183b2c407585e2937d0e7db7cce9333de37d52ff362cb6919f19",
+      "size": 256651111,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_nl_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_nl_all_maxi_2026-01.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "wiki-nl/wikipedia_nl_all_maxi_2026-01.zim",
+      "sha256": "4d233f8c79f7260ba7ee1c7ef2b704ed7ec95c17c9de873635caa0673ac5ebc7",
+      "size": 23537902627,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_nl_all_maxi_2026-01.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_nl_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikisource",
+      "path": "wiki-nl/wikisource_nl_all_maxi_2026-10.zim",
+      "sha256": "6e7c2ad4df37d1ef885fa71bcf513c162503f12e728082789cbd22de4ab12835",
+      "size": 216350894,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_nl_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikivoyage/wikivoyage_nl_all_maxi_2026-12.zim"
+      ],
+      "name": "Wikivoyage",
+      "path": "wiki-nl/wikivoyage_nl_all_maxi_2026-12.zim",
+      "sha256": "32c2d803f8619df444728ee848c60d9eb4b0ffff56ccab48239b7820f3e2ad14",
+      "size": 255583930,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wikivoyage/wikivoyage_nl_all_maxi_2026-12.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_nl_all_nopic_2026-10.zim"
+      ],
+      "name": "WikiWoordenboek",
+      "path": "wiki-nl/wiktionary_nl_all_nopic_2026-10.zim",
+      "sha256": "a33628eb375f9f726da67e0b8739154e0d77cd94b4cb902f355912c0175cd9dc",
+      "size": 869412659,
+      "source": 4,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_nl_all_nopic_2026-10.zim"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "wiki-ro",
+  "title": "Romanian reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Romanian with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "Wikimanuale Wikipedia Wikisource Wikivoyage Wikționar wikibooks_ro_all wikipedia_ro_all wikisource_ro_all wikivoyage_ro_all wiktionary_ro_all",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikivoyage",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikivoyage/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_ro_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikimanuale",
+      "path": "wiki-ro/wikibooks_ro_all_maxi_2026-10.zim",
+      "sha256": "28803111716d4e24d43a08b1157f49d9bff5e375d0f780486c1aa04fe525738f",
+      "size": 8327115,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_ro_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ro_all_maxi_2026-09.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "wiki-ro/wikipedia_ro_all_maxi_2026-09.zim",
+      "sha256": "a1bef79ed11b69f152a0dcb0483753f5937a07ff085821c11dc5cd0e982bca65",
+      "size": 9363045274,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ro_all_maxi_2026-09.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_ro_all_nopic_2026-07.zim"
+      ],
+      "name": "Wikisource",
+      "path": "wiki-ro/wikisource_ro_all_nopic_2026-07.zim",
+      "sha256": "77efa6fdc192775647e1034cf34568e21cd6a97e31d415279e1aec81183a45af",
+      "size": 114068232,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_ro_all_nopic_2026-07.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikivoyage/wikivoyage_ro_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikivoyage",
+      "path": "wiki-ro/wikivoyage_ro_all_maxi_2026-10.zim",
+      "sha256": "b13395821cb0f0106c16b95cb9b33dffb992b3a3491c2e8d17fcb3b1428f869e",
+      "size": 9881389,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wikivoyage/wikivoyage_ro_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_ro_all_nopic_2026-10.zim"
+      ],
+      "name": "Wikționar",
+      "path": "wiki-ro/wiktionary_ro_all_nopic_2026-10.zim",
+      "sha256": "eead1c007464f1628df849c7127d389a80b3fff4f65dcc5e636a1adb50433fbc",
+      "size": 139042625,
+      "source": 4,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_ro_all_nopic_2026-10.zim"
+    }
+  ]
+}

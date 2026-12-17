@@ -1,0 +1,99 @@
+{
+  "id": "wiki-ru",
+  "title": "Russian reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Russian with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "Wikivoyage wikibooks_ru_all wikipedia_ru_all wikisource_ru_all wikivoyage_ru_all wiktionary_ru_all Википедия Викисловарь Викитека Викиучебник",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikivoyage",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikivoyage/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_ru_all_maxi_2026-10.zim"
+      ],
+      "name": "Викиучебник",
+      "path": "wiki-ru/wikibooks_ru_all_maxi_2026-10.zim",
+      "sha256": "c9ff794b4bc7234ba90c0e76f17509b5c65e03e209a74101e5e308d261a804f8",
+      "size": 130568734,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_ru_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ru_all_maxi_2026-10.zim"
+      ],
+      "name": "Википедия",
+      "path": "wiki-ru/wikipedia_ru_all_maxi_2026-10.zim",
+      "sha256": "8f1e7ad75c3d44a5837f2ec2a60eb93723d2fcd2ae45a526bf921694ad08ba31",
+      "size": 37105728413,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ru_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_ru_all_maxi_2026-07.zim"
+      ],
+      "name": "Викитека",
+      "path": "wiki-ru/wikisource_ru_all_maxi_2026-07.zim",
+      "sha256": "d2a8412fec9383327d5e14f76da1ed74ffc18c53796bf74cb64b02d845a40403",
+      "size": 6796373123,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_ru_all_maxi_2026-07.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikivoyage/wikivoyage_ru_all_maxi_2026-12.zim"
+      ],
+      "name": "Wikivoyage",
+      "path": "wiki-ru/wikivoyage_ru_all_maxi_2026-12.zim",
+      "sha256": "8ee62aea7baf0787ada6b49bea8529ef98edabac03410de6e657fc8fe67a3e95",
+      "size": 588344044,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wikivoyage/wikivoyage_ru_all_maxi_2026-12.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_ru_all_nopic_2026-09.zim"
+      ],
+      "name": "Викисловарь",
+      "path": "wiki-ru/wiktionary_ru_all_nopic_2026-09.zim",
+      "sha256": "ee32465ee8f8456826331b50ba26a66ee1d733d2ad62b71086d056abaa5403ea",
+      "size": 2146353166,
+      "source": 4,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_ru_all_nopic_2026-09.zim"
+    }
+  ]
+}

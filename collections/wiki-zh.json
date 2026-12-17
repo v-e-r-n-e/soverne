@@ -1,0 +1,99 @@
+{
+  "id": "wiki-zh",
+  "title": "Chinese reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Chinese with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "Wikibooks Wikisource Wiktionary wikibooks_zh_all wikipedia_zh_all wikisource_zh_all wikivoyage_zh_all wiktionary_zh_all 维基导游 维基百科",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikivoyage",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikivoyage/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_zh_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikibooks",
+      "path": "wiki-zh/wikibooks_zh_all_maxi_2026-10.zim",
+      "sha256": "6dba61de3ca411c62f5ce7bfd3597aeb85f73c587d23a331b84bd36236e17c75",
+      "size": 136554480,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_zh_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_zh_all_maxi_2026-08.zim"
+      ],
+      "name": "维基百科",
+      "path": "wiki-zh/wikipedia_zh_all_maxi_2026-08.zim",
+      "sha256": "704b43f43d2e8026990cc5577cf7571c25ab2ca5d4e4f2624a182b5f0fe57c10",
+      "size": 26601056121,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_zh_all_maxi_2026-08.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_zh_all_nopic_2026-06.zim"
+      ],
+      "name": "Wikisource",
+      "path": "wiki-zh/wikisource_zh_all_nopic_2026-06.zim",
+      "sha256": "38aee18c37cf201024b3ecf54165b65b086b92a61efeaf4bb1a2c65a29b00295",
+      "size": 24283916719,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_zh_all_nopic_2026-06.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikivoyage/wikivoyage_zh_all_maxi_2026-12.zim"
+      ],
+      "name": "维基导游",
+      "path": "wiki-zh/wikivoyage_zh_all_maxi_2026-12.zim",
+      "sha256": "00d0b49ef04c34ccddbfafd51de6a3e08b5eb2b6dc59c5c6dca104073fed9b5b",
+      "size": 109594657,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wikivoyage/wikivoyage_zh_all_maxi_2026-12.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_zh_all_nopic_2026-12.zim"
+      ],
+      "name": "Wiktionary",
+      "path": "wiki-zh/wiktionary_zh_all_nopic_2026-12.zim",
+      "sha256": "75284919d135a5cd060a376307078b6ce2e8c58c384e0e487c6e168df341f511",
+      "size": 3775571148,
+      "source": 4,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_zh_all_nopic_2026-12.zim"
+    }
+  ]
+}

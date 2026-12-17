@@ -1,0 +1,82 @@
+{
+  "id": "wiki-tr",
+  "title": "Turkish reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Turkish with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "Vikikaynak Vikikitap Vikipedi Vikisözlük wikibooks_tr_all wikipedia_tr_all wikisource_tr_all wiktionary_tr_all",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_tr_all_maxi_2026-12.zim"
+      ],
+      "name": "Vikikitap",
+      "path": "wiki-tr/wikibooks_tr_all_maxi_2026-12.zim",
+      "sha256": "5f589fff3cd6e35c1f349848864c55ae00ef2d50d14cc221a991300d984f3c7a",
+      "size": 27596269,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_tr_all_maxi_2026-12.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_tr_all_maxi_2026-09.zim"
+      ],
+      "name": "Vikipedi",
+      "path": "wiki-tr/wikipedia_tr_all_maxi_2026-09.zim",
+      "sha256": "b8f9458b471fcb5203af4bce17c0776989a5074a7d1a9054796e676ed337d911",
+      "size": 8907256395,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_tr_all_maxi_2026-09.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_tr_all_maxi_2026-10.zim"
+      ],
+      "name": "Vikikaynak",
+      "path": "wiki-tr/wikisource_tr_all_maxi_2026-10.zim",
+      "sha256": "40e4bb3617572e21d76d16e010fc814ba051eede40c808db407cbf5389460b70",
+      "size": 68263980,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_tr_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_tr_all_nopic_2026-10.zim"
+      ],
+      "name": "Vikisözlük",
+      "path": "wiki-tr/wiktionary_tr_all_nopic_2026-10.zim",
+      "sha256": "a3b710826c24c38cfe0f357a827721b070c8256b0f7ae0c82bcac6624274ff49",
+      "size": 812544663,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_tr_all_nopic_2026-10.zim"
+    }
+  ]
+}

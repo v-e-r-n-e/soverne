@@ -1,0 +1,40 @@
+{
+  "id": "granite",
+  "title": "Granite 4.0 Micro",
+  "section": "models",
+  "tier": 1,
+  "trial": false,
+  "note": "A second small model family for short instructions and document work.",
+  "use": "Use llama.cpp with one GGUF at a time. Budget memory above the file size for context, the runtime and your OS. Check architecture support first.",
+  "sources": [
+    {
+      "name": "ibm-granite/granite-4.0-micro-GGUF",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/ibm-granite/granite-4.0-micro-GGUF/tree/55cded3dcb8ab9f0fdd5373f4e960ffb7fda1c61",
+      "version": "55cded3dcb8ab9f0fdd5373f4e960ffb7fda1c61"
+    }
+  ],
+  "files": [
+    {
+      "path": "granite/granite-4.0-micro-GGUF/README.md",
+      "sha256": "19af5b91b9f470fc368120fe3c0b35de699ddb860859e0019260fe5f5c8d903b",
+      "size": 1861,
+      "source": 0,
+      "url": "https://huggingface.co/ibm-granite/granite-4.0-micro-GGUF/resolve/55cded3dcb8ab9f0fdd5373f4e960ffb7fda1c61/README.md"
+    },
+    {
+      "path": "granite/granite-4.0-micro-GGUF/granite-4.0-micro-Q4_K_M.sig",
+      "sha256": "64c992952feb60a47f3a47107d470c9fd43f9fc8fbd0b6455c0e935e4d00d2d6",
+      "size": 5685,
+      "source": 0,
+      "url": "https://huggingface.co/ibm-granite/granite-4.0-micro-GGUF/resolve/55cded3dcb8ab9f0fdd5373f4e960ffb7fda1c61/granite-4.0-micro-Q4_K_M.sig"
+    },
+    {
+      "path": "granite/granite-4.0-micro-GGUF/granite-4.0-micro-Q4_K_M.gguf",
+      "sha256": "97c417dcc0534b0737c74016fb2af083cb17c3b51eaac621192d23961b7024eb",
+      "size": 2099502528,
+      "source": 0,
+      "url": "https://huggingface.co/ibm-granite/granite-4.0-micro-GGUF/resolve/55cded3dcb8ab9f0fdd5373f4e960ffb7fda1c61/granite-4.0-micro-Q4_K_M.gguf"
+    }
+  ]
+}

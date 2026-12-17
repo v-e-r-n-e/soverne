@@ -1,0 +1,82 @@
+{
+  "id": "wiki-ar",
+  "title": "Arabic reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Arabic with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "wikibooks_ar_all wikipedia_ar_all wikisource_ar_all wiktionary_ar_all ويكاموس ويكي كتب ويكي مصدر ويكيبيديا",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_ar_all_maxi_2026-10.zim"
+      ],
+      "name": "ويكي كتب",
+      "path": "wiki-ar/wikibooks_ar_all_maxi_2026-10.zim",
+      "sha256": "661ef5196d4e49f42c7fc52473c9354a591c16d760b9210796f68b1e8a32404c",
+      "size": 26384297,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_ar_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ar_all_maxi_2026-05.zim"
+      ],
+      "name": "ويكيبيديا",
+      "path": "wiki-ar/wikipedia_ar_all_maxi_2026-05.zim",
+      "sha256": "4c9d0e0e80523ba04f33381ec9f3cd954009f6a0bda7f02da6f1a20fb0ea363f",
+      "size": 19095710684,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ar_all_maxi_2026-05.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_ar_all_maxi_2026-06.zim"
+      ],
+      "name": "ويكي مصدر",
+      "path": "wiki-ar/wikisource_ar_all_maxi_2026-06.zim",
+      "sha256": "597b80adcf511c502ef4f11bf8779c84d9a5c39598712f7ed5e6a82fb4b8bbad",
+      "size": 5922753209,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_ar_all_maxi_2026-06.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_ar_all_nopic_2026-10.zim"
+      ],
+      "name": "ويكاموس",
+      "path": "wiki-ar/wiktionary_ar_all_nopic_2026-10.zim",
+      "sha256": "1733f287aac9bb67148e226c345f5ef83dbac0f5765adfb1886580b6243ff37b",
+      "size": 449415167,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_ar_all_nopic_2026-10.zim"
+    }
+  ]
+}

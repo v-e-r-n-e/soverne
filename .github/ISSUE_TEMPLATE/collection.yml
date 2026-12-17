@@ -1,0 +1,47 @@
+name: Suggest a collection
+description: Recommend a model, reference, dataset, runtime or recovery tool for an upcoming edition.
+title: "[Collection] "
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Collection name
+      placeholder: Project and edition or model revision
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Public source
+      description: Link the publisher or repository. Leave out signed URLs, tokens and credentials.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: What would someone use offline?
+      description: Describe a concrete task, the reader or runtime it needs, and anything the current catalog misses.
+    validations:
+      required: true
+  - type: dropdown
+    id: size
+    attributes:
+      label: Smallest suitable preset
+      options:
+        - Large (1 TB)
+        - Extra large (8 TB)
+        - Ultra (24 TB)
+        - Unsure
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Size, checksums and terms
+      description: If known, add byte counts, a stable revision, public checksums, a license link and any use restrictions.
+  - type: textarea
+    id: tradeoff
+    attributes:
+      label: What would you replace?
+      description: If it takes significant space, suggest an overlap or a smaller alternative.

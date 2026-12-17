@@ -1,0 +1,99 @@
+{
+  "id": "wiki-bn",
+  "title": "Bengali reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Bengali with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "wikibooks_bn_all wikipedia_bn_all wikisource_bn_all wikivoyage_bn_all wiktionary_bn_all উইকিঅভিধান উইকিপিডিয়া উইকিবই উইকিভ্রমণ উইকিসংকলন",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikivoyage",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikivoyage/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_bn_all_maxi_2026-10.zim"
+      ],
+      "name": "উইকিবই",
+      "path": "wiki-bn/wikibooks_bn_all_maxi_2026-10.zim",
+      "sha256": "7ea317e530d5386003a53b46dc9da0937c92b0c2ad7cc1c3f8a89e6ac940d963",
+      "size": 192221306,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_bn_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_bn_all_maxi_2026-10.zim"
+      ],
+      "name": "উইকিপিডিয়া",
+      "path": "wiki-bn/wikipedia_bn_all_maxi_2026-10.zim",
+      "sha256": "231cb9dcb570961e5c0d9da0c8a0e19d83e1e9ddf11b20114e7588820abf45ca",
+      "size": 3711345884,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_bn_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_bn_all_maxi_2026-10.zim"
+      ],
+      "name": "উইকিসংকলন",
+      "path": "wiki-bn/wikisource_bn_all_maxi_2026-10.zim",
+      "sha256": "72b6a7bba2e2976ad874ee48c50b79b83353bf383d1ef6aa606a1febfb26e21a",
+      "size": 193965891,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_bn_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikivoyage/wikivoyage_bn_all_maxi_2026-09.zim"
+      ],
+      "name": "উইকিভ্রমণ",
+      "path": "wiki-bn/wikivoyage_bn_all_maxi_2026-09.zim",
+      "sha256": "d6ac24cb6e80e2472290cf0e57a445a4f724da3298f39023610eee5f6deded6f",
+      "size": 137031723,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wikivoyage/wikivoyage_bn_all_maxi_2026-09.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_bn_all_nopic_2026-10.zim"
+      ],
+      "name": "উইকিঅভিধান",
+      "path": "wiki-bn/wiktionary_bn_all_nopic_2026-10.zim",
+      "sha256": "516960893b6e5972ce54c17b916c963d56825e8fc4a0aac49ce3315c8bb6751c",
+      "size": 205412575,
+      "source": 4,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_bn_all_nopic_2026-10.zim"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "encyclopedia",
+  "title": "Wikipedia and dictionaries",
+  "section": "reference",
+  "tier": 1,
+  "trial": false,
+  "note": "English Wikipedia, Wiktionary, Wikibooks and Wikiversity. The broadest starting point for direct answers.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "Wikibooks Wikipedia Wikiversity Wiktionary wikibooks_en_all wikipedia_en_all wikiversity_en_all wiktionary_en_all",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikiversity",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikiversity/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_en_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikibooks",
+      "path": "encyclopedia/wikibooks_en_all_maxi_2026-10.zim",
+      "sha256": "835014cde2c385f80a6388847fb8962429966a3a64a03b58552f1684cc83e7c8",
+      "size": 4739739728,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_en_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_en_all_maxi_2026-08.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "encyclopedia/wikipedia_en_all_maxi_2026-08.zim",
+      "sha256": "34162d18b9f96f494eac48a73a309c72e0bc95d85f76be405d0f5de795854aa6",
+      "size": 127418087648,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_en_all_maxi_2026-08.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikiversity/wikiversity_en_all_maxi_2026-11.zim"
+      ],
+      "name": "Wikiversity",
+      "path": "encyclopedia/wikiversity_en_all_maxi_2026-11.zim",
+      "sha256": "745bb4de7abb255fa31520cf2be0ca558b57d85419d63b142ec370a97e4a7735",
+      "size": 2110167855,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikiversity/wikiversity_en_all_maxi_2026-11.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_en_all_nopic_2026-11.zim"
+      ],
+      "name": "Wiktionary",
+      "path": "encyclopedia/wiktionary_en_all_nopic_2026-11.zim",
+      "sha256": "a2909d79f62ae05b644310566d68e766100fe7cdd5a061b0e4f2a585c853b8fb",
+      "size": 14847562421,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_en_all_nopic_2026-11.zim"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "repair",
+  "title": "Repair and practical skills",
+  "section": "reference",
+  "tier": 1,
+  "trial": false,
+  "note": "iFixit repair manuals, appropriate technology, gardening, energy and preparedness references.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "A Library of Knots Appropedia Food for Preppers Gardenology Post Disaster Resource Library Ready.gov Water Treatment Library appropedia_en_all energypedia energypedia_en_all gardenology_en_all iFixit in English ifixit_en_all ready.gov_en_all zimgit-food-preparation_en zimgit-knots_en zimgit-post-disaster_en zimgit-water_en",
+  "sources": [
+    {
+      "name": "Kiwix / other",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/other/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / ifixit",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/ifixit/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / zimit",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/zimit/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/other/appropedia_en_all_maxi_2026-02.zim"
+      ],
+      "name": "Appropedia",
+      "path": "repair/appropedia_en_all_maxi_2026-02.zim",
+      "sha256": "dcf200ba723c27397e1c9a2e4891ff91fa13993df1fa285315190d8525a53469",
+      "size": 581641351,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/other/appropedia_en_all_maxi_2026-02.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/other/energypedia_en_all_maxi_2026-06.zim"
+      ],
+      "name": "energypedia",
+      "path": "repair/energypedia_en_all_maxi_2026-06.zim",
+      "sha256": "c328df321497003e30f96af67340c04bff52e2831e09cf2b0c0fde52bba23bd0",
+      "size": 799712780,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/other/energypedia_en_all_maxi_2026-06.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/other/gardenology.org_en_all_2026-09.zim"
+      ],
+      "name": "Gardenology",
+      "path": "repair/gardenology.org_en_all_2026-09.zim",
+      "sha256": "796c4930a18174ef39c2f7aa676d9773d4d9c0f7c9f0eeae9a9338889edfd6c9",
+      "size": 112499438,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/other/gardenology.org_en_all_2026-09.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/ifixit/ifixit_en_all_2026-12.zim"
+      ],
+      "name": "iFixit in English",
+      "path": "repair/ifixit_en_all_2026-12.zim",
+      "sha256": "42a7940cd71c44468055fd7d40837d45e51f2762a4e7da33a28f7ee3e2e6e003",
+      "size": 4261438116,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/ifixit/ifixit_en_all_2026-12.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/zimit/ready.gov_en_all_2026-10.zim"
+      ],
+      "name": "Ready.gov",
+      "path": "repair/ready.gov_en_all_2026-10.zim",
+      "sha256": "c88ce03db2a6dd855c1075d87abb6dceac678718e0dd3fa7912009469b9ca225",
+      "size": 2063895408,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/zimit/ready.gov_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/other/zimgit-food-preparation_en_2025-04.zim"
+      ],
+      "name": "Food for Preppers",
+      "path": "repair/zimgit-food-preparation_en_2025-04.zim",
+      "sha256": "db92c6c9dac14ff30f1cbc15aa834a7c012c6e87d4ff0519f33a0902ab6e732b",
+      "size": 97822565,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/other/zimgit-food-preparation_en_2025-04.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/other/zimgit-knots_en_2024-08.zim"
+      ],
+      "name": "A Library of Knots",
+      "path": "repair/zimgit-knots_en_2024-08.zim",
+      "sha256": "7c3120b19fc2dc190b5ebfee01af54150136643d7b9d29d7fa9a6ba29787a57b",
+      "size": 27945133,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/other/zimgit-knots_en_2024-08.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/other/zimgit-post-disaster_en_2024-05.zim"
+      ],
+      "name": "Post Disaster Resource Library",
+      "path": "repair/zimgit-post-disaster_en_2024-05.zim",
+      "sha256": "0ba9bb358b768b94eb0d7920752fe356bf097de514ee61843f3a4da6cce174f8",
+      "size": 644665513,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/other/zimgit-post-disaster_en_2024-05.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/other/zimgit-water_en_2024-08.zim"
+      ],
+      "name": "Water Treatment Library",
+      "path": "repair/zimgit-water_en_2024-08.zim",
+      "sha256": "392c7bc970a44fddd61dd17f6eabf1f4e21936f2d5c27c83093e1dc475cb56b6",
+      "size": 20924451,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/other/zimgit-water_en_2024-08.zim"
+    }
+  ]
+}

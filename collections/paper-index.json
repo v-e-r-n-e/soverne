@@ -1,0 +1,33 @@
+{
+  "id": "paper-index",
+  "title": "arXiv index",
+  "section": "papers",
+  "tier": 1,
+  "trial": false,
+  "note": "Titles, abstracts and metadata for 3.15 million research papers. Search this even when you leave out the PDFs.",
+  "use": "Use the papers command or DuckDB. A title hit does not guarantee a matching full text or PDF.",
+  "sources": [
+    {
+      "name": "secemp9/arxiv-complete",
+      "rights": "Per paper and version",
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/tree/cee894837962fede5612cccf2a4c7cacf49b4c3a",
+      "version": "cee894837962fede5612cccf2a4c7cacf49b4c3a"
+    }
+  ],
+  "files": [
+    {
+      "path": "paper-index/arxiv-complete/SHA256SUMS",
+      "sha256": "6808069edb759c1c3385d081bc6b0c91f696e217fe7ceb2b390820a338ff0d6c",
+      "size": 376129,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/SHA256SUMS"
+    },
+    {
+      "path": "paper-index/arxiv-complete/metadata/train-00000-of-00001.parquet",
+      "sha256": "7f7bea788af318a3f0fed1c446303c725d339c2cb189ede4412aeadd0ab9bf1f",
+      "size": 1643927530,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/metadata/train-00000-of-00001.parquet"
+    }
+  ]
+}

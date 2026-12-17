@@ -1,0 +1,99 @@
+{
+  "id": "wiki-it",
+  "title": "Italian reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Italian with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "Wikibooks Wikipedia Wikisource Wikivoyage Wikizionario:Offline wikibooks_it_all wikipedia_it_all wikisource_it_all wikivoyage_it_all wiktionary_it_all",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikivoyage",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikivoyage/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_it_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikibooks",
+      "path": "wiki-it/wikibooks_it_all_maxi_2026-10.zim",
+      "sha256": "cdd38967f129271fe347cd9d970ebf6746db1b54a561380642894a4996aa6a2d",
+      "size": 2007337009,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_it_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_it_all_maxi_2026-11.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "wiki-it/wikipedia_it_all_maxi_2026-11.zim",
+      "sha256": "d45fbc67558e96bbbd7c9b8352a47091df17e5b6b243a7b71a6cd3e712250320",
+      "size": 26679400566,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_it_all_maxi_2026-11.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_it_all_nopic_2026-03.zim"
+      ],
+      "name": "Wikisource",
+      "path": "wiki-it/wikisource_it_all_nopic_2026-03.zim",
+      "sha256": "03625438b255d3fa0d0d454bcb1e03d359f0854a2d7e56d5c377d56dab3bad68",
+      "size": 1912685018,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_it_all_nopic_2026-03.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikivoyage/wikivoyage_it_all_maxi_2026-09.zim"
+      ],
+      "name": "Wikivoyage",
+      "path": "wiki-it/wikivoyage_it_all_maxi_2026-09.zim",
+      "sha256": "1665c99d0b91f17e4939134d8427b57ace4c14ce269e2c0bddfa946b50e323f7",
+      "size": 598746150,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wikivoyage/wikivoyage_it_all_maxi_2026-09.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_it_all_nopic_2026-11.zim"
+      ],
+      "name": "Wikizionario:Offline",
+      "path": "wiki-it/wiktionary_it_all_nopic_2026-11.zim",
+      "sha256": "3d5ca707c75339d6b4f619365b5b040f80f90583010687361198c7ee62a8ca11",
+      "size": 503318762,
+      "source": 4,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_it_all_nopic_2026-11.zim"
+    }
+  ]
+}

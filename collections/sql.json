@@ -1,0 +1,54 @@
+{
+  "id": "sql",
+  "title": "DuckDB",
+  "section": "tools",
+  "tier": 1,
+  "trial": false,
+  "note": "Query local Parquet and JSON files from macOS, Windows or Linux.",
+  "use": "Keep the CLI next to the archive. Use read_parquet to select the columns you need. The paper command is independent of DuckDB.",
+  "sources": [
+    {
+      "name": "DuckDB",
+      "rights": "MIT",
+      "url": "https://github.com/duckdb/duckdb/releases/tag/v2.0.1",
+      "version": "v2.0.1"
+    }
+  ],
+  "files": [
+    {
+      "path": "sql/DuckDB/duckdb-cli-linux-amd64.tar.gz",
+      "sha256": "b676268be4d39e4e41a904442c9796c9914e645cc085c7505f048f2c992b5eca",
+      "size": 24797496,
+      "source": 0,
+      "url": "https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-linux-amd64.tar.gz"
+    },
+    {
+      "path": "sql/DuckDB/duckdb-cli-linux-arm64.tar.gz",
+      "sha256": "84e37891fcc45c887e30220f51a4914995cd8174139e87f8efd311ac83c956a7",
+      "size": 22648356,
+      "source": 0,
+      "url": "https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-linux-arm64.tar.gz"
+    },
+    {
+      "path": "sql/DuckDB/duckdb-cli-osx-universal.tar.gz",
+      "sha256": "9d6ea079e8c3b5698f559fc64e7e5e43dd21a51e8a618b29b18de4716299ca40",
+      "size": 41037027,
+      "source": 0,
+      "url": "https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-osx-universal.tar.gz"
+    },
+    {
+      "path": "sql/DuckDB/duckdb-cli-windows-amd64.zip",
+      "sha256": "9df372514a06e9edbdca294cc43fdfbfc4e80799c8292d0964239cfcbb8718cf",
+      "size": 19890817,
+      "source": 0,
+      "url": "https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-windows-amd64.zip"
+    },
+    {
+      "path": "sql/DuckDB/duckdb-cli-windows-arm64.zip",
+      "sha256": "484f1c0df9949f33c30dd81288ac28bbf751a01c61045e8ad2c03527d33e3634",
+      "size": 18511260,
+      "source": 0,
+      "url": "https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-windows-arm64.zip"
+    }
+  ]
+}

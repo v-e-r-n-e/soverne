@@ -1,0 +1,376 @@
+{
+  "id": "loc",
+  "title": "Library of Congress",
+  "section": "reference",
+  "tier": 1,
+  "trial": false,
+  "note": "Over 130,000 digitized English books in the Common Pile collection. OCR text can contain errors.",
+  "use": "Use DuckDB to query the compressed JSON Lines. Check the edition and jurisdiction before reusing any work.",
+  "sources": [
+    {
+      "name": "common-pile/library_of_congress",
+      "rights": "cc-by-4.0",
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/tree/efa378ea3f6feab6f64f407e7555457f0034a985",
+      "version": "efa378ea3f6feab6f64f407e7555457f0034a985"
+    }
+  ],
+  "files": [
+    {
+      "path": "loc/library_of_congress/README.md",
+      "sha256": "31ed1f8ef93ec857b6df90616716324fe28bc395a06b5e81aea0ef9ce5b57db4",
+      "size": 2504,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/README.md"
+    },
+    {
+      "path": "loc/library_of_congress/data/00000_loc_books.jsonl.gz",
+      "sha256": "a6a6023d9cae067b5531ba84537877c180ab3ff1579f99aeac446d65d465ae0f",
+      "size": 358594502,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00000_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00001_loc_books.jsonl.gz",
+      "sha256": "f769782402070b30e9fb17171f267db003d4b8ba8f17478f813252ea3cde0f50",
+      "size": 358720399,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00001_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00002_loc_books.jsonl.gz",
+      "sha256": "9bef42692f66a536fdaffcdb737f81aead1f853307e3aea8b3051d82f3acfa58",
+      "size": 362950924,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00002_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00003_loc_books.jsonl.gz",
+      "sha256": "50ba9e32f16d13c5d31db4ad5482f7ef0e91150f80bbb7647ca718494e0e7adb",
+      "size": 362252638,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00003_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00004_loc_books.jsonl.gz",
+      "sha256": "17ce4aaefcd4bfe4e8925619f80f58603ae10cb8f012ba7fe51d9636df63b8f9",
+      "size": 359677186,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00004_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00005_loc_books.jsonl.gz",
+      "sha256": "406c4eb1358eedecec36a83e8c16f7724187c56479ef9351a152e6afd8fef6e7",
+      "size": 361239191,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00005_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00006_loc_books.jsonl.gz",
+      "sha256": "603871059f4ebfba8b2bc2666466b7e40df4424b9cfb82a633246c7f144b3c41",
+      "size": 360681448,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00006_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00007_loc_books.jsonl.gz",
+      "sha256": "314a4d12eefd2f2a4bb71c6bf44e7cbda820533232b810e20a21099b1542b34c",
+      "size": 361036581,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00007_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00008_loc_books.jsonl.gz",
+      "sha256": "c931de9482a38307c69125fe74b35d6e9ac7b2e09a16e6cdc6be95e693a10ebf",
+      "size": 361262389,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00008_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00009_loc_books.jsonl.gz",
+      "sha256": "be9f2648975757ac43f05a6fab6ebf8cd1647fa43516a0ed18688b5cb6396021",
+      "size": 360383869,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00009_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00010_loc_books.jsonl.gz",
+      "sha256": "6512880b6e6130498fa5a463b67214fddb29986f68b837ed56bb5563b90c6451",
+      "size": 359530931,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00010_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00011_loc_books.jsonl.gz",
+      "sha256": "8b3ecb2084f924aa561523c0d2a50728c429f3b87a2892ece45424bc017b4ca9",
+      "size": 360179222,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00011_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00012_loc_books.jsonl.gz",
+      "sha256": "34073cf94af1929c261f2c2fe2e20551dac6a6a0b44e3f954fe999cac9f20e44",
+      "size": 360450454,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00012_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00013_loc_books.jsonl.gz",
+      "sha256": "ae3d1acba52ddfb3093b4133f6f89d11119f677e344c6ce74b56c4ecb8acd3a0",
+      "size": 359206300,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00013_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00014_loc_books.jsonl.gz",
+      "sha256": "89440729534f813a22e67f0da797c57e4407abf85d953ef5f23a12ac3db9d3b6",
+      "size": 359706307,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00014_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00015_loc_books.jsonl.gz",
+      "sha256": "23cb926aa1986fb621fc75e1cbad112eae9a3e7ea66b9d7165675946582e5b07",
+      "size": 358323167,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00015_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00016_loc_books.jsonl.gz",
+      "sha256": "730e92deb68c887a780fea740ce77d89600bf9900848d7cf8d098ae4a27d1646",
+      "size": 360343870,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00016_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00017_loc_books.jsonl.gz",
+      "sha256": "5c70ebb8992d36ed3443a604d6496ad2491610da4261d03b708016a54b00f7e7",
+      "size": 361022329,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00017_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00018_loc_books.jsonl.gz",
+      "sha256": "5b496a50c549aaa678a99f4b157d5fe422cfd333dc3e08121d533506eca196bf",
+      "size": 361614232,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00018_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00019_loc_books.jsonl.gz",
+      "sha256": "f7cfe2d495c396b74373d697dbc8c89a242f2478493fe2c86bcbec2aec1f30ba",
+      "size": 357150474,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00019_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00020_loc_books.jsonl.gz",
+      "sha256": "b33dd51bb8dc685fb40fa545e30379cc009d3f80ec5ac78db941edf2355077f0",
+      "size": 359928295,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00020_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00021_loc_books.jsonl.gz",
+      "sha256": "b161ae8c11de1b821ecd6bcc0ef088c60f443db710fdffebc0c4b92f1eb6c0d2",
+      "size": 362069353,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00021_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00022_loc_books.jsonl.gz",
+      "sha256": "88cc764c1677b540e6aed5ae3f70078f4ffa0989069cd071ed5f3d930ad652e4",
+      "size": 359868241,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00022_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00023_loc_books.jsonl.gz",
+      "sha256": "d81a8f19f412903d46af66e65a0b7bbc1157ec999a2e8db486a0f51669c6ad35",
+      "size": 360188821,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00023_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00024_loc_books.jsonl.gz",
+      "sha256": "6d390d8eb0c00724611f4a750158bc228b93e024b82245a0775261d9617d84ee",
+      "size": 360409547,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00024_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00025_loc_books.jsonl.gz",
+      "sha256": "94e00a2479720551cb431d505888942d0eee0a260a0dfa6f27b81285bd45decf",
+      "size": 361295988,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00025_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00026_loc_books.jsonl.gz",
+      "sha256": "d03eb587fdcabc409a33c34a4a489c3e1376e5d282d263b58baa28ba10caa93e",
+      "size": 360308326,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00026_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00027_loc_books.jsonl.gz",
+      "sha256": "fbc10c243b700042497bb0894f744f12bed796729d71d4374d8c307c5db6006a",
+      "size": 361618881,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00027_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00028_loc_books.jsonl.gz",
+      "sha256": "46c8d4c7558ea746fcae3fa913644aefb85d9bebc149b393374bfb2be2198628",
+      "size": 359939158,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00028_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00029_loc_books.jsonl.gz",
+      "sha256": "dc5bd61b9720d85ead448ab9676ec7e590d3890dd26a41e37a13871a2905bf43",
+      "size": 357940382,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00029_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00030_loc_books.jsonl.gz",
+      "sha256": "2678424a318c2c91dc080f23b3a5d52e27f94dca77636ec806c1d6f89a2c31ee",
+      "size": 363543227,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00030_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00031_loc_books.jsonl.gz",
+      "sha256": "04fb7d2a7a515201ae55911cd5a2390043945100dd35226f0c7e5cb1103ce331",
+      "size": 358783492,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00031_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00032_loc_books.jsonl.gz",
+      "sha256": "92f67fcaef802a332bd49825393e55be81e64645cc85c40450bf9061ea333ca5",
+      "size": 360834419,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00032_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00033_loc_books.jsonl.gz",
+      "sha256": "9870af17e2f01353675ab85970e6573ad7c14f174c2132230046b38ad0b3341e",
+      "size": 358922323,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00033_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00034_loc_books.jsonl.gz",
+      "sha256": "10c4fe9996fefe94a99434028844c3b60e2f15ba9727bd1970bad1528df6f3e2",
+      "size": 361181487,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00034_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00035_loc_books.jsonl.gz",
+      "sha256": "a5087b63b5101b0374daa992d7ffcf1de99932954f858d864368fec39f42090c",
+      "size": 361039063,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00035_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00036_loc_books.jsonl.gz",
+      "sha256": "3286ab3d5198b71385611da1f70c7b877447774e6f9edd9f825abbe8e3a11d5c",
+      "size": 361107074,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00036_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00037_loc_books.jsonl.gz",
+      "sha256": "576174d0b4e3852c7ec89ab19be8128d21d4cc9346e8c9d75c04d5f2846c44a3",
+      "size": 360186798,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00037_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00038_loc_books.jsonl.gz",
+      "sha256": "a598ebe9e7c057d889f889345fcb2ab974ec168fc81865ef65951d02f07fe170",
+      "size": 361040205,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00038_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00039_loc_books.jsonl.gz",
+      "sha256": "d4df442c5f3e76ff370fd6411f2def5875ee990e9e7f93903f0c4298a7c61aca",
+      "size": 361287077,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00039_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00040_loc_books.jsonl.gz",
+      "sha256": "c6a7ded7a8ea51bad3a8e65b1fc48cbaf61d6c35ce956d562052741f6301669d",
+      "size": 361011727,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00040_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00041_loc_books.jsonl.gz",
+      "sha256": "1cc41052fe7aed2b67a0dd488f2cf8778017dbc00590749fe84cd1cb25bac429",
+      "size": 361676492,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00041_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00042_loc_books.jsonl.gz",
+      "sha256": "1a5d54f061f260938ee8dba111e25a953a75e739ca3202f9ad9efa00625c55e4",
+      "size": 362062511,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00042_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00043_loc_books.jsonl.gz",
+      "sha256": "43a6ad25c737367a0371571504b67476c5123ff2e2da0c0db1793aca51154162",
+      "size": 361938530,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00043_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00044_loc_books.jsonl.gz",
+      "sha256": "373fd3ba544235fb9e4151023768b11aae1163aeff05c922c309ba3341e9dae6",
+      "size": 360464645,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00044_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00045_loc_books.jsonl.gz",
+      "sha256": "6bad1debd2f851e88c77a1944d567bd4229339523bfeedf767003899ac75235a",
+      "size": 359733910,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00045_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00046_loc_books.jsonl.gz",
+      "sha256": "739d8fadaeb240e388d1115f0da76577062eaa331c714e019fdd7cf862277508",
+      "size": 356144094,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00046_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00047_loc_books.jsonl.gz",
+      "sha256": "e3bb77710eb0c3caf4f65681e244fcff90de4f084139783b7893639216c3c222",
+      "size": 358318831,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00047_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00048_loc_books.jsonl.gz",
+      "sha256": "69122ea7dc9e9cc2b0059090b002696823b849fabb33cb1f3d1515cbea213063",
+      "size": 359754895,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00048_loc_books.jsonl.gz"
+    },
+    {
+      "path": "loc/library_of_congress/data/00049_loc_books.jsonl.gz",
+      "sha256": "438e2ce1ddf246bd8379b9d7818c212742c04dcacfa0cdbe512828362bc8c2d0",
+      "size": 352215825,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/common-pile/library_of_congress/resolve/efa378ea3f6feab6f64f407e7555457f0034a985/data/00049_loc_books.jsonl.gz"
+    }
+  ]
+}

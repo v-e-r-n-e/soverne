@@ -1,0 +1,369 @@
+{
+  "id": "paper-text",
+  "title": "arXiv text",
+  "section": "papers",
+  "tier": 2,
+  "trial": false,
+  "note": "Extracted TeX for about 2.86 million papers. A smaller way to keep equations and methods.",
+  "use": "Export one paper by ID as a .txt file. Formatting and extraction quality vary. Treat TeX as untrusted text.",
+  "sources": [
+    {
+      "name": "secemp9/arxiv-complete",
+      "rights": "Per paper and version",
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/tree/cee894837962fede5612cccf2a4c7cacf49b4c3a",
+      "version": "cee894837962fede5612cccf2a4c7cacf49b4c3a"
+    }
+  ],
+  "files": [
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00000-of-00050.parquet",
+      "sha256": "8a661eb178e0b8e908bf969903e1d8fb8c96b05ce5ca8eaf46b581fbe4aa674f",
+      "size": 1552025164,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00000-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00001-of-00050.parquet",
+      "sha256": "cc4fa92c4b0d99956d3e37c7769a1dbdba8f57bec747b48200ecae0d48ef77a1",
+      "size": 1533048878,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00001-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00002-of-00050.parquet",
+      "sha256": "9b2883f9f6a6f900c2a69f3775adcdfb1f398188bc4126757f0ef453c4fdbaab",
+      "size": 1513784595,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00002-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00003-of-00050.parquet",
+      "sha256": "48bcf78e05727a1571a4b279b7f191fecce75c00c9b167af3e2b9d6afa485232",
+      "size": 1500128980,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00003-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00004-of-00050.parquet",
+      "sha256": "b5a7228bbbbacc614539f510d356d6906a78ffccbc30d34d52e07784c6039057",
+      "size": 1489665093,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00004-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00005-of-00050.parquet",
+      "sha256": "b29adb83d2faf83c63f1d159b8318626fd1914c7559bdf4095d6f9dc0e4c8d59",
+      "size": 1478609151,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00005-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00006-of-00050.parquet",
+      "sha256": "147f1734704d51582e819afd60d4c4caebc7eef7fcba9d4d13559e494003b4b3",
+      "size": 1465604230,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00006-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00007-of-00050.parquet",
+      "sha256": "1c2afcfe6aa2b6ecdfcc36beb2cefdc2f9a1ae4b44879b520f2635d24865d40a",
+      "size": 1456904339,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00007-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00008-of-00050.parquet",
+      "sha256": "2e0c4710fcbc0aa2d1a29cc6aec57dab608b2e0d32b327d12d9f85b59dc9dc60",
+      "size": 1446099381,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00008-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00009-of-00050.parquet",
+      "sha256": "9180f82b93f689164efd39b84892aaa6548324a30e61732b3be68437a0c25b81",
+      "size": 1433393843,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00009-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00010-of-00050.parquet",
+      "sha256": "80d5b04875dc2891968d872de759f2984410b7737706349caae9cd32871a867b",
+      "size": 1431820348,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00010-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00011-of-00050.parquet",
+      "sha256": "f25655f5c8a6a0d78223734beb15c1efae6b6dbabd2e642f8e16af0292496f0d",
+      "size": 1425795004,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00011-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00012-of-00050.parquet",
+      "sha256": "40623c56d6aad282192cffe5b98e91fe70d1a237388c1d856a08de57bbf5c06f",
+      "size": 1420978539,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00012-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00013-of-00050.parquet",
+      "sha256": "d41c3ea1ccb375b1fa78db25b88fee45066c03bdcdd3fec5e93cae022a3700ca",
+      "size": 1414790889,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00013-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00014-of-00050.parquet",
+      "sha256": "319f3e889d42fe365071a98ae92e9de0eccfa335ff0520b17482c6de17e2f6e3",
+      "size": 1401495738,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00014-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00015-of-00050.parquet",
+      "sha256": "fea4a0258c9c6d9567139e68300afc372d83c4f2d2c79abd616cbef014ae4da1",
+      "size": 1391720839,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00015-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00016-of-00050.parquet",
+      "sha256": "14e57b2b2d54d1d3db355313ff321756d3e7030fa8f0d4a099fc8259082da213",
+      "size": 1385906553,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00016-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00017-of-00050.parquet",
+      "sha256": "afa79e36168257c21510bba0a0a259855fb8eb5b3b871070a880309808fa0f7f",
+      "size": 1369800603,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00017-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00018-of-00050.parquet",
+      "sha256": "af34ff429d9542133e061dec4082ad8904b532b46cfdfaca8aa518b5cddd1c60",
+      "size": 1353995688,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00018-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00019-of-00050.parquet",
+      "sha256": "5b44dda6fdf7d075c0d7660baa201f3174577288fcd4d7c4986fe7d297f0b8d1",
+      "size": 1342759026,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00019-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00020-of-00050.parquet",
+      "sha256": "258983a800fc6a561a679a270975f8dab1e7dfac7efefe4c97af642534ec8f7a",
+      "size": 1330134726,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00020-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00021-of-00050.parquet",
+      "sha256": "31c1111913425c3054c042dbd87dedce0853179073012bbf17d48b93dace42e2",
+      "size": 1321825175,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00021-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00022-of-00050.parquet",
+      "sha256": "9faa94d1cfc515a825c33853ca47e744e022e88db30f04cb25acbc00e5a00c4b",
+      "size": 1317803611,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00022-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00023-of-00050.parquet",
+      "sha256": "ee60c24b1159499a15ce8c5e4f955b4756e28fd5280db58578bcfc70e65044e3",
+      "size": 1317988990,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00023-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00024-of-00050.parquet",
+      "sha256": "08138ac816364e0ae038572b40e809579d2857ac12af05a801704969affd7054",
+      "size": 1309546871,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00024-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00025-of-00050.parquet",
+      "sha256": "3d483e6c7594281c2a5bca0524305a90c57a0e1fb66fc816f8339c6c8c3d6567",
+      "size": 1302354325,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00025-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00026-of-00050.parquet",
+      "sha256": "1ef46369129d34e39830367aa7de2dd655d5ef685609badae6832813e70e879f",
+      "size": 1309298207,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00026-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00027-of-00050.parquet",
+      "sha256": "53ed8cebcd2dc39917b0134908ebe56325e7490c07301894af61829de99b3a00",
+      "size": 1308663969,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00027-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00028-of-00050.parquet",
+      "sha256": "494778b2d6ef3996a922cf34eee743bf40ab5c589eafaabb5865a09159eddd84",
+      "size": 1313892280,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00028-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00029-of-00050.parquet",
+      "sha256": "d5bfe2a9e1b171403b418469a89ac4f5c66d7f6b8f4f1ef2992b44159e7a245f",
+      "size": 1328041105,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00029-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00030-of-00050.parquet",
+      "sha256": "3ea1bc37c4add0353cf9209996dd25e458c089fb71035390bc97116325ccc975",
+      "size": 1343148245,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00030-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00031-of-00050.parquet",
+      "sha256": "12f81729b18a6be60d576476bd467314a1bbaea2905d5a1e8e991c03d66a6dc6",
+      "size": 1346736038,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00031-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00032-of-00050.parquet",
+      "sha256": "deefdb5a073274b4b47851aa9a8210788e9e301ef6875fea97184af70a7340c7",
+      "size": 1342604525,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00032-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00033-of-00050.parquet",
+      "sha256": "d7da010dee11af83cf3c7c9a49694fd30b4b44036a7b9575fb46b23444294ce8",
+      "size": 1330361297,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00033-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00034-of-00050.parquet",
+      "sha256": "57988f40bb11331885f74df654c67f5184a4a5ab5bb112feae73a15b51b6a11d",
+      "size": 1347461640,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00034-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00035-of-00050.parquet",
+      "sha256": "3cd4092af54772658d8d2aaeec47615b1573154bef3fbf38b79808ad7adeb055",
+      "size": 1338065189,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00035-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00036-of-00050.parquet",
+      "sha256": "597a0e970a8d60ff3dbb8ff57da7e532a6d16b9a7fad4ba9710cf0fafebaff19",
+      "size": 1348765943,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00036-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00037-of-00050.parquet",
+      "sha256": "b1f317eb601e4d1327b9e1d6a9da0735624eab0859da2e0b700deea447b3858b",
+      "size": 1353487690,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00037-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00038-of-00050.parquet",
+      "sha256": "cd961102f0a549b40527c407f1d13281731fdc507de71e86a6e0615344ba7f33",
+      "size": 1363380426,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00038-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00039-of-00050.parquet",
+      "sha256": "c8eefb5785c97c93f8c66fbfe229206bdb8695edf7ab5d09c7120b869b63dc91",
+      "size": 1385013470,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00039-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00040-of-00050.parquet",
+      "sha256": "b1f73c18fa87d66554b2ec6d9783e1cbcc13ae97a4e9d3a848e038704b33000e",
+      "size": 1393853389,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00040-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00041-of-00050.parquet",
+      "sha256": "31484b817705a788c5e4a23f6db3cd94ff127de8fd5af3c501903ef69ca26142",
+      "size": 1403516711,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00041-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00042-of-00050.parquet",
+      "sha256": "ca9823df0f3a1cf05a2635e449dfc9acc320b113459f6e80b5816c3b80b08ea5",
+      "size": 1418175083,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00042-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00043-of-00050.parquet",
+      "sha256": "c85ec635cbd1326b294cf070cecc800b412eccc817e14a1342b1041f25354c5e",
+      "size": 1426026907,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00043-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00044-of-00050.parquet",
+      "sha256": "b10b7278dcb716582a874b3aed93fdbbd276ba49697b1f1cc1363ab0c77b33f7",
+      "size": 1426178350,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00044-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00045-of-00050.parquet",
+      "sha256": "7e8f1df2f466c6406e82ccfddfbb4fee0ba1096d8aa340859856a2a59519ac51",
+      "size": 1458112971,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00045-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00046-of-00050.parquet",
+      "sha256": "6f4a59fc7b08f8980eeed9ab0018fd60a5519cadeb21c95ea81f057656884236",
+      "size": 1634112331,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00046-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00047-of-00050.parquet",
+      "sha256": "9a740c844690075765a082e34a03756bc541697c63f744598d9faead6aab752e",
+      "size": 1546604636,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00047-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00048-of-00050.parquet",
+      "sha256": "3024634b87dcf452e89902a7d9d8bdd58965a2e922c256cc163b87698278a0b6",
+      "size": 1563255480,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00048-of-00050.parquet"
+    },
+    {
+      "path": "paper-text/arxiv-complete/paper_text/train-00049-of-00050.parquet",
+      "sha256": "04816ab8b42bfdf86f0457b049f688e5e801bbf08ca5266d50f0b213e4b706d4",
+      "size": 1534854763,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00049-of-00050.parquet"
+    }
+  ]
+}

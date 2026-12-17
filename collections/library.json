@@ -1,0 +1,31 @@
+{
+  "id": "library",
+  "title": "Project Gutenberg",
+  "section": "reference",
+  "tier": 1,
+  "trial": false,
+  "note": "An English digital bookshelf for long-form reading. Check public-domain status for your country.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "Project Gutenberg Library gutenberg_en_all",
+  "sources": [
+    {
+      "name": "Kiwix / gutenberg",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/gutenberg/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/gutenberg/gutenberg_en_all_2025-11.zim"
+      ],
+      "name": "Project Gutenberg Library",
+      "path": "library/gutenberg_en_all_2025-11.zim",
+      "sha256": "01677c8d554a1cab2cbfd020ac99ebca7dd6c74d3ce0d13f266a2ba603dfaf28",
+      "size": 221251590584,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/gutenberg/gutenberg_en_all_2025-11.zim"
+    }
+  ]
+}

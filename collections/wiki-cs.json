@@ -1,0 +1,82 @@
+{
+  "id": "wiki-cs",
+  "title": "Czech reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Czech with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "Wikiknihy Wikipedie Wikislovník Wikizdroje wikibooks_cs_all wikipedia_cs_all wikisource_cs_all wiktionary_cs_all",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_cs_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikiknihy",
+      "path": "wiki-cs/wikibooks_cs_all_maxi_2026-10.zim",
+      "sha256": "ec968f69c3a48223a03da7ffc8048c88cf6c031c095fe97859771a190f3f1285",
+      "size": 47152489,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_cs_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_cs_all_maxi_2026-09.zim"
+      ],
+      "name": "Wikipedie",
+      "path": "wiki-cs/wikipedia_cs_all_maxi_2026-09.zim",
+      "sha256": "a42079a63a68e961e9f31bd1cd0c6271d8a463f6ce5321d5f2917a6f93184b83",
+      "size": 9994267407,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_cs_all_maxi_2026-09.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_cs_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikizdroje",
+      "path": "wiki-cs/wikisource_cs_all_maxi_2026-10.zim",
+      "sha256": "24e060d001801914383818d7cbdd737f0f1a22278d8149c4efe6708d30f06ebf",
+      "size": 284044796,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_cs_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_cs_all_nopic_2026-10.zim"
+      ],
+      "name": "Wikislovník",
+      "path": "wiki-cs/wiktionary_cs_all_nopic_2026-10.zim",
+      "sha256": "7524feaefcb9b9daffbe6678ae2f1caf02f90ebc0d3c06bf88e0fea2d1e76f76",
+      "size": 169764037,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_cs_all_nopic_2026-10.zim"
+    }
+  ]
+}

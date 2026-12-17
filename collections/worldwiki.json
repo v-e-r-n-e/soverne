@@ -1,0 +1,2099 @@
+{
+  "id": "worldwiki",
+  "title": "More Wikipedia editions",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Additional Wikipedia languages in the catalog over roughly 50 MB each. See the files for the complete selection.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "Biquipédia Güiquipedia Uicipeid Vichipedie Vicipaedia Vicipedia Vicipéid Vikipedii Vikipedija Vikipedio Vikipediya Vikipedya Vikipeedia Vikipetã Vikipēdija Vouiquipèdia Vükiped Wicipedia Wikipedia Wikipedia in simple English Wikipedija Wikipedio Wikipediýa Wikipedy Wikipedya Wikipidia Wikipèdia Wikipédia Wikipǣdia Wîkîpediya lipu Wikipesija wikipedia_ab_all wikipedia_af_all wikipedia_am_all wikipedia_an_all wikipedia_ang_all wikipedia_ary_all wikipedia_arz_all wikipedia_as_all wikipedia_ast_all wikipedia_avk_all wikipedia_az_all wikipedia_azb_all wikipedia_ba_all wikipedia_ban_all wikipedia_bar_all wikipedia_bcl_all wikipedia_be-tarask_all wikipedia_be_all wikipedia_bho_all wikipedia_bjn_all wikipedia_bo_all wikipedia_bpy_all wikipedia_br_all wikipedia_bs_all wikipedia_bug_all wikipedia_cdo_all wikipedia_ce_all wikipedia_ceb_all wikipedia_ckb_all wikipedia_co_all wikipedia_crh_all wikipedia_csb_all wikipedia_cv_all wikipedia_cy_all wikipedia_da_all wikipedia_dag_all wikipedia_diq_all wikipedia_dsb_all wikipedia_eml_all wikipedia_en-simple_all wikipedia_eo_all wikipedia_et_all wikipedia_eu_all wikipedia_ext_all wikipedia_ff_all wikipedia_fo_all wikipedia_frp_all wikipedia_frr_all wikipedia_fur_all wikipedia_fy_all wikipedia_ga_all wikipedia_gd_all wikipedia_gl_all wikipedia_glk_all wikipedia_gn_all wikipedia_gsw_all wikipedia_gu_all wikipedia_gv_all wikipedia_ha_all wikipedia_hak_all wikipedia_hif_all wikipedia_hr_all wikipedia_hsb_all wikipedia_ht_all wikipedia_hy_all wikipedia_hyw_all wikipedia_ia_all wikipedia_ie_all wikipedia_ig_all wikipedia_ilo_all wikipedia_io_all wikipedia_is_all wikipedia_jv_all wikipedia_ka_all wikipedia_kaa_all wikipedia_kab_all wikipedia_kk_all wikipedia_km_all wikipedia_kn_all wikipedia_ks_all wikipedia_ku_all wikipedia_kv_all wikipedia_kw_all wikipedia_ky_all wikipedia_la_all wikipedia_lad_all wikipedia_lb_all wikipedia_lfn_all wikipedia_lg_all wikipedia_li_all wikipedia_lij_all wikipedia_lld_all wikipedia_lmo_all wikipedia_lo_all wikipedia_lt_all wikipedia_lv_all wikipedia_lzh_all wikipedia_mad_all wikipedia_mai_all wikipedia_mdf_all wikipedia_mg_all wikipedia_mhr_all wikipedia_min_all wikipedia_mk_all wikipedia_ml_all wikipedia_mn_all wikipedia_mni_all wikipedia_mnw_all wikipedia_mr_all wikipedia_mrj_all wikipedia_mt_all wikipedia_mwl_all wikipedia_my_all wikipedia_myv_all wikipedia_mzn_all wikipedia_nan_all wikipedia_nap_all wikipedia_nb_all wikipedia_nds-nl_all wikipedia_nds_all wikipedia_ne_all wikipedia_new_all wikipedia_nn_all wikipedia_nv_all wikipedia_oc_all wikipedia_or_all wikipedia_os_all wikipedia_pa_all wikipedia_pam_all wikipedia_pap_all wikipedia_pcd_all wikipedia_pms_all wikipedia_pnb_all wikipedia_ps_all wikipedia_qu_all wikipedia_rm_all wikipedia_roa-tara_all wikipedia_rue_all wikipedia_rw_all wikipedia_sa_all wikipedia_sah_all wikipedia_sat_all wikipedia_sc_all wikipedia_scn_all wikipedia_sco_all wikipedia_sd_all wikipedia_se_all wikipedia_sgs_all wikipedia_sh_all wikipedia_shi-tfng_all wikipedia_shi_all wikipedia_shn_all wikipedia_si_all wikipedia_sk_all wikipedia_skr_all wikipedia_sl_all wikipedia_smn_all wikipedia_so_all wikipedia_sq_all wikipedia_stq_all wikipedia_su_all wikipedia_sw_all wikipedia_szl_all wikipedia_tcy_all wikipedia_te_all wikipedia_tg_all wikipedia_tk_all wikipedia_tl_all wikipedia_tn_all wikipedia_tok_all wikipedia_tt_all wikipedia_tum_all wikipedia_udm_all wikipedia_ug_all wikipedia_uz_all wikipedia_vec_all wikipedia_vep_all wikipedia_vls_all wikipedia_vo_all wikipedia_wa_all wikipedia_war_all wikipedia_wuu_all wikipedia_xmf_all wikipedia_yi_all wikipedia_yo_all wikipedia_yue_all wikipedia_zea_all wikipedia_zgh_all wikipedia_zu_all Авикипедиа Бикипиэдьийэ Википеди Википедиа Википедиесь Википедий Википедия Википедиясь Википедија Вікіпедыя Вікіпедія Вікіпэдыя Уикипедия Ուիքիփետիա Վիքիպեդիա װיקיפּעדיע ويكيبيديا ويکيپېډيا وِکیٖپیٖڈیا وکیپیڈیا وڪيپيڊيا ویکیپیدیا ویکی‌پدیا विकिपिडिया विकिपीडिया অসমীয়া ৱিকিপিডিয়া উইকিপিডিয়া ਵਿਕੀਪੀਡੀਆ વિકિપીડિયા ଉଇକିପିଡ଼ିଆ వికీపీడియా ವಿಕಿಪೀಡಿಯ വിക്കിപീഡിയ විකිපීඩියා ວິກິພີເດຍ ဝီကီပီးဒီးယား ဝီႇၶီႇၽီးတီးယႃး ဝဳကဳပဳဒဳယာ ვიკიპედია ውክፔዲያ វិគីភីឌា ᱣᱤᱠᱤᱯᱤᱰᱤᱭᱟ ⵡⵉⴽⵉⴱⵉⴷⵢⴰ 維基大典 維基百科 维基百科 ꯋꯤꯀꯤꯄꯦꯗꯤꯌꯥ",
+  "sources": [
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ab_all_maxi_2026-10.zim"
+      ],
+      "name": "Авикипедиа",
+      "path": "worldwiki/wikipedia_ab_all_maxi_2026-10.zim",
+      "sha256": "af06e3086412db0da6e0ea3298a2c4ec67374fc6c90e2adea9c186ef9fd4142d",
+      "size": 51711705,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ab_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_af_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_af_all_maxi_2026-10.zim",
+      "sha256": "390567ed21273935ff78ac2106c1e98520b3a940ad79caf21cc041a9cbafebf4",
+      "size": 1745414341,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_af_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_am_all_maxi_2026-10.zim"
+      ],
+      "name": "ውክፔዲያ",
+      "path": "worldwiki/wikipedia_am_all_maxi_2026-10.zim",
+      "sha256": "9d4b7ef019c4f06d1b8be25ef4af0b7b28c650bc0a87dcc55e5abb66f36298ec",
+      "size": 119287895,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_am_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_an_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_an_all_maxi_2026-10.zim",
+      "sha256": "0bd6895a02f3c86162e6108142b4b86f214248876294d8a66a2bef897991f3fd",
+      "size": 1017257270,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_an_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ang_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipǣdia",
+      "path": "worldwiki/wikipedia_ang_all_maxi_2026-10.zim",
+      "sha256": "ab966c515d11c98f22a585e8b4c94da4a762937bde8a82213558ef9d11b3c9bf",
+      "size": 73089156,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ang_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ary_all_maxi_2026-10.zim"
+      ],
+      "name": "ويكيبيديا",
+      "path": "worldwiki/wikipedia_ary_all_maxi_2026-10.zim",
+      "sha256": "f1490ed37750daf15c0e88cb7a7290316ef7026599c103a7cda7b7c1cb1ebea2",
+      "size": 185638461,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ary_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_arz_all_maxi_2026-08.zim"
+      ],
+      "name": "ويكيبيديا",
+      "path": "worldwiki/wikipedia_arz_all_maxi_2026-08.zim",
+      "sha256": "a90f40b657fea141bf4ac8319f95f3fed59ca7bf3344cae27a6c6550b075ed35",
+      "size": 11875557652,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_arz_all_maxi_2026-08.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_as_all_maxi_2026-10.zim"
+      ],
+      "name": "অসমীয়া ৱিকিপিডিয়া",
+      "path": "worldwiki/wikipedia_as_all_maxi_2026-10.zim",
+      "sha256": "4eee419e0bfcaaaf87c80e9c0b8780a117855e8171383bc8edc2a710a3fed318",
+      "size": 537128739,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_as_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ast_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_ast_all_maxi_2026-10.zim",
+      "sha256": "7811255054420af58be067436c75e7235c2b619fe2c0c397bbf79f8aac2bafec",
+      "size": 2821780279,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ast_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_avk_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_avk_all_maxi_2026-10.zim",
+      "sha256": "8de68a3cbfe8d92d0713ae985223775e80e6f5e4011d12e48f2bd6534d5f1d4d",
+      "size": 422586888,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_avk_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_az_all_maxi_2026-03.zim"
+      ],
+      "name": "Vikipediya",
+      "path": "worldwiki/wikipedia_az_all_maxi_2026-03.zim",
+      "sha256": "d4ac2e2a96fb42b8fa544782e8a2e20ff0446dc7254d84e61cd4fbd7ab6d8567",
+      "size": 3329040581,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_az_all_maxi_2026-03.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_azb_all_maxi_2026-10.zim"
+      ],
+      "name": "ویکی‌پدیا",
+      "path": "worldwiki/wikipedia_azb_all_maxi_2026-10.zim",
+      "sha256": "f1d8bd0aba2ca180c2da2eb6058293a0bd5d0819614a0aae8b7bff2e5aa5185d",
+      "size": 2252448562,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_azb_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ba_all_maxi_2026-10.zim"
+      ],
+      "name": "Википедия",
+      "path": "worldwiki/wikipedia_ba_all_maxi_2026-10.zim",
+      "sha256": "c1329518f650e45d16f7d33acd997671055c4099a7d1370259437a6a0a4a2fce",
+      "size": 954070612,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ba_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ban_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipédia",
+      "path": "worldwiki/wikipedia_ban_all_maxi_2026-10.zim",
+      "sha256": "ba60284c1fb012375112c20131fc5c3fe91b6ddf1e82d9d406b6ab7a87505790",
+      "size": 337433841,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ban_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_bar_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_bar_all_maxi_2026-10.zim",
+      "sha256": "2dd51f22bbf45ffe574f0cc47746e96a1588a5924897a854bf57934739fd3c80",
+      "size": 406660373,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_bar_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_bcl_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_bcl_all_maxi_2026-10.zim",
+      "sha256": "ed547a74dcf410a24404917605d3508f64d0a077ae282fe5e9b9923591bd8c53",
+      "size": 358324606,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_bcl_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_be-tarask_all_maxi_2026-10.zim"
+      ],
+      "name": "Вікіпэдыя",
+      "path": "worldwiki/wikipedia_be-tarask_all_maxi_2026-10.zim",
+      "sha256": "2309c67a34ac598d4ebef04eef689bd9313da75e19c4cc5ea504fe2a34d36ac1",
+      "size": 1152566929,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_be-tarask_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_be_all_maxi_2026-09.zim"
+      ],
+      "name": "Вікіпедыя",
+      "path": "worldwiki/wikipedia_be_all_maxi_2026-09.zim",
+      "sha256": "1fe338fea3de1a7e3d4fc5918e875a5a2be335d2fec8c7508b0a8a278bc9c6be",
+      "size": 4021101916,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_be_all_maxi_2026-09.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_bho_all_maxi_2026-10.zim"
+      ],
+      "name": "विकिपीडिया",
+      "path": "worldwiki/wikipedia_bho_all_maxi_2026-10.zim",
+      "sha256": "44f5f08660596b41d25da7b4c9430fa82aa034166898575686de7f543fb11e5d",
+      "size": 100052412,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_bho_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_bjn_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipidia",
+      "path": "worldwiki/wikipedia_bjn_all_maxi_2026-10.zim",
+      "sha256": "e60e39bee2e48f748d22d6b7ac485014858730b969f0b9bde932fae37bec2ce9",
+      "size": 89559339,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_bjn_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_bo_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_bo_all_maxi_2026-10.zim",
+      "sha256": "72bb1ac11858e3b14b8ce0a9088b79c57dab364ef538ff5bf81d7540060a0ace",
+      "size": 89986768,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_bo_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_bpy_all_maxi_2026-10.zim"
+      ],
+      "name": "উইকিপিডিয়া",
+      "path": "worldwiki/wikipedia_bpy_all_maxi_2026-10.zim",
+      "sha256": "94ef2bd72eaa02135865f0e6392afe97b099f5a0d5efe1034bf1972cc7b105b4",
+      "size": 171393234,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_bpy_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_br_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_br_all_maxi_2026-10.zim",
+      "sha256": "75cb0d29556ad81a7c9812f87a6dbf596f8f78ae81270ba7dbde739c6952f079",
+      "size": 1176251612,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_br_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_bs_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_bs_all_maxi_2026-10.zim",
+      "sha256": "dfc09afd7be70dcec3956ed59aeda1bd190fa0eab7e507902234b6850fc1eb72",
+      "size": 1547610979,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_bs_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_bug_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_bug_all_maxi_2026-10.zim",
+      "sha256": "68d478abde5f840525a2d0c3c298f2f775cfc7940665974dd2f19067db8210d8",
+      "size": 117829185,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_bug_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_cdo_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_cdo_all_maxi_2026-10.zim",
+      "sha256": "44256e41bd5c968e731f637ed9ea74744f2a18c3bb1e5fb66963c218947ba1d4",
+      "size": 108009452,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_cdo_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ce_all_maxi_2026-08.zim"
+      ],
+      "name": "Википеди",
+      "path": "worldwiki/wikipedia_ce_all_maxi_2026-08.zim",
+      "sha256": "7ef87757d68a50b8b13a34c717879901cc993b164fb338242e8b006f1f072b6b",
+      "size": 6406237891,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ce_all_maxi_2026-08.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ceb_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_ceb_all_maxi_2026-10.zim",
+      "sha256": "39b8ed5f040cd8f7fd673b7b27f4ba1428d302e5a50269a297470a63f87fe080",
+      "size": 17850529600,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ceb_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ckb_all_maxi_2026-10.zim"
+      ],
+      "name": "ویکیپیدیا",
+      "path": "worldwiki/wikipedia_ckb_all_maxi_2026-10.zim",
+      "sha256": "ac6d95d4c10303625f55c549bf511c7992d8cabbafd2c7f247fdd5b2a1c4a2ad",
+      "size": 975275426,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ckb_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_co_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_co_all_maxi_2026-10.zim",
+      "sha256": "7db772ae535cbe804e061cdb14d63c8f35724529f0787b1239cbf5fc42aa4971",
+      "size": 156905722,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_co_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_crh_all_maxi_2026-12.zim"
+      ],
+      "name": "Vikipediya",
+      "path": "worldwiki/wikipedia_crh_all_maxi_2026-12.zim",
+      "sha256": "a4c7898dc36075bbd67951dbc4cb0995966dec9c72e554cd54e61c5b5d6b87d3",
+      "size": 186909539,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_crh_all_maxi_2026-12.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_csb_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_csb_all_maxi_2026-10.zim",
+      "sha256": "09240e5f5ac699797d468f6d0cdf1b50500ff55cf815945f66e5a0cfe93a3635",
+      "size": 74719130,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_csb_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_cv_all_maxi_2026-10.zim"
+      ],
+      "name": "Википеди",
+      "path": "worldwiki/wikipedia_cv_all_maxi_2026-10.zim",
+      "sha256": "66a48953b0c1ff02000c577fce55e8de59e1efc3814a4cff44c0f58e4f455c7e",
+      "size": 461037705,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_cv_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_cy_all_maxi_2026-10.zim"
+      ],
+      "name": "Wicipedia",
+      "path": "worldwiki/wikipedia_cy_all_maxi_2026-10.zim",
+      "sha256": "d8bdb0bff58a420d87ea93b4f8ca7a7d45ad36b90461e74093302e2515647780",
+      "size": 2853851723,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_cy_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_da_all_maxi_2026-09.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_da_all_maxi_2026-09.zim",
+      "sha256": "a8065f110bda703ab252d56442f133f9a2af30230b0298577f05a4b83aa629fa",
+      "size": 4071428796,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_da_all_maxi_2026-09.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_dag_all_maxi_2026-12.zim"
+      ],
+      "name": "Wikipidia",
+      "path": "worldwiki/wikipedia_dag_all_maxi_2026-12.zim",
+      "sha256": "cc6f8d519cbcdede78b520844a1e1470e27f4605175c39d96a7bcca7b410e653",
+      "size": 271618863,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_dag_all_maxi_2026-12.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_diq_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_diq_all_maxi_2026-10.zim",
+      "sha256": "82e095f8e51942dc2b9cadf5cfefd5f82188370804082b9542199a9acc1396b6",
+      "size": 475547627,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_diq_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_dsb_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedija",
+      "path": "worldwiki/wikipedia_dsb_all_maxi_2026-10.zim",
+      "sha256": "5b07d968732cdfbb427f8b44ce0c4606b7c1d1c1d05e3222a7e8796499183aca",
+      "size": 62571034,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_dsb_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_eml_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_eml_all_maxi_2026-10.zim",
+      "sha256": "1f3b58f75d1d98525f4e1344d4857a5108f6310f8f1a16d0bfa1af46d5b0beba",
+      "size": 132959938,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_eml_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_en-simple_all_maxi_2026-09.zim"
+      ],
+      "name": "Wikipedia in simple English",
+      "path": "worldwiki/wikipedia_en-simple_all_maxi_2026-09.zim",
+      "sha256": "2fbdafb57fbf5a43e674b5996319d4a0aebf1b5e5b171566815675e4b3f461af",
+      "size": 3121060947,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_en-simple_all_maxi_2026-09.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_eo_all_maxi_2026-10.zim"
+      ],
+      "name": "Vikipedio",
+      "path": "worldwiki/wikipedia_eo_all_maxi_2026-10.zim",
+      "sha256": "8f404a2848d731e74148d3e40e29cf0558462dd2e77b68482c20f849e1a0a610",
+      "size": 7166217109,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_eo_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_et_all_maxi_2026-10.zim"
+      ],
+      "name": "Vikipeedia",
+      "path": "worldwiki/wikipedia_et_all_maxi_2026-10.zim",
+      "sha256": "4926effbcd75686b4d893edb1e8ff00e7ca4348cc936879b982e58b784c15931",
+      "size": 2890440121,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_et_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_eu_all_maxi_2026-09.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_eu_all_maxi_2026-09.zim",
+      "sha256": "83c95317db0120256d6746cd7bf2eb92361153c7faea1b852f2dae024914c015",
+      "size": 9062303072,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_eu_all_maxi_2026-09.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ext_all_maxi_2026-10.zim"
+      ],
+      "name": "Güiquipedia",
+      "path": "worldwiki/wikipedia_ext_all_maxi_2026-10.zim",
+      "sha256": "ec13093ae3c7003fd316015be7d9e758684dd6cc84d2954ab17ded2c8433a5af",
+      "size": 87521471,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ext_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ff_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_ff_all_maxi_2026-10.zim",
+      "sha256": "86d7431e8f3717e3735c95250cc42bae807570d0b6b4e8bf3d48692de8d26370",
+      "size": 213023541,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ff_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_fo_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_fo_all_maxi_2026-10.zim",
+      "sha256": "574080a1a836ba878abd70865eea21c60e9aa6ab61ef01dc7efb612ff4e4c58e",
+      "size": 129298125,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_fo_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_frp_all_maxi_2026-10.zim"
+      ],
+      "name": "Vouiquipèdia",
+      "path": "worldwiki/wikipedia_frp_all_maxi_2026-10.zim",
+      "sha256": "e910b4812783561093c751943198778430033a946c734bc217115ffce4e3f214",
+      "size": 53798448,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_frp_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_frr_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_frr_all_maxi_2026-10.zim",
+      "sha256": "79171f495f5944815e4ac746a6b7da4fb72ba9b13e944c9097db95a9613f60f4",
+      "size": 266648820,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_frr_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_fur_all_maxi_2026-10.zim"
+      ],
+      "name": "Vichipedie",
+      "path": "worldwiki/wikipedia_fur_all_maxi_2026-10.zim",
+      "sha256": "371268995e9150dc8910abab0312908e4218af177f2ea16123ab9881f3741510",
+      "size": 62875068,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_fur_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_fy_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedy",
+      "path": "worldwiki/wikipedia_fy_all_maxi_2026-10.zim",
+      "sha256": "a2228d6b421269e0b43ab5fea0e558f231819eb5a5485ff38e4b0009c7886059",
+      "size": 940868224,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_fy_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ga_all_maxi_2026-10.zim"
+      ],
+      "name": "Vicipéid",
+      "path": "worldwiki/wikipedia_ga_all_maxi_2026-10.zim",
+      "sha256": "bc55b67d00f267c976502b519fdc51c47b03320cef389a3c257d078e848b3c8a",
+      "size": 1022323029,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ga_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_gd_all_maxi_2026-10.zim"
+      ],
+      "name": "Uicipeid",
+      "path": "worldwiki/wikipedia_gd_all_maxi_2026-10.zim",
+      "sha256": "640caa1f509edb5d05e188196db33f68eccea20e500a8151b90eeaded28ee801",
+      "size": 186110609,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_gd_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_gl_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_gl_all_maxi_2026-10.zim",
+      "sha256": "99d40792f5d0d013bcbc5e41a3c2bef8368d2dc5f81d298ed6faa40209d4633f",
+      "size": 3858027630,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_gl_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_glk_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_glk_all_maxi_2026-10.zim",
+      "sha256": "e1b2ff9c3e4e798540a2f95ba51026c8fa50070cbdab07bd887c0ae7931fe32d",
+      "size": 776026181,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_glk_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_gn_all_maxi_2026-10.zim"
+      ],
+      "name": "Vikipetã",
+      "path": "worldwiki/wikipedia_gn_all_maxi_2026-10.zim",
+      "sha256": "865a7142ed9dc5c0a1cbb503490fbc3eee78af3e7a39622da72020ffcd1893a2",
+      "size": 66979464,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_gn_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_gsw_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_gsw_all_maxi_2026-10.zim",
+      "sha256": "1954b57fd43d3978dd02f317b6d669eed5bf7935d12ecb9ea9e77ec09c90d2ee",
+      "size": 591097263,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_gsw_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_gu_all_maxi_2026-10.zim"
+      ],
+      "name": "વિકિપીડિયા",
+      "path": "worldwiki/wikipedia_gu_all_maxi_2026-10.zim",
+      "sha256": "bdacb9eaa264f94e219982ab23bbd6a20d32043399bbfed7c9ad3c4fe9e03963",
+      "size": 270150799,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_gu_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_gv_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_gv_all_maxi_2026-10.zim",
+      "sha256": "8cf4b5ce38149295f0d1d367ab72549305bb7c49d222fd58e3f739744de8ef18",
+      "size": 98578774,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_gv_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ha_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_ha_all_maxi_2026-10.zim",
+      "sha256": "b8dac457c1ff472ea61d3686ce5da65ca8f08cef5d20fbefe1cd1e4116e0873a",
+      "size": 1841018715,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ha_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_hak_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_hak_all_maxi_2026-10.zim",
+      "sha256": "4ec5f79e38832a0f775b3a204b70a11226f5685d31c79ba78c807fd78315a342",
+      "size": 139235544,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_hak_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_hif_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_hif_all_maxi_2026-10.zim",
+      "sha256": "650af827ac51a1f73a0029a86297ed5e89cd0e5ca34a4ff4667a5c535604dbee",
+      "size": 79284009,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_hif_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_hr_all_maxi_2026-09.zim"
+      ],
+      "name": "Wikipedija",
+      "path": "worldwiki/wikipedia_hr_all_maxi_2026-09.zim",
+      "sha256": "291181c4c0dfab5d664dbae30bfc87a8a241281717f4608542552c8365cb605d",
+      "size": 3083885708,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_hr_all_maxi_2026-09.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_hsb_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedija",
+      "path": "worldwiki/wikipedia_hsb_all_maxi_2026-10.zim",
+      "sha256": "cd26d817a862bc4a28b18bee52d27528a011900ae0780734a3a370fcadaa99e2",
+      "size": 188186464,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_hsb_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ht_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedya",
+      "path": "worldwiki/wikipedia_ht_all_maxi_2026-10.zim",
+      "sha256": "36630d7470a69c3751e8d721756ba680e7f50364d5e93291b8c2b6047c987598",
+      "size": 593110504,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ht_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_hy_all_maxi_2026-11.zim"
+      ],
+      "name": "Վիքիպեդիա",
+      "path": "worldwiki/wikipedia_hy_all_maxi_2026-11.zim",
+      "sha256": "389e71bfcfdc083e7b223d07fd024b86db2f7412226b14c64837e42b525d365b",
+      "size": 6319783268,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_hy_all_maxi_2026-11.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_hyw_all_maxi_2026-10.zim"
+      ],
+      "name": "Ուիքիփետիա",
+      "path": "worldwiki/wikipedia_hyw_all_maxi_2026-10.zim",
+      "sha256": "c540bf7a1c384f7ce886c0b2f2d6fa32854a094d8ac7e666388a83387f424521",
+      "size": 282942059,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_hyw_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ia_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_ia_all_maxi_2026-10.zim",
+      "sha256": "58bee652c202fec3924ec7c5e3df50f5eccbd2a007264260e21cc44cff37d8a8",
+      "size": 766510785,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ia_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ie_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_ie_all_maxi_2026-10.zim",
+      "sha256": "c34c10660038a035deb243ea1bbcb8ebd764f38fc5c9d8aedc5b8d8a83c99643",
+      "size": 158623872,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ie_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ig_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_ig_all_maxi_2026-10.zim",
+      "sha256": "4003d92baaa6f9908e239a529c04009de5618a4baccffc88d7b5ffdd31ac1bbe",
+      "size": 576717083,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ig_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ilo_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_ilo_all_maxi_2026-10.zim",
+      "sha256": "de1871c7327d7ada0c71c6b72d46ba6d5f793598468b3edf062bfcd6d1dc04b7",
+      "size": 185109332,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ilo_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_io_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedio",
+      "path": "worldwiki/wikipedia_io_all_maxi_2026-10.zim",
+      "sha256": "c13964429306b07cbb326fb80076182b834f76844cea021fb52cd58c536b6bc9",
+      "size": 518361710,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_io_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_is_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_is_all_maxi_2026-10.zim",
+      "sha256": "f394d8e4e0e0dd3f34752ebd3df209ab685de05b0bf0f2a5fb233e5a222104aa",
+      "size": 708910156,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_is_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_jv_all_maxi_2026-09.zim"
+      ],
+      "name": "Wikipédia",
+      "path": "worldwiki/wikipedia_jv_all_maxi_2026-09.zim",
+      "sha256": "1ae87c42617354a00aef9379e1e8a8c769b0bdc73c40b8d848ba61914f9b89b8",
+      "size": 602852373,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_jv_all_maxi_2026-09.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ka_all_maxi_2026-10.zim"
+      ],
+      "name": "ვიკიპედია",
+      "path": "worldwiki/wikipedia_ka_all_maxi_2026-10.zim",
+      "sha256": "6594910d92772193d70b34b74d7ff10cc58f200d8d51c95a969e3375de4c36eb",
+      "size": 2851468395,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ka_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_kaa_all_maxi_2026-07.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_kaa_all_maxi_2026-07.zim",
+      "sha256": "76274da220afc76b7fab815d79f7da905cf24ee8155937f65bdc15507dd7d1a9",
+      "size": 173138883,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_kaa_all_maxi_2026-07.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_kab_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_kab_all_maxi_2026-10.zim",
+      "sha256": "e4cbe664bb8771223fb7868f37e87b85f7fd4c328bff941814648198c3abe1eb",
+      "size": 107480008,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_kab_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_kk_all_maxi_2026-10.zim"
+      ],
+      "name": "Уикипедия",
+      "path": "worldwiki/wikipedia_kk_all_maxi_2026-10.zim",
+      "sha256": "c467c7e617462634b15b0880427d8490feb15daa0942eb6cc0ed8461a543049f",
+      "size": 2269314108,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_kk_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_km_all_maxi_2026-10.zim"
+      ],
+      "name": "វិគីភីឌា",
+      "path": "worldwiki/wikipedia_km_all_maxi_2026-10.zim",
+      "sha256": "8baaad7e4e15c4aee41ff659da7a61d72426555f3c4080106669dae78571988e",
+      "size": 225511289,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_km_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_kn_all_maxi_2026-10.zim"
+      ],
+      "name": "ವಿಕಿಪೀಡಿಯ",
+      "path": "worldwiki/wikipedia_kn_all_maxi_2026-10.zim",
+      "sha256": "130e980ca784b294733906b0b59178da01fdbb341b6ee88f25216f2e4929b40e",
+      "size": 758517382,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_kn_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ks_all_maxi_2026-10.zim"
+      ],
+      "name": "وِکیٖپیٖڈیا",
+      "path": "worldwiki/wikipedia_ks_all_maxi_2026-10.zim",
+      "sha256": "c49752dd69d5e641fb9f8613f2ef252f33e2cea668703ac98eed3d5061cb07de",
+      "size": 150594851,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ks_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ku_all_maxi_2026-10.zim"
+      ],
+      "name": "Wîkîpediya",
+      "path": "worldwiki/wikipedia_ku_all_maxi_2026-10.zim",
+      "sha256": "650ff3ab1a36b77d24ed99276134d17d120281850d6cb5de6303a229c5a3f247",
+      "size": 936053380,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ku_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_kv_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_kv_all_maxi_2026-10.zim",
+      "sha256": "afd815e8bbff4e9c2a7f4b761fe7503ea66ff9b656fbb9908fb039bcc28aca4d",
+      "size": 58978637,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_kv_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_kw_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_kw_all_maxi_2026-10.zim",
+      "sha256": "11feaaed60e707264c56e7df37b2d2d9659e86e97e0dc3260aea23c4ba851668",
+      "size": 112724452,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_kw_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ky_all_maxi_2026-10.zim"
+      ],
+      "name": "Википедия",
+      "path": "worldwiki/wikipedia_ky_all_maxi_2026-10.zim",
+      "sha256": "89a4a5688b6b9d53e5a51ae41afc8de711ab31b3c90db7e75fe8c320b4e55a3a",
+      "size": 352080785,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ky_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_la_all_maxi_2026-10.zim"
+      ],
+      "name": "Vicipaedia",
+      "path": "worldwiki/wikipedia_la_all_maxi_2026-10.zim",
+      "sha256": "2bd7321583313fb71028ea990825abefa23048d79c4276c9befc83bd235b48f7",
+      "size": 1762141278,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_la_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_lad_all_maxi_2026-10.zim"
+      ],
+      "name": "Vikipedya",
+      "path": "worldwiki/wikipedia_lad_all_maxi_2026-10.zim",
+      "sha256": "2875b1c75d76cca39514568944e4a05b08c5b0f2e9f215a4a0dd8c7ef75e680b",
+      "size": 55733027,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_lad_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_lb_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_lb_all_maxi_2026-10.zim",
+      "sha256": "a15cd7b3d4d2fc69172d9de582d7f07ecfb97aa94f160c193641863d96c13529",
+      "size": 721368690,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_lb_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_lfn_all_maxi_2026-10.zim"
+      ],
+      "name": "Vicipedia",
+      "path": "worldwiki/wikipedia_lfn_all_maxi_2026-10.zim",
+      "sha256": "b35311f8dea43d0f0bd2c1cb5387a9f2adc69eff585b378c2288cb3298cc5853",
+      "size": 68041538,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_lfn_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_lg_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_lg_all_maxi_2026-10.zim",
+      "sha256": "09a14e045afa07fa0bd0856f253a254812cbbb7c443043042394bcad8f9e8284",
+      "size": 64014734,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_lg_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_li_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_li_all_maxi_2026-10.zim",
+      "sha256": "ef58043a80f121e5d630c74022cb8e58987e3c44166ed7d403d508f1b6d4d137",
+      "size": 180907107,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_li_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_lij_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_lij_all_maxi_2026-10.zim",
+      "sha256": "0e31040a6b91d8da474ff1da35692b267fc3876821c9cd734aea9913f3b9e66e",
+      "size": 230422838,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_lij_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_lld_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_lld_all_maxi_2026-10.zim",
+      "sha256": "4f65b142c30b469c653d9526be1cae47c32bdbea805a35714dee4116e4811082",
+      "size": 1346382185,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_lld_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_lmo_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_lmo_all_maxi_2026-10.zim",
+      "sha256": "9603fece2bfc1b1ed80bcb8eb619d70d7b21a9594dfcd662ab8b6e6cd4765fbf",
+      "size": 1216821049,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_lmo_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_lo_all_maxi_2026-10.zim"
+      ],
+      "name": "ວິກິພີເດຍ",
+      "path": "worldwiki/wikipedia_lo_all_maxi_2026-10.zim",
+      "sha256": "f9111e934fadf11a17ba96554407b1df812fe5ad2d7f99ddee522a3f0ea0f8ae",
+      "size": 72068243,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_lo_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_lt_all_maxi_2026-12.zim"
+      ],
+      "name": "Vikipedija",
+      "path": "worldwiki/wikipedia_lt_all_maxi_2026-12.zim",
+      "sha256": "2a5b90f5826ed294e27febf9d4b684d55523dc6b02a31bf94921f5da0ddaede9",
+      "size": 2647283872,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_lt_all_maxi_2026-12.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_lv_all_maxi_2026-10.zim"
+      ],
+      "name": "Vikipēdija",
+      "path": "worldwiki/wikipedia_lv_all_maxi_2026-10.zim",
+      "sha256": "d2286cb0c791b18c8bacf8717375d157281583f1bb0c0718654f9df1876f55f7",
+      "size": 1873838917,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_lv_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_lzh_all_maxi_2026-12.zim"
+      ],
+      "name": "維基大典",
+      "path": "worldwiki/wikipedia_lzh_all_maxi_2026-12.zim",
+      "sha256": "78c0255a140081a6889407d3a678dfa8b0bd508c86902e1a2ce10b889fcdb8c1",
+      "size": 202987954,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_lzh_all_maxi_2026-12.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_mad_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_mad_all_maxi_2026-10.zim",
+      "sha256": "5423a2c8570a8272e995d9a0a380e88921d437a3f23354fcb84076f89797b76e",
+      "size": 65473490,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_mad_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_mai_all_maxi_2026-10.zim"
+      ],
+      "name": "विकिपिडिया",
+      "path": "worldwiki/wikipedia_mai_all_maxi_2026-10.zim",
+      "sha256": "acfd6c064af927241e9716ed4daa2bdd74b9f6ef05b762a47167e7141180d385",
+      "size": 141664290,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_mai_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_mdf_all_maxi_2026-06.zim"
+      ],
+      "name": "Википедиесь",
+      "path": "worldwiki/wikipedia_mdf_all_maxi_2026-06.zim",
+      "sha256": "f3902e3216253461b5728ba55d7d3782ad1a223106452261af4069d4f6c510fe",
+      "size": 541337645,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_mdf_all_maxi_2026-06.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_mg_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_mg_all_maxi_2026-10.zim",
+      "sha256": "7e45ebbc413e5bd191d9937283534d3191ba26946ec61518615c2f6c5c3c799f",
+      "size": 691375439,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_mg_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_mhr_all_maxi_2026-10.zim"
+      ],
+      "name": "Википедий",
+      "path": "worldwiki/wikipedia_mhr_all_maxi_2026-10.zim",
+      "sha256": "4416688846006b81b7e2640c3ac1ff20f8e8cd626ca96050f3058fff4f21e63a",
+      "size": 82284869,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_mhr_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_min_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_min_all_maxi_2026-10.zim",
+      "sha256": "e444ec3017186bc16f3125d71fe743944ad6c97640befb0ccc966da30078ad82",
+      "size": 386945151,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_min_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_mk_all_maxi_2026-10.zim"
+      ],
+      "name": "Википедија",
+      "path": "worldwiki/wikipedia_mk_all_maxi_2026-10.zim",
+      "sha256": "9d71f25b38ab6d3c1476473c8f7981e9610a1a580af50af2818c37b7f6ad3a7d",
+      "size": 3040669868,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_mk_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ml_all_maxi_2026-10.zim"
+      ],
+      "name": "വിക്കിപീഡിയ",
+      "path": "worldwiki/wikipedia_ml_all_maxi_2026-10.zim",
+      "sha256": "d1fe57bb65b775420c8c1dff2aa1decce3ad5e8b2831f49fdb67ac8001ccb776",
+      "size": 1589386296,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ml_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_mn_all_maxi_2026-10.zim"
+      ],
+      "name": "Википедиа",
+      "path": "worldwiki/wikipedia_mn_all_maxi_2026-10.zim",
+      "sha256": "f40a957b8d7321e673937f77356e6bb47a4846dbed12e40d91badf23d6a58412",
+      "size": 425215558,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_mn_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_mni_all_maxi_2026-10.zim"
+      ],
+      "name": "ꯋꯤꯀꯤꯄꯦꯗꯤꯌꯥ",
+      "path": "worldwiki/wikipedia_mni_all_maxi_2026-10.zim",
+      "sha256": "4fafbae12abcc0916445c2af4a13ca0d61b5bad56f6d39fcc5969edf7cd33a80",
+      "size": 87650599,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_mni_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_mnw_all_maxi_2026-10.zim"
+      ],
+      "name": "ဝဳကဳပဳဒဳယာ",
+      "path": "worldwiki/wikipedia_mnw_all_maxi_2026-10.zim",
+      "sha256": "91985cf4ff378f22996a33c9d9b3f2c14045e54215502945877aa93e9420e826",
+      "size": 88260078,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_mnw_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_mr_all_maxi_2026-10.zim"
+      ],
+      "name": "विकिपीडिया",
+      "path": "worldwiki/wikipedia_mr_all_maxi_2026-10.zim",
+      "sha256": "34816b6fad187abdeb09034f3e2ee76936f508fd5f86bb8e74a44bfb2696b86b",
+      "size": 807997046,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_mr_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_mrj_all_maxi_2026-10.zim"
+      ],
+      "name": "Википеди",
+      "path": "worldwiki/wikipedia_mrj_all_maxi_2026-10.zim",
+      "sha256": "4fc4d9781bb4ce64653c593f3edafbb539bc719ce9d5ecdde527a7532c773d8a",
+      "size": 86941615,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_mrj_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_mt_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedija",
+      "path": "worldwiki/wikipedia_mt_all_maxi_2026-10.zim",
+      "sha256": "f2163d251fe26730f601cdf47c1c0e24594f84153e4344f753a58da5ef9c30f8",
+      "size": 332949227,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_mt_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_mwl_all_maxi_2026-10.zim"
+      ],
+      "name": "Biquipédia",
+      "path": "worldwiki/wikipedia_mwl_all_maxi_2026-10.zim",
+      "sha256": "7687d3c2fb8307b00fe2175bbc0e34654610238249afa54efdbaf7d7006d3c4b",
+      "size": 75655732,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_mwl_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_my_all_maxi_2026-10.zim"
+      ],
+      "name": "ဝီကီပီးဒီးယား",
+      "path": "worldwiki/wikipedia_my_all_maxi_2026-10.zim",
+      "sha256": "f1b3db1d41458d3c73f99413d2c221e1a8a9fbdee2852ff951bbbf3f4fc9f573",
+      "size": 1027089488,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_my_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_myv_all_maxi_2026-10.zim"
+      ],
+      "name": "Википедиясь",
+      "path": "worldwiki/wikipedia_myv_all_maxi_2026-10.zim",
+      "sha256": "a5e315f9875a4e85b78473c20a54b8aed15cb906bd29db0936fe9be6fbaad1f2",
+      "size": 110206109,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_myv_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_mzn_all_maxi_2026-10.zim"
+      ],
+      "name": "ویکی‌پدیا",
+      "path": "worldwiki/wikipedia_mzn_all_maxi_2026-10.zim",
+      "sha256": "a18626b88c0e836461f4f100bc4cd0968ef58478e51c4d95b3ea25174c72404f",
+      "size": 1141465003,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_mzn_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_nan_all_maxi_2026-11.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_nan_all_maxi_2026-11.zim",
+      "sha256": "9d752af00bcf02487f3fde2c29fb5c6240683f2db6941a8cef8978b45a0eb4f8",
+      "size": 2220272898,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_nan_all_maxi_2026-11.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_nap_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_nap_all_maxi_2026-10.zim",
+      "sha256": "b7b27c9c270d9bb6cda6aae324d5d19ec92eec3ca1f651e566a5ac04d0c9d5e5",
+      "size": 90123716,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_nap_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_nb_all_maxi_2026-09.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_nb_all_maxi_2026-09.zim",
+      "sha256": "5913386f96fbe31244d05336cb63771acfb90d9020d0ea929728411c9e959332",
+      "size": 8521603146,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_nb_all_maxi_2026-09.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_nds-nl_all_maxi_2026-12.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_nds-nl_all_maxi_2026-12.zim",
+      "sha256": "a58a75cfff630760f6fafb6baa668d8edcdd16e7679d9d9e5bf4a760a8bb38b2",
+      "size": 87167757,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_nds-nl_all_maxi_2026-12.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_nds_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_nds_all_maxi_2026-10.zim",
+      "sha256": "6c88b33cb3d17302ca61f864b42991bb467fd93442722ec02582f7942ed4edbe",
+      "size": 430599455,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_nds_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ne_all_maxi_2026-10.zim"
+      ],
+      "name": "विकिपिडिया",
+      "path": "worldwiki/wikipedia_ne_all_maxi_2026-10.zim",
+      "sha256": "5e43c7ec5a90761e60f5edf52c091f85291615e319fa94278a9aef00eed33f79",
+      "size": 421109651,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ne_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_new_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_new_all_maxi_2026-10.zim",
+      "sha256": "c9b81dc23ea281e275257f4e3a966c004703b62cdc1d78d6c86155d6544779de",
+      "size": 478348248,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_new_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_nn_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_nn_all_maxi_2026-10.zim",
+      "sha256": "b1e1770b1aeb8758aa0b0fe1a108deea9aa6388be853fcc248d09664dcdcb211",
+      "size": 2166819213,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_nn_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_nv_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_nv_all_maxi_2026-10.zim",
+      "sha256": "e1db6aca348b51571b3d83811ebb6ad63b37fc4f0d889814cf188261e85cfb67",
+      "size": 366727040,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_nv_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_oc_all_maxi_2026-04.zim"
+      ],
+      "name": "Wikipèdia",
+      "path": "worldwiki/wikipedia_oc_all_maxi_2026-04.zim",
+      "sha256": "4f908b9b6de6fe0ccead100af9910399c2f4bd023c7edd3d7e41b6fb2129b48f",
+      "size": 1551279514,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_oc_all_maxi_2026-04.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_or_all_maxi_2026-10.zim"
+      ],
+      "name": "ଉଇକିପିଡ଼ିଆ",
+      "path": "worldwiki/wikipedia_or_all_maxi_2026-10.zim",
+      "sha256": "d2858841717628e1793639b0e0ab41d8020b9eade48606e3dba60b5b1f768a09",
+      "size": 263733678,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_or_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_os_all_maxi_2026-10.zim"
+      ],
+      "name": "Википеди",
+      "path": "worldwiki/wikipedia_os_all_maxi_2026-10.zim",
+      "sha256": "0310e48afb17d00926d7d1f2553a64332364de94b2140514847ea8a9e011b48d",
+      "size": 268993462,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_os_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_pa_all_maxi_2026-10.zim"
+      ],
+      "name": "ਵਿਕੀਪੀਡੀਆ",
+      "path": "worldwiki/wikipedia_pa_all_maxi_2026-10.zim",
+      "sha256": "2df3ea03278a51dc75051ad22f76ad21ad3753278edb407553439e0c976aea17",
+      "size": 662205697,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_pa_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_pam_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_pam_all_maxi_2026-10.zim",
+      "sha256": "183409eeafc66813e56bc55bb06f902c6c9f85c14c934a1e49796c5377e0d274",
+      "size": 118223723,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_pam_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_pap_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_pap_all_maxi_2026-10.zim",
+      "sha256": "1aaeba9f8ba3737a340aad20daaba0d64bfa1205507fab40dbc99b6aaeac139b",
+      "size": 97688636,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_pap_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_pcd_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_pcd_all_maxi_2026-10.zim",
+      "sha256": "75ada26fbc7ddf5cbbb906ffae46d30a22a378eee7ef80cafb70ff78cf9db797",
+      "size": 161705235,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_pcd_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_pms_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_pms_all_maxi_2026-10.zim",
+      "sha256": "e5016eb59c83b287ec4c6d019583a05aec80b57ba69cc54ab5d490e7081e9086",
+      "size": 374764809,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_pms_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_pnb_all_maxi_2026-10.zim"
+      ],
+      "name": "وکیپیڈیا",
+      "path": "worldwiki/wikipedia_pnb_all_maxi_2026-10.zim",
+      "sha256": "90d2a3da6e7dce7660779c3b32a2cff1d51b12f58e503bfdfd26c749871d899f",
+      "size": 972183822,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_pnb_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ps_all_maxi_2026-10.zim"
+      ],
+      "name": "ويکيپېډيا",
+      "path": "worldwiki/wikipedia_ps_all_maxi_2026-10.zim",
+      "sha256": "106f87dd7be5b148d17d11dedfc48ac90c1cce0b6fa2c2a573beeccf60bf87a4",
+      "size": 323864401,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ps_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_qu_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_qu_all_maxi_2026-10.zim",
+      "sha256": "2576f300e6e2b8bbe8921184bf3f1cc143601ad4ea52ef6fb142d7994ffc0615",
+      "size": 239800549,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_qu_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_rm_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_rm_all_maxi_2026-10.zim",
+      "sha256": "b5b65920c3f2390c9d0a9ab5318f00dc23f0bf19c730f9caf7d45bec0f7777db",
+      "size": 82330881,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_rm_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_roa-tara_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_roa-tara_all_maxi_2026-10.zim",
+      "sha256": "efa9bcf58357eb7d790cd98676859a167d1a12c2aaebd3db82a97f53d9083f4e",
+      "size": 109035997,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_roa-tara_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_rue_all_maxi_2026-10.zim"
+      ],
+      "name": "Вікіпедія",
+      "path": "worldwiki/wikipedia_rue_all_maxi_2026-10.zim",
+      "sha256": "9e6f099df8057fd715ed68900f734b2faca862f54b36821f35ed93fc4d69d372",
+      "size": 130858078,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_rue_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_rw_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_rw_all_maxi_2026-10.zim",
+      "sha256": "5118bddff7c321e42e9eac1f13419d739210f4ac914be227c0583381de983d47",
+      "size": 173479664,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_rw_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_sa_all_maxi_2026-10.zim"
+      ],
+      "name": "विकिपीडिया",
+      "path": "worldwiki/wikipedia_sa_all_maxi_2026-10.zim",
+      "sha256": "621dab2957f9601ca8792aac7db88a51c90b9ad8e5c3766cc4271821e86b724c",
+      "size": 157147074,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_sa_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_sah_all_maxi_2026-10.zim"
+      ],
+      "name": "Бикипиэдьийэ",
+      "path": "worldwiki/wikipedia_sah_all_maxi_2026-10.zim",
+      "sha256": "6191048cce09273caddc83c2ab2622a913c27fdc67e88e83d492eec7ee20b489",
+      "size": 127243893,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_sah_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_sat_all_maxi_2026-10.zim"
+      ],
+      "name": "ᱣᱤᱠᱤᱯᱤᱰᱤᱭᱟ",
+      "path": "worldwiki/wikipedia_sat_all_maxi_2026-10.zim",
+      "sha256": "ddc0ead8158f7c3efeb9e1d403a6fda40342b516e8053c5b3e9fa0636b77672c",
+      "size": 237174617,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_sat_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_sc_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_sc_all_maxi_2026-10.zim",
+      "sha256": "cee64584a8b49515e01124b2551fe6ce67347175824491473c179c4f2f2071db",
+      "size": 98713456,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_sc_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_scn_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_scn_all_maxi_2026-10.zim",
+      "sha256": "a6ceca0496557d2ec7307d5e4fef32a311e550d9a68a6fba56d42e51b1f3e82d",
+      "size": 150863104,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_scn_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_sco_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_sco_all_maxi_2026-10.zim",
+      "sha256": "afc4f15cba19a3fcc79e7e1c186d61c2cc437e05b1281089f82ca8ae7cd825b0",
+      "size": 428597921,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_sco_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_sd_all_maxi_2026-10.zim"
+      ],
+      "name": "وڪيپيڊيا",
+      "path": "worldwiki/wikipedia_sd_all_maxi_2026-10.zim",
+      "sha256": "00ee5b2d90ea47078ad4f34f9ba5f837c8440ef269cc2258a2afa8bee02954b6",
+      "size": 436258672,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_sd_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_se_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_se_all_maxi_2026-10.zim",
+      "sha256": "82d2a414426602538d75da54cd2ccb92f0cb596fc33652802038a691755b22d3",
+      "size": 52922511,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_se_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_sgs_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_sgs_all_maxi_2026-10.zim",
+      "sha256": "f12738820a03b6fe3eaad9462bd7c4d04bf4c0fc30c713d1ccbf4900e2dbb898",
+      "size": 124698954,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_sgs_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_sh_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_sh_all_maxi_2026-10.zim",
+      "sha256": "2606c79effc7d020e867b1245fd70a950da732c343f5ff0db34a0b9a520f6916",
+      "size": 5906882607,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_sh_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_shi-tfng_all_maxi_2026-05.zim"
+      ],
+      "name": "ⵡⵉⴽⵉⴱⵉⴷⵢⴰ",
+      "path": "worldwiki/wikipedia_shi-tfng_all_maxi_2026-05.zim",
+      "sha256": "8617dcaa0a832bcfac9c05b1046f6623c875a60d7dcfe47a00fb6669bc2b720f",
+      "size": 57317121,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_shi-tfng_all_maxi_2026-05.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_shi_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_shi_all_maxi_2026-10.zim",
+      "sha256": "01d3fb71d9420dc725d677c5fb410cfabc565c0c5dae30580d52c24295726829",
+      "size": 53984099,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_shi_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_shn_all_maxi_2026-10.zim"
+      ],
+      "name": "ဝီႇၶီႇၽီးတီးယႃး",
+      "path": "worldwiki/wikipedia_shn_all_maxi_2026-10.zim",
+      "sha256": "08a853dae948727c73870f4a946072c5ea12e4c4e8acfd9155c85b66d9986d6f",
+      "size": 335556434,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_shn_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_si_all_maxi_2026-10.zim"
+      ],
+      "name": "විකිපීඩියා",
+      "path": "worldwiki/wikipedia_si_all_maxi_2026-10.zim",
+      "sha256": "58fb3a5fd75e8162b158b202119cda935714ccfe5a2dafb8f9fbd92754b375b0",
+      "size": 463288602,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_si_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_sk_all_maxi_2026-11.zim"
+      ],
+      "name": "Wikipédia",
+      "path": "worldwiki/wikipedia_sk_all_maxi_2026-11.zim",
+      "sha256": "c4100a92ce1a4b7600dcdcc47eb45eae4303c6666f477b63523f68182e5cf638",
+      "size": 3652448012,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_sk_all_maxi_2026-11.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_skr_all_maxi_2026-10.zim"
+      ],
+      "name": "وکیپیڈیا",
+      "path": "worldwiki/wikipedia_skr_all_maxi_2026-10.zim",
+      "sha256": "97ad570f5b46da4732e120d0f434141997819b1552c381a08b9279b4a772633f",
+      "size": 117487344,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_skr_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_sl_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedija",
+      "path": "worldwiki/wikipedia_sl_all_maxi_2026-10.zim",
+      "sha256": "96a68f1c2dea9caa37ff8aa9fac5f8ae687f6028a46cbdf68cb69d23cb3fb319",
+      "size": 3318355669,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_sl_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_smn_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_smn_all_maxi_2026-10.zim",
+      "sha256": "b0bc8dbbf09ea00bf6a150b169f40ab3426c8c74d6900fc2aec1460682cb9d12",
+      "size": 90163574,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_smn_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_so_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_so_all_maxi_2026-10.zim",
+      "sha256": "4600d8bbc1545aa06852021223607d98ae48fb4ca014757a298a614a2b25ff83",
+      "size": 232617090,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_so_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_sq_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_sq_all_maxi_2026-10.zim",
+      "sha256": "a0e73c0261d806bea57b3dfbe4ee3b2330957599c1c80a6cee0af1d334628504",
+      "size": 1283904231,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_sq_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_stq_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_stq_all_maxi_2026-10.zim",
+      "sha256": "3c0112ccc517f64e987497bbc9a0b95efb7f97e27c1b9b894973be6b4e6c4ff6",
+      "size": 57059085,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_stq_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_su_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_su_all_maxi_2026-10.zim",
+      "sha256": "618ac480709529b039fe99b616de91d55af08650ff19443e178925d1b8171504",
+      "size": 449973632,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_su_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_sw_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_sw_all_maxi_2026-10.zim",
+      "sha256": "72241eecfae117653a20e5b8005e1f895c3b8378ffad1be1f644449d474601f4",
+      "size": 747747672,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_sw_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_szl_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_szl_all_maxi_2026-10.zim",
+      "sha256": "b3e4c4338fa137a9f7a3bf18d88084aadddf85d036c518b8de19f9e99089dc51",
+      "size": 234545301,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_szl_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_tcy_all_maxi_2026-10.zim"
+      ],
+      "name": "ವಿಕಿಪೀಡಿಯ",
+      "path": "worldwiki/wikipedia_tcy_all_maxi_2026-10.zim",
+      "sha256": "ea04a49ff1bc23e99636d899c84d9765fdb78bf3dbc12f847bc432dcf0d70bc1",
+      "size": 77813086,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_tcy_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_te_all_maxi_2026-10.zim"
+      ],
+      "name": "వికీపీడియా",
+      "path": "worldwiki/wikipedia_te_all_maxi_2026-10.zim",
+      "sha256": "17382be59688aa3081742e2900c7b2d26f0d820a5727209b255ec96a8960ad07",
+      "size": 1876609973,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_te_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_tg_all_maxi_2026-10.zim"
+      ],
+      "name": "Википедиа",
+      "path": "worldwiki/wikipedia_tg_all_maxi_2026-10.zim",
+      "sha256": "3068e4d07f125571c1491f9969ce00440e8e471b0ba550464cd534bd901bce6b",
+      "size": 824139129,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_tg_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_tk_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipediýa",
+      "path": "worldwiki/wikipedia_tk_all_maxi_2026-10.zim",
+      "sha256": "94e6b71a09a0caf0a23c095e1936423f0f5ff18e36f2c9ea05d8d2faefa7cfda",
+      "size": 53077685,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_tk_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_tl_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_tl_all_maxi_2026-10.zim",
+      "sha256": "88c4adf37f8826fb4e37137341bff774f884e44b25f9c1853be5b268b3f48b2d",
+      "size": 808497459,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_tl_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_tn_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_tn_all_maxi_2026-10.zim",
+      "sha256": "4267ce9eae31891012df3effee6c0db310e3bec7d9e366c8a24fd60ad6aba677",
+      "size": 78728518,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_tn_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_tok_all_maxi_2026-10.zim"
+      ],
+      "name": "lipu Wikipesija",
+      "path": "worldwiki/wikipedia_tok_all_maxi_2026-10.zim",
+      "sha256": "8baa1396df06e73c0ffc50acc4ef9dc5f05f498e9a31ecdb6fff17d776b436b1",
+      "size": 55349318,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_tok_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_tt_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_tt_all_maxi_2026-10.zim",
+      "sha256": "8358be35dd2d2bde9728e4aa86e2a34e71b7edf7d88c61d0741a41997e4fd823",
+      "size": 5896938808,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_tt_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_tum_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_tum_all_maxi_2026-10.zim",
+      "sha256": "4d7eaa59616cc64253c91318ebb51b22eae2ad9cd370f6440d5909d93fece0fd",
+      "size": 110626560,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_tum_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_udm_all_maxi_2026-10.zim"
+      ],
+      "name": "Википедия",
+      "path": "worldwiki/wikipedia_udm_all_maxi_2026-10.zim",
+      "sha256": "fa10ea24a0c696ecc3163fdee2ec935ff87b2b5d842d8374563308b1bd8f53aa",
+      "size": 68658798,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_udm_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ug_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_ug_all_maxi_2026-10.zim",
+      "sha256": "5178b9e0ef123d6fe63ed32ad695e61264a187d3bb328cb9853112f3b0c6aeff",
+      "size": 114620663,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ug_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_uz_all_maxi_2026-10.zim"
+      ],
+      "name": "Vikipediya",
+      "path": "worldwiki/wikipedia_uz_all_maxi_2026-10.zim",
+      "sha256": "41e0497e7a16cfb3b99e3735631a80569545bf6e873dab97d949b68d5a1d8775",
+      "size": 3581772721,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_uz_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_vec_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_vec_all_maxi_2026-10.zim",
+      "sha256": "eab92f10707bf50e33dcda076f9d4c1bc5dc3385b43a36d08460b34de081b17d",
+      "size": 1413669183,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_vec_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_vep_all_maxi_2026-09.zim"
+      ],
+      "name": "Vikipedii",
+      "path": "worldwiki/wikipedia_vep_all_maxi_2026-09.zim",
+      "sha256": "c99f64bbdfa28fb3762ed89fdcc5bae1656a6c234dd65f8b16f8abeecbb4d827",
+      "size": 161411079,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_vep_all_maxi_2026-09.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_vls_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_vls_all_maxi_2026-10.zim",
+      "sha256": "90de0d4838562df08616a22d55a953a6180d4ae67621c1f35217487ba8ede078",
+      "size": 140910551,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_vls_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_vo_all_maxi_2026-10.zim"
+      ],
+      "name": "Vükiped",
+      "path": "worldwiki/wikipedia_vo_all_maxi_2026-10.zim",
+      "sha256": "cb08d69ad1292a0ef9757e80ce1f8f7f6931ce1e48be8a99655c01516c1047ed",
+      "size": 498434468,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_vo_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_wa_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_wa_all_maxi_2026-10.zim",
+      "sha256": "6116d11a8b2bc3aed8f0abc9d44580cf5f3733a531d8e6de4c3aeaadf4ac3458",
+      "size": 118925662,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_wa_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_war_all_maxi_2026-11.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_war_all_maxi_2026-11.zim",
+      "sha256": "0c82c03c4756f976aeaeaabd9018052425de4d2a27c2d0a70db282c323545da9",
+      "size": 3202787585,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_war_all_maxi_2026-11.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_wuu_all_maxi_2026-10.zim"
+      ],
+      "name": "维基百科",
+      "path": "worldwiki/wikipedia_wuu_all_maxi_2026-10.zim",
+      "sha256": "8dd6e358f3b9207bd020fc1e170cd6bcca8344a8674aa02ba1dab84e1b36374c",
+      "size": 223357030,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_wuu_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_xmf_all_maxi_2026-10.zim"
+      ],
+      "name": "ვიკიპედია",
+      "path": "worldwiki/wikipedia_xmf_all_maxi_2026-10.zim",
+      "sha256": "13a98db8a91273fd511456c386324e502b7ab133a1847acb36c273a3cec0d7eb",
+      "size": 252049902,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_xmf_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_yi_all_maxi_2026-10.zim"
+      ],
+      "name": "װיקיפּעדיע",
+      "path": "worldwiki/wikipedia_yi_all_maxi_2026-10.zim",
+      "sha256": "a398786907f96d51812222a942bc66c4ca56efdeb494a00e8975797dfd47d851",
+      "size": 150955893,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_yi_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_yo_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_yo_all_maxi_2026-10.zim",
+      "sha256": "4717e487817b35b775801ada3342f98db4eddfc378f5dfcfc1844815ef77fbbe",
+      "size": 252805995,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_yo_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_yue_all_maxi_2026-09.zim"
+      ],
+      "name": "維基百科",
+      "path": "worldwiki/wikipedia_yue_all_maxi_2026-09.zim",
+      "sha256": "872250c60e7af1c0d690b5d2987d5034662a90adda95bf90fca90a9e08ba2253",
+      "size": 1696789251,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_yue_all_maxi_2026-09.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_zea_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_zea_all_maxi_2026-10.zim",
+      "sha256": "88dc2dd93efcab5127b50950b12e183ab010db0069202a4df19c6f5a4d3758c0",
+      "size": 68334851,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_zea_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_zgh_all_maxi_2026-10.zim"
+      ],
+      "name": "ⵡⵉⴽⵉⴱⵉⴷⵢⴰ",
+      "path": "worldwiki/wikipedia_zgh_all_maxi_2026-10.zim",
+      "sha256": "73655c6c6461b2f6208a66b789c94dfcfec1741d5e8263dce69bdf5431e11b75",
+      "size": 80934959,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_zgh_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_zu_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "worldwiki/wikipedia_zu_all_maxi_2026-10.zim",
+      "sha256": "ac6c9b445ec3b0c5b7d7962dae587dfe9778d4bc74797b07e70950a6df2da8cd",
+      "size": 124161707,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_zu_all_maxi_2026-10.zim"
+    }
+  ]
+}

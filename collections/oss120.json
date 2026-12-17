@@ -1,0 +1,33 @@
+{
+  "id": "oss120",
+  "title": "gpt-oss · 120B",
+  "section": "models",
+  "tier": 2,
+  "trial": false,
+  "note": "MXFP4 for high-memory systems. Keep the smaller 20B version for more ordinary hardware.",
+  "use": "Use llama.cpp with one GGUF at a time. Budget memory above the file size for context, the runtime and your OS. Check architecture support first.",
+  "sources": [
+    {
+      "name": "ggml-org/gpt-oss-120b-GGUF",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/ggml-org/gpt-oss-120b-GGUF/tree/f59990363fbbb67f01bce03e5e7bf0929e3e320b",
+      "version": "f59990363fbbb67f01bce03e5e7bf0929e3e320b"
+    }
+  ],
+  "files": [
+    {
+      "path": "oss120/gpt-oss-120b-GGUF/README.md",
+      "sha256": "d45f4d3b0f15cbb6c77be0f35c4970f51aa7e33112d4b4aad467970b5fdaa6ba",
+      "size": 473,
+      "source": 0,
+      "url": "https://huggingface.co/ggml-org/gpt-oss-120b-GGUF/resolve/f59990363fbbb67f01bce03e5e7bf0929e3e320b/README.md"
+    },
+    {
+      "path": "oss120/gpt-oss-120b-GGUF/gpt-oss-120b-MXFP4.gguf",
+      "sha256": "582bd40f6886200101f4c4ed9f25f3fe80cc14c86e9e2b37746cd8904a0c622d",
+      "size": 63387346208,
+      "source": 0,
+      "url": "https://huggingface.co/ggml-org/gpt-oss-120b-GGUF/resolve/f59990363fbbb67f01bce03e5e7bf0929e3e320b/gpt-oss-120b-MXFP4.gguf"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "atlas",
+  "title": "Maps and travel",
+  "section": "reference",
+  "tier": 1,
+  "trial": false,
+  "note": "An offline map archive and English Wikivoyage. Check local detail before travel. Live conditions and turn-by-turn routing are outside this collection.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "Wikivoyage World maps_en_all wikivoyage_en_all",
+  "sources": [
+    {
+      "name": "Kiwix / maps",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/maps/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikivoyage",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikivoyage/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/maps/maps_en_all_2026-06.zim"
+      ],
+      "name": "World",
+      "path": "atlas/maps_en_all_2026-06.zim",
+      "sha256": "399cf845a889018607423562ab467b2ece55b5532af4f5e105a07093866f2655",
+      "size": 77731456103,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/maps/maps_en_all_2026-06.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikivoyage/wikivoyage_en_all_maxi_2026-12.zim"
+      ],
+      "name": "Wikivoyage",
+      "path": "atlas/wikivoyage_en_all_maxi_2026-12.zim",
+      "sha256": "61101566fa74bef7a2e5f3d02eb0174e9b15f9fa8a9d1b6015fcb29dd72019ac",
+      "size": 1081020568,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikivoyage/wikivoyage_en_all_maxi_2026-12.zim"
+    }
+  ]
+}

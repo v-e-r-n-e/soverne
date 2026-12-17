@@ -1,0 +1,39 @@
+<h1>Downloads</h1>
+<p class="lede">The <a href="/#builder">picker</a> gives you one ZIP with your plan inside. For a manual setup, get a program and a plan below. Both must come from this edition.</p>
+<div class="copy">
+<!--kit-start-->
+<section class="note" id="recovery">
+<h3>Keep a recovery copy</h3>
+<p>Save the offline picker, guides, catalog, all six builders and their source in one ZIP. On a replacement computer, extract it and open <code>START.html</code>. Your choice of models, books and datasets downloads separately.</p>
+<button id="save-kit" class="primary">Download recovery pack · %%KITBYTES%%</button>
+<p class="kit-state" role="status" id="kit-state"></p>
+<noscript>JavaScript assembles the full ZIP. You can also save the <a href="/recovery/core.zip">offline pages</a> and the separate programs below.</noscript>
+</section>
+<script id="kit-config" type="application/json">%%KITCONFIG%%</script>
+<script src="/pack.js?v=%%BUILD%%" defer></script><script src="/recovery.js?v=%%BUILD%%" defer></script>
+<!--kit-end-->
+<h2>1. Choose the program</h2>
+<p>Version %%VERSION%%. These ZIPs contain the builder, instructions and software notices. The hashes below are for the <strong>extracted program</strong>. Verify them before use. These builds are unsigned. <a href="/guide/#trust">How to check a build</a></p>
+<table class="verified"><thead><tr><th>Plain ZIP</th><th>Program SHA-256</th></tr></thead><tbody>
+%%ROWS%%
+</tbody></table>
+<p>The Linux x64 build was exercised end to end. The other targets were cross-compiled. The Intel Mac builder can download the entire collection. The trial’s Mac llama.cpp runtime requires Apple silicon.</p>
+<h2>2. Save a plan</h2>
+<p>Extract the builder onto your drive, then save your choice below as <code>sovereign-plan.json</code> in the same folder. The size on each link is the later transfer. A plan is only a small list of IDs.</p>
+<div class="plan-cards">%%PLANS%%</div>
+<p>Open a terminal there. Use <code>.\sovereign.exe</code> in PowerShell or <code>./sovereign</code> on macOS and Linux. Running the program previews the size and destination. It waits for confirmation before writing anything.</p>
+<p>See the <a href="/guide/">field guide</a> for custom paths, resuming, verifying and starting up offline.</p>
+<h2>Source and integrity</h2>
+<ul>
+<li><a href="%%SOURCE%%" download>Builder source ZIP</a> with the catalog, tests and vendored Go dependencies.</li>
+<li><a href="%%URL%%SHA256SUMS.txt">SHA256SUMS</a> for the plain release ZIPs, source, catalog, plans and release data.</li>
+<li><a href="%%URL%%release.json">Release JSON</a> with the program hashes, ZIP hashes and sizes.</li>
+<li><a href="%%URL%%catalog.json" download>Full catalog JSON</a> with 8,736 paths, source URLs, sizes, licenses and SHA-256 digests.</li>
+</ul>
+<h3>Source ZIP SHA-256</h3>
+<pre>%%SOURCEHASH%%</pre>
+<h3>Catalog SHA-256</h3>
+<pre>%%CATALOG%%</pre>
+<p>The ZIP assembled by your browser contains an extra plan file and therefore has a different checksum from the plain ZIP. Its program should match the table above.</p>
+</div>
+

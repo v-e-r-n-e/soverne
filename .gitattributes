@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.gz binary
+*.png binary
+*.webp binary
+*.woff2 binary
+# Keep the upstream OFL notices byte for byte in the offline pack.
+docs/*OFL.txt -text

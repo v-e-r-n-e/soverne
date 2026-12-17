@@ -1,0 +1,323 @@
+{
+  "id": "softwaredocs",
+  "title": "Programming manuals",
+  "section": "reference",
+  "tier": 1,
+  "trial": false,
+  "note": "MDN, Python, Linux man pages, algorithms, data structures and common language references.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "Algorithms Bash Docs C Docs C++ Docs CMake Docs CSS Docs Docker Docs Git Docs Go Docs Go by example HTML Docs HTTP Docs How to Design Programs JavaScript Docs LaTeX Docs Lua Docs MDN Web Docs ManKier - Linux man pages Open Data Structures PHP Docs PostgreSQL Docs Python Documentation Rust Docs SQLite Docs Web APIs Docs devdocs_en_bash devdocs_en_c devdocs_en_cmake devdocs_en_cpp devdocs_en_css devdocs_en_docker devdocs_en_dom devdocs_en_git devdocs_en_go devdocs_en_html devdocs_en_http devdocs_en_javascript devdocs_en_latex devdocs_en_lua devdocs_en_nginx devdocs_en_pandas devdocs_en_php devdocs_en_postgresql devdocs_en_rust devdocs_en_sqlite developer.mozilla.org_en_all docs.python.org_en_all gobyexample.com_en_all htdp.org_en_all jeffe.cs.illinois.edu_en_all nginx Docs opendatastructures.org_en_all pandas Docs www.mankier.com_en_all",
+  "sources": [
+    {
+      "name": "Kiwix / devdocs",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/devdocs/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / zimit",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/zimit/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_bash_2026-10.zim"
+      ],
+      "name": "Bash Docs",
+      "path": "softwaredocs/devdocs_en_bash_2026-10.zim",
+      "sha256": "ea4afb04ddf90f31363829ef9fa2485405dc05bd1fc62b4626245fe70c24735d",
+      "size": 572117,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_bash_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_c_2026-10.zim"
+      ],
+      "name": "C Docs",
+      "path": "softwaredocs/devdocs_en_c_2026-10.zim",
+      "sha256": "5b5c00cd83c0cbfc7e89220721afbbc15ce82210d62229ac3639a169a3352431",
+      "size": 1356873,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_c_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_cmake_2026-10.zim"
+      ],
+      "name": "CMake Docs",
+      "path": "softwaredocs/devdocs_en_cmake_2026-10.zim",
+      "sha256": "4e63b77c6193b30e73863a15f6db1ff2fd257b8cc630288a507c4c1164a35667",
+      "size": 2886448,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_cmake_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_css_2026-10.zim"
+      ],
+      "name": "CSS Docs",
+      "path": "softwaredocs/devdocs_en_css_2026-10.zim",
+      "sha256": "3f286000670d80d013d0385c580ef13b9307a2065bd3be0cf7d6cf792c00bab2",
+      "size": 2732639,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_css_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_docker_2026-10.zim"
+      ],
+      "name": "Docker Docs",
+      "path": "softwaredocs/devdocs_en_docker_2026-10.zim",
+      "sha256": "3deccfa4bdac936c1377aef585414636695f8d67bf75302c6d7af130a29ee76c",
+      "size": 1782594,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_docker_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_git_2026-10.zim"
+      ],
+      "name": "Git Docs",
+      "path": "softwaredocs/devdocs_en_git_2026-10.zim",
+      "sha256": "9f458df135af723d54279b0a55cffe8428b4f6453adeeef830635a01f63f5a6a",
+      "size": 1588644,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_git_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_go_2026-10.zim"
+      ],
+      "name": "Go Docs",
+      "path": "softwaredocs/devdocs_en_go_2026-10.zim",
+      "sha256": "ce9ac3fa1b480e4707e53ecabb8b1e98764bd806cafb8d562bc15fe0e05accf8",
+      "size": 1696105,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_go_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_html_2026-10.zim"
+      ],
+      "name": "HTML Docs",
+      "path": "softwaredocs/devdocs_en_html_2026-10.zim",
+      "sha256": "c0e1f40b73fd9831b48cda124e167c0847a779972afc406a27cd842edc909516",
+      "size": 1721660,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_html_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_http_2026-10.zim"
+      ],
+      "name": "HTTP Docs",
+      "path": "softwaredocs/devdocs_en_http_2026-10.zim",
+      "sha256": "738f2c9992d20b90757320a81d3cb9df67cc716f13f99074d3d181b1977d6551",
+      "size": 1949240,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_http_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_javascript_2026-10.zim"
+      ],
+      "name": "JavaScript Docs",
+      "path": "softwaredocs/devdocs_en_javascript_2026-10.zim",
+      "sha256": "a4a70cffdc68d2c70d40ff6bd55bf42c70d2e18c2445e5b481b22d6b9495f344",
+      "size": 2641021,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_javascript_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_latex_2026-08.zim"
+      ],
+      "name": "LaTeX Docs",
+      "path": "softwaredocs/devdocs_en_latex_2026-08.zim",
+      "sha256": "7097a09489fa3e8a0d80aecd2efd35ec418aced110f2da00f51790746f986cea",
+      "size": 784036,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_latex_2026-08.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_lua_2026-11.zim"
+      ],
+      "name": "Lua Docs",
+      "path": "softwaredocs/devdocs_en_lua_2026-11.zim",
+      "sha256": "f09005ea105ea50066db4a77514b55184bc85fd59c0fda900f029c3d994437d6",
+      "size": 428269,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_lua_2026-11.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_nginx_2026-10.zim"
+      ],
+      "name": "nginx Docs",
+      "path": "softwaredocs/devdocs_en_nginx_2026-10.zim",
+      "sha256": "aad063027f766e2c97b5036170334113d390cd1cde9f69df66023f11c5c5c508",
+      "size": 839446,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_nginx_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_pandas_2026-10.zim"
+      ],
+      "name": "pandas Docs",
+      "path": "softwaredocs/devdocs_en_pandas_2026-10.zim",
+      "sha256": "3beb528b31e80add10d80daf8f94c5b72db5a13744e52dc3d1df18399686fbb6",
+      "size": 4962130,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_pandas_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_postgresql_2026-10.zim"
+      ],
+      "name": "PostgreSQL Docs",
+      "path": "softwaredocs/devdocs_en_postgresql_2026-10.zim",
+      "sha256": "f1f76e413eba0572caf65b7642e1827e0e3592bd3f0b6d9b8fb44cae4350753e",
+      "size": 2629644,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_postgresql_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_sqlite_2026-10.zim"
+      ],
+      "name": "SQLite Docs",
+      "path": "softwaredocs/devdocs_en_sqlite_2026-10.zim",
+      "sha256": "d83fda4ba97a83a68d8c369cf1b2f3185a1d2683e5acdeca79be365df690f538",
+      "size": 3487091,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_sqlite_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/zimit/gobyexample.com_en_all_2026-10.zim"
+      ],
+      "name": "Go by example",
+      "path": "softwaredocs/gobyexample.com_en_all_2026-10.zim",
+      "sha256": "eae509739b5831c98518b6b1227b7d33b940220bdab6f2d20ec9b90534628e35",
+      "size": 330278,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/zimit/gobyexample.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/zimit/htdp.org_en_all_2026-11.zim"
+      ],
+      "name": "How to Design Programs",
+      "path": "softwaredocs/htdp.org_en_all_2026-11.zim",
+      "sha256": "bc3f3f967940166246d9268d997f77cb248860de73e9eb8234ec2dcac0c2bfad",
+      "size": 1986163,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/zimit/htdp.org_en_all_2026-11.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_cpp_2026-10.zim"
+      ],
+      "name": "C++ Docs",
+      "path": "softwaredocs/devdocs_en_cpp_2026-10.zim",
+      "sha256": "ee485e3551b3b8fcd7690126ddfd8d96a63b8c85b7bd81c6cb34a89a1a0a0179",
+      "size": 8048596,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_cpp_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_dom_2026-11.zim"
+      ],
+      "name": "Web APIs Docs",
+      "path": "softwaredocs/devdocs_en_dom_2026-11.zim",
+      "sha256": "fa62abc50da6f33808a8211f865a1fd4bf4add4830f808f3e768ae7663800c7d",
+      "size": 11449053,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_dom_2026-11.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_php_2026-11.zim"
+      ],
+      "name": "PHP Docs",
+      "path": "softwaredocs/devdocs_en_php_2026-11.zim",
+      "sha256": "ac92b7fee19758c6bb349ca470e44ca8d5a50597e0fabee5e87cc0b9a8906460",
+      "size": 7593608,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_php_2026-11.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/devdocs/devdocs_en_rust_2026-10.zim"
+      ],
+      "name": "Rust Docs",
+      "path": "softwaredocs/devdocs_en_rust_2026-10.zim",
+      "sha256": "90350f0cf55b26190b7fdc3b52f06fb263d835d4458f7c870be15a0a6a856023",
+      "size": 6229825,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_rust_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/zimit/developer.mozilla.org_en_all_2026-11.zim"
+      ],
+      "name": "MDN Web Docs",
+      "path": "softwaredocs/developer.mozilla.org_en_all_2026-11.zim",
+      "sha256": "f129084fd06c56de9ff77b0a4270fe3e4364c197beabb521aacb1285eb0521f9",
+      "size": 587508281,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/zimit/developer.mozilla.org_en_all_2026-11.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/zimit/docs.python.org_en_all_2026-11.zim"
+      ],
+      "name": "Python Documentation",
+      "path": "softwaredocs/docs.python.org_en_all_2026-11.zim",
+      "sha256": "725b7e1abab8d65c1226256cbe8439aa9f66d09b3fbfb2b3614205d68e958ebd",
+      "size": 3834752610,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/zimit/docs.python.org_en_all_2026-11.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/zimit/jeffe.cs.illinois.edu_en_all_2026-09.zim"
+      ],
+      "name": "Algorithms",
+      "path": "softwaredocs/jeffe.cs.illinois.edu_en_all_2026-09.zim",
+      "sha256": "f2c84cdb4723de39ab91d8f84806823a4b981020844f3ed4054ef66addf7a6bf",
+      "size": 516537412,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/zimit/jeffe.cs.illinois.edu_en_all_2026-09.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/zimit/opendatastructures.org_en_all_2026-05.zim"
+      ],
+      "name": "Open Data Structures",
+      "path": "softwaredocs/opendatastructures.org_en_all_2026-05.zim",
+      "sha256": "c97a4766e65533de7a6cccfa5c4a4cf5d1d90d4d0fce03c38eeed32abb61ec44",
+      "size": 116368522,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/zimit/opendatastructures.org_en_all_2026-05.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/zimit/www.mankier.com_en_all_2026-10.zim"
+      ],
+      "name": "ManKier - Linux man pages",
+      "path": "softwaredocs/www.mankier.com_en_all_2026-10.zim",
+      "sha256": "8b64e6c8b18bc9521b8770e42ade0226653d9f3148ee9b6287c7ba4ebae463b8",
+      "size": 182885768,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/zimit/www.mankier.com_en_all_2026-10.zim"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "wiki-ko",
+  "title": "Korean reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Korean with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "wikibooks_ko_all wikipedia_ko_all wikisource_ko_all wiktionary_ko_all 위키낱말사전 위키문헌 위키백과 위키책",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_ko_all_maxi_2026-10.zim"
+      ],
+      "name": "위키책",
+      "path": "wiki-ko/wikibooks_ko_all_maxi_2026-10.zim",
+      "sha256": "9bd7130908815256e1af109eb3a8494ac447ac0fcf43ae286715f2f5b02d6795",
+      "size": 18348768,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_ko_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ko_all_maxi_2026-10.zim"
+      ],
+      "name": "위키백과",
+      "path": "wiki-ko/wikipedia_ko_all_maxi_2026-10.zim",
+      "sha256": "d656c37fc38d05cbb0547875f90b39e822a4143f847fff10875b765a99eb3f3b",
+      "size": 11404914439,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ko_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_ko_all_maxi_2026-10.zim"
+      ],
+      "name": "위키문헌",
+      "path": "wiki-ko/wikisource_ko_all_maxi_2026-10.zim",
+      "sha256": "6af028d31093d8491c43611bb8fb2b1d07843736a4c1db25bfab6cf8824ec572",
+      "size": 389979062,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_ko_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_ko_all_nopic_2026-09.zim"
+      ],
+      "name": "위키낱말사전",
+      "path": "wiki-ko/wiktionary_ko_all_nopic_2026-09.zim",
+      "sha256": "34be166d697c0f37613f0c2da8cb89de4c9c84d1ddd278ce92b19a2819f0a53b",
+      "size": 294287117,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_ko_all_nopic_2026-09.zim"
+    }
+  ]
+}

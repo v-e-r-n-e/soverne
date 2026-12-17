@@ -1,0 +1,99 @@
+{
+  "id": "wiki-sv",
+  "title": "Swedish reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Swedish with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "Wikibooks Wikipedia Wikisource Wikivoyage Wiktionary wikibooks_sv_all wikipedia_sv_all wikisource_sv_all wikivoyage_sv_all wiktionary_sv_all",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikivoyage",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikivoyage/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_sv_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikibooks",
+      "path": "wiki-sv/wikibooks_sv_all_maxi_2026-10.zim",
+      "sha256": "8743078d074db874b15b29f27520545683fe5e60698f80519e76633950282396",
+      "size": 30250413,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_sv_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_sv_all_maxi_2026-11.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "wiki-sv/wikipedia_sv_all_maxi_2026-11.zim",
+      "sha256": "2b6b3f69940cff929a8edf0caec40787758a90f10087c8a5d0072a5d7a4c8214",
+      "size": 16781607280,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_sv_all_maxi_2026-11.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_sv_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikisource",
+      "path": "wiki-sv/wikisource_sv_all_maxi_2026-10.zim",
+      "sha256": "e1fed74392f2cdcb25a48d18cb702d9205382491ab962db548b1dd3961464ef6",
+      "size": 292678575,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_sv_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikivoyage/wikivoyage_sv_all_maxi_2026-12.zim"
+      ],
+      "name": "Wikivoyage",
+      "path": "wiki-sv/wikivoyage_sv_all_maxi_2026-12.zim",
+      "sha256": "52aa234ac675ba606786707f41c7642e2f0c541ef1e42d3bf6002955a53fbd4c",
+      "size": 20440443,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wikivoyage/wikivoyage_sv_all_maxi_2026-12.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_sv_all_nopic_2026-09.zim"
+      ],
+      "name": "Wiktionary",
+      "path": "wiki-sv/wiktionary_sv_all_nopic_2026-09.zim",
+      "sha256": "d3f498f18eb6cd0de2c485c7ed464c63c90dff77429815c60d6aefabd46f9dd4",
+      "size": 506790912,
+      "source": 4,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_sv_all_nopic_2026-09.zim"
+    }
+  ]
+}

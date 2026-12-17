@@ -1,0 +1,48 @@
+{
+  "id": "health",
+  "title": "Health reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Archived MedlinePlus and MDWiki. Static background reading can be outdated. Consult current professional advice for care.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "MDWiki Medical Encyclopedia MedlinePlus mdwiki_en_all medlineplus.gov_en_all",
+  "sources": [
+    {
+      "name": "Kiwix / other",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/other/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / zimit",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/zimit/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/other/mdwiki_en_all_2025-11.zim"
+      ],
+      "name": "MDWiki Medical Encyclopedia",
+      "path": "health/mdwiki_en_all_2025-11.zim",
+      "sha256": "1007195644faa4534c56d0d1838e46a71ae321484c3cae9d42d6782aade1a4b1",
+      "size": 10752256261,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/other/mdwiki_en_all_2025-11.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/zimit/medlineplus.gov_en_all_2025-01.zim"
+      ],
+      "name": "MedlinePlus",
+      "path": "health/medlineplus.gov_en_all_2025-01.zim",
+      "sha256": "3ce8933e8b249cf685f5f108e8f10d9a7e3becb2ee4e91f3aedb5b0cf4d2e596",
+      "size": 1944841111,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/zimit/medlineplus.gov_en_all_2025-01.zim"
+    }
+  ]
+}

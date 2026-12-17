@@ -1,0 +1,82 @@
+{
+  "id": "wiki-bg",
+  "title": "Bulgarian reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Bulgarian with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "wikibooks_bg_all wikipedia_bg_all wikisource_bg_all wiktionary_bg_all Уикиизточник Уикикниги Уикипедия Уикиречник",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_bg_all_maxi_2026-10.zim"
+      ],
+      "name": "Уикикниги",
+      "path": "wiki-bg/wikibooks_bg_all_maxi_2026-10.zim",
+      "sha256": "c0c40e56d4d932a60151f82d7b12f0bd337c4b671a5630f9ba342a69a0fcf6b9",
+      "size": 6963703,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_bg_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_bg_all_maxi_2026-10.zim"
+      ],
+      "name": "Уикипедия",
+      "path": "wiki-bg/wikipedia_bg_all_maxi_2026-10.zim",
+      "sha256": "f22baa163460a3166d8c6b8ab5de708a5df2f99113ea41f4b5bc66fa4080e008",
+      "size": 4601852940,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_bg_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_bg_all_maxi_2026-10.zim"
+      ],
+      "name": "Уикиизточник",
+      "path": "wiki-bg/wikisource_bg_all_maxi_2026-10.zim",
+      "sha256": "fb50ba07c0e8502903401a8138c176ace8e293ab238985428df01ca9b689c282",
+      "size": 20443894,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_bg_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_bg_all_nopic_2026-10.zim"
+      ],
+      "name": "Уикиречник",
+      "path": "wiki-bg/wiktionary_bg_all_nopic_2026-10.zim",
+      "sha256": "ebf18b8ac9df73474a63c3a0c838e26db4021f0c6c19ece8b3a33dbd6b5d6eb9",
+      "size": 95747548,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_bg_all_nopic_2026-10.zim"
+    }
+  ]
+}

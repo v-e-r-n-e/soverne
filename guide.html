@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sovereign • Your offline library</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<style>
+:root{color-scheme:dark;--blue:#63abff;--line:#2a303c;--sub:#babfcc}
+*{box-sizing:border-box}
+body{margin:auto;max-width:1024px;padding:0 5% 80px;color:#f3f2ed;background:#07090c;font:16px/1.55 system-ui,sans-serif}
+a{color:var(--blue);text-underline-offset:3px}header{display:flex;justify-content:space-between;padding:24px 0;border-bottom:1px solid var(--line);text-transform:uppercase;font:600 14px monospace;letter-spacing:.09em}
+h1{font-size:clamp(36px,6.2vw,62px);letter-spacing:-.05em;margin:.7em 0 0;line-height:1.1}
+h2{margin:40px 0 12px;font-size:1.55rem}h3{font-size:1rem;margin:20px 0 8px}
+p{margin:.6rem 0;color:var(--sub)}strong{color:white}
+small,.mono{font:14px/1.5 ui-monospace,monospace;color:var(--blue)}
+details{border-top:1px solid var(--line);padding:13px 0}
+summary{cursor:pointer;font-weight:600}summary:hover{color:var(--blue)}
+input,select,pre,button{background:#10151e;color:inherit;border:1px solid #353c49;padding:12px 14px;border-radius:5px;font:inherit}
+pre,code{font:14px/1.5 ui-monospace,monospace;color:#c4e1ff;white-space:pre-wrap;overflow-wrap:anywhere}
+pre{user-select:all}input{width:100%;min-width:0}button{cursor:pointer;color:var(--blue)}
+.tools{display:flex;gap:.5rem;flex-wrap:wrap}.tools>input{flex:1 1 230px}
+.file{padding:9px 0;border-top:1px dotted var(--line);overflow-wrap:anywhere}.file a{display:block}.file code{font-size:12px;color:#99a8bd}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.tag{font-size:.78em;color:var(--sub);padding-left:12px}
+#num{margin:15px 0}ul,ol{padding-left:1.25em;color:var(--sub)}li{padding-bottom:.3em}
+@media print{body{background:white;color:black}*{color:black!important}.tools{display:none}pre{background:transparent}details{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><span>Sovereign</span><span class="mono">Offline / {{.Edition}}</span></header>
+<h1>Your offline library</h1>
+<p><strong>{{.Used}} &nbsp;·&nbsp; {{.Count}} files selected</strong></p>
+<p>This page works without an internet connection. It lists your plan, including files still in progress. Keep it in the Library folder. Run <code>verify</code> to confirm what’s on disk.</p>
+<p><a href="#shelf">Browse collections</a> &nbsp; · &nbsp; <a href="{{.Table}}" download>File list (CSV)</a> &nbsp; · &nbsp; <a href="{{.SumFile}}" download>SHA-256 list</a></p>
+<h2>First steps</h2>
+<p>Start in the folder containing the Sovereign program and plan. On macOS and Linux the command is <code>./sovereign</code>. On Windows use <code>.\sovereign.exe</code> in PowerShell. If you chose a separate location, add <code>--dir "your folder"</code> after the command name.</p>
+<details open><summary>Check a download or resume it</summary>
+<p>The verification command rereads all selected files. On large disks this can take days. Leave your drive attached and prevent sleep.</p>
+<pre>./sovereign verify</pre>
+<p>To continue an interrupted transfer, keep the .part files in place and run the builder again with the same plan. A rejected file stays separate. Move damaged finished files aside first.</p>
+<pre>./sovereign fetch</pre>
+<p>Sovereign checks file integrity. Before running any downloaded software, check its publisher and any available signatures. Never enable remote model code by default. Install and test necessary drivers, libraries and packages while you have a connection.</p>
+</details>
+<details data-for="runners first"><summary>Ask a local model</summary>
+<p>Extract the matching llama.cpp archive from <code>Library/runners/llama.cpp</code> to a folder on your computer. Use a native disk that supports symbolic links. Leave the libraries beside the programs. Choose the CPU version first. Open a terminal in the extracted folder containing llama-server.</p>
+<p>Replace the quoted path with the absolute location of the GGUF file. Use <code>.\llama-server.exe</code> on Windows.</p>
+<pre>./llama-server --host 127.0.0.1 --port 8182 --cors-origins localhost -ngl 0 -c 2048 -m "/path/to/Library/first/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q8_0.gguf"</pre>
+<p>Keep that window open. Visit <a href="http://127.0.0.1:8182/">127.0.0.1:8182</a> on this computer and try <code>What is 12 + 7? /no_think</code>. If the web interface is unavailable, run llama-cli with <code>-m</code> and the same local file. Press Ctrl+C to stop. The small model is for testing. Models can make errors and cannot see this library automatically.</p>
+</details>
+<details data-for="readers reader-apps"><summary>Read a book, map or manual</summary>
+<p>In Kiwix, open a .zim file from one of the reference collections below. Search for a known entry with your network disabled. If you have the Python pocket manual, try <strong>dictionary</strong>.</p>
+<p>On a PC without Kiwix Desktop, extract the matching kiwix-tools archive. In its folder use the full path to a ZIM file. On Windows use <code>.\kiwix-serve.exe</code>.</p>
+<pre>./kiwix-serve --address=127.0.0.1 --port=8181 "/path/to/Library/paperback/devdocs_en_python_2026-10.zim"</pre>
+<p>Visit <a href="http://127.0.0.1:8181/">127.0.0.1:8181</a> locally. Keep both local servers bound to this computer. Press Ctrl+C to stop.</p>
+</details>
+<details data-for="paper-sample paper-index paper-pdf paper-text"><summary>Find papers and export individual files</summary>
+<p>Search local titles or add <code>--abstract</code> to include abstracts. The reader uses the full index if present and otherwise searches the sample. Use an arXiv ID without a version. The following text example is in the sample.</p>
+<pre>./sovereign papers "multiprojective space"
+./sovereign papers --abstract --limit 5 "solar cells"
+./sovereign text 0707.3139</pre>
+<p>To retrieve the latest held version of a PDF if you have its shard, use the PDF command. Files go into <code>Library/Exports</code>.</p>
+<pre>./sovereign pdf 0705.1101</pre>
+<p>Opening large rows can need substantial RAM. Some entries lack matching files. TeX is exported as plain text. Treat documents as untrusted. Preprints may be unreviewed. Check rights for the specific work and version.</p>
+</details>
+<details data-for="loc sql edu common-pile"><summary>Query text and datasets</summary>
+<p>Use the matching DuckDB CLI. Start it with the working directory set to Library. Adapt the file pattern to a collection you have. These read-only queries show small previews.</p>
+<pre>SELECT paper_id, title, license
+FROM read_parquet('paper-index/arxiv-complete/metadata/*.parquet')
+LIMIT 5;</pre>
+<pre>SELECT left(text, 500)
+FROM read_json_auto('loc/library_of_congress/data/00000_loc_books.jsonl.gz', format='newline_delimited', maximum_object_size=134217728)
+LIMIT 3;</pre>
+<p>Use the source cards and license files to check permitted uses. Keep your own notes and small indexes on fast storage. Leave the original data unchanged. Keep evaluation examples out of training.</p>
+</details>
+<details><summary>Prove that you can recover</summary>
+<ol><li>Try the tools in a fresh user profile while disconnected. Check the model, a reference lookup and a paper query. Save the working instructions with your disk.</li><li>Keep installation packages, drivers, operating system images, fonts, packages and your own documentation. Back up personal files separately and protect private documents.</li><li>Keep another copy offline in a different place. Restore a sample to a second computer. Run a full verify after copying. Mirroring alone cannot recover accidental deletions.</li></ol>
+</details>
+<h2 id="shelf">Collections</h2>
+<div class="tools"><input type="search" id="filter" aria-label="Filter the local library" placeholder="Search collections and file names"><select id="sections" aria-label="Category"><option value="">All categories</option></select></div>
+<div class="mono" role="status" id="num"></div>
+<div id="records"></div>
+<p>Sources and rights are listed in the CSV. Publisher links in that file need a connection. The collections retain their own terms. This catalog grants no additional rights.</p>
+<script>
+'use strict';
+const groups={{.Groups}};
+const $=id=>document.getElementById(id);
+const sections={models:'Local AI',tools:'Software',reference:'Reference',papers:'Papers',learning:'Training and tests',weights:'Original weights'};
+const el=(tag,txt,cl)=>{const e=document.createElement(tag);if(txt)e.textContent=txt;if(cl)e.className=cl;return e};
+const bytes=n=>{let i=0;while(n>=1000&&i<4){n/=1000;i++}return n.toLocaleString('en',{maximumFractionDigits:2})+' '+['B','kB','MB','GB','TB'][i]};
+for(const detail of document.querySelectorAll('[data-for]'))detail.hidden=!groups.some(g=>detail.dataset.for.split(' ').includes(g.id));
+Object.keys(sections).forEach(k=>{if(groups.some(g=>g.section===k))$('sections').add(new Option(sections[k],k))});
+function display(){
+ let n=0,count=0;
+ const q=$('filter').value.toLowerCase().trim();
+ $('records').replaceChildren();
+ groups.forEach(g=>{
+  if($('sections').value&&$('sections').value!==g.section)return;
+  const matches=[g.id,g.title,g.note].join(' ').toLowerCase().includes(q);
+  const files=matches?g.files:g.files.filter(f=>(f.path+' '+(f.name||'')).toLowerCase().includes(q));
+  if(!files.length)return;
+  n++;count+=files.length;
+  const d=el('details'),s=el('summary',g.title);
+  s.append(el('span',bytes(g.bytes)+' · '+files.length+' files','tag'));
+  d.append(s,el('p',g.note),el('p',g.use));
+  let show=0;
+  const more=el('button','Show more files');
+  function load(){
+    more.remove();
+    for(const f of files.slice(show,show+60)){
+      const record=el('div','','file'),a=el('a',f.path);
+      a.href=f.path.split('/').map(encodeURIComponent).join('/');a.setAttribute('download','');
+      record.append(a,el('small',bytes(f.size)+' · '+g.sources[f.source].rights),el('br'),el('code',f.sha256));
+      d.append(record);show++
+    }
+    if(show<files.length)d.append(more)
+  }
+  more.onclick=load;d.ontoggle=()=>{if(d.open&&!show)load()};
+  $('records').append(d)
+ });
+ $('num').textContent=n?n+' collections · '+count.toLocaleString('en')+' files':'No matches. Try another term.'
+}
+$('filter').oninput=$('sections').onchange=display;display();
+</script>
+</body>
+</html>
+

@@ -1,0 +1,47 @@
+{
+  "id": "translation",
+  "title": "Hy-MT2 · 1.8B",
+  "section": "models",
+  "tier": 1,
+  "trial": false,
+  "note": "Dedicated text translation in a small Q4_K_M file. Includes publisher examples.",
+  "use": "Follow the publisher’s prompt format and specify a target language. Check technical translations against a dictionary.",
+  "sources": [
+    {
+      "name": "tencent/Hy-MT2-1.8B-GGUF",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF/tree/6c541cd9ceb0f6ae60efb2c29fb597a498203db1",
+      "version": "6c541cd9ceb0f6ae60efb2c29fb597a498203db1"
+    }
+  ],
+  "files": [
+    {
+      "path": "translation/Hy-MT2-1.8B-GGUF/LICENSE.txt",
+      "sha256": "a1d52d448f81c584a47c583e19dfab2d3851c7c84431b07baee093c1113ed114",
+      "size": 11639,
+      "source": 0,
+      "url": "https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF/resolve/6c541cd9ceb0f6ae60efb2c29fb597a498203db1/LICENSE.txt"
+    },
+    {
+      "path": "translation/Hy-MT2-1.8B-GGUF/README.md",
+      "sha256": "51a8ad2e3159b78ea2c95b382ec55310d4a4385fa72f9e630fd5e40fd19b9528",
+      "size": 15578,
+      "source": 0,
+      "url": "https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF/resolve/6c541cd9ceb0f6ae60efb2c29fb597a498203db1/README.md"
+    },
+    {
+      "path": "translation/Hy-MT2-1.8B-GGUF/README_CN.md",
+      "sha256": "32c6815cd59f325ac2efa6e1aad025d73316c4d62f93728a411e4429f030b5b2",
+      "size": 14709,
+      "source": 0,
+      "url": "https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF/resolve/6c541cd9ceb0f6ae60efb2c29fb597a498203db1/README_CN.md"
+    },
+    {
+      "path": "translation/Hy-MT2-1.8B-GGUF/Hy-MT2-1.8B-Q4_K_M.gguf",
+      "sha256": "dc5f44fcf1fa496ee7ad725982c0c8c553a4de00259b53af84c4b89fb0c06699",
+      "size": 1133080448,
+      "source": 0,
+      "url": "https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF/resolve/6c541cd9ceb0f6ae60efb2c29fb597a498203db1/Hy-MT2-1.8B-Q4_K_M.gguf"
+    }
+  ]
+}

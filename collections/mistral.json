@@ -1,0 +1,208 @@
+{
+  "id": "mistral",
+  "title": "Mistral Small 4",
+  "section": "weights",
+  "tier": 2,
+  "trial": false,
+  "note": "The 119B March release from Mistral.",
+  "use": "Preservation copy for a server or future hardware. Check the publisher’s memory, runtime and license requirements. Disk space alone cannot run it.",
+  "sources": [
+    {
+      "name": "mistralai/Mistral-Small-4-119B-2603",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/tree/7ecb947bde3885a67436a956c76681660eb32456",
+      "version": "7ecb947bde3885a67436a956c76681660eb32456"
+    }
+  ],
+  "files": [
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/README.md",
+      "sha256": "243f9d4f6cdb5644ca93d34d2e002822cb946803a6a7e3aed39b56d6ceeb1996",
+      "size": 16483,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/README.md"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/SYSTEM_PROMPT.txt",
+      "sha256": "016a7dca45534be079c6bcf872530947aa511d10b80c5e7888a1cee5df124249",
+      "size": 2372,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/SYSTEM_PROMPT.txt"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/chat_template.jinja",
+      "sha256": "e1ac482f1ae320e20974c60a8b09f7cd6477366f189ba81459789154961eb6cb",
+      "size": 18124,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/chat_template.jinja"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/config.json",
+      "sha256": "113ea221dcf0dc7adc2af52ad84933a5830b663b679a4753a78a98f757de8737",
+      "size": 2436,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/config.json"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/consolidated.safetensors.index.json",
+      "sha256": "8d7eb9d015c1608e95c1e0d26641fcdf54bf25f46d96aac011b700352992af19",
+      "size": 3619748,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/consolidated.safetensors.index.json"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/generation_config.json",
+      "sha256": "28133232e34985995465918c59046b361186c9a707cfc4de90571fac028cb2f5",
+      "size": 132,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/generation_config.json"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/images/aime.png",
+      "sha256": "da1ee41ac7cebc824d1e732bef13853ac855dacf08b8c5811fd201f7c7cb7180",
+      "size": 601172,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/images/aime.png"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/images/image2.png",
+      "sha256": "abde364d45a8f25096dbe279b15db1acd1d4ea6f74fe858281266d5748ffd377",
+      "size": 152184,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/images/image2.png"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/images/image3.png",
+      "sha256": "b38c8a96b124ff831fa9e7270939123565b396485b48f3219f0387142661b735",
+      "size": 220228,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/images/image3.png"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/images/lcr.png",
+      "sha256": "bbbe6dd105653d399b6641ab2093502e4d0d9dddf485480e18b93c67c1bf1bba",
+      "size": 586377,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/images/lcr.png"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/images/livecode.png",
+      "sha256": "f7e7c298ddfd1730e14aa79983bf94c6cfac332558561f083e85787629ecaea3",
+      "size": 571479,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/images/livecode.png"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/model.safetensors.index.json",
+      "sha256": "30f9eae8bd2738cad0cd3bd4f7db8e3aac177f2b644bba0ff35a46a15efc8f39",
+      "size": 159870,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/model.safetensors.index.json"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/params.json",
+      "sha256": "d18e00ba8bd5722364cb629ea541c56b3b49ff0780f35a203b04c87291fbd535",
+      "size": 1510,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/params.json"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/processor_config.json",
+      "sha256": "75fd59fef06dfa512cda2a8db466816f65dce0577d767088e1cac60335051da6",
+      "size": 701,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/processor_config.json"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/tokenizer_config.json",
+      "sha256": "98e7ddc8beb9776d8735be0e1d15ab8a903d279a0d0ccf917b494a81cde51ffb",
+      "size": 22000,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/tokenizer_config.json"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/consolidated-00001-of-00007.safetensors",
+      "sha256": "e493a53149d9fb05e48d5e814e4e40f97a605d32c0d579d15ebc60684af51ae6",
+      "size": 20000632534,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/consolidated-00001-of-00007.safetensors"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/consolidated-00002-of-00007.safetensors",
+      "sha256": "82bf13d11290a0d3ee344e5a07224c623ae5f9c473fe774e24dfccb3506fe7b9",
+      "size": 19997737172,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/consolidated-00002-of-00007.safetensors"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/consolidated-00003-of-00007.safetensors",
+      "sha256": "1410d0d2223d665800f7d5b05d7d8adf2df4fb9c7e2e71f3b272f5a5bf07f1e6",
+      "size": 19997736948,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/consolidated-00003-of-00007.safetensors"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/consolidated-00004-of-00007.safetensors",
+      "sha256": "8725562ee8c0ee67056fe128220f201456abad6fa2039c61bc7421de8baa4dbd",
+      "size": 19997737108,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/consolidated-00004-of-00007.safetensors"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/consolidated-00005-of-00007.safetensors",
+      "sha256": "ee67e9f47175ac89750790fcc5751a497ecedfb424779a66d9d5e7fcab468364",
+      "size": 19997738276,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/consolidated-00005-of-00007.safetensors"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/consolidated-00006-of-00007.safetensors",
+      "sha256": "793e1be0042f616a50d73f083e47aadaf98ab65e9c909b8986a81e6611565428",
+      "size": 19861887138,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/consolidated-00006-of-00007.safetensors"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/consolidated-00007-of-00007.safetensors",
+      "sha256": "55ec7d746e71207f12b5303c65377b84612859bc78a0cceefe9ccfc60cc7e6de",
+      "size": 1073741920,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/consolidated-00007-of-00007.safetensors"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/model-00001-of-00003.safetensors",
+      "sha256": "811a33f74a5160806bf59a5134f015a86386eea49d1b8d2f51c6509382cf5f03",
+      "size": 49078433296,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/model-00001-of-00003.safetensors"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/model-00002-of-00003.safetensors",
+      "sha256": "50f010b6318591e49c41dda94926dfaa436f17219ec79f27289a72dd93e1effa",
+      "size": 49132710896,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/model-00002-of-00003.safetensors"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/model-00003-of-00003.safetensors",
+      "sha256": "166755c02c0c0682302d460c0eadcf138758a022d9a578c7eb74f3251e770999",
+      "size": 22711829744,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/model-00003-of-00003.safetensors"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/tekken.json",
+      "sha256": "b1272b956bd6edd2d2c674c76896c7661308c9e723997b0afb55ecb429cb5dc7",
+      "size": 16275354,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/tekken.json"
+    },
+    {
+      "path": "mistral/Mistral-Small-4-119B-2603/tokenizer.json",
+      "sha256": "2ba5b3330fd84d5376fcca797cfb3b42eee6241ce23e3271e6fb2a115a8751bd",
+      "size": 17077420,
+      "source": 0,
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/resolve/7ecb947bde3885a67436a956c76681660eb32456/tokenizer.json"
+    }
+  ]
+}

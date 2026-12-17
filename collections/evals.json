@@ -1,0 +1,321 @@
+{
+  "id": "evals",
+  "title": "Evaluation sets",
+  "section": "learning",
+  "tier": 1,
+  "trial": false,
+  "note": "IFEval, GSM8K, HumanEval, ARC, MMMLU and SciFact with relevance labels.",
+  "use": "Keep evaluation separate from tuning. Compare local models on the same questions. Treat generated code as untrusted and review before execution.",
+  "sources": [
+    {
+      "name": "google/IFEval",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/datasets/google/IFEval/tree/966cd89545d6b6acfd7638bc708b98261ca58e84",
+      "version": "966cd89545d6b6acfd7638bc708b98261ca58e84"
+    },
+    {
+      "name": "openai/gsm8k",
+      "rights": "mit",
+      "url": "https://huggingface.co/datasets/openai/gsm8k/tree/740312add88f781978c0658806c59bc2815b9866",
+      "version": "740312add88f781978c0658806c59bc2815b9866"
+    },
+    {
+      "name": "openai/openai_humaneval",
+      "rights": "mit",
+      "url": "https://huggingface.co/datasets/openai/openai_humaneval/tree/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+      "version": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544"
+    },
+    {
+      "name": "allenai/ai2_arc",
+      "rights": "cc-by-sa-4.0",
+      "url": "https://huggingface.co/datasets/allenai/ai2_arc/tree/210d026faf9955653af8916fad021475a3f00453",
+      "version": "210d026faf9955653af8916fad021475a3f00453"
+    },
+    {
+      "name": "openai/MMMLU",
+      "rights": "mit",
+      "url": "https://huggingface.co/datasets/openai/MMMLU/tree/325a01dc3e173cac1578df94120499aaca2e2504",
+      "version": "325a01dc3e173cac1578df94120499aaca2e2504"
+    },
+    {
+      "name": "BeIR/scifact",
+      "rights": "cc-by-sa-4.0",
+      "url": "https://huggingface.co/datasets/BeIR/scifact/tree/b3b5335604bf5ee3c4447671af975ea25143d4f5",
+      "version": "b3b5335604bf5ee3c4447671af975ea25143d4f5"
+    },
+    {
+      "name": "BeIR/scifact-qrels",
+      "rights": "cc-by-sa-4.0",
+      "url": "https://huggingface.co/datasets/BeIR/scifact-qrels/tree/2938d17dc3b09882fdb8c12bbbe2e2dc0e75a029",
+      "version": "2938d17dc3b09882fdb8c12bbbe2e2dc0e75a029"
+    }
+  ],
+  "files": [
+    {
+      "path": "evals/IFEval/README.md",
+      "sha256": "c3e2d7da8286ae27649f526e3153cc72f071c21a6a7702d06f09cef5f9c114f1",
+      "size": 5523,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/google/IFEval/resolve/966cd89545d6b6acfd7638bc708b98261ca58e84/README.md"
+    },
+    {
+      "path": "evals/IFEval/ifeval_input_data.jsonl",
+      "sha256": "6a85310ca8ce15eff755aa08a3a4ff931c7e273e7515ebb3c492ea85fd8288f2",
+      "size": 207111,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/google/IFEval/resolve/966cd89545d6b6acfd7638bc708b98261ca58e84/ifeval_input_data.jsonl"
+    },
+    {
+      "path": "evals/MMMLU/README.md",
+      "sha256": "6aa933306db7622f5cbbd9bffe5fcb65c3b4a39f6e75735fd33bc2181be189fc",
+      "size": 3007,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/README.md"
+    },
+    {
+      "path": "evals/ai2_arc/ARC-Challenge/test-00000-of-00001.parquet",
+      "sha256": "62f03257e737aed263f55c6abf87c7bb0028a44a6bdd2a26eb1279eb42c1d1e9",
+      "size": 203808,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Challenge/test-00000-of-00001.parquet"
+    },
+    {
+      "path": "evals/ai2_arc/ARC-Challenge/train-00000-of-00001.parquet",
+      "sha256": "e488c1587ffdcfc8443f916c53488a95cd471c5790e0746c6bfe4cecf20962cb",
+      "size": 189909,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Challenge/train-00000-of-00001.parquet"
+    },
+    {
+      "path": "evals/ai2_arc/ARC-Challenge/validation-00000-of-00001.parquet",
+      "sha256": "395a5c88d1580d69855fbaee9450270578df1ad5af6259771cd0a42c20e99f05",
+      "size": 55743,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Challenge/validation-00000-of-00001.parquet"
+    },
+    {
+      "path": "evals/ai2_arc/ARC-Easy/test-00000-of-00001.parquet",
+      "sha256": "4160597d618ae851c7eb04e281574f3f654776216ac6b6641588d64527b47177",
+      "size": 346257,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Easy/test-00000-of-00001.parquet"
+    },
+    {
+      "path": "evals/ai2_arc/ARC-Easy/train-00000-of-00001.parquet",
+      "sha256": "b315db8a4be597dc7daa50a4e70d48dd7c990c32085629e6ccd8c926beaa80b5",
+      "size": 330598,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Easy/train-00000-of-00001.parquet"
+    },
+    {
+      "path": "evals/ai2_arc/ARC-Easy/validation-00000-of-00001.parquet",
+      "sha256": "ed890ff1e4cef7a7140d3a30dcea3ed2c9d467c6458f447ad9ef0176d8dcbb74",
+      "size": 86080,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Easy/validation-00000-of-00001.parquet"
+    },
+    {
+      "path": "evals/ai2_arc/README.md",
+      "sha256": "4a293e352253d771604725c978adcea71ee6504e89ed40e1cb0024ecafa9b37e",
+      "size": 9001,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/README.md"
+    },
+    {
+      "path": "evals/gsm8k/README.md",
+      "sha256": "a17e882503578c9e324560630e31017617714ee025c87cf4fea6fd916895f3c1",
+      "size": 7935,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/openai/gsm8k/resolve/740312add88f781978c0658806c59bc2815b9866/README.md"
+    },
+    {
+      "path": "evals/gsm8k/eval.yaml",
+      "sha256": "a115b103292f0d24a1483de6b5eac826292bd6c66f7f9f8fc31ffbc560260984",
+      "size": 920,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/openai/gsm8k/resolve/740312add88f781978c0658806c59bc2815b9866/eval.yaml"
+    },
+    {
+      "path": "evals/gsm8k/main/test-00000-of-00001.parquet",
+      "sha256": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59",
+      "size": 419088,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/openai/gsm8k/resolve/740312add88f781978c0658806c59bc2815b9866/main/test-00000-of-00001.parquet"
+    },
+    {
+      "path": "evals/gsm8k/main/train-00000-of-00001.parquet",
+      "sha256": "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d",
+      "size": 2306545,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/openai/gsm8k/resolve/740312add88f781978c0658806c59bc2815b9866/main/train-00000-of-00001.parquet"
+    },
+    {
+      "path": "evals/gsm8k/socratic/test-00000-of-00001.parquet",
+      "sha256": "477dba7028204b465491b8f346ec774262ccd77147d942a0881e94cc6da7c99e",
+      "size": 486995,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/openai/gsm8k/resolve/740312add88f781978c0658806c59bc2815b9866/socratic/test-00000-of-00001.parquet"
+    },
+    {
+      "path": "evals/gsm8k/socratic/train-00000-of-00001.parquet",
+      "sha256": "54eb5fd2105a9126ac6410541b2e9dbe0199701258957c9af02d9ed675c90378",
+      "size": 2677259,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/openai/gsm8k/resolve/740312add88f781978c0658806c59bc2815b9866/socratic/train-00000-of-00001.parquet"
+    },
+    {
+      "path": "evals/openai_humaneval/README.md",
+      "sha256": "f81cb59f7dae73d1ee1069d7de3ba1c0f9d2bd80f4df6d6990d12bf488e5b5ef",
+      "size": 6523,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/openai/openai_humaneval/resolve/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/README.md"
+    },
+    {
+      "path": "evals/openai_humaneval/openai_humaneval/test-00000-of-00001.parquet",
+      "sha256": "2f2871a15fbc95b6c683043359f4ed8e144c5a1c4f24f25f66bc51f598dfcfb6",
+      "size": 83920,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/openai/openai_humaneval/resolve/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/openai_humaneval/test-00000-of-00001.parquet"
+    },
+    {
+      "path": "evals/scifact-qrels/README.md",
+      "sha256": "fd34a2830e557f1e32d46d0b34a218d280c9800ee4071579610d4ff587b4fd45",
+      "size": 13995,
+      "source": 6,
+      "url": "https://huggingface.co/datasets/BeIR/scifact-qrels/resolve/2938d17dc3b09882fdb8c12bbbe2e2dc0e75a029/README.md"
+    },
+    {
+      "path": "evals/scifact-qrels/test.tsv",
+      "sha256": "0864bb985e0ca2367ba217977e72004d549054b2b06666ed9d4825ac7c21284c",
+      "size": 5389,
+      "source": 6,
+      "url": "https://huggingface.co/datasets/BeIR/scifact-qrels/resolve/2938d17dc3b09882fdb8c12bbbe2e2dc0e75a029/test.tsv"
+    },
+    {
+      "path": "evals/scifact-qrels/train.tsv",
+      "sha256": "a53f2114831916c096b6c37d9e54da68cef4efdcdbd5ed46533601af972acf1d",
+      "size": 14502,
+      "source": 6,
+      "url": "https://huggingface.co/datasets/BeIR/scifact-qrels/resolve/2938d17dc3b09882fdb8c12bbbe2e2dc0e75a029/train.tsv"
+    },
+    {
+      "path": "evals/scifact/README.md",
+      "sha256": "b5f57be1839fdb75867073986a019a78afe0a149950f79d1165509efc5e5cf2f",
+      "size": 10407,
+      "source": 5,
+      "url": "https://huggingface.co/datasets/BeIR/scifact/resolve/b3b5335604bf5ee3c4447671af975ea25143d4f5/README.md"
+    },
+    {
+      "path": "evals/scifact/corpus/corpus-00000-of-00001.parquet",
+      "sha256": "243324b35f03d82bd6d98a5f575966876e86cad7ce16e5333a35b1b793dc4f45",
+      "size": 4469916,
+      "source": 5,
+      "url": "https://huggingface.co/datasets/BeIR/scifact/resolve/b3b5335604bf5ee3c4447671af975ea25143d4f5/corpus/corpus-00000-of-00001.parquet"
+    },
+    {
+      "path": "evals/scifact/queries/queries-00000-of-00001.parquet",
+      "sha256": "1c37956c5dc8b810b60302323c24d1a9e79e26411ba8f5ad9d0888642e2a9034",
+      "size": 64982,
+      "source": 5,
+      "url": "https://huggingface.co/datasets/BeIR/scifact/resolve/b3b5335604bf5ee3c4447671af975ea25143d4f5/queries/queries-00000-of-00001.parquet"
+    },
+    {
+      "path": "evals/MMMLU/test/mmlu_AR-XY.csv",
+      "sha256": "3c60bb57926cc33dc58d57f70884c8199142944b971659753edfab54b90e51d4",
+      "size": 9829263,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_AR-XY.csv"
+    },
+    {
+      "path": "evals/MMMLU/test/mmlu_BN-BD.csv",
+      "sha256": "c2054362b43ca2d2a2d4544ee0c64c6eb1fae5d461d0a460c8e40aaefda4bbbf",
+      "size": 16286391,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_BN-BD.csv"
+    },
+    {
+      "path": "evals/MMMLU/test/mmlu_DE-DE.csv",
+      "sha256": "819cb422a3bcae4fabc302d3a938f1fd17be368770c8cb1d6cd299784a0f80c1",
+      "size": 7813137,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_DE-DE.csv"
+    },
+    {
+      "path": "evals/MMMLU/test/mmlu_ES-LA.csv",
+      "sha256": "7026c2120f3a4b68641f725818e47f35529f61c094f280c52fa019fadb060071",
+      "size": 7638282,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_ES-LA.csv"
+    },
+    {
+      "path": "evals/MMMLU/test/mmlu_FR-FR.csv",
+      "sha256": "9e306e122e61513f2f0cdfae7eaceaaebac86e5bfa1ddbe63ec4e8562729ca50",
+      "size": 8110686,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_FR-FR.csv"
+    },
+    {
+      "path": "evals/MMMLU/test/mmlu_HI-IN.csv",
+      "sha256": "2901b1633e80d66c47ea3fc5d38fcb5c545d00d741b7c7d7705a559227143109",
+      "size": 16190141,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_HI-IN.csv"
+    },
+    {
+      "path": "evals/MMMLU/test/mmlu_ID-ID.csv",
+      "sha256": "4270643b50bfde7812db5d5c26c273e773d4cbc32868d001195caab0217120e1",
+      "size": 7112650,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_ID-ID.csv"
+    },
+    {
+      "path": "evals/MMMLU/test/mmlu_IT-IT.csv",
+      "sha256": "42c59e0902f0915b0e172aaa7d2e8f3bbf91f469983e900bba7441082d859996",
+      "size": 7599360,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_IT-IT.csv"
+    },
+    {
+      "path": "evals/MMMLU/test/mmlu_JA-JP.csv",
+      "sha256": "b2daf62034489b88411af91ad955e8ec513bd7d3129c9eb0319036160bd18032",
+      "size": 8019567,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_JA-JP.csv"
+    },
+    {
+      "path": "evals/MMMLU/test/mmlu_KO-KR.csv",
+      "sha256": "432e06531c26ca68374ba3fc460e5889e5add58341d179bc19ea6cb46b14aaa5",
+      "size": 7666949,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_KO-KR.csv"
+    },
+    {
+      "path": "evals/MMMLU/test/mmlu_PT-BR.csv",
+      "sha256": "926107573af1491c0e77df2bd6815c521f2203dd4a4a5b54fad5ea1733ce9c9c",
+      "size": 7211320,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_PT-BR.csv"
+    },
+    {
+      "path": "evals/MMMLU/test/mmlu_SW-KE.csv",
+      "sha256": "41bd52c6cc68e07afab298a3611e08d4745f18d884fd635b72faab55f769fb53",
+      "size": 6886483,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_SW-KE.csv"
+    },
+    {
+      "path": "evals/MMMLU/test/mmlu_YO-NG.csv",
+      "sha256": "0193d8dcb83e1f443a7459bc2a1f171e951781256c83611c64468e9ee8407711",
+      "size": 8922419,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_YO-NG.csv"
+    },
+    {
+      "path": "evals/MMMLU/test/mmlu_ZH-CN.csv",
+      "sha256": "cb4354776463e0414597a4685588d72eb5cb6a1d79caf3efa0c9e0c2764786f1",
+      "size": 5582888,
+      "source": 4,
+      "url": "https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_ZH-CN.csv"
+    }
+  ]
+}

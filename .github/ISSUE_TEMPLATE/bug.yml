@@ -1,0 +1,25 @@
+name: Report a builder or website bug
+description: Help reproduce a problem with the picker, builder or offline reader.
+title: "[Bug] "
+body:
+  - type: input
+    id: platform
+    attributes:
+      label: System and version
+      description: Include OS, CPU architecture and browser or builder version, if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Which preset, collection, page or command did you use? Remove personal paths and credentials.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual behavior
+      description: Redact logs and screenshots. Keep security reports private.
+    validations:
+      required: true

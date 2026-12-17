@@ -1,0 +1,71 @@
+<h1>Sources and method</h1>
+<p class="lede">Sovereign pairs a curated catalog with a downloader and a local paper reader. The files come directly from their publishers and public mirrors.</p>
+<nav class="toc" aria-label="On this page"><a href="#design">Selection</a><a href="#models">Models</a><a href="#reference">Reference</a><a href="#papers">Papers</a><a href="#data">Training</a><a href="#evidence">Verification</a><a href="#terms">Rights and privacy</a></nav>
+<div class="copy">
+<section id="design">
+<h2>What earns the space</h2>
+<p>This edition was assembled on 17 December 2026. It starts with what you can use today, then adds material that could be hard to replace if model hosting or connectivity changes. The <a href="https://x.com/v_e_r_n_e/status/2131827122193006913">original public discussion</a> raised several priorities, including <a href="https://x.com/xEllisWyattx/status/2131981018177392655">retrieval and OCR</a> and <a href="https://x.com/kethcode/status/2131846666215166392">preserving software with models</a>.</p>
+<p>Each larger plan contains the smaller ones. The trial is the first five collections in all three. Sizes sum the exact file lengths, including documentation, software and tokenizer files. They exclude working space, extracted tools, the builder itself, hardware-specific drivers and any indexes you build.</p>
+<div class="table-scroll"><table><thead><tr><th>Collection</th><th>large</th><th>extra large</th><th>ultra</th></tr></thead>
+<tbody>%%BUDGET%%</tbody></table></div>
+<p>All sizes use decimal units. Values are rounded for display. The <a href="%%URL%%catalog.json" download>complete JSON catalog</a> has the paths, source links, revisions, sizes and digests. Expand any collection in the <a href="/#collections">picker</a> to see its sources and inspect the individual files.</p>
+<h3>Two ways to spend the space</h3>
+<p><strong>If connectivity is the concern,</strong> prioritize the trial, Kiwix, local models, the paper index, maps, repair manuals and a second working copy. Keep user documents, driver packages, a restore image and any private materials separately.</p>
+<p><strong>If model availability is the concern,</strong> prioritize complete working environments and original weights for families you value. Preserve the runtime, configuration, license, chat template and known-good sample outputs. An isolated file with no compatible software is a poor fallback.</p>
+<p>Ultra deliberately leaves about 1.70 TB on a nominal 24 TB drive. For a smaller archive, the fastest cuts are full PDFs, original server checkpoints and languages you do not read. The two biggest reference collections can be removed independently.</p>
+</section>
+<section id="models">
+<h2>Models you can use and models you can preserve</h2>
+<p>The runnable set favors one compact conversion per job, with matching projectors where appropriate. It begins with <a href="https://huggingface.co/Qwen/Qwen3-0.6B-GGUF">Qwen3 0.6B</a> for testing, <a href="https://huggingface.co/Qwen/Qwen3-4B-GGUF">Qwen3 4B</a> for everyday tasks, <a href="https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF">Qwen Coder</a> for programming and <a href="https://huggingface.co/ggml-org/gemma-4-E4B-it-GGUF">Gemma 4 E4B</a> for multimodal work.</p>
+<p>Other roles include <a href="https://huggingface.co/Qwen/Qwen3-Embedding-0.6B-GGUF">embeddings</a>, <a href="https://huggingface.co/Qwen/Qwen3-Reranker-0.6B">reranking</a>, <a href="https://huggingface.co/ggml-org/granite-docling-258M-GGUF">document extraction</a>, <a href="https://huggingface.co/ggerganov/whisper.cpp">transcription</a> and <a href="https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF">translation</a>. Some require specialized software. Keep the working runtime with every model you intend to use.</p>
+<p>For preservation, the picker includes original-format configurations and weights from multiple publishers. Examples range from <a href="https://huggingface.co/openai/gpt-oss-20b">gpt-oss</a> and <a href="https://huggingface.co/Qwen/Qwen3-Coder-Next">Qwen Coder Next</a> to <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">DeepSeek V4.1 Flash</a>, <a href="https://huggingface.co/zai-org/GLM-5.3">GLM 5.3</a> and <a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro">Kimi K3.1 Pro</a>. These are selected snapshots. Redundant framework formats, most alternate quantizations, optimizer states and gated repositories are omitted. Check each card for dependencies and use restrictions.</p>
+<h3>Software to keep nearby</h3>
+<p>Runtime anchors include <a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13435">llama.cpp b13435</a>, <a href="https://github.com/ggml-org/whisper.cpp/releases/tag/b5907">whisper.cpp b5907</a>, <a href="https://github.com/mozilla-ai/llamafile/releases/tag/0.10.7">llamafile</a>, <a href="https://github.com/duckdb/duckdb/releases/tag/v2.0.1">DuckDB</a>, <a href="https://github.com/astral-sh/python-build-standalone/releases/tag/20261215">standalone Python</a> and <a href="https://www.debian.org/CD/verify">Debian recovery media</a>. The archive includes builds for multiple systems to help recovery. A particular OS, GPU or model may need additional packages, drivers or a different runtime.</p>
+</section>
+<section id="reference">
+<h2>Reference you can read directly</h2>
+<p><a href="https://library.kiwix.org/">Kiwix</a> packages sites into .zim files. The 687 editions in ultra include English Wikipedia and companion projects, language editions, <a href="https://www.gutenberg.org/">Project Gutenberg</a>, iFixit, maps, Wikivoyage, Khan Academy, LibreTexts, developer documentation and technical Q&amp;A. Large prioritizes the English collections. The larger plans add 33 named language groups and more Wikipedia editions.</p>
+<p>These are static snapshots. For example, the English Khan Academy collection dates from March 2023 and the English Wikipedia selection from August 2026. Full-text indexes, media and offline features vary. Check the exact edition in the file list. Archived medical, travel, legal and safety material may be outdated.</p>
+<p>Use a <a href="https://get.kiwix.org/en/solutions/applications/kiwix-reader/">Kiwix reader</a> or <a href="https://kiwix-tools.readthedocs.io/en/latest/kiwix-serve.html">kiwix-serve</a>. The separate <a href="https://huggingface.co/datasets/common-pile/library_of_congress">Library of Congress collection</a> offers OCR text from more than 130,000 English books in compressed JSON Lines. Some works and exercises appear in multiple collections. File-level deduplication cannot eliminate overlap in content.</p>
+</section>
+<section id="papers">
+<h2>Why allocate 8.65 TB to papers?</h2>
+<p>The <a href="https://huggingface.co/datasets/secemp9/arxiv-complete">community arXiv Complete snapshot</a> provides three useful levels of access. A small index supports discovery. TeX preserves much of the written content. PDFs preserve figures, tables and layout. The archive includes multiple versions of some papers.</p>
+<table><thead><tr><th>Format</th><th>Papers</th><th>Size</th></tr></thead><tbody>
+<tr><td>Metadata</td><td>3,148,796</td><td>1.64 GB</td></tr>
+<tr><td>TeX text</td><td>2,856,227</td><td>70.27 GB</td></tr>
+<tr><td>PDFs</td><td>3,131,959</td><td>8.65 TB</td></tr></tbody></table>
+<p>Coverage counts come from the dataset author’s full audit. Sovereign reads local Parquet columns and uses paper ID bounds to narrow the search. PDF export selects the latest held version and checks the row’s SHA-256. Missing papers, mismatched versions, withdrawals and TeX extraction errors are possible. This is an independent snapshot with <a href="https://huggingface.co/datasets/secemp9/arxiv-complete/blob/main/LICENSE">mixed author licenses</a>. Check the <a href="https://info.arxiv.org/help/license/index.html">arXiv license</a> for the specific work and version before reuse.</p>
+</section>
+<section id="data">
+<h2>A smaller role for training</h2>
+<p>The first priority is to run and evaluate existing models. These collections let you trace training stages, try retrieval, test selected models, or work on a small adaptation. Pretraining a foundation model would require a separate compute and data plan.</p>
+<ul>
+<li><a href="https://huggingface.co/allenai/Olmo-3-7B-Instruct">OLMo 3</a> and <a href="https://huggingface.co/datasets/allenai/Dolci-Instruct-SFT">Dolci</a> connect original model checkpoints to instruction and preference data. The source archive includes <a href="https://github.com/allenai/OLMo-core">OLMo-core</a>, <a href="https://github.com/allenai/open-instruct">Open Instruct</a> and <a href="https://github.com/huggingface/peft">PEFT</a>.</li>
+<li><a href="https://huggingface.co/datasets/google/IFEval">IFEval</a>, <a href="https://huggingface.co/datasets/openai/gsm8k">GSM8K</a> and <a href="https://huggingface.co/datasets/BeIR/scifact">SciFact</a> support basic comparison and retrieval tests. Keep evaluation questions out of the training set.</li>
+<li><a href="https://huggingface.co/datasets/common-pile/comma_v0.1_training_dataset">Common Pile’s Comma</a> is a filtered mixture of openly licensed and public-domain sources. Each source has its own terms.</li>
+<li><a href="https://huggingface.co/datasets/HuggingFaceFW/finepdfs-edu">FinePDFs Edu</a> supplies extracted educational text in several languages. Quality scores are automated. Individual works may have different rights from the dataset as a whole.</li>
+</ul>
+</section>
+
+<section id="evidence">
+<h2>What has been checked</h2>
+<p>The December catalog records a size and SHA-256 for every file. The release process reads <a href="https://download.kiwix.org/library/library_zim.xml">Kiwix catalog entries</a> and Metalink hashes, pinned repository revisions and large-file digests, GitHub release metadata and Debian checksum lists. Small Git objects were read, compared with their Git blob IDs and hashed with SHA-256. For selected source archives and readers, the SHA-256 was calculated from the downloaded bytes.</p>
+<ul>
+<li><strong>Catalog checks</strong> — duplicate URLs and paths, sizes, safe filenames and preset totals. Range requests checked every selected ZIM, the software releases that support ranges and a representative file from each model or dataset selection. An upstream link may still change or disappear.</li>
+<li><strong>Completeness</strong> — 42 tensor indexes referenced 1,349 distinct weight files. All were present in the catalog. All 1,938 selected arXiv Parquet hashes agreed with the snapshot author’s checksum file. These checks compare metadata.</li>
+<li><strong>Linux x64 trial</strong> — resumed a partial model, downloaded all 17 trial files and verified them again from disk. The CPU model answered a simple arithmetic question, Kiwix found a Python entry and the paper tool found and exported sample text. Both local web interfaces loaded with external browser requests blocked.</li>
+<li><strong>Research archive</strong> — the reader found a title and extracted a text file and PDF from limited ranges of the published index, text and PDF shards. The extracted items matched their row hashes.</li>
+<li><strong>Limits</strong> — the 22.30 TB selection has not been downloaded end to end. Only a subset of model and software combinations was tested. Windows, macOS and Linux ARM64 builds are cross-compiled. Test your own hardware and run a full verification before relying on it.</li>
+</ul>
+<p>The <a href="/downloads/">release page</a> includes program and ZIP hashes, source code, dependency notices and standard plans. The builder trusts only its embedded catalog. A downloaded plan can select collections and cannot add commands, file paths or URLs.</p>
+</section>
+<section id="terms">
+<h2>Rights and privacy</h2>
+<p>Sovereign publishes software and a file list. It does not rehost the listed models, books, datasets or papers. A public download does not grant blanket permission for redistribution, commercial use or training. Check the applicable terms and laws where you are, including <a href="https://www.gutenberg.org/policy/permission.html">Project Gutenberg’s guidance</a>. Review older material for errors and bias. Some software, models and documents contain executable code. Inspect them before use.</p>
+<p>The picker runs locally in the browser. It uses no sign-in or analytics code. Share links store the selection in the URL fragment. The hosting service receives ordinary web requests. Downloads contact the source hosts and their mirrors, which can see requested files and your IP address. The builder does not send your local inventory to this site. The offline guide works from disk.</p>
+<p>Fonts are <a href="/fonts/saira-OFL.txt">Saira Semi Condensed</a> and <a href="/fonts/plex-OFL.txt">IBM Plex Mono</a>. The drive illustration is a conceptual render. Its platter count is illustrative.</p>
+</section>
+</div>
+<a class="primary" href="/#collections">Explore the catalog →</a>
+

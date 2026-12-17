@@ -1,0 +1,47 @@
+{
+  "id": "gemma31",
+  "title": "Gemma 4 · 31B",
+  "section": "models",
+  "tier": 2,
+  "trial": false,
+  "note": "A second larger model for general work. Unsloth Q4_K_M with vision projector.",
+  "use": "Use llama.cpp with one GGUF at a time. Budget memory above the file size for context, the runtime and your OS. Check architecture support first.",
+  "sources": [
+    {
+      "name": "unsloth/gemma-4-31B-it-GGUF",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/unsloth/gemma-4-31B-it-GGUF/tree/c1ac76e99d5513b141e8adde7288b85c3f9c32ec",
+      "version": "c1ac76e99d5513b141e8adde7288b85c3f9c32ec"
+    }
+  ],
+  "files": [
+    {
+      "path": "gemma31/gemma-4-31B-it-GGUF/README.md",
+      "sha256": "214e78a7cf8d369adbb5315142d373a4eb4a30059ff7dbc31fe435f60de3f598",
+      "size": 28499,
+      "source": 0,
+      "url": "https://huggingface.co/unsloth/gemma-4-31B-it-GGUF/resolve/c1ac76e99d5513b141e8adde7288b85c3f9c32ec/README.md"
+    },
+    {
+      "path": "gemma31/gemma-4-31B-it-GGUF/config.json",
+      "sha256": "5f4edd7da9b30a03cf3c524b66ed20d134a0dc74ed699b060bfe72d50370e417",
+      "size": 4702,
+      "source": 0,
+      "url": "https://huggingface.co/unsloth/gemma-4-31B-it-GGUF/resolve/c1ac76e99d5513b141e8adde7288b85c3f9c32ec/config.json"
+    },
+    {
+      "path": "gemma31/gemma-4-31B-it-GGUF/gemma-4-31B-it-Q4_K_M.gguf",
+      "sha256": "38bd64c852c4b460434cc7162fa9bdcf242faf86502581a754cb72956bb17f84",
+      "size": 18323733440,
+      "source": 0,
+      "url": "https://huggingface.co/unsloth/gemma-4-31B-it-GGUF/resolve/c1ac76e99d5513b141e8adde7288b85c3f9c32ec/gemma-4-31B-it-Q4_K_M.gguf"
+    },
+    {
+      "path": "gemma31/gemma-4-31B-it-GGUF/mmproj-F16.gguf",
+      "sha256": "6edcca228213c28d3567a35d22f849eea52d8360875093851959adf5d2f270eb",
+      "size": 1198957024,
+      "source": 0,
+      "url": "https://huggingface.co/unsloth/gemma-4-31B-it-GGUF/resolve/c1ac76e99d5513b141e8adde7288b85c3f9c32ec/mmproj-F16.gguf"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "whisper",
+  "title": "Speech recognition",
+  "section": "models",
+  "tier": 1,
+  "trial": false,
+  "note": "Whisper base and a quantized large-v3-turbo for transcribing audio at different speeds.",
+  "use": "Pair with whisper.cpp. Start with a short 16 kHz mono WAV and ggml-base.bin.",
+  "sources": [
+    {
+      "name": "ggerganov/whisper.cpp",
+      "rights": "mit",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/tree/5359861c739e955e79d9a303bcbc70fb988958b1",
+      "version": "5359861c739e955e79d9a303bcbc70fb988958b1"
+    }
+  ],
+  "files": [
+    {
+      "path": "whisper/whisper.cpp/README.md",
+      "sha256": "21fd967098804f33fc84e803fb0e5ab7666d71801f4027cf28a65e7af09c1758",
+      "size": 3196,
+      "source": 0,
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/README.md"
+    },
+    {
+      "path": "whisper/whisper.cpp/ggml-base.bin",
+      "sha256": "60ed5bc3dd14eea856493d334349b405782ddcaf0028d4b5df4088345fba2efe",
+      "size": 147951465,
+      "source": 0,
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-base.bin"
+    },
+    {
+      "path": "whisper/whisper.cpp/ggml-large-v3-turbo-q5_0.bin",
+      "sha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+      "size": 574041195,
+      "source": 0,
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-large-v3-turbo-q5_0.bin"
+    }
+  ]
+}

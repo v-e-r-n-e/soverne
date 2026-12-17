@@ -1,0 +1,331 @@
+{
+  "id": "training",
+  "title": "Small training sets",
+  "section": "learning",
+  "tier": 1,
+  "trial": false,
+  "note": "OpenCoder instruction stages, SmolTalk and Tülu examples for study or adaptation.",
+  "use": "Review each source license, data quality and provenance before training. Sample first. Keep a separate holdout.",
+  "sources": [
+    {
+      "name": "OpenCoder-LLM/opc-sft-stage1",
+      "rights": "mit",
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/tree/1bcab575f5e2d1c1fd6652720418524c27b3d58b",
+      "version": "1bcab575f5e2d1c1fd6652720418524c27b3d58b"
+    },
+    {
+      "name": "OpenCoder-LLM/opc-sft-stage2",
+      "rights": "mit",
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage2/tree/7d28f40d579edd7c24402d17d0c7639f991e6f8d",
+      "version": "7d28f40d579edd7c24402d17d0c7639f991e6f8d"
+    },
+    {
+      "name": "HuggingFaceTB/smol-smoltalk",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/smol-smoltalk/tree/f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc",
+      "version": "f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc"
+    },
+    {
+      "name": "allenai/tulu-3-sft-mixture",
+      "rights": "odc-by",
+      "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-mixture/tree/b14afda60f1bbebe55d5d2fa1e4df5042f97f8be",
+      "version": "b14afda60f1bbebe55d5d2fa1e4df5042f97f8be"
+    }
+  ],
+  "files": [
+    {
+      "path": "training/opc-sft-stage1/README.md",
+      "sha256": "2d0790602fa64e24ca4b57d6e1016ba53b270f2435926098c6ba0bb916879a8a",
+      "size": 3495,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/README.md"
+    },
+    {
+      "path": "training/opc-sft-stage2/README.md",
+      "sha256": "4b5b95a34036558f86654db15a2931bcd1bba8a0c12a8c92edd615766dd3bdf6",
+      "size": 4688,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage2/resolve/7d28f40d579edd7c24402d17d0c7639f991e6f8d/README.md"
+    },
+    {
+      "path": "training/smol-smoltalk/README.md",
+      "sha256": "4de8fe5ebb738a835f780332c35ec5a7dd1e8dae058308e7caa176dca6bbf808",
+      "size": 2239,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/smol-smoltalk/resolve/f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc/README.md"
+    },
+    {
+      "path": "training/tulu-3-sft-mixture/README.md",
+      "sha256": "1b6fff37d3f206b70086d9d65015a75dfb98b603a99af7330b0d44cd198464d6",
+      "size": 7707,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-mixture/resolve/b14afda60f1bbebe55d5d2fa1e4df5042f97f8be/README.md"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/filtered_infinity_instruct-00000-of-00004.parquet",
+      "sha256": "d56798b822bfcd4bd797051779f546e7c11eb6b8da38182fdfee5c575054f5a9",
+      "size": 257049293,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/filtered_infinity_instruct-00000-of-00004.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/filtered_infinity_instruct-00001-of-00004.parquet",
+      "sha256": "967e7a9d4b9bfd354b3957c574fe7cc477e291a8417f3de054ea4424a8e7e36d",
+      "size": 258130287,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/filtered_infinity_instruct-00001-of-00004.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/filtered_infinity_instruct-00002-of-00004.parquet",
+      "sha256": "622b1731c17817c038ebb6fa5f7163e9d9b5a5a0e7fe44fa2a7a1c74d333424b",
+      "size": 257603768,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/filtered_infinity_instruct-00002-of-00004.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/filtered_infinity_instruct-00003-of-00004.parquet",
+      "sha256": "44f6fdb22872c73ea56b2d1cf34035e118c35c105c4f307ce8045dc7729740c1",
+      "size": 256971446,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/filtered_infinity_instruct-00003-of-00004.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/largescale_diverse_instruct-00000-of-00013.parquet",
+      "sha256": "f555cacdcb448f8ce5bb94682618c9f193b4d9aa3f0c3aef466020d4723baa42",
+      "size": 265885851,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/largescale_diverse_instruct-00000-of-00013.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/largescale_diverse_instruct-00001-of-00013.parquet",
+      "sha256": "43d83722125e4aa74193a24d52b93aee5d48dee83fb63ae12f6eda05bc0defa3",
+      "size": 265926992,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/largescale_diverse_instruct-00001-of-00013.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/largescale_diverse_instruct-00002-of-00013.parquet",
+      "sha256": "007cbf9a5f7a621ea4503f649399247aaf198c9a2dcd069b48c0ae4eb563e7a5",
+      "size": 265784336,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/largescale_diverse_instruct-00002-of-00013.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/largescale_diverse_instruct-00003-of-00013.parquet",
+      "sha256": "efa2751ed4cf1a2f4766e9e33a439ea4d2011898f7d6301955e03ca04c559719",
+      "size": 266251083,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/largescale_diverse_instruct-00003-of-00013.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/largescale_diverse_instruct-00004-of-00013.parquet",
+      "sha256": "39e734ae340df67605a01a673b301537117d391faf2add6264cb97ecc4e70411",
+      "size": 265817911,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/largescale_diverse_instruct-00004-of-00013.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/largescale_diverse_instruct-00005-of-00013.parquet",
+      "sha256": "67aa62fd0c7c67c37941b058bfc9310846715b2708a13d549e77c4d3db865e2f",
+      "size": 266275279,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/largescale_diverse_instruct-00005-of-00013.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/largescale_diverse_instruct-00006-of-00013.parquet",
+      "sha256": "7d692a8100d9d6b6050a968ecb93962eebc812929064c644b7598e461125da4a",
+      "size": 266147959,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/largescale_diverse_instruct-00006-of-00013.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/largescale_diverse_instruct-00007-of-00013.parquet",
+      "sha256": "45c0f8e0a26d7ce4bbd6982bcaba1074267ab347d13c9bfc59aeee8dbda417e2",
+      "size": 265961161,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/largescale_diverse_instruct-00007-of-00013.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/largescale_diverse_instruct-00008-of-00013.parquet",
+      "sha256": "537a7bdbfad8b8f9d2b7780d0a139fa1cbdd88e44c69050407db09b880ec6dd8",
+      "size": 265983700,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/largescale_diverse_instruct-00008-of-00013.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/largescale_diverse_instruct-00009-of-00013.parquet",
+      "sha256": "c745ea81fd2677a0721fbbf2cc6ca6b7c8098a1b4e4f68a0ba62339497843e40",
+      "size": 265546157,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/largescale_diverse_instruct-00009-of-00013.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/largescale_diverse_instruct-00010-of-00013.parquet",
+      "sha256": "cf83fd037b04be916e81a3ea6b18cc649a27c0f5db09815b7538a19ff19174f5",
+      "size": 265800342,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/largescale_diverse_instruct-00010-of-00013.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/largescale_diverse_instruct-00011-of-00013.parquet",
+      "sha256": "b3bd942e585b949f87cdd120c3b9bd049ae953d054fb1af26150bf6cd75ce14d",
+      "size": 266229360,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/largescale_diverse_instruct-00011-of-00013.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/largescale_diverse_instruct-00012-of-00013.parquet",
+      "sha256": "d226750a8764e0042ea91b70586f2a9d3be9ff53206b6d502794937bccd05f79",
+      "size": 266173888,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/largescale_diverse_instruct-00012-of-00013.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/realuser_instruct-00000-of-00005.parquet",
+      "sha256": "2e8274addc44d5d3b6ebf896685678ae5d4e84e8ecb53fc32c725ba55ca4a21a",
+      "size": 223995839,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/realuser_instruct-00000-of-00005.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/realuser_instruct-00001-of-00005.parquet",
+      "sha256": "7c435c4a6cf2cedb1995b150bafe536d2f36a50bf66b9d1404ef3c5156962844",
+      "size": 223655291,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/realuser_instruct-00001-of-00005.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/realuser_instruct-00002-of-00005.parquet",
+      "sha256": "ea97041ee1f02a8e79c776d8613d41d4f90fb6caec9462469fb335cd3492d40e",
+      "size": 224081870,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/realuser_instruct-00002-of-00005.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/realuser_instruct-00003-of-00005.parquet",
+      "sha256": "f19f541c01ab4dbc016eb6169b409e3f48fda58b32c5605a1b7b8f8350869575",
+      "size": 224437254,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/realuser_instruct-00003-of-00005.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage1/data/realuser_instruct-00004-of-00005.parquet",
+      "sha256": "5cb1a39fb623332b25ffc990b48f97c18ac11628cb7c06ee81f58c012cf1a0a5",
+      "size": 223222289,
+      "source": 0,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/resolve/1bcab575f5e2d1c1fd6652720418524c27b3d58b/data/realuser_instruct-00004-of-00005.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage2/educational_instruct/train-00000-of-00001.parquet",
+      "sha256": "59cc262e240140ca265655a8d14d2a0f28139164a8e532294308692408095759",
+      "size": 53572508,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage2/resolve/7d28f40d579edd7c24402d17d0c7639f991e6f8d/educational_instruct/train-00000-of-00001.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage2/evol_instruct/train-00000-of-00001.parquet",
+      "sha256": "e59784400ca4ba258a84c2bc04d88048cc7b6a26a6cd97692f287ba03a1a1fa7",
+      "size": 136572932,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage2/resolve/7d28f40d579edd7c24402d17d0c7639f991e6f8d/evol_instruct/train-00000-of-00001.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage2/mceval_instruct/train-00000-of-00001.parquet",
+      "sha256": "ffcc25737a7c883b5d95c149ec1fe68ad3a1559fdd73d539bb5dc37c6b128ba2",
+      "size": 61181633,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage2/resolve/7d28f40d579edd7c24402d17d0c7639f991e6f8d/mceval_instruct/train-00000-of-00001.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage2/package_instruct/train-00000-of-00002.parquet",
+      "sha256": "61a371eb5097af4ecba948e3610b8efda32cde3f67cf819dfdf0304f4f0879d8",
+      "size": 132493300,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage2/resolve/7d28f40d579edd7c24402d17d0c7639f991e6f8d/package_instruct/train-00000-of-00002.parquet"
+    },
+    {
+      "path": "training/opc-sft-stage2/package_instruct/train-00001-of-00002.parquet",
+      "sha256": "0ca80957524d41676243250d1dc6b42af470f20b51e2e0d93a813d61b6d44af4",
+      "size": 153557711,
+      "source": 1,
+      "url": "https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage2/resolve/7d28f40d579edd7c24402d17d0c7639f991e6f8d/package_instruct/train-00001-of-00002.parquet"
+    },
+    {
+      "path": "training/smol-smoltalk/data/test-00000-of-00001.parquet",
+      "sha256": "be6773dcce145f3918ff14237b1f765affa427b0b13f6a02d397e665ac908b9a",
+      "size": 48177022,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/smol-smoltalk/resolve/f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc/data/test-00000-of-00001.parquet"
+    },
+    {
+      "path": "training/smol-smoltalk/data/train-00000-of-00004.parquet",
+      "sha256": "498cd4580014f42c40cfde066573564ed28e3e1548a5566715b615f5ea932856",
+      "size": 229710350,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/smol-smoltalk/resolve/f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc/data/train-00000-of-00004.parquet"
+    },
+    {
+      "path": "training/smol-smoltalk/data/train-00001-of-00004.parquet",
+      "sha256": "5412c03df579fc7dd7d06c7f5249627d99d0621882fb8f2cd5c13582eb2a80f6",
+      "size": 230298184,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/smol-smoltalk/resolve/f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc/data/train-00001-of-00004.parquet"
+    },
+    {
+      "path": "training/smol-smoltalk/data/train-00002-of-00004.parquet",
+      "sha256": "aefcac6571abf275b4e1629baa01f326c0fe279d35cd0349b7439319923815a7",
+      "size": 230587255,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/smol-smoltalk/resolve/f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc/data/train-00002-of-00004.parquet"
+    },
+    {
+      "path": "training/smol-smoltalk/data/train-00003-of-00004.parquet",
+      "sha256": "c15edfca888c9924a626dad7b7f4e9f08d8f406f997ac13be46bc9be0a6192db",
+      "size": 231879938,
+      "source": 2,
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/smol-smoltalk/resolve/f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc/data/train-00003-of-00004.parquet"
+    },
+    {
+      "path": "training/tulu-3-sft-mixture/data/train-00000-of-00006.parquet",
+      "sha256": "41d4524345443ccca4202df2f01d84d84371afcde36f637178e0e2bcd14f79c7",
+      "size": 361046463,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-mixture/resolve/b14afda60f1bbebe55d5d2fa1e4df5042f97f8be/data/train-00000-of-00006.parquet"
+    },
+    {
+      "path": "training/tulu-3-sft-mixture/data/train-00001-of-00006.parquet",
+      "sha256": "c612164eabfacb99e37de582bf91712f878602755cf87daaa514bdeebec71f56",
+      "size": 477019443,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-mixture/resolve/b14afda60f1bbebe55d5d2fa1e4df5042f97f8be/data/train-00001-of-00006.parquet"
+    },
+    {
+      "path": "training/tulu-3-sft-mixture/data/train-00002-of-00006.parquet",
+      "sha256": "e15d19cb441578dacefa251e18023e2612497eaead1191c8b31acebf1a45260b",
+      "size": 146926607,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-mixture/resolve/b14afda60f1bbebe55d5d2fa1e4df5042f97f8be/data/train-00002-of-00006.parquet"
+    },
+    {
+      "path": "training/tulu-3-sft-mixture/data/train-00003-of-00006.parquet",
+      "sha256": "b9e312d1a0e777a3a64450cb89d2e28116ef96b4f85875157deddc811599be79",
+      "size": 162138577,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-mixture/resolve/b14afda60f1bbebe55d5d2fa1e4df5042f97f8be/data/train-00003-of-00006.parquet"
+    },
+    {
+      "path": "training/tulu-3-sft-mixture/data/train-00004-of-00006.parquet",
+      "sha256": "44ddad0bc45d272c4be32bd78a1473c0902e153d42178366414e0532ab29dd27",
+      "size": 149552548,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-mixture/resolve/b14afda60f1bbebe55d5d2fa1e4df5042f97f8be/data/train-00004-of-00006.parquet"
+    },
+    {
+      "path": "training/tulu-3-sft-mixture/data/train-00005-of-00006.parquet",
+      "sha256": "244ec7ec0591fc67553ca0c9f42a0cba2b34a100438369bd323267a93b3b34ca",
+      "size": 116271230,
+      "source": 3,
+      "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-mixture/resolve/b14afda60f1bbebe55d5d2fa1e4df5042f97f8be/data/train-00005-of-00006.parquet"
+    }
+  ]
+}

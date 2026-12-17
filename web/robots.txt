@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://sovereign.verne.sh/sitemap.xml
+

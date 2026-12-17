@@ -1,0 +1,82 @@
+{
+  "id": "wiki-sr",
+  "title": "Serbian reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Serbian with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "wikibooks_sr_all wikipedia_sr_all wikisource_sr_all wiktionary_sr_all Викизворник Викикњиге Википедија Викиречник",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_sr_all_maxi_2026-10.zim"
+      ],
+      "name": "Викикњиге",
+      "path": "wiki-sr/wikibooks_sr_all_maxi_2026-10.zim",
+      "sha256": "237d8273ebdd25412b0b8c3cce14d02aca3dd42fa1280d939953d52d2257420d",
+      "size": 17552931,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_sr_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_sr_all_maxi_2026-12.zim"
+      ],
+      "name": "Википедија",
+      "path": "wiki-sr/wikipedia_sr_all_maxi_2026-12.zim",
+      "sha256": "d4b835806fb974d1c71f5994bd22ea0d6e0a6fd53d0ae529e3549562a65712d3",
+      "size": 12095754593,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_sr_all_maxi_2026-12.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_sr_all_maxi_2026-10.zim"
+      ],
+      "name": "Викизворник",
+      "path": "wiki-sr/wikisource_sr_all_maxi_2026-10.zim",
+      "sha256": "79398ef999bbdc897f5cb4986f4e9466e213db41244fa68bfea99b7e4492245c",
+      "size": 153479542,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_sr_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_sr_all_nopic_2026-10.zim"
+      ],
+      "name": "Викиречник",
+      "path": "wiki-sr/wiktionary_sr_all_nopic_2026-10.zim",
+      "sha256": "3b36424f8affb8931752fbe34a8d40a862b9e3d10283c654714ee384b2dc494d",
+      "size": 359898602,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_sr_all_nopic_2026-10.zim"
+    }
+  ]
+}

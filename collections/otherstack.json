@@ -1,0 +1,416 @@
+{
+  "id": "otherstack",
+  "title": "Specialist questions",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Mathematics, physics, computing, statistics, travel and other specialist Stack Exchange communities.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "3D Printing Q&A 3dprinting.stackexchange.com_en_all Academia Q&A Amateur Radio Q&A Android Enthusiasts Q&A Apple Q&A Arts & Crafts Q&A Astronomy Q&A Aviation Q&A Blender Q&A Code Review Q&A Computational Science Q&A Computer Science Q&A Cross Validated Data Science Q&A Database Administrators Q&A DevOps Q&A Earth Science Q&A English Language & Usage Q&A English Language Learners Q&A Geographic Information Systems Graphic Design Q&A History Q&A Law Q&A Linguistics Q&A Mathematics Q&A Music: Practice & Theory Personal Finance & Money Q&A Philosophy Q&A Physics Q&A Retrocomputing Q&A Robotics Q&A Software Engineering Q&A TeX - LaTeX Q&A The Great Outdoors Q&A Theoretical Computer Science Travel Q&A academia.stackexchange.com_en_all android.stackexchange.com_en_all apple.stackexchange.com_en_all astronomy.stackexchange.com_en_all aviation.stackexchange.com_en_all blender.stackexchange.com_en_all codereview.stackexchange.com_en_all crafts.stackexchange.com_en_all cs.stackexchange.com_en_all cstheory.stackexchange.com_en_all datascience.stackexchange.com_en_all dba.stackexchange.com_en_all devops.stackexchange.com_en_all earthscience.stackexchange.com_en_all ell.stackexchange.com_en_all english.stackexchange.com_en_all gis.stackexchange.com_en_all graphicdesign.stackexchange.com_en_all ham.stackexchange.com_en_all history.stackexchange.com_en_all law.stackexchange.com_en_all linguistics.stackexchange.com_en_all math.stackexchange.com_en_all money.stackexchange.com_en_all music.stackexchange.com_en_all outdoors.stackexchange.com_en_all philosophy.stackexchange.com_en_all physics.stackexchange.com_en_all retrocomputing.stackexchange.com_en_all robotics.stackexchange.com_en_all scicomp.stackexchange.com_en_all softwareengineering.stackexchange.com_en_all stats.stackexchange.com_en_all tex.stackexchange.com_en_all travel.stackexchange.com_en_all",
+  "sources": [
+    {
+      "name": "Kiwix / stack_exchange",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/stack_exchange/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/3dprinting.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "3D Printing Q&A",
+      "path": "otherstack/3dprinting.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "97be8fa0145f9940dc40da7faea17f99aa8f88fc9d0b7d675249aa83c9ded378",
+      "size": 120337699,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/3dprinting.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/academia.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Academia Q&A",
+      "path": "otherstack/academia.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "c217ae3396939f4bdfcb71b17dc6f6ae745be58e52c903441d4c3c2a12d29b47",
+      "size": 294331886,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/academia.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/android.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Android Enthusiasts Q&A",
+      "path": "otherstack/android.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "33ee7b1b3a08328c0700ba5518ab8c73588d41e7e4629c886f32357fbc826342",
+      "size": 412511918,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/android.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/apple.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Apple Q&A",
+      "path": "otherstack/apple.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "ea6901c9c79ff37d46b2b1bad68b7ff79db1c8b024967b6505e8e55e87a24834",
+      "size": 1195599014,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/apple.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/astronomy.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Astronomy Q&A",
+      "path": "otherstack/astronomy.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "ec56939c346c0488665d0ff101003440aa560865a1af53e0dd53fcfd96d4f39b",
+      "size": 196608868,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/astronomy.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/aviation.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Aviation Q&A",
+      "path": "otherstack/aviation.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "31e9c2c9bb1955a64158d2fbe4db20f1bb3b5ece5ccc30ff7a9c46e8bc6f64f3",
+      "size": 510507366,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/aviation.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/blender.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Blender Q&A",
+      "path": "otherstack/blender.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "010e89acad8e7be4d30e24c019659ffe21138288ae94da621a730c7e1e350ab1",
+      "size": 2869368403,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/blender.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/codereview.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Code Review Q&A",
+      "path": "otherstack/codereview.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "487279792d4f6e71312aa3aae2bba2bd11bf9973d177a88b49d85d451d25e0e8",
+      "size": 553608912,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/codereview.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/crafts.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Arts & Crafts Q&A",
+      "path": "otherstack/crafts.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "048e7ef82c92b08eab684b5436127b7dd2ff0fd945da7034ff36457253b4fb35",
+      "size": 58532200,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/crafts.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/cs.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Computer Science Q&A",
+      "path": "otherstack/cs.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "da38ae0389fe56d229382da09654b2a7e14ba1a133e628e34e501c2693dc0f9b",
+      "size": 276947968,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/cs.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/cstheory.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Theoretical Computer Science",
+      "path": "otherstack/cstheory.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "162d03d64f1c296e12d898c8a6a59f3958b3738f173ae0ab2f2002c1b89d2660",
+      "size": 74795216,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/cstheory.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/datascience.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Data Science Q&A",
+      "path": "otherstack/datascience.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "b593334258dce3f76b0eb0afe74da4e8185c3f7f9b1879463ab480195bc62908",
+      "size": 273030292,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/datascience.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/dba.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Database Administrators Q&A",
+      "path": "otherstack/dba.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "8c36390057833749759a4340776cfab169fde7dd7f84b6da3401ccd126bec8bf",
+      "size": 702455981,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/dba.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/devops.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "DevOps Q&A",
+      "path": "otherstack/devops.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "b1ae61dd845051cbd2c0144634369c9380bcf6c14dff562152b33e83e7b37d6a",
+      "size": 34069127,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/devops.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/earthscience.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Earth Science Q&A",
+      "path": "otherstack/earthscience.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "af63d199e3ec876a31d2a9fdd335853acc1655ff73995854f488d03402f55c72",
+      "size": 132908100,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/earthscience.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/ell.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "English Language Learners Q&A",
+      "path": "otherstack/ell.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "e5dd3b5f404b4a715b9ada21816ee96aa30d994a57d687bae007164fa72a3926",
+      "size": 475144163,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/ell.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/english.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "English Language & Usage Q&A",
+      "path": "otherstack/english.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "34ed3eee2203b69b7813c7789c0f6f005da3aeb772b49f20e4e96cc17c9ccc9e",
+      "size": 774321256,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/english.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/gis.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Geographic Information Systems",
+      "path": "otherstack/gis.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "c94de77b751be71081679ec2400db0c7099ba3ef8a0d4a88a8544ccbc3be5238",
+      "size": 2135327626,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/gis.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/graphicdesign.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Graphic Design Q&A",
+      "path": "otherstack/graphicdesign.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "39af5785949ed66890005ff622de58cc36fc4d37539d2a37bd63fef4bf40466f",
+      "size": 930550777,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/graphicdesign.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/ham.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Amateur Radio Q&A",
+      "path": "otherstack/ham.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "cb8a0cd7ae0078279ace1cd2a05e60505aa2494c29e82dac1942bf4cd54fcf9c",
+      "size": 77108284,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/ham.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/history.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "History Q&A",
+      "path": "otherstack/history.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "a02c7ff89806a685e3adc2aa5220d5c6b7b500fb33e25d25af533403e37f8b9f",
+      "size": 324035235,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/history.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/law.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Law Q&A",
+      "path": "otherstack/law.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "87e5242718014a6b28e7e11e9192ef4b2e7d08365336c75070815475e58eb7f7",
+      "size": 187221476,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/law.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/linguistics.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Linguistics Q&A",
+      "path": "otherstack/linguistics.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "c5801069035bd2c1da119212384c0ef0e2e7d381c269886508aba1025b270929",
+      "size": 87012597,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/linguistics.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/math.stackexchange.com_en_all_2026-08.zim"
+      ],
+      "name": "Mathematics Q&A",
+      "path": "otherstack/math.stackexchange.com_en_all_2026-08.zim",
+      "sha256": "9b06975bba543aa5fd4a0ff82497349c061aacde394a0d2120c6898271063238",
+      "size": 7417271999,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/math.stackexchange.com_en_all_2026-08.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/money.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Personal Finance & Money Q&A",
+      "path": "otherstack/money.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "6a4a4b96b7856e46f3c1d368ca44b5e8036497b7fab64efc2ed3e90a81e80b94",
+      "size": 254194306,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/money.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/music.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Music: Practice & Theory",
+      "path": "otherstack/music.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "7922fc6699ae617312657ce7b84211338e1c4cca639e472a5ce200d3d7bb31e0",
+      "size": 345164234,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/music.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/outdoors.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "The Great Outdoors Q&A",
+      "path": "otherstack/outdoors.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "73752057bd2253af6cf80c69caf0def158bcf378188f0fbc7ab8ed07bbbe9bc5",
+      "size": 141820374,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/outdoors.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/philosophy.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Philosophy Q&A",
+      "path": "otherstack/philosophy.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "4a3026b40978d5344ebd322ce8eb4968a2acbf4f6ca09efcce3b08bfec4a8a51",
+      "size": 219115198,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/philosophy.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/physics.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Physics Q&A",
+      "path": "otherstack/physics.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "1f1767bcca84d5af7c8fb44d2e45c6fc1a28117b33bc5aa75f55cff9e4d3735e",
+      "size": 1839301288,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/physics.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/retrocomputing.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Retrocomputing Q&A",
+      "path": "otherstack/retrocomputing.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "7762074421e410a83af83fb425f6990d45afa7bfff06568ec70d596cf978f9dc",
+      "size": 125769870,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/retrocomputing.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/robotics.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Robotics Q&A",
+      "path": "otherstack/robotics.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "8a8bda0df9ffa7390d9637f13ae94a3832901bb13824a05cd8ba1d5a19473493",
+      "size": 243376583,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/robotics.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/scicomp.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Computational Science Q&A",
+      "path": "otherstack/scicomp.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "29a8ff8dda8ec0cdd1b8ce6f469a54ca6d9de6eaf9c6d3e9a2c564aec050ae2c",
+      "size": 98638355,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/scicomp.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/softwareengineering.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Software Engineering Q&A",
+      "path": "otherstack/softwareengineering.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "dd188889ff8d7df9db27115c1349ea079ccd620930a3e37045e3b5c9965ba4b8",
+      "size": 479853081,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/softwareengineering.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/stats.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Cross Validated",
+      "path": "otherstack/stats.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "05b8d78578f89026e447e09182e97982aa9a08fa31cf6adcf443508cf5d5652f",
+      "size": 1639566271,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/stats.stackexchange.com_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/tex.stackexchange.com_en_all_2026-08.zim"
+      ],
+      "name": "TeX - LaTeX Q&A",
+      "path": "otherstack/tex.stackexchange.com_en_all_2026-08.zim",
+      "sha256": "06de3093db22e5c7c23e84d12d27c365794a01ed3a4e71894bbee1d7e19386c9",
+      "size": 4535082593,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/tex.stackexchange.com_en_all_2026-08.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/stack_exchange/travel.stackexchange.com_en_all_2026-10.zim"
+      ],
+      "name": "Travel Q&A",
+      "path": "otherstack/travel.stackexchange.com_en_all_2026-10.zim",
+      "sha256": "55c364aac731f67070eba59bc68033a32e57ba04280348a466843999174e8697",
+      "size": 462009141,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/stack_exchange/travel.stackexchange.com_en_all_2026-10.zim"
+    }
+  ]
+}

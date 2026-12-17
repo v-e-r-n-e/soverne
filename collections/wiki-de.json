@@ -1,0 +1,99 @@
+{
+  "id": "wiki-de",
+  "title": "German reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in German with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "Wikibooks Wikipedia Wikisource Wikivoyage Wiktionary wikibooks_de_all wikipedia_de_all wikisource_de_all wikivoyage_de_all wiktionary_de_all",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikivoyage",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikivoyage/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_de_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikibooks",
+      "path": "wiki-de/wikibooks_de_all_maxi_2026-10.zim",
+      "sha256": "246bca8ecafe57b266cf4c2c3d3cf2a0dbc768538d43f36baf5e67a616e36997",
+      "size": 3367022110,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_de_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_de_all_maxi_2026-12.zim"
+      ],
+      "name": "Wikipedia",
+      "path": "wiki-de/wikipedia_de_all_maxi_2026-12.zim",
+      "sha256": "9a13886378cc864d834cc55fdaa7703044ca6fd08bd71e4b931716782d73bdd0",
+      "size": 50179759187,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_de_all_maxi_2026-12.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_de_all_maxi_2026-09.zim"
+      ],
+      "name": "Wikisource",
+      "path": "wiki-de/wikisource_de_all_maxi_2026-09.zim",
+      "sha256": "985051c4be1b9f4542dc754f2ecf814d514ac89824f113e971264dbbd4a4c484",
+      "size": 2577433876,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_de_all_maxi_2026-09.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikivoyage/wikivoyage_de_all_maxi_2026-10.zim"
+      ],
+      "name": "Wikivoyage",
+      "path": "wiki-de/wikivoyage_de_all_maxi_2026-10.zim",
+      "sha256": "5b80edd941f4a5525cdb9156f353dbc57b0c55b9d18f3aad16d7ab63ac433ab0",
+      "size": 1124286701,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wikivoyage/wikivoyage_de_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_de_all_nopic_2026-10a.zim"
+      ],
+      "name": "Wiktionary",
+      "path": "wiki-de/wiktionary_de_all_nopic_2026-10a.zim",
+      "sha256": "042342c4a9e16a01c81f94bb2971966020bfd2fee2051017a5f5a9d7d1773b57",
+      "size": 1603897031,
+      "source": 4,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_de_all_nopic_2026-10a.zim"
+    }
+  ]
+}

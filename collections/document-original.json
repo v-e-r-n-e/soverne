@@ -1,0 +1,512 @@
+{
+  "id": "document-original",
+  "title": "Document models",
+  "section": "weights",
+  "tier": 2,
+  "trial": false,
+  "note": "Preserve several architectures for document layout and OCR. Includes PaddleOCR, olmOCR, Docling and GLM-OCR.",
+  "use": "Keep the source card, tokenizer and configs together. Rehearse with a compatible runtime and your own dependency cache. Downloaded code is never executed by Sovereign.",
+  "sources": [
+    {
+      "name": "PaddlePaddle/PP-DocLayoutV3",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/PaddlePaddle/PP-DocLayoutV3/tree/241f8bdfc77a7c7bee915a5057aaee58c235a8d3",
+      "version": "241f8bdfc77a7c7bee915a5057aaee58c235a8d3"
+    },
+    {
+      "name": "PaddlePaddle/PaddleOCR-VL-1.6",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/tree/806a2faf97cd343d5b5072a34f38bcb8dc3fe2be",
+      "version": "806a2faf97cd343d5b5072a34f38bcb8dc3fe2be"
+    },
+    {
+      "name": "allenai/olmOCR-2-7B-1025",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/tree/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e",
+      "version": "7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e"
+    },
+    {
+      "name": "ibm-granite/granite-docling-258M",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-258M/tree/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a",
+      "version": "cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a"
+    },
+    {
+      "name": "zai-org/GLM-OCR",
+      "rights": "mit",
+      "url": "https://huggingface.co/zai-org/GLM-OCR/tree/2e85a62840ccac27daa451df36c736c4636b8628",
+      "version": "2e85a62840ccac27daa451df36c736c4636b8628"
+    }
+  ],
+  "files": [
+    {
+      "path": "document-original/GLM-OCR/README.md",
+      "sha256": "172334449c3df98650bc9a42781c254c64c9d466b440e2ca8ce31f99829212b2",
+      "size": 6795,
+      "source": 4,
+      "url": "https://huggingface.co/zai-org/GLM-OCR/resolve/2e85a62840ccac27daa451df36c736c4636b8628/README.md"
+    },
+    {
+      "path": "document-original/GLM-OCR/chat_template.jinja",
+      "sha256": "062e7ee4cc8defa88a5938b5d456dc60366ffd80647f918946ee747bf09ddc7c",
+      "size": 4606,
+      "source": 4,
+      "url": "https://huggingface.co/zai-org/GLM-OCR/resolve/2e85a62840ccac27daa451df36c736c4636b8628/chat_template.jinja"
+    },
+    {
+      "path": "document-original/GLM-OCR/config.json",
+      "sha256": "ad537817b2becde827cbb23569a1dd83a352ee64cc34ce751a4ef000ecce4b5f",
+      "size": 1737,
+      "source": 4,
+      "url": "https://huggingface.co/zai-org/GLM-OCR/resolve/2e85a62840ccac27daa451df36c736c4636b8628/config.json"
+    },
+    {
+      "path": "document-original/GLM-OCR/generation_config.json",
+      "sha256": "4e2a3412f65b2a21d315d928986c55723d3e60dfb92c3982a5b9fd56835b0aa5",
+      "size": 165,
+      "source": 4,
+      "url": "https://huggingface.co/zai-org/GLM-OCR/resolve/2e85a62840ccac27daa451df36c736c4636b8628/generation_config.json"
+    },
+    {
+      "path": "document-original/GLM-OCR/preprocessor_config.json",
+      "sha256": "02cc50c36240882ae35e8cd4077a25a379664108185d728d261cb785aefeccff",
+      "size": 367,
+      "source": 4,
+      "url": "https://huggingface.co/zai-org/GLM-OCR/resolve/2e85a62840ccac27daa451df36c736c4636b8628/preprocessor_config.json"
+    },
+    {
+      "path": "document-original/GLM-OCR/processor_config.json",
+      "sha256": "a56fbd559186fefd6c22a3acc6a393a18a9fe52c264692a122a143d24042112b",
+      "size": 1334,
+      "source": 4,
+      "url": "https://huggingface.co/zai-org/GLM-OCR/resolve/2e85a62840ccac27daa451df36c736c4636b8628/processor_config.json"
+    },
+    {
+      "path": "document-original/GLM-OCR/tokenizer_config.json",
+      "sha256": "95abd49942be9cdc6e2653528aed7b4c1cb9e180828421d3488ab38da3057016",
+      "size": 1138,
+      "source": 4,
+      "url": "https://huggingface.co/zai-org/GLM-OCR/resolve/2e85a62840ccac27daa451df36c736c4636b8628/tokenizer_config.json"
+    },
+    {
+      "path": "document-original/PP-DocLayoutV3/README.md",
+      "sha256": "08b60d8d7a14ddfbe29bcef9e2c2c75bf012bb0412f4e41a2bdfe5687a741dc7",
+      "size": 12092,
+      "source": 0,
+      "url": "https://huggingface.co/PaddlePaddle/PP-DocLayoutV3/resolve/241f8bdfc77a7c7bee915a5057aaee58c235a8d3/README.md"
+    },
+    {
+      "path": "document-original/PP-DocLayoutV3/inference.json",
+      "sha256": "2b68367c5b312a03de5a6e1642c597c8f95165a7e40cd59c6700cf4a5042f4fd",
+      "size": 1196890,
+      "source": 0,
+      "url": "https://huggingface.co/PaddlePaddle/PP-DocLayoutV3/resolve/241f8bdfc77a7c7bee915a5057aaee58c235a8d3/inference.json"
+    },
+    {
+      "path": "document-original/PP-DocLayoutV3/inference.yml",
+      "sha256": "506fcfac13b3b546ae40d7886b44126420f392adb694e3f8bb6a6286a1f90fdc",
+      "size": 1482,
+      "source": 0,
+      "url": "https://huggingface.co/PaddlePaddle/PP-DocLayoutV3/resolve/241f8bdfc77a7c7bee915a5057aaee58c235a8d3/inference.yml"
+    },
+    {
+      "path": "document-original/PaddleOCR-VL-1.6/LICENSE",
+      "sha256": "b8c4d7deccd236af023af1c88c4d4e8f0fc2f41914e0fb23a3ec9678fb5a8456",
+      "size": 11376,
+      "source": 1,
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/resolve/806a2faf97cd343d5b5072a34f38bcb8dc3fe2be/LICENSE"
+    },
+    {
+      "path": "document-original/PaddleOCR-VL-1.6/README.md",
+      "sha256": "d6c5b77a660577f6e18021defccd835bdc93a8c6538f5a479d597f3e94288abf",
+      "size": 21424,
+      "source": 1,
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/resolve/806a2faf97cd343d5b5072a34f38bcb8dc3fe2be/README.md"
+    },
+    {
+      "path": "document-original/PaddleOCR-VL-1.6/added_tokens.json",
+      "sha256": "f59f889088e0fe21c523e7cf121bb6dca3b0bb148cb7159fbb4572c74dfc5644",
+      "size": 25381,
+      "source": 1,
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/resolve/806a2faf97cd343d5b5072a34f38bcb8dc3fe2be/added_tokens.json"
+    },
+    {
+      "path": "document-original/PaddleOCR-VL-1.6/chat_template.jinja",
+      "sha256": "2f27812dab7f333e471884e0c803d807f11953d5453140dfb1aaba234f872bc8",
+      "size": 1474,
+      "source": 1,
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/resolve/806a2faf97cd343d5b5072a34f38bcb8dc3fe2be/chat_template.jinja"
+    },
+    {
+      "path": "document-original/PaddleOCR-VL-1.6/config.json",
+      "sha256": "84821ebfdaf43b9ecf3d0839546dcc03f9dbbac655ad5700b67c7accf6179e02",
+      "size": 2155,
+      "source": 1,
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/resolve/806a2faf97cd343d5b5072a34f38bcb8dc3fe2be/config.json"
+    },
+    {
+      "path": "document-original/PaddleOCR-VL-1.6/configuration_paddleocr_vl.py",
+      "sha256": "753dd93654c3a9c8c85a3eaee1e3092dd12591b0f2dce0305e1abfb7a41ff160",
+      "size": 8104,
+      "source": 1,
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/resolve/806a2faf97cd343d5b5072a34f38bcb8dc3fe2be/configuration_paddleocr_vl.py"
+    },
+    {
+      "path": "document-original/PaddleOCR-VL-1.6/generation_config.json",
+      "sha256": "a6701d78ab3b4d972307cdec3b69d4c13f46e0d5140514f50ab7d84259324b94",
+      "size": 133,
+      "source": 1,
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/resolve/806a2faf97cd343d5b5072a34f38bcb8dc3fe2be/generation_config.json"
+    },
+    {
+      "path": "document-original/PaddleOCR-VL-1.6/image_processing_paddleocr_vl.py",
+      "sha256": "a4fa521b9cb16e207f94b7f2d16427771776dfc634420d319fc4916ee58049ec",
+      "size": 25032,
+      "source": 1,
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/resolve/806a2faf97cd343d5b5072a34f38bcb8dc3fe2be/image_processing_paddleocr_vl.py"
+    },
+    {
+      "path": "document-original/PaddleOCR-VL-1.6/inference.yml",
+      "sha256": "1587aece2d6442366efce34161d5f7d5f67f09ebfbf043168e5fade892c2780e",
+      "size": 43,
+      "source": 1,
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/resolve/806a2faf97cd343d5b5072a34f38bcb8dc3fe2be/inference.yml"
+    },
+    {
+      "path": "document-original/PaddleOCR-VL-1.6/modeling_paddleocr_vl.py",
+      "sha256": "4b2f0c894be95b48fa6dcf18745b8307efe1290725a258f65c6c8b503b69c060",
+      "size": 110957,
+      "source": 1,
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/resolve/806a2faf97cd343d5b5072a34f38bcb8dc3fe2be/modeling_paddleocr_vl.py"
+    },
+    {
+      "path": "document-original/PaddleOCR-VL-1.6/preprocessor_config.json",
+      "sha256": "111872ab1e8bb7fd040ac5087bfced7ab8f011f02139b088cba294964c3b1d0e",
+      "size": 641,
+      "source": 1,
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/resolve/806a2faf97cd343d5b5072a34f38bcb8dc3fe2be/preprocessor_config.json"
+    },
+    {
+      "path": "document-original/PaddleOCR-VL-1.6/processing_paddleocr_vl.py",
+      "sha256": "e29cb1e5f275f2bd3ce051bd5c9983a33894e693b2823a0e13d4c07c8c4f9e13",
+      "size": 12253,
+      "source": 1,
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/resolve/806a2faf97cd343d5b5072a34f38bcb8dc3fe2be/processing_paddleocr_vl.py"
+    },
+    {
+      "path": "document-original/PaddleOCR-VL-1.6/processor_config.json",
+      "sha256": "1568858960a9760c54431dae693a6152e601ff55cdf6d2eab97a4a99958faea0",
+      "size": 137,
+      "source": 1,
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/resolve/806a2faf97cd343d5b5072a34f38bcb8dc3fe2be/processor_config.json"
+    },
+    {
+      "path": "document-original/PaddleOCR-VL-1.6/special_tokens_map.json",
+      "sha256": "d3a125c03103deb2acaf7730791bdbbf196f620e5a2213b664511ff9b4b25bab",
+      "size": 1151,
+      "source": 1,
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/resolve/806a2faf97cd343d5b5072a34f38bcb8dc3fe2be/special_tokens_map.json"
+    },
+    {
+      "path": "document-original/PaddleOCR-VL-1.6/tokenizer.model",
+      "sha256": "34ef7db83df785924fb83d7b887b6e822a031c56e15cff40aaf9b982988180df",
+      "size": 1614363,
+      "source": 1,
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/resolve/806a2faf97cd343d5b5072a34f38bcb8dc3fe2be/tokenizer.model"
+    },
+    {
+      "path": "document-original/PaddleOCR-VL-1.6/tokenizer_config.json",
+      "sha256": "1f979337347cc0cb72a6282d8a23ed183539aa81a87a906f022aee2bab83c7c5",
+      "size": 186947,
+      "source": 1,
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/resolve/806a2faf97cd343d5b5072a34f38bcb8dc3fe2be/tokenizer_config.json"
+    },
+    {
+      "path": "document-original/granite-docling-258M/README.md",
+      "sha256": "2dd2ccb1b2370eac3864049d3573cf13959941d54147c15e49754094eee5477e",
+      "size": 21808,
+      "source": 3,
+      "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/README.md"
+    },
+    {
+      "path": "document-original/granite-docling-258M/added_tokens.json",
+      "sha256": "882e49757a3bea90e00df1d2dc8c18b2b526ff77380db20439feeb1f053a63cd",
+      "size": 35,
+      "source": 3,
+      "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/added_tokens.json"
+    },
+    {
+      "path": "document-original/granite-docling-258M/assets/granite_docling_split_page.png",
+      "sha256": "a1bd51ff1cea9daabc7f00522c7cc4b5905fa5cd3f67c40d0d707ee0686ce94b",
+      "size": 2321944,
+      "source": 3,
+      "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/assets/granite_docling_split_page.png"
+    },
+    {
+      "path": "document-original/granite-docling-258M/assets/new_arxiv.png",
+      "sha256": "15e72aca956d9e796788eaa4b0debb9ae988ca7a9637ae3b6df1e6ce671d73d0",
+      "size": 523477,
+      "source": 3,
+      "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/assets/new_arxiv.png"
+    },
+    {
+      "path": "document-original/granite-docling-258M/chat_template.jinja",
+      "sha256": "a4b0bf4348b014acca131da664d05b61e39d5dc8af980f1913846a57ccc6d289",
+      "size": 588,
+      "source": 3,
+      "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/chat_template.jinja"
+    },
+    {
+      "path": "document-original/granite-docling-258M/config.json",
+      "sha256": "4fbb5d2ad9549663e5740b36a5f45cb3d861d20d2e1c158af8569765f9864f30",
+      "size": 1641,
+      "source": 3,
+      "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/config.json"
+    },
+    {
+      "path": "document-original/granite-docling-258M/generation_config.json",
+      "sha256": "369256b622c73d709b248da31ba4332ef19c01dec6e311d8e4b671bc1321bc06",
+      "size": 169,
+      "source": 3,
+      "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/generation_config.json"
+    },
+    {
+      "path": "document-original/granite-docling-258M/granite_docling.png",
+      "sha256": "f4d43939df541ab6958e989e7a6761a8db1ccb484dcb0c2749fedbb1357d2bb8",
+      "size": 2185867,
+      "source": 3,
+      "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/granite_docling.png"
+    },
+    {
+      "path": "document-original/granite-docling-258M/merges.txt",
+      "sha256": "b6fe424e334903f7fb84d3a106d9730455f4744b9fe3c21ee136d97a00e72502",
+      "size": 916646,
+      "source": 3,
+      "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/merges.txt"
+    },
+    {
+      "path": "document-original/granite-docling-258M/preprocessor_config.json",
+      "sha256": "6cb6e36d6fcb88ca1502c4a26750715dc3e7dedddc9a8f17b27d8d167d1457e7",
+      "size": 486,
+      "source": 3,
+      "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/preprocessor_config.json"
+    },
+    {
+      "path": "document-original/granite-docling-258M/processor_config.json",
+      "sha256": "e7bff42da73ae9eec9042ef20e066e11f1ee20f025358ff79131e3c0fb549b46",
+      "size": 68,
+      "source": 3,
+      "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/processor_config.json"
+    },
+    {
+      "path": "document-original/granite-docling-258M/special_tokens_map.json",
+      "sha256": "45c073d82ba37a1fc69c8d6a772d17a8e4f78b64b63c0fce2c77d18a3259d18e",
+      "size": 812,
+      "source": 3,
+      "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/special_tokens_map.json"
+    },
+    {
+      "path": "document-original/granite-docling-258M/tokenizer_config.json",
+      "sha256": "261f9491897226589c131a4ac5993c495eec2104dace144f69c397682865a3a0",
+      "size": 17774,
+      "source": 3,
+      "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/tokenizer_config.json"
+    },
+    {
+      "path": "document-original/granite-docling-258M/vocab.json",
+      "sha256": "e2bad0ce74e6ddfece426ef99e18067f4a6c3d4e65bb6dd9cfd638450cca0142",
+      "size": 1612698,
+      "source": 3,
+      "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/vocab.json"
+    },
+    {
+      "path": "document-original/olmOCR-2-7B-1025/README.md",
+      "sha256": "651827a702c15ba145c46f5a34338563d455068a68038f173400e90fd78b00f8",
+      "size": 6139,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/resolve/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/README.md"
+    },
+    {
+      "path": "document-original/olmOCR-2-7B-1025/added_tokens.json",
+      "sha256": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b",
+      "size": 605,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/resolve/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/added_tokens.json"
+    },
+    {
+      "path": "document-original/olmOCR-2-7B-1025/chat_template.jinja",
+      "sha256": "a0bc6f6fc7a29a80017a433e8f03a1cc1236e838a944a2d034295a60c4f2fddb",
+      "size": 1017,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/resolve/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/chat_template.jinja"
+    },
+    {
+      "path": "document-original/olmOCR-2-7B-1025/chat_template.json",
+      "sha256": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+      "size": 1050,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/resolve/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/chat_template.json"
+    },
+    {
+      "path": "document-original/olmOCR-2-7B-1025/config.json",
+      "sha256": "7daf88568646276440e7f51d9d5c7845925e92c9f54aa18c1f621f5029b4331d",
+      "size": 3219,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/resolve/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/config.json"
+    },
+    {
+      "path": "document-original/olmOCR-2-7B-1025/generation_config.json",
+      "sha256": "f8f9e40b9d85636128865f0be3c696b915932049b6c25b087241f63f5ef4e785",
+      "size": 260,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/resolve/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/generation_config.json"
+    },
+    {
+      "path": "document-original/olmOCR-2-7B-1025/latest",
+      "sha256": "bdf1586d0f35cf1a2aabb39bd88270f5c060ad58e946b4284cf9133803e073a6",
+      "size": 14,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/resolve/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/latest"
+    },
+    {
+      "path": "document-original/olmOCR-2-7B-1025/merges.txt",
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "size": 1671839,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/resolve/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/merges.txt"
+    },
+    {
+      "path": "document-original/olmOCR-2-7B-1025/model.safetensors.index.json",
+      "sha256": "4be35310ddc165e46e88de4c3fec8c1210014b0b8717f4544d82cc740814ae0c",
+      "size": 57655,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/resolve/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/model.safetensors.index.json"
+    },
+    {
+      "path": "document-original/olmOCR-2-7B-1025/preprocessor_config.json",
+      "sha256": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+      "size": 350,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/resolve/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/preprocessor_config.json"
+    },
+    {
+      "path": "document-original/olmOCR-2-7B-1025/special_tokens_map.json",
+      "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+      "size": 613,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/resolve/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/special_tokens_map.json"
+    },
+    {
+      "path": "document-original/olmOCR-2-7B-1025/tokenizer_config.json",
+      "sha256": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56",
+      "size": 5702,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/resolve/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/tokenizer_config.json"
+    },
+    {
+      "path": "document-original/olmOCR-2-7B-1025/video_preprocessor_config.json",
+      "sha256": "09e98526bcd1b8584217418253badf2824ecf2815933b0583cdceb2e8f79ebb0",
+      "size": 907,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/resolve/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/video_preprocessor_config.json"
+    },
+    {
+      "path": "document-original/olmOCR-2-7B-1025/vocab.json",
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "size": 2776833,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/resolve/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/vocab.json"
+    },
+    {
+      "path": "document-original/olmOCR-2-7B-1025/zero_to_fp32.py",
+      "sha256": "e8a2553b434ac043ec63b022db1e768277acf8d4e70f10a2842db6d238977135",
+      "size": 33270,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/resolve/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/zero_to_fp32.py"
+    },
+    {
+      "path": "document-original/GLM-OCR/model.safetensors",
+      "sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+      "size": 2650579464,
+      "source": 4,
+      "url": "https://huggingface.co/zai-org/GLM-OCR/resolve/2e85a62840ccac27daa451df36c736c4636b8628/model.safetensors"
+    },
+    {
+      "path": "document-original/GLM-OCR/tokenizer.json",
+      "sha256": "aa0fd058c73a5718bb191f6672dc16d122ee0147b20c123d1726514298f9968a",
+      "size": 6838609,
+      "source": 4,
+      "url": "https://huggingface.co/zai-org/GLM-OCR/resolve/2e85a62840ccac27daa451df36c736c4636b8628/tokenizer.json"
+    },
+    {
+      "path": "document-original/PP-DocLayoutV3/inference.pdiparams",
+      "sha256": "70bd316b0582769ec968829fd1feb1a6a58b7c941b938327e551b6b12b45c137",
+      "size": 130806572,
+      "source": 0,
+      "url": "https://huggingface.co/PaddlePaddle/PP-DocLayoutV3/resolve/241f8bdfc77a7c7bee915a5057aaee58c235a8d3/inference.pdiparams"
+    },
+    {
+      "path": "document-original/PaddleOCR-VL-1.6/model.safetensors",
+      "sha256": "85a479d506a11e724e7285d395c551be69f41dbc16b6342d3cacfb189aed71db",
+      "size": 1917255968,
+      "source": 1,
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/resolve/806a2faf97cd343d5b5072a34f38bcb8dc3fe2be/model.safetensors"
+    },
+    {
+      "path": "document-original/PaddleOCR-VL-1.6/tokenizer.json",
+      "sha256": "c8a215a59183d0d0781adc33bacd3ce6162716f7fd568fb30234a74d69803a7d",
+      "size": 11189060,
+      "source": 1,
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/resolve/806a2faf97cd343d5b5072a34f38bcb8dc3fe2be/tokenizer.json"
+    },
+    {
+      "path": "document-original/granite-docling-258M/model.safetensors",
+      "sha256": "1cdad234deb1cde18ee6a586f849057f19851daf1fedce2e40aff791dbe46f61",
+      "size": 515093104,
+      "source": 3,
+      "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/model.safetensors"
+    },
+    {
+      "path": "document-original/granite-docling-258M/tokenizer.json",
+      "sha256": "673ef3c60759806916ebf37c5d9b79f7ffd53a1419f1ebd75bfec8f177c2b1b3",
+      "size": 7153134,
+      "source": 3,
+      "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/tokenizer.json"
+    },
+    {
+      "path": "document-original/olmOCR-2-7B-1025/model-00001-of-00004.safetensors",
+      "sha256": "f752fd105e3d9ecd4efc16cb5c40e9f97f46c0d0614e328b5723a74df4634561",
+      "size": 4968243272,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/resolve/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/model-00001-of-00004.safetensors"
+    },
+    {
+      "path": "document-original/olmOCR-2-7B-1025/model-00002-of-00004.safetensors",
+      "sha256": "0bbaa22a46fdad5a68c733f59712e87e83dacfccfd0f14c300074992642bcd90",
+      "size": 4991495784,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/resolve/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/model-00002-of-00004.safetensors"
+    },
+    {
+      "path": "document-original/olmOCR-2-7B-1025/model-00003-of-00004.safetensors",
+      "sha256": "41ecc0cc06829b18c2fdcd704c2c3032bafc3b51e79d73c5b536f9c142a07e2e",
+      "size": 4932751008,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/resolve/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/model-00003-of-00004.safetensors"
+    },
+    {
+      "path": "document-original/olmOCR-2-7B-1025/model-00004-of-00004.safetensors",
+      "sha256": "ffca66cb61f6ad70364a095fee84ccf40597476f82649983003e41e305dfc5f8",
+      "size": 1691924352,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/resolve/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/model-00004-of-00004.safetensors"
+    },
+    {
+      "path": "document-original/olmOCR-2-7B-1025/tokenizer.json",
+      "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "size": 7031645,
+      "source": 2,
+      "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/resolve/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/tokenizer.json"
+    }
+  ]
+}

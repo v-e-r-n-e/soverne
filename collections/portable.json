@@ -1,0 +1,33 @@
+{
+  "id": "portable",
+  "title": "Portable inference",
+  "section": "tools",
+  "tier": 1,
+  "trial": false,
+  "note": "Llamafile and whisperfile offer another way to use compatible local models.",
+  "use": "Check model support and operating system restrictions on your own hardware before going offline.",
+  "sources": [
+    {
+      "name": "llamafile",
+      "rights": "Apache-2.0 and bundled components",
+      "url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.10.7",
+      "version": "0.10.7"
+    }
+  ],
+  "files": [
+    {
+      "path": "portable/llamafile/llamafile-0.10.7",
+      "sha256": "fc6c53ebb362257d3a87df0c20e424381b16bf0d790e4e25aa64e32adfe3e9a5",
+      "size": 367091253,
+      "source": 0,
+      "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.7/llamafile-0.10.7"
+    },
+    {
+      "path": "portable/llamafile/whisperfile-0.10.7",
+      "sha256": "5a1ecbe56b4aa32e5832794c7f9e02b314be50dec57a8b555dddd4f72413ff4b",
+      "size": 5469527,
+      "source": 0,
+      "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.7/whisperfile-0.10.7"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "boot",
+  "title": "Debian recovery media",
+  "section": "tools",
+  "tier": 1,
+  "trial": false,
+  "note": "Debian 13.8 for x86-64 PCs. A live Xfce environment and the first installer DVD.",
+  "use": "Check Debian’s signed checksums and test a separate boot USB on your hardware. Writing an image to the archive disk would erase it.",
+  "sources": [
+    {
+      "name": "debian-live-13.8.0-amd64-xfce.iso",
+      "rights": "Debian component licenses",
+      "url": "https://www.debian.org/CD/verify",
+      "version": ""
+    },
+    {
+      "name": "debian-13.8.0-amd64-DVD-1.iso",
+      "rights": "Debian component licenses",
+      "url": "https://www.debian.org/CD/verify",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "path": "boot/debian-13.8.0-amd64-DVD-1.iso",
+      "sha256": "971a58f2dc7468bbefda667074d18703f7437e92ac375e5f2047d2fbed1c41a0",
+      "size": 3964551168,
+      "source": 1,
+      "url": "https://cdimage.debian.org/debian-cd/13.8.0/amd64/iso-dvd/debian-13.8.0-amd64-DVD-1.iso"
+    },
+    {
+      "path": "boot/debian-live-13.8.0-amd64-xfce.iso",
+      "sha256": "99e40aa5a1602454f28042a1199852e90c283182f29ba3736cb4f3f0fe174dae",
+      "size": 3847454720,
+      "source": 0,
+      "url": "https://cdimage.debian.org/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-xfce.iso"
+    }
+  ]
+}

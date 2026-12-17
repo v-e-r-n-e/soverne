@@ -1,0 +1,33 @@
+{
+  "id": "coding-next",
+  "title": "Qwen3 Coder Next",
+  "section": "models",
+  "tier": 2,
+  "trial": false,
+  "note": "A larger code model for a high-memory workstation. One Q4_K_M conversion.",
+  "use": "Use llama.cpp with one GGUF at a time. Budget memory above the file size for context, the runtime and your OS. Check architecture support first.",
+  "sources": [
+    {
+      "name": "unsloth/Qwen3-Coder-Next-GGUF",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/unsloth/Qwen3-Coder-Next-GGUF/tree/ce09c67b53bc8739eef83fe67b2f5d293c270632",
+      "version": "ce09c67b53bc8739eef83fe67b2f5d293c270632"
+    }
+  ],
+  "files": [
+    {
+      "path": "coding-next/Qwen3-Coder-Next-GGUF/README.md",
+      "sha256": "1254040b59e3933e2f5199c817b69cc359197233a2f72bbc5b7082746c3f02b1",
+      "size": 9711,
+      "source": 0,
+      "url": "https://huggingface.co/unsloth/Qwen3-Coder-Next-GGUF/resolve/ce09c67b53bc8739eef83fe67b2f5d293c270632/README.md"
+    },
+    {
+      "path": "coding-next/Qwen3-Coder-Next-GGUF/Qwen3-Coder-Next-Q4_K_M.gguf",
+      "sha256": "9e6032d2f3b50a60f17ce8bf5a1d85c71af9b53b89c7978020ae7c660f29b090",
+      "size": 48528320544,
+      "source": 0,
+      "url": "https://huggingface.co/unsloth/Qwen3-Coder-Next-GGUF/resolve/ce09c67b53bc8739eef83fe67b2f5d293c270632/Qwen3-Coder-Next-Q4_K_M.gguf"
+    }
+  ]
+}

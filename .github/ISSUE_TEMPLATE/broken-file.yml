@@ -1,0 +1,42 @@
+name: Report a broken download
+description: A file is unavailable, has a different size or fails verification.
+title: "[Download] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remove passwords, signed links, tokens, private folder names and personal information.
+        For a suspected security issue, please see [SECURITY.md](https://github.com/v-e-r-n-e/sovereign/blob/main/SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: Builder version and catalog edition
+      description: Run sovereign version, or tell us which plan or site page you used.
+    validations:
+      required: true
+  - type: input
+    id: collection
+    attributes:
+      label: Collection ID or relative file path
+      placeholder: paperback/devdocs_en_python_2026-10.zim
+    validations:
+      required: true
+  - type: dropdown
+    id: failure
+    attributes:
+      label: What happened?
+      options:
+        - The source is unavailable
+        - The download stalls or fails to resume
+        - The size changed
+        - The checksum differs
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Evidence
+      description: Include a short redacted error, the date and any public publisher notice. No need to retry a large transfer.
+    validations:
+      required: true

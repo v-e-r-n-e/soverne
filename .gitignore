@@ -1,0 +1,29 @@
+# Build outputs and downloaded libraries
+/sovereign
+/sovereign.exe
+/sovereign-plan.json
+/Library/
+/vendor/
+/bin/
+/compile/
+/release/
+/pins/
+/verified-indexes/
+/browser-test-*/
+/recovery-test-*/
+*.part
+*.zip
+# Local configuration and editor files
+.env
+.env.*
+.dev.vars*
+.wrangler/
+node_modules/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.DS_Store
+*.pem
+*.key
+# Personal publishing exports
+/x/

@@ -1,0 +1,82 @@
+{
+  "id": "lectures",
+  "title": "Lectures and simulations",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Multilingual TED and PhET archives, plus Crash Course and NCERT audio. Some PhET content overlaps with the English edition.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "All TED videos CIET Audiobooks CrashCourse PhET Interactive Simulations crashcourse_en_all ncert-audiobooks_en_all phet_mul_all ted_mul_all",
+  "sources": [
+    {
+      "name": "Kiwix / other",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/other/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / zimit",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/zimit/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / phet",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/phet/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / ted",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/ted/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/other/crashcourse_en_all_2026-11.zim"
+      ],
+      "name": "CrashCourse",
+      "path": "lectures/crashcourse_en_all_2026-11.zim",
+      "sha256": "8caf1058aa344fa980b5c1d5c6c20b0090b0b7927669cbbdf18b0e0de8b0916d",
+      "size": 24749869777,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/other/crashcourse_en_all_2026-11.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/zimit/ncert-audiobooks_en_all_2026-10.zim"
+      ],
+      "name": "CIET Audiobooks",
+      "path": "lectures/ncert-audiobooks_en_all_2026-10.zim",
+      "sha256": "8aef0faeda93d656be5ef502a301f0854fb6b7d66c861925a2a836f7eb53e636",
+      "size": 43611271940,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/zimit/ncert-audiobooks_en_all_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/phet/phet_mul_all_2026-11.zim"
+      ],
+      "name": "PhET Interactive Simulations",
+      "path": "lectures/phet_mul_all_2026-11.zim",
+      "sha256": "90b2ecfc549ae03f378941cabfc083f37138c9ebec96420f3ea47282869bf5d5",
+      "size": 155405912,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/phet/phet_mul_all_2026-11.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/ted/ted_mul_all_2026-09.zim"
+      ],
+      "name": "All TED videos",
+      "path": "lectures/ted_mul_all_2026-09.zim",
+      "sha256": "8c58995e61a0c799ffc0ef55d835974bb6370bedb66d7abab52f79f2dc4d07b9",
+      "size": 91175796694,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/ted/ted_mul_all_2026-09.zim"
+    }
+  ]
+}

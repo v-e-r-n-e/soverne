@@ -1,0 +1,82 @@
+{
+  "id": "wiki-ta",
+  "title": "Tamil reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Tamil with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "wikibooks_ta_all wikipedia_ta_all wikisource_ta_all wiktionary_ta_all விக்கிநூல்கள் விக்கிப்பீடியா விக்கிமூலம் விக்சனரி",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_ta_all_maxi_2026-10.zim"
+      ],
+      "name": "விக்கிநூல்கள்",
+      "path": "wiki-ta/wikibooks_ta_all_maxi_2026-10.zim",
+      "sha256": "2bcb063a098111d18ae6b3cf189a14b7af403ef5d486b6e09bc7e90806c885c8",
+      "size": 13667896,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_ta_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ta_all_maxi_2026-06.zim"
+      ],
+      "name": "விக்கிப்பீடியா",
+      "path": "wiki-ta/wikipedia_ta_all_maxi_2026-06.zim",
+      "sha256": "d592303660d46642c8f2b7702693ff0022d4bb70d497631fb88988bf5e06bfbc",
+      "size": 2658262970,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ta_all_maxi_2026-06.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_ta_all_maxi_2026-10.zim"
+      ],
+      "name": "விக்கிமூலம்",
+      "path": "wiki-ta/wikisource_ta_all_maxi_2026-10.zim",
+      "sha256": "54ac4953b380e29418263a1899051d3accab5ea112761880205535aa588810b0",
+      "size": 494857091,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_ta_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_ta_all_nopic_2026-09.zim"
+      ],
+      "name": "விக்சனரி",
+      "path": "wiki-ta/wiktionary_ta_all_nopic_2026-09.zim",
+      "sha256": "b349f9a4c42f782f9fbd9924c6850a34a5880c3a1e6828c5186a274b129db1af",
+      "size": 256597814,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_ta_all_nopic_2026-09.zim"
+    }
+  ]
+}

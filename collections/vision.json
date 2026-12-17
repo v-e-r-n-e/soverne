@@ -1,0 +1,40 @@
+{
+  "id": "vision",
+  "title": "Qwen3 VL · 8B",
+  "section": "models",
+  "tier": 1,
+  "trial": false,
+  "note": "Interpret diagrams and screenshots with a matching Q8 vision projector.",
+  "use": "Pass the Q4_K_M model and its own --mmproj file to a supported llama.cpp build. Compare output with the image.",
+  "sources": [
+    {
+      "name": "Qwen/Qwen3-VL-8B-Instruct-GGUF",
+      "rights": "apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF/tree/f982a07559d4a2f6c8744d840bf6fccab30eea96",
+      "version": "f982a07559d4a2f6c8744d840bf6fccab30eea96"
+    }
+  ],
+  "files": [
+    {
+      "path": "vision/Qwen3-VL-8B-Instruct-GGUF/README.md",
+      "sha256": "6017026aa3f34f73ecff79aba398fd2c797baa99804e2e16f8b2ee2818a84078",
+      "size": 7851,
+      "source": 0,
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF/resolve/f982a07559d4a2f6c8744d840bf6fccab30eea96/README.md"
+    },
+    {
+      "path": "vision/Qwen3-VL-8B-Instruct-GGUF/Qwen3VL-8B-Instruct-Q4_K_M.gguf",
+      "sha256": "67d1659bfe71b89d50b45a4ad1a9e5b997e5bb16ce5da66a6a6167abd569e9e2",
+      "size": 5027784800,
+      "source": 0,
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF/resolve/f982a07559d4a2f6c8744d840bf6fccab30eea96/Qwen3VL-8B-Instruct-Q4_K_M.gguf"
+    },
+    {
+      "path": "vision/Qwen3-VL-8B-Instruct-GGUF/mmproj-Qwen3VL-8B-Instruct-Q8_0.gguf",
+      "sha256": "c6ba85508d82f42590e6eb77d5340369ab6fecf107a7561d809523d8aa5f3bfd",
+      "size": 752289728,
+      "source": 0,
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF/resolve/f982a07559d4a2f6c8744d840bf6fccab30eea96/mmproj-Qwen3VL-8B-Instruct-Q8_0.gguf"
+    }
+  ]
+}

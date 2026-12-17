@@ -1,0 +1,82 @@
+{
+  "id": "wiki-ca",
+  "title": "Catalan reference",
+  "section": "reference",
+  "tier": 2,
+  "trial": false,
+  "note": "Wikipedia in Catalan with available companion editions of Wiktionary, Wikibooks, Wikivoyage and Wikisource.",
+  "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
+  "keywords": "Viccionari Viquillibres Viquipèdia Viquitexts wikibooks_ca_all wikipedia_ca_all wikisource_ca_all wiktionary_ca_all",
+  "sources": [
+    {
+      "name": "Kiwix / wikibooks",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikibooks/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikipedia",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikipedia/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wikisource",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wikisource/",
+      "version": ""
+    },
+    {
+      "name": "Kiwix / wiktionary",
+      "rights": "Terms vary by work",
+      "url": "https://download.kiwix.org/zim/wiktionary/",
+      "version": ""
+    }
+  ],
+  "files": [
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikibooks/wikibooks_ca_all_maxi_2026-10.zim"
+      ],
+      "name": "Viquillibres",
+      "path": "wiki-ca/wikibooks_ca_all_maxi_2026-10.zim",
+      "sha256": "384407eefbfaff3c5b94460af243cca98e319966b2950b013d2c6e29b0dd0959",
+      "size": 63490498,
+      "source": 0,
+      "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_ca_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikipedia/wikipedia_ca_all_maxi_2026-08.zim"
+      ],
+      "name": "Viquipèdia",
+      "path": "wiki-ca/wikipedia_ca_all_maxi_2026-08.zim",
+      "sha256": "6e80f201179f5af37801be9b6dd76bdd399f3e0718625cc0b77fce7cfac3c945",
+      "size": 16391361135,
+      "source": 1,
+      "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ca_all_maxi_2026-08.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wikisource/wikisource_ca_all_maxi_2026-10.zim"
+      ],
+      "name": "Viquitexts",
+      "path": "wiki-ca/wikisource_ca_all_maxi_2026-10.zim",
+      "sha256": "60ade2d9ee4b2233f04f71f04ba72781355df9e39ad6e209709f15045d1a3b2e",
+      "size": 83648731,
+      "source": 2,
+      "url": "https://lb.download.kiwix.org/zim/wikisource/wikisource_ca_all_maxi_2026-10.zim"
+    },
+    {
+      "mirrors": [
+        "https://download.kiwix.org/zim/wiktionary/wiktionary_ca_all_nopic_2026-10.zim"
+      ],
+      "name": "Viccionari",
+      "path": "wiki-ca/wiktionary_ca_all_nopic_2026-10.zim",
+      "sha256": "c0f1a26aa729a640a2bfe5b250a088c0de84147158aa16e4117e634a85901de6",
+      "size": 389442407,
+      "source": 3,
+      "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_ca_all_nopic_2026-10.zim"
+    }
+  ]
+}
