@@ -34,14 +34,14 @@ button,svg,a{transition:color .16s,background-color .16s,border-color .16s,trans
 .header .verne:hover{color:var(--link)}
 .verne .ic{width:15px;height:15px}
 h1,h2,h3,h4{font-family:var(--heading);text-wrap:balance;letter-spacing:-.022em;line-height:1.07}
-h1{font-size:clamp(44px,5.2vw,78px);letter-spacing:-.035em;line-height:1.04}
+h1{font-size:clamp(44px,5.1vw,68px);letter-spacing:-.035em;line-height:1.04}
 h2{font-size:clamp(33px,3vw,43px)}
 h3{font-size:26px}
 p{color:var(--muted)}
 .soft{color:var(--dim);font-weight:400}
 .hero{display:grid;grid-template-columns:46% 54%;grid-template-areas:'intro image' 'options image';padding:clamp(39px,3.35vw,54px) 0;align-items:center}
 .intro{grid-area:intro;align-self:end}
-.intro p{font-size:clamp(17px,1.34vw,20px);max-width:440px;line-height:1.52;margin-top:15px;text-wrap:pretty}
+.intro p{font-size:clamp(17px,1.34vw,20px);max-width:440px;line-height:1.52;margin-top:15px;text-wrap:balance}
 .illustration{grid-area:image;display:flex;align-items:center;justify-content:flex-end;min-width:0}
 .illustration img{display:block;width:94%;height:auto;max-height:447px;object-fit:contain}
 .options{grid-area:options;max-width:433px;margin-top:29px;align-self:start}
@@ -258,11 +258,11 @@ select{width:100%;display:block;color:var(--paper);height:46px;background:#0a0c1
  .header nav{gap:17px;font-size:14px}
  .header .verne{display:none}
  .hero{display:flex;align-items:stretch;flex-direction:column;padding:34px 0 36px}
- h1{font-size:clamp(38px,11vw,64px)}
+ h1{font-size:clamp(34px,11vw,64px)}
  .intro{align-self:stretch}
  .intro p{font-size:17px;line-height:1.45;max-width:450px;margin-top:12px}
  .illustration{margin:5px auto 6px;width:100%;justify-content:center}
- .illustration img{height:clamp(185px,59vw,270px);width:100%}
+ .illustration img{height:clamp(185px,59vw,270px);max-height:clamp(112px,100svh - 500px,270px);width:100%}
  .options{width:100%;max-width:none;margin-top:0}
  .cta{margin-top:22px;display:flex;gap:24px}
  .cta .text{font-size:15px}
@@ -357,6 +357,11 @@ select{width:100%;display:block;color:var(--paper);height:46px;background:#0a0c1
  #bundle-size span{font-size:11px}
  #bundle-size strong{font-size:15px}
  .check input{height:19px;width:19px}
+}
+@media(max-width:740px) and (max-height:620px){
+ .hero{padding-top:18px}
+ .illustration{margin-block:0}
+ .cta{margin-top:14px}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 

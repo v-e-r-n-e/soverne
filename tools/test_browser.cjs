@@ -294,6 +294,13 @@ module.exports = async function smoke(browser, origin, out) {
   console.log(
     'All 15 OS combinations, hardware, companion selection, tags, shared plans and file exports passed',
   );
+  await p.goto(origin + '/');
+  await p.evaluate(() => document.fonts.ready);
+  for (const [width, height] of [[320, 568], [375, 667], [390, 844]]) {
+    await p.setViewportSize({ width, height });
+    const controls = await p.locator('.cta').boundingBox();
+    assert.ok(controls.y + controls.height <= height, 'Download controls clipped at ' + width);
+  }
   for (const path1 of ['/', '/guide/', '/sources/', '/downloads/']) {
     await p.goto(origin + path1);
     await p.evaluate(() => document.fonts.ready);
@@ -307,12 +314,10 @@ module.exports = async function smoke(browser, origin, out) {
       );
       assert.ok(actual <= w, path1 + ' width ' + w + ' actual ' + actual);
       if (path1 === '/') {
-        assert.ok(
-          await p
-            .locator('#intro')
-            .evaluate((el) => el.clientHeight < parseFloat(getComputedStyle(el).lineHeight) * 1.1),
-          'Heading wraps at ' + w,
-        );
+        const lines = await p
+          .locator('#intro')
+          .evaluate((el) => Math.round(el.clientHeight / parseFloat(getComputedStyle(el).lineHeight)));
+        assert.equal(lines, 2, 'Hero heading should span two lines at ' + w);
         assert.equal(await p.locator('#filter-menu').isVisible(), w <= 960);
       }
       if (w === 375 && ['/guide/', '/sources/'].includes(path1)) {
