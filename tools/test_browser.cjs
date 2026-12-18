@@ -65,6 +65,17 @@ module.exports = async function smoke(browser, origin, out) {
   assert.ok(await p.locator('#bottom').isHidden());
   assert.equal(await p.locator('#planned').textContent(), '23.49 TB');
   assert.equal(await p.locator('#duration').textContent(), '4d 8h');
+  assert.equal(await p.locator('#reset').innerText(), 'Reset');
+  assert.equal(await p.locator('.space-track,#usage').count(), 0);
+  for (const id of ['os', 'flavor', 'hardware']) {
+    const inset = await p.locator('#' + id).evaluate((e) => parseFloat(getComputedStyle(e).paddingRight));
+    assert.ok(inset >= 38);
+  }
+  const setup = await p.locator('#compat-list').textContent();
+  for (const text of ['OLMicro', 'PaddlePaddle 3.3.1', 'Qwen4-35B-A3B', 'Hy4-flash', 'amazon-fmr-ergo', 'Mistral-Large-4']) {
+    assert.ok(setup.includes(text), text);
+  }
+  assert.doesNotMatch(setup, /needs a separate environment|preservation only/i);
   assert.equal(await p.locator('#filters button').count(), 7);
   assert.equal(await p.locator('#filters [data-key=weights] span').textContent(), '9.69 TB');
   assert.equal(await p.locator('#space-left').textContent(), '513 GB free on this drive');

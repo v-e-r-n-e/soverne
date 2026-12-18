@@ -22,6 +22,13 @@
   'Extra large adds original weights, more languages, training sets and the text of research papers.',
   'Ultra includes every collection, from small local models to original weights and research PDFs.'
  ];
+ // The original and the routed GGUF have independent files and launch paths.
+ const original=groups.find(g=>g.id==='qwen-original');
+ original.title='Qwen · original weights including Qwen4';
+ original.note='Qwen4-35B-A3B at c93e56b · 113.68 GB in 33 shards. The 66.25 GB DwarfStar GGUF is a separate collection.';
+ const conversion=groups.find(g=>g.id==='ds4-qwen');
+ conversion.note='DwarfStar GGUF c62113c · routed experts in Q4_K, BF16 vision and a disk-backed n-gram table.';
+ conversion.use='This conversion uses Qwen revision 849378c. The original checkpoint in this library is c93e56b, with updated multi-token prediction weights. '+conversion.use;
  const map=new Map(groups.map(g=>[g.id,g]));
  const number=n=>n.toLocaleString('en-US');
  function bytes(n,precision=2){
@@ -60,33 +67,74 @@
   shortcut.textContent=allSystems?'Only '+(platforms[currentOS]||'this system'):'All systems';
   shortcut.onclick=()=>{targetSystems(allSystems?[currentOS]:targets);visible=12;render();summary()};
  }
+ // Supplemental setup notes for the six original 1.1 checkpoints.
+ // Keys are source repositories, never display names or model family aliases.
+ const setups=new Map([
+  ['allenai/olmicro-275m-base',{
+   hardware:'Linux x64 · CPU fallback or a BF16-capable NVIDIA GPU',
+   engine:'PyTorch 2.11.0 · Transformers 5.15.1',extra:true,
+   note:'Save the older packages in a separate Python 3.12 environment. Review the local OLMicro Python files before loading them. Use plain text for this base model.'
+  }],
+  ['PaddlePaddle/PP-DocLayoutV3',{
+   hardware:'Linux x64 · CPU · allow 4 GB plus image buffers',
+   engine:'PaddlePaddle 3.3.1 · PaddleOCR and PaddleX 3.8.0',extra:true,
+   note:'Save the CPU packages before disconnecting. Point LayoutDetection at the local directory with inference.pdiparams and pass a page image.'
+  }],
+  ['Qwen/Qwen4-35B-A3B',{
+   hardware:'Linux x64 · one B200 with 180 GB for a short prompt',
+   engine:'Studio · Transformers 5.27.1',
+   note:'Use the included studio-linux-x64 environment with tiktoken. Keep all 33 shards together and review the local tokenizer code. DwarfStar loads the separate GGUF.'
+  }],
+  ['tencent/Hy4-flash',{
+   hardware:'Linux x64 · 8 × H200 · about 128 GB of host RAM for embeddings alone',
+   engine:'vLLM 0.35.0 · BF16',
+   note:'Install the included vllm-linux-x64 and vllmcache-linux-x64 packages. Use tensor parallelism across eight GPUs and enable CUDA unified virtual addressing for CPU offload.'
+  }],
+  ['Amazon-FMR/Ergo',{
+   hardware:'Linux x64 · 8 × B300 · high-bandwidth GPU links',
+   engine:'Ergo MXFP4 · NVIDIA container runtime',extra:true,
+   note:'Save the vllm/vllm-openai:amazon-fmr-ergo image separately before disconnecting. Use the local MXFP4 directory with eight-way tensor and expert parallelism. The stock vLLM wheel lacks this loader.'
+  }],
+  ['mistralai/Mistral-Large-4-1T-A52B',{
+   hardware:'Linux x64 · 8 × B300 on one server',
+   engine:'vLLM 0.35.0 · FP8',
+   note:'Install the included vllm-linux-x64 and vllmcache-linux-x64 packages. Use eight-way tensor parallelism and set tokenizer mode, config format and load format to mistral.'
+  }]
+ ]);
  function compatibility(gs){
-  const ids=new Set(gs.map(g=>g.id)),missing=new Set(),offlineOnly=[],incomplete=[];
-  let models=0;
+  const ids=new Set(gs.map(g=>g.id)),missing=new Set(),notes=[];
+  let models=0,incomplete=0,otherOS=0,extra=0;
   for(const g of gs)for(const m of annotated(g)){
    models++;
-   const label=g.sources[m.source].name;
-   const matches=systems.some(os=>m.systems.includes(os)&&m.needs.every(id=>map.get(id).variants.some(v=>!v.systems.length||v.systems.includes(os))));
-   if(m.status==='archive'||!matches){
-    offlineOnly.push(label+' · '+(m.status==='archive'?'Needs a separate environment':'Serving path requires '+m.systems.map(k=>platforms[k]).join(' or ')));
-    continue;
-   }
-   const gap=m.needs.filter(id=>!ids.has(id));
-   if(gap.length){
-    incomplete.push(label+' · Add '+gap.map(id=>map.get(id).title).join(' and '));
+   const label=g.sources[m.source].name,setup=setups.get(label);
+   const targets=setup?['linux']:m.systems;
+   const matches=systems.some(os=>targets.includes(os)&&m.needs.every(id=>map.get(id).variants.some(v=>!v.systems.length||v.systems.includes(os))));
+   const gap=matches?m.needs.filter(id=>!ids.has(id)):[];
+   const lines=[];
+   if(setup)lines.push(setup.hardware,setup.engine,setup.note);
+   if(!matches){
+    otherOS++;
+    if(!setup)lines.push(m.hardware,m.engine+' · '+targets.map(k=>platforms[k]).join(' or '));
+    lines.push('This setup uses software for a system outside your selection.');
+   }else if(gap.length){
+    incomplete++;
+    lines.push('Add '+gap.map(id=>map.get(id).title).join(' and ')+'.');
     for(const id of gap)missing.add(id);
    }
+   if(matches&&setup?.extra)extra++;
+   if(lines.length)notes.push({label,lines});
   }
   const warnings=[];
-  if(incomplete.length)warnings.push(incomplete.length+' missing software');
-  if(offlineOnly.length)warnings.push(offlineOnly.length+' for preservation');
-  return {models,missing,offlineOnly,incomplete,warnings};
+  if(incomplete)warnings.push(incomplete+' missing software');
+  if(extra)warnings.push(extra+(extra===1?' model needs':' models need')+' extra software');
+  if(otherOS)warnings.push(otherOS+(otherOS===1?' model uses':' models use')+' another system');
+  return {models,missing,notes,warnings};
  }
  function updateCompatibility(gs){
   const audit=compatibility(gs);
   $('compatibility').hidden=!audit.models;
-  $('compat-summary').textContent=['Serving notes for '+number(audit.models)+(audit.models===1?' model':' models'),...audit.warnings].join(' · ');
-  $('compat-message').textContent='These are suggested paths for the selected systems. Memory, architecture, drivers and libraries still matter. Preservation copies need other software or hardware to run.';
+  $('compat-summary').textContent=['Setup guide for '+number(audit.models)+(audit.models===1?' model':' models'),...audit.warnings].join(' · ');
+  $('compat-message').textContent=audit.notes.length?'Suggested hardware and software for these checkpoints. Save any extra packages you need before going offline.':'Open a model below to see its hardware and software requirements.';
   const tools=[...audit.missing].map(id=>map.get(id));
   $('add-tools').hidden=!tools.length;
   $('add-tools').textContent='Add missing software · '+bytes(total(tools));
@@ -95,13 +143,19 @@
    render();summary();
    $('compat-summary').focus({preventScroll:true});
   };
-  $('compat-list').replaceChildren(...[...audit.incomplete,...audit.offlineOnly].map(item=>el('li','',item)));
+  $('compat-list').replaceChildren(...audit.notes.flatMap(({label,lines})=>{
+   const desc=el('dd');
+   desc.append(...lines.map(line=>el('p','',line)));
+   return [el('dt','',label),desc];
+  }));
  }
  function addServing(panel,m,g){
-  const labels={archive:'Preservation copy',documented:'Documented pairing',trial:'Linux x64 CPU trial',candidate:'Suggested pairing'};
+  const suggestion=setups.get(g.sources[m.source].name);
+  if(suggestion)m={...m,...suggestion,systems:['linux'],status:suggestion.extra?'extra':'documented'};
+  const labels={extra:'Save extra software first',documented:'Documented pairing',trial:'Linux x64 CPU trial',candidate:'Suggested pairing'};
   const row=el('div','serving-note');
   const matches=m.systems.some(os=>systems.includes(os));
-  row.append(el('strong','',m.engine+' · '+(matches?labels[m.status]:'Preservation on selected systems')),el('p','',m.hardware),el('p','',m.note));
+  row.append(el('strong','',m.engine+' · '+(matches?labels[m.status]:'Uses another system')),el('p','',m.hardware),el('p','',m.note));
   const need=el('span','',m.systems.map(os=>platforms[os]).join(' / ')+' · '+m.needs.map(id=>map.get(id).title).join(' + '));
   row.append(need);
   if(!offline){
@@ -138,7 +192,6 @@
   const counts={};for(const g of gs)counts[g.section]=(counts[g.section]||0)+g.bytes;
   $('planned').textContent=bytes(amount);
   $('changed').hidden=!changed();
-  $('preset-name').textContent=names[tier];
   $('preset-explain').textContent=changed()
    ?number(gs.length)+' of '+number(groups.filter(g=>g.count).length)+' collections selected for this drive.'
    :briefs[tier];
@@ -148,8 +201,6 @@
   $('budget-note').hidden=rest>=capacity*.02&&amount>0;
   $('budget-note').textContent=amount===0?'Choose at least one collection, or reset this drive size.':rest<0?'Over capacity by '+bytes(-rest)+'. Remove collections or choose a larger drive.':'Leave room for formatting, updates and local indexes. This selection nearly fills the drive.';
   all('[data-build]').forEach(b=>b.disabled=!amount);
-  $('usage').style.width=Math.min(100,amount/capacity*100)+'%';
-  $('usage').classList.toggle('over',rest<0);
   $('space-left').textContent=rest<0?bytes(-rest)+' over capacity':bytes(rest)+' free on this drive';
   all('#filters button').forEach(btn=>{
    const k=btn.dataset.key;
@@ -385,12 +436,15 @@ function initPlatform(){
   activePlan={groups:gs,id,systems:systems.slice()};
   $('flavor').value=isTrial?'binaries':'compact';
   const audit=compatibility(gs);
-  $('bundle-targets').textContent='For '+systems.map(k=>platforms[k]).join(', ');
+  $('bundle-targets').textContent='Saving software for '+systems.map(k=>platforms[k]).join(', ');
   $('bundle-warning').hidden=!audit.warnings.length;
-  const cautions=[];
-  if(audit.incomplete.length)cautions.push(audit.incomplete.length+' model'+(audit.incomplete.length===1?' needs':'s need')+' more software.');
-  if(audit.offlineOnly.length)cautions.push(audit.offlineOnly.length+' model'+(audit.offlineOnly.length===1?' is':'s are')+' for preservation only.');
-  $('bundle-warning').textContent=cautions.join(' ');
+  const setupLink=button('View setup guide','text',()=>{
+   $('bundle').close();
+   $('compatibility').open=true;
+   $('compat-summary').focus();
+   $('compatibility').scrollIntoView({block:'start'});
+  });
+  $('bundle-warning').replaceChildren(...(audit.warnings.length?[audit.warnings.join(' · ')+' ',setupLink]:[]));
   $('bundle-mode').textContent=isTrial?'Small trial':sizes[tier]+' TB drive'+(changed()?' (custom)':'');
   $('bundle-title').textContent=isTrial?'Try the library':'Get downloader';
   const over=total(gs)>sizes[tier]*1e12;

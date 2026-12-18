@@ -64,7 +64,6 @@
 <div role="status"><strong id="planned">%%TOTAL%%</strong> <span class="soft">of <span data-cap>24 TB</span></span><span id="changed" hidden>Custom</span></div>
 <a class="tweak" href="#collections">Customize</a>
 </div>
-<div class="space-track" aria-hidden="true"><div id="usage"></div></div>
 <p class="notice" id="budget-note" role="status" hidden></p>
 </div>
 <div class="cta">
@@ -76,7 +75,7 @@
 <noscript><p>Enable JavaScript for the interactive picker. You can also <a href="/downloads/">download a builder and standard plan</a> and follow the <a href="/guide/">field guide</a>.</p></noscript>
 <section class="catalog" id="collections" aria-labelledby="coll-title">
 <div class="section-title"><div><h2 id="coll-title">Collections</h2>
-<p id="preset-explain"></p></div><button id="reset" class="quiet"><svg class="ic"><use href="#reset-icon"/></svg>Reset to <span id="preset-name">ultra</span></button></div>
+<p id="preset-explain"></p></div><button id="reset" class="quiet"><svg class="ic" aria-hidden="true"><use href="#reset-icon"/></svg>Reset</button></div>
 <fieldset class="systems" id="targets">
 <legend>Keep software for</legend>
 <div class="system-options">
@@ -91,8 +90,8 @@
 <summary id="compat-summary"></summary>
 <div class="compat-content">
 <p id="compat-message"></p><button class="outline" id="add-tools" hidden></button>
-<ul id="compat-list"></ul>
-<p>Open a collection for its hardware, runtime and source notes. <a href="/guide/#serving">Serving guide</a></p>
+<dl id="compat-list"></dl>
+<p>Open a collection for the source files and setup instructions. <a href="/guide/#serving">Serving guide</a></p>
 </div>
 </details>
 <div class="browse">
@@ -156,7 +155,7 @@
 <div id="bundle-size"><div><span>Library download</span><strong id="bundle-total"></strong></div><div><span>Collections</span><strong id="bundle-count"></strong></div><div><span>Files</span><strong id="bundle-files"></strong></div></div>
 <p class="tip" id="bundle-targets"></p>
 <p class="tip" id="bundle-warning" hidden></p>
-<label class="os" for="os">Computer doing the download</label>
+<label class="os" for="os">Run the downloader on</label>
 <select id="os" aria-describedby="os-tip"></select>
 <label class="os" for="flavor">Downloader</label>
 <select id="flavor" aria-describedby="flavor-tip">
