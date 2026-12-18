@@ -54,6 +54,14 @@ python3 -B tools/check.py --build "$work" --web-only --browser
 
 The automated checks exercise the presets, category filters, search, empty selections, mobile and desktop layouts, shared plans, isolated executable and plan packaging, publisher URLs, Metalink, JSON, CSV, checksum exports and the extracted recovery kit. They use the staged files. They never request a full model, run a downloaded binary or deploy a site.
 
+## Website analytics
+
+The hosted site uses Verne’s Google Analytics property. The build adds `web/analytics.js` after packaging the offline site. Only `https://so.verne.sh` and `https://sovereign.verne.sh` can activate the integration. Local previews, forks on other origins, 404 pages, offline copies and the downloader do not send analytics.
+
+Each production hostname loads an empty frame from the other origin. Only that frame can load Google Tag Manager. The picker keeps its same-origin script and connection restrictions. The two hosts must stay separate origins, with no redirects between the frame URLs. The frame validates the sender and the page path before it loads the tag. It receives the path, an optional referring site origin and two fixed event names. Keep URL queries, fragments, file details and user input out of the messages.
+
+The container sends one `page_view` per public page load. `soverne_review` counts each opening of the file list. `soverne_export_click` counts clicks on export buttons, including the optional downloader and recovery pack. These counts do not measure completed transfers. Global Privacy Control and Do Not Track skip the frame. Advertising storage and personalization are disabled. Verne’s regional consent defaults deny analytics storage in the EEA, UK and Switzerland.
+
 ## Reproduce release 1.2.0
 
 Use Linux x86-64, Go 1.27.5, Python 3.12 and an empty build directory. The `--compare` flag checks all six program hashes and every entry in [the published checksums](docs/SHA256SUMS.txt). Run this against unmodified release sources. An intentional program change should produce different bytes.

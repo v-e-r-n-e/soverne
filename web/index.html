@@ -154,7 +154,7 @@
 </section>
 </div>
 </main>
-<footer class="wrap"><a href="https://verne.sh/" class="brand"><img src="/mark.svg" alt="" width="25" height="25">Verne</a><span>Edition %%EDITION%%</span><a href="/guide/">Field guide</a><a href="/setups/">Model setups</a><a href="/sources/">Sources</a><a href="/downloads/">All downloads</a><a href="https://github.com/v-e-r-n-e/soverne">GitHub</a></footer>
+<footer class="wrap"><a href="https://verne.sh/" class="brand"><img src="/mark.svg" alt="" width="25" height="25">Verne</a><span>Edition %%EDITION%%</span><a href="/guide/">Field guide</a><a href="/setups/">Model setups</a><a href="/sources/">Sources</a><a href="/downloads/">All downloads</a><a href="/sources/#privacy">Privacy</a><a href="https://github.com/v-e-r-n-e/soverne">GitHub</a></footer>
 <div class="bottom" id="bottom" hidden><div class="wrap">
 <div><strong id="sum"></strong><span class="soft" id="sum2"></span></div>
 <div class="bottom-tools"><button id="share" class="quiet" aria-label="Copy a link to this selection"><svg class="ic"><use href="#link"/></svg><span>Share plan</span></button>
@@ -171,6 +171,10 @@
 <div class="review-actions">
 <button class="primary" id="save-links" data-export="links"><svg class="ic"><use href="#down"/></svg>Save links (.txt)</button>
 <button id="share-review" class="quiet"><svg class="ic"><use href="#link"/></svg><span>Share plan</span></button>
+</div>
+<div id="share-result" hidden>
+<div class="share-heading"><span id="share-status" role="status"></span><button id="hide-link" aria-label="Dismiss plan link"><svg class="ic"><use href="#cross"/></svg></button></div>
+<div class="share-field"><input id="plan-link" type="text" aria-label="Plan link" readonly spellcheck="false" autocomplete="off"><button class="outline" id="share-via" hidden>Share via…</button></div>
 </div>
 <p id="list-result" class="tip" role="status"></p>
 <details class="batch" id="bulk"><summary>Download in bulk</summary>

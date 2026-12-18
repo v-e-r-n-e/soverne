@@ -31,7 +31,7 @@ The catalog includes llama.cpp, Ollama, vLLM, SGLang, MLX, NVIDIA Flare, DwarfSt
 
 The website hosts the picker, optional downloader, recovery pack and [catalog](https://so.verne.sh/releases/1.2.0/catalog.json). Your computer fetches the library over HTTPS from Hugging Face, ModelScope, Kiwix, GitHub, Debian, Ubuntu, NVIDIA, PyPI, PyTorch, OpenAI and their mirrors. Some collections come from community archives, including [arXiv Complete](https://huggingface.co/datasets/secemp9/arxiv-complete). The first download needs network access. A publisher can change or withdraw a file.
 
-Soverne has no telemetry or account system. Source hosts see requests for their files. The program does not install or run the software it downloads, partition a drive, or change RAID settings. See the [source notes](https://so.verne.sh/sources/) for provenance and test coverage.
+Soverne requires no account. The downloader and offline library have no telemetry. The [live website](https://so.verne.sh/sources/#privacy) uses Google Analytics for page views, file list opens and export clicks. It respects Global Privacy Control and Do Not Track. Source hosts see requests for their files. The program does not install or run the software it downloads, partition a drive, or change RAID settings. See the [source notes](https://so.verne.sh/sources/) for provenance and test coverage.
 
 ## Try the downloader
 

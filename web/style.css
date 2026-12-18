@@ -174,8 +174,8 @@ dialog::backdrop{background:#010306ce;backdrop-filter:blur(5px)}
 .dialog-body{padding:23px 30px 28px}
 .modal-top{margin-bottom:10px}
 .modal-top .eyebrow{color:var(--link)}
-.close{width:40px;height:40px;display:grid;place-items:center;margin-right:-8px;border-radius:50%}
-.close:hover{background:#272e39}
+.close,#hide-link{width:40px;height:40px;display:grid;place-items:center;margin-right:-8px;border-radius:50%}
+.close:hover,#hide-link:hover{background:#272e39}
 .close .ic{height:22px;width:22px}
 dialog h2{font-size:38px;margin-bottom:13px}
 dialog h3{font-size:22px}
@@ -606,6 +606,15 @@ main{overflow-x:clip}
 #bundle-size{margin:18px 0}
 #bundle .review-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:19px 0 14px}
 .review-actions .quiet{min-height:44px}
+#share-result{margin:0 0 18px}
+.share-heading,.share-field,#share-status{display:flex;align-items:center;gap:9px}
+.share-heading{justify-content:space-between;margin:-6px 0 3px}
+#share-status{color:#9ac8ff;font-size:14px;font-weight:500}
+#share-status .ic{width:17px;height:17px}
+#plan-link{background:#090c10;border:1px solid var(--light-line);border-radius:6px;padding:10px 12px;flex:1;min-width:0;font:14px/1.5 var(--mono);user-select:all}
+#share-via{flex:none;min-height:44px}
+body>#share-result{position:fixed;z-index:10;bottom:calc(88px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(calc(100% - 28px),520px);background:#0e1117;border:1px solid var(--light-line);border-radius:12px;padding:12px 19px 18px;box-shadow:0 12px 60px #000b;margin:0}
+@media(max-width:480px){#plan-link{font-size:16px}.share-field{flex-wrap:wrap}#share-via{padding-inline:9px}}
 #bundle .extras{margin:0}
 #bulk summary{font-size:15px;padding:12px 0}
 #bulk summary:after{font-size:19px}

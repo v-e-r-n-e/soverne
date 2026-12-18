@@ -11,6 +11,7 @@ async function test(b, origin) {
     acceptDownloads: true,
     reducedMotion: 'reduce',
   });
+  await p.addInitScript(() => Object.defineProperty(navigator, 'globalPrivacyControl', {value: true}));
   const errors = [];
   p.on('pageerror', (e) => errors.push(String(e)));
   p.on('console', (m) => {
@@ -44,6 +45,7 @@ async function test(b, origin) {
   await p.context().setOffline(true);
   for (const f of ['guide.html', 'sources.html', 'downloads.html', 'setups.html', 'START.html']) {
     await p.goto(base + f);
+    assert.equal(await p.locator('script[src*="analytics"],iframe').count(), 0);
     await p.evaluate(() => document.fonts.ready);
     assert.ok((await p.locator('h1').innerText()).length > 3);
   }

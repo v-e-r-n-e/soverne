@@ -4,7 +4,7 @@
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=()
-  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src https://so.verne.sh/analytics/ https://sovereign.verne.sh/analytics/; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'
 /releases/*
   ! Cache-Control
   Cache-Control: public, max-age=3600, must-revalidate, no-transform
@@ -12,3 +12,8 @@
   ! Cache-Control
   Cache-Control: public, max-age=604800
 
+/analytics/
+  ! X-Frame-Options
+  ! Content-Security-Policy
+  X-Robots-Tag: noindex, nofollow
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://www.googletagmanager.com; img-src https://www.googletagmanager.com https://*.google-analytics.com; connect-src https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; frame-src https://www.googletagmanager.com; object-src 'none'; base-uri 'none'; frame-ancestors https://so.verne.sh https://sovereign.verne.sh; form-action 'none'

@@ -14,6 +14,9 @@ module.exports = async function smoke(browser, origin, out) {
     reducedMotion: 'reduce',
     serviceWorkers: 'block',
   });
+  // Never count smoke tests as visits, even when checking a public release.
+  const skipAnalytics = () => Object.defineProperty(navigator, 'globalPrivacyControl', {value: true});
+  await context.addInitScript(skipAnalytics);
   const p = await context.newPage();
   p.setDefaultTimeout(8500);
   const errors = [];
@@ -83,6 +86,7 @@ module.exports = async function smoke(browser, origin, out) {
   assert.equal(await p.locator('.filter-summary a').getAttribute('href'), '/setups/');
   const ref = await browser.newPage({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce' });
   ref.on('pageerror', e => errors.push(e.message));
+  await ref.addInitScript(skipAnalytics);
   await ref.goto(origin + '/setups/#qwen-original-3');
   assert.ok(await ref.locator('#qwen-original-3').evaluate(e=>e.open));
   assert.equal(await ref.locator('.model-recipe').count(), 76);
@@ -156,6 +160,20 @@ module.exports = async function smoke(browser, origin, out) {
   await p.locator('#share').click();
   const shared = await p.evaluate(() => navigator.clipboard.readText());
   assert.match(shared, /#size=ultra&omit=/);
+  await p.locator('.cta [data-build]').click();
+  await p.locator('#share-review').click();
+  await p.locator('#share-status').filter({hasText: 'Plan link copied'}).waitFor();
+  const box = p.locator('#bundle #plan-link');
+  assert.equal(await box.inputValue(), shared);
+  assert.equal(await p.evaluate(() => navigator.clipboard.readText()), shared);
+  // A toast behind a modal has a bounding box but is covered and inert.
+  assert.ok(await p.locator('#share-status').evaluate(el => {
+    const r = el.getBoundingClientRect();
+    return el.contains(document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2));
+  }));
+  await p.locator('#hide-link').click();
+  assert.ok(await box.isHidden());
+  await p.locator('#bundle .close').click();
   const q = await context.newPage();
   await q.goto(shared);
   assert.equal(
@@ -328,6 +346,7 @@ module.exports = async function smoke(browser, origin, out) {
   await p.locator('#share').click();
   const linuxLink = await p.evaluate(() => navigator.clipboard.readText());
   assert.match(linuxLink, /systems=linux/);
+  assert.doesNotMatch(linuxLink, /[&](pick|omit)=/);
   await p.goto(linuxLink);
   await p.waitForFunction(
     () => document.querySelectorAll('input[name=target]:checked').length === 1,
@@ -411,7 +430,8 @@ module.exports = async function smoke(browser, origin, out) {
   assert.match(await p.evaluate(()=>navigator.clipboard.readText()),/^b[a-z2-7]{58}$/);
   await p.locator('#files .close').click();
   const phone=await browser.newPage({userAgent:'Mozilla/5.0 iPhone',viewport:{width:390,height:844},isMobile:true,hasTouch:true,reducedMotion:'reduce'});
-  await phone.addInitScript(()=>Object.defineProperty(navigator,'share',{value:data=>{window.shared=data}}));
+  await phone.addInitScript(skipAnalytics);
+  await phone.addInitScript(()=>Object.defineProperty(navigator,'share',{configurable:true,value:data=>{window.shared=data}}));
   await phone.goto(origin+'/');
   assert.ok(await phone.locator('#send-plan').isVisible());
   await phone.locator('input[value="2"]').check();
@@ -433,6 +453,30 @@ module.exports = async function smoke(browser, origin, out) {
     await phone.locator('#bottom').waitFor({state:'visible'});
     assert.equal(await phone.locator('#bottom').evaluate(e=>e.scrollWidth<=e.clientWidth),true);
   }
+  // Simulate an in-app browser with neither system sharing nor clipboard access.
+  await phone.evaluate(() => {
+    Object.defineProperty(navigator, 'share', {value: async () => {throw new DOMException('Blocked','NotAllowedError')}});
+    Object.defineProperty(navigator, 'clipboard', {value: undefined});
+  });
+  await phone.locator('#send-plan').click();
+  await phone.locator('#plan-link').waitFor();
+  assert.match(await phone.locator('#plan-link').inputValue(), /#size=extra-large$/);
+  assert.doesNotMatch(await phone.innerText('#share-status'), /copied/i);
+  await phone.locator('#hide-link').click();
+  await phone.locator('#phone-review').click();
+  await phone.locator('#share-review').click();
+  const fallback = phone.locator('#bundle #plan-link');
+  await fallback.waitFor();
+  assert.ok(await fallback.evaluate(el =>
+    document.activeElement === el && el.selectionStart === 0 && el.selectionEnd === el.value.length
+  ));
+  assert.match(await fallback.inputValue(), /#size=extra-large$/);
+  await phone.locator('#bundle .close').click();
+  await phone.locator('#trial').click();
+  assert.ok(await fallback.isHidden());
+  await phone.locator('#share-review').click();
+  await fallback.waitFor();
+  assert.match(await fallback.inputValue(), /#trial$/);
   await phone.close();
   console.log(
     'All 15 OS combinations, hardware, companion selection, tags, shared plans and file exports passed',

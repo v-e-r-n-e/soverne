@@ -416,6 +416,19 @@ def make(work, pins, art, only_web):
         pages[name] = page
         path.write_text(page)
     recovery(public, downloads, cfg, pages, pack, sha, fmt)
+    # Add the measurement script only to hosted pages, after building the offline ZIP.
+    analytics = web / "analytics.js"
+    fingerprint = sha(analytics)[:12]
+    shutil.copyfile(analytics, public / analytics.name)
+    (public / "analytics").mkdir(exist_ok=True)
+    frame = (web / "analytics" / "index.html").read_text()
+    (public / "analytics" / "index.html").write_text(frame.replace("%%BUILD%%", fingerprint))
+    tag = f'<script src="/analytics.js?v={fingerprint}" defer></script>'
+    for name in pages:
+        if name == "404":
+            continue
+        html = (public if name == "home" else public / name) / "index.html"
+        html.write_text(html.read_text().replace("</head>", tag + "\n</head>"))
     print("Catalog", cfg["sha256"], "\nReady", public)
 
 

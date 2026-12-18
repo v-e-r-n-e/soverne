@@ -113,7 +113,7 @@ def main():
     if args.compare:
         verify_release(dest)
     if args.browser:
-        for test in ["test_browser.cjs", "test_kit.cjs"]:
+        for test in ["test_browser.cjs", "test_kit.cjs", "test_analytics.cjs"]:
             run("node", ROOT / "tools" / test, cwd=dest)
     print("Serve only", dest / "release/public")
 

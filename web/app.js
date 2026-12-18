@@ -254,7 +254,8 @@
  let tier=3,category='',visible=12,results=[],expanded=new Set(),shareTimeout;
  let activePlan=null,currentFiles=null,dialogGeneration=0;
  const planned=()=>groups.filter(g=>g.count&&selected.has(g.id));
- const changed=()=>systems.length!==targets.length||groups.some(g=>(g.tier<=tier)!==selected.has(g.id));
+ const customGroups=()=>groups.some(g=>(g.tier<=tier)!==selected.has(g.id));
+ const changed=()=>systems.length!==targets.length||customGroups();
  const planText=(arr,wanted)=>JSON.stringify({format:1,catalog:sha256,groups:arr.map(g=>g.id),...(wanted.length===targets.length?{}:{systems:wanted})},null,2)+'\n';
  function tip(text){
   restored=false;
@@ -270,6 +271,7 @@
   $('duration').textContent=d?number(d)+'d '+h+'h':h?h+'h '+m+'m':m+' min';
  }
  function summary(){
+  hideLink();
   if(restored){restored=false;clearTimeout(shareTimeout);$('toast').hidden=true}
   const gs=planned(),amount=total(gs),capacity=sizes[tier]*1e12;
   const rest=capacity-amount;
@@ -396,7 +398,18 @@
   const main=document.querySelector('.cta').getBoundingClientRect();
   $('bottom').hidden=main.bottom>=main.height/2||here.bottom<90||!!document.querySelector('dialog[open]');
  }
- async function share(native=false,isTrial=false){
+ const linkBox=$('share-result'),linkField=$('plan-link');
+ let linkTrigger,linkGeneration=0;
+ function hideLink(){
+  linkGeneration++;
+  linkBox.hidden=true;
+  linkField.value='';
+  $('share-status').replaceChildren();
+  $('share-via').onclick=null;
+ }
+ $('hide-link').onclick=()=>{hideLink();linkTrigger?.focus({preventScroll:true})};
+ linkField.onclick=()=>linkField.select();
+ function planLink(isTrial){
   const u=new URL(offline||location.hostname==='sovereign.verne.sh'?'https://so.verne.sh/':location.origin+'/');
   const part=new URLSearchParams({size:names[tier].replace(' ','-')});
   if(isTrial){
@@ -406,19 +419,48 @@
     part.set('systems',systems.join(','));part.set('edition',edition);
    }
   }else if(changed()){
-   const out=groups.filter(g=>!selected.has(g.id));
-   const inc=groups.filter(g=>selected.has(g.id));
-   if(out.length<inc.length)part.set('omit',out.map(g=>g.id).join(','));
-   else part.set('pick',inc.map(g=>g.id).join(','));
+   if(customGroups()){
+    const out=groups.filter(g=>!selected.has(g.id));
+    const inc=groups.filter(g=>selected.has(g.id));
+    if(out.length<inc.length)part.set('omit',out.map(g=>g.id).join(','));
+    else part.set('pick',inc.map(g=>g.id).join(','));
+   }
    part.set('edition',edition);
    if(systems.length!==targets.length)part.set('systems',systems.join(','));
   }
   if(!u.hash)u.hash=part.toString().replaceAll('%2C',',');
-  if(native===true&&navigator.share){
-   try{await navigator.share({title:isTrial?'Soverne trial':'Soverne · '+sizes[tier]+' TB plan',url:u.href});return}
-   catch(err){if(err.name==='AbortError')return}
+  return u.href;
+ }
+ async function share(native=false,isTrial=false){
+  hideLink();
+  const token=linkGeneration,review=$('bundle').open;
+  const data={title:isTrial?'Soverne trial':'Soverne · '+sizes[tier]+' TB plan',url:planLink(isTrial)};
+  linkTrigger=document.activeElement;
+  if(native&&navigator.share){
+   try{await navigator.share(data);return}
+   catch(err){if(err.name==='AbortError'||token!==linkGeneration)return}
   }
-  try{await navigator.clipboard.writeText(u.href);tip(native===true?'Link copied. Open it on your computer.':'Plan link copied')}catch{window.prompt('Copy your plan link',u.href)}
+  let copied=false;
+  try{await navigator.clipboard.writeText(data.url);copied=true}catch{}
+  if(token!==linkGeneration)return;
+  if(copied&&!review){tip(native?'Link copied. Open it on your computer.':'Plan link copied');return}
+  // A modal makes everything outside it inert, including the page toast.
+  if(review)document.querySelector('.review-actions').after(linkBox);
+  else document.body.append(linkBox);
+  linkField.value=data.url;
+  linkBox.hidden=false;
+  $('share-via').hidden=native||!navigator.share;
+  $('share-via').onclick=async()=>{
+   try{await navigator.share(data)}
+   catch(err){if(err.name!=='AbortError'&&token===linkGeneration)selectLink()}
+  };
+  function selectLink(){
+   $('share-status').textContent='Copy this link to share your plan.';
+   linkField.focus();linkField.select();linkField.scrollLeft=0;
+  }
+  if(copied)$('share-status').replaceChildren(icon('check'),native?'Link copied. Open it on your computer.':'Plan link copied');
+  else selectLink();
+  if(review)linkBox.scrollIntoView({block:'nearest'});
  }
  function loadHash(){
   const q=new URLSearchParams(location.hash.slice(1));
@@ -572,6 +614,7 @@ function initPlatform(){
   }
  }
  function showBundle(isTrial){
+  hideLink();
   dialogGeneration++;
   const gs=isTrial?trial:planned();
   if(!gs.length)return;
@@ -719,6 +762,7 @@ function initPlatform(){
   d.addEventListener('close',()=>{
    if(d.open)return;
    if(d.id==='bundle'){
+    hideLink();
     dialogGeneration++;activePlan=null;$('os').disabled=false;
     $('review-rows').replaceChildren();$('review-search').oninput=$('next-review').onclick=null;
    }else{
@@ -730,10 +774,12 @@ function initPlatform(){
  }
  window.addEventListener('scroll',refreshBottom,{passive:true});
  window.addEventListener('resize',refreshBottom);
- window.addEventListener('hashchange',()=>{if(location.hash.startsWith('#size=')){
-   for(const dialog of all('dialog[open]'))dialog.close();
-   loadHash();
-  }});
+ window.addEventListener('hashchange',()=>{
+  if(!location.hash.startsWith('#size=')&&location.hash!=='#trial')return;
+  for(const dialog of all('dialog[open]'))dialog.close();
+  loadHash();
+  if(location.hash==='#trial')showBundle(true);
+ });
  if(offline){
   all('[data-build]').forEach(button=>button.lastChild.textContent='Save plan');
  }
