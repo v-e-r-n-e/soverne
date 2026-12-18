@@ -29,7 +29,18 @@
       "name": "allenai/tulu-3-sft-mixture",
       "rights": "odc-by",
       "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-mixture/tree/b14afda60f1bbebe55d5d2fa1e4df5042f97f8be",
-      "version": "b14afda60f1bbebe55d5d2fa1e4df5042f97f8be"
+      "version": "b14afda60f1bbebe55d5d2fa1e4df5042f97f8be",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "4faed67286a71261ac0503886d84b5b514e5828b",
+          "v2": "98d86804af3a336af100ba1442d051aa8239185b6e87bbf9240b0c11f44a6281",
+          "name": "allenai--tulu-3-sft-mixture@b14afda60f1b",
+          "files": 8,
+          "bytes": 1412964994,
+          "url": "https://openface.co/api/v1/torrents/98d86804af3a336af100ba1442d051aa8239185b6e87bbf9240b0c11f44a6281.torrent"
+        }
+      ]
     }
   ],
   "files": [

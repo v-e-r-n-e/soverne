@@ -25,6 +25,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/LICENSE"
       ]
     },
     {
@@ -37,6 +40,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/README.md"
       ]
     },
     {
@@ -49,6 +55,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/config.json"
       ]
     },
     {
@@ -61,6 +70,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/encoding/README.md"
       ]
     },
     {
@@ -73,6 +85,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/encoding/encoding_dsv4.py"
       ]
     },
     {
@@ -85,6 +100,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/encoding/test_encoding_dsv4.py"
       ]
     },
     {
@@ -97,6 +115,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/encoding/tests/test_input_1.json"
       ]
     },
     {
@@ -109,6 +130,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/encoding/tests/test_input_2.json"
       ]
     },
     {
@@ -121,6 +145,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/encoding/tests/test_input_3.json"
       ]
     },
     {
@@ -133,6 +160,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/encoding/tests/test_input_4.json"
       ]
     },
     {
@@ -145,6 +175,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/encoding/tests/test_output_1.txt"
       ]
     },
     {
@@ -157,6 +190,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/encoding/tests/test_output_2.txt"
       ]
     },
     {
@@ -169,6 +205,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/encoding/tests/test_output_3.txt"
       ]
     },
     {
@@ -181,6 +220,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/encoding/tests/test_output_4.txt"
       ]
     },
     {
@@ -193,6 +235,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/generation_config.json"
       ]
     },
     {
@@ -205,6 +250,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/inference/README.md"
       ]
     },
     {
@@ -217,6 +265,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/inference/config.json"
       ]
     },
     {
@@ -229,6 +280,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/inference/convert.py"
       ]
     },
     {
@@ -241,6 +295,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/inference/generate.py"
       ]
     },
     {
@@ -253,6 +310,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/inference/kernel.py"
       ]
     },
     {
@@ -265,6 +325,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/inference/model.py"
       ]
     },
     {
@@ -277,6 +340,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/inference/requirements.txt"
       ]
     },
     {
@@ -289,6 +355,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/tokenizer_config.json"
       ]
     },
     {
@@ -301,6 +370,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00001-of-00066.safetensors"
       ]
     },
     {
@@ -313,6 +385,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00002-of-00066.safetensors"
       ]
     },
     {
@@ -325,6 +400,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00003-of-00066.safetensors"
       ]
     },
     {
@@ -337,6 +415,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00004-of-00066.safetensors"
       ]
     },
     {
@@ -349,6 +430,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00005-of-00066.safetensors"
       ]
     },
     {
@@ -361,6 +445,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00006-of-00066.safetensors"
       ]
     },
     {
@@ -373,6 +460,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00007-of-00066.safetensors"
       ]
     },
     {
@@ -385,6 +475,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00008-of-00066.safetensors"
       ]
     },
     {
@@ -397,6 +490,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00009-of-00066.safetensors"
       ]
     },
     {
@@ -409,6 +505,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00010-of-00066.safetensors"
       ]
     },
     {
@@ -421,6 +520,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00011-of-00066.safetensors"
       ]
     },
     {
@@ -433,6 +535,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00012-of-00066.safetensors"
       ]
     },
     {
@@ -445,6 +550,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00013-of-00066.safetensors"
       ]
     },
     {
@@ -457,6 +565,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00014-of-00066.safetensors"
       ]
     },
     {
@@ -469,6 +580,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00015-of-00066.safetensors"
       ]
     },
     {
@@ -481,6 +595,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00016-of-00066.safetensors"
       ]
     },
     {
@@ -493,6 +610,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00017-of-00066.safetensors"
       ]
     },
     {
@@ -505,6 +625,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00018-of-00066.safetensors"
       ]
     },
     {
@@ -517,6 +640,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00019-of-00066.safetensors"
       ]
     },
     {
@@ -529,6 +655,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00020-of-00066.safetensors"
       ]
     },
     {
@@ -541,6 +670,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00021-of-00066.safetensors"
       ]
     },
     {
@@ -553,6 +685,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00022-of-00066.safetensors"
       ]
     },
     {
@@ -565,6 +700,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00023-of-00066.safetensors"
       ]
     },
     {
@@ -577,6 +715,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00024-of-00066.safetensors"
       ]
     },
     {
@@ -589,6 +730,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00025-of-00066.safetensors"
       ]
     },
     {
@@ -601,6 +745,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00026-of-00066.safetensors"
       ]
     },
     {
@@ -613,6 +760,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00027-of-00066.safetensors"
       ]
     },
     {
@@ -625,6 +775,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00028-of-00066.safetensors"
       ]
     },
     {
@@ -637,6 +790,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00029-of-00066.safetensors"
       ]
     },
     {
@@ -649,6 +805,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00030-of-00066.safetensors"
       ]
     },
     {
@@ -661,6 +820,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00031-of-00066.safetensors"
       ]
     },
     {
@@ -673,6 +835,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00032-of-00066.safetensors"
       ]
     },
     {
@@ -685,6 +850,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00033-of-00066.safetensors"
       ]
     },
     {
@@ -697,6 +865,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00034-of-00066.safetensors"
       ]
     },
     {
@@ -709,6 +880,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00035-of-00066.safetensors"
       ]
     },
     {
@@ -721,6 +895,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00036-of-00066.safetensors"
       ]
     },
     {
@@ -733,6 +910,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00037-of-00066.safetensors"
       ]
     },
     {
@@ -745,6 +925,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00038-of-00066.safetensors"
       ]
     },
     {
@@ -757,6 +940,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00039-of-00066.safetensors"
       ]
     },
     {
@@ -769,6 +955,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00040-of-00066.safetensors"
       ]
     },
     {
@@ -781,6 +970,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00041-of-00066.safetensors"
       ]
     },
     {
@@ -793,6 +985,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00042-of-00066.safetensors"
       ]
     },
     {
@@ -805,6 +1000,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00043-of-00066.safetensors"
       ]
     },
     {
@@ -817,6 +1015,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00044-of-00066.safetensors"
       ]
     },
     {
@@ -829,6 +1030,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00045-of-00066.safetensors"
       ]
     },
     {
@@ -841,6 +1045,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00046-of-00066.safetensors"
       ]
     },
     {
@@ -853,6 +1060,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00047-of-00066.safetensors"
       ]
     },
     {
@@ -865,6 +1075,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00048-of-00066.safetensors"
       ]
     },
     {
@@ -877,6 +1090,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00049-of-00066.safetensors"
       ]
     },
     {
@@ -889,6 +1105,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00050-of-00066.safetensors"
       ]
     },
     {
@@ -901,6 +1120,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00051-of-00066.safetensors"
       ]
     },
     {
@@ -913,6 +1135,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00052-of-00066.safetensors"
       ]
     },
     {
@@ -925,6 +1150,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00053-of-00066.safetensors"
       ]
     },
     {
@@ -937,6 +1165,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00054-of-00066.safetensors"
       ]
     },
     {
@@ -949,6 +1180,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00055-of-00066.safetensors"
       ]
     },
     {
@@ -961,6 +1195,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00056-of-00066.safetensors"
       ]
     },
     {
@@ -973,6 +1210,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00057-of-00066.safetensors"
       ]
     },
     {
@@ -985,6 +1225,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00058-of-00066.safetensors"
       ]
     },
     {
@@ -997,6 +1240,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00059-of-00066.safetensors"
       ]
     },
     {
@@ -1009,6 +1255,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00060-of-00066.safetensors"
       ]
     },
     {
@@ -1021,6 +1270,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00061-of-00066.safetensors"
       ]
     },
     {
@@ -1033,6 +1285,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00062-of-00066.safetensors"
       ]
     },
     {
@@ -1045,6 +1300,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00063-of-00066.safetensors"
       ]
     },
     {
@@ -1057,6 +1315,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00064-of-00066.safetensors"
       ]
     },
     {
@@ -1069,6 +1330,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00065-of-00066.safetensors"
       ]
     },
     {
@@ -1081,6 +1345,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model-00066-of-00066.safetensors"
       ]
     },
     {
@@ -1093,6 +1360,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/model.safetensors.index.json"
       ]
     },
     {
@@ -1105,25 +1375,46 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/c19f08944616649991e431f9127009f6ce1918b5/tokenizer.json"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "vLLM / SGLang",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "Linux CUDA · plan 1152 GiB aggregate memory across server GPUs",
-      "status": "candidate",
+      "engine": "vLLM 0.35.0",
+      "hardware": "Linux x64 · 8 × H200",
+      "status": "reviewed",
+      "note": "This is the 0813 checkpoint. Its 66 shards hold about 831 GiB. Use FP8 KV cache and 256-token blocks. Start with ordinary decoding before enabling DSpark.",
       "needs": [
         "serve-python",
         "workbench",
         "gpu-kernels",
         "host-tools"
       ],
-      "note": "Check DeepseekV4ForCausalLM and the publisher’s recipe. The vLLM registry lists this architecture. Validate the exact format and context."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "h200",
+          "memory": 141,
+          "count": 8,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "setup": "Install the vllm-linux-x64 and vllmcache-linux-x64 locks together on Linux with a compatible NVIDIA driver and CUDA 13 toolchain. Keep the GPU kernel cache and Rust frontend with the base environment. Native vLLM reads the original files. DeepSeek’s separate reference conversion uses other dependencies and writes another copy.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\nVLLM_USE_RUST_FRONTEND=1 \"$ENV/bin/vllm\" serve \"$LIB/ds-pro/DeepSeek-V4-Pro-0813\" --host 127.0.0.1 --port 8000 --max-model-len 32768 --max-num-seqs 1 --kv-cache-dtype fp8 --block-size 256 --enable-expert-parallel --tensor-parallel-size 8 --disable-flashinfer-autotune --compilation-config '{\"mode\":0,\"cudagraph_mode\":\"FULL_DECODE_ONLY\"}'",
+      "references": [
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813/blob/72e1d3230f6c080a530b0a1d46f8eb4602340597/README.md",
+        "https://recipes.vllm.ai/deepseek-ai/DeepSeek-V4-Pro?hardware=h200&strategy=single_node_tep&features=none",
+        "https://github.com/vllm-project/vllm/blob/v0.35.0/vllm/models/deepseek_v4/nvidia/model.py#L1347",
+        "https://github.com/vllm-project/vllm/blob/v0.35.0/vllm/models/deepseek_v4/quant_config.py#L64-L81"
+      ]
     }
   ]
 }

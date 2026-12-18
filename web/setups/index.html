@@ -1,0 +1,16 @@
+<h1>Model setups</h1>
+<p class="lede">Find the hardware, software and local command for each checkpoint. Memory figures are estimates for one configuration. Allow more for longer prompts or concurrent use.</p>
+<nav class="toc" aria-label="Setups">
+<a href="/guide/#serving">Prepare a runtime</a><a href="/#collections">Choose collections</a><a href="/sources/#alternate">Find alternate sources</a>
+</nav>
+<div class="setup-directory">
+<div class="recipe-search">
+<label class="search"><input type="search" id="recipe-query" placeholder="Model, chip or runtime" aria-label="Search model setups" autocomplete="off"></label>
+<label><span class="sr-only">Operating system</span><select id="recipe-system"><option value="">All systems</option><option value="linux">Linux</option><option value="macos">macOS</option><option value="windows">Windows</option></select></label>
+<span id="recipe-count" role="status"></span>
+</div>
+<p class="recipe-help">A CPU check means that we ran a short offline task on Linux x64. For other setups we checked the source files and runtime requirements. Review commands and local Python code before use.</p>
+<div id="setup-list">%%SETUPS%%</div>
+<p id="recipe-empty" hidden>No matching setups. Try another name or operating system.</p>
+</div>
+<script src="/setups.js?v=%%BUILD%%" defer></script>

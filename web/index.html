@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#050608">
 <meta name="color-scheme" content="dark">
-<title>Sovereign — Offline AI library · Verne</title>
-<meta name="description" content="Run local models, read Wikipedia and search arXiv offline. Start with the space you have and add more as your storage grows.">
-<link rel="canonical" href="https://sovereign.verne.sh/">
+<title>Soverne — Offline AI library · Verne</title>
+<meta name="description" content="Use Soverne to download AI models, books and research papers to your own drive for offline use. Start with 843 MB and grow to 24 TB.">
+<link rel="canonical" href="https://so.verne.sh/">
 <link rel="icon" type="image/svg+xml" href="/mark.svg">
-<meta property="og:site_name" content="Sovereign by Verne">
-<meta property="og:title" content="Sovereign — An offline AI library that grows with you">
+<meta property="og:site_name" content="Soverne by Verne">
+<meta property="og:title" content="Soverne — An offline AI library that grows with you">
 <meta property="og:description" content="Start with the space you have. Keep the models, books and research you need at hand, even offline.">
-<meta property="og:url" content="https://sovereign.verne.sh/">
-<meta property="og:image" content="https://sovereign.verne.sh/cover.png">
+<meta property="og:url" content="https://so.verne.sh/">
+<meta property="og:image" content="https://so.verne.sh/cover.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
@@ -40,7 +40,7 @@
 <symbol id="link" viewBox="0 0 24 24"><path d="M9 15l6-6m-5-2 2-2a5 5 0 0 1 7 7l-2 2m-3 3-2 2a5 5 0 0 1-7-7l2-2"/></symbol>
 </svg>
 <header class="wrap header">
-<a href="/" class="brand"><img src="/mark.svg" width="34" height="34" alt="">Sovereign</a>
+<a href="/" class="brand"><img src="/mark.svg" width="34" height="34" alt="">Soverne</a>
 <nav aria-label="Main"><a href="#collections">Collections</a><a href="/guide/">Field guide</a><a href="/sources/">Sources</a><a class="verne" href="https://verne.sh/">verne.sh <svg class="ic"><use href="#go"/></svg></a></nav>
 </header>
 <main>
@@ -48,7 +48,7 @@
 <section class="hero" aria-labelledby="intro">
 <div class="intro">
 <h1 id="intro">An offline AI library that grows with you</h1>
-<p>Start with the space you have and add more as you go. The models, books and papers you need are always at hand.</p>
+<p>Choose AI models, books and papers that fit your drive. Soverne shows you where to download each file and how to use it offline.</p>
 </div>
 <div class="illustration" aria-hidden="true"><img fetchpriority="high" id="drive" width="1500" height="1224" src="/drive-24.webp" alt=""></div>
 <div class="options">
@@ -67,33 +67,37 @@
 <p class="notice" id="budget-note" role="status" hidden></p>
 </div>
 <div class="cta">
-<button class="primary" data-build><svg class="ic"><use href="#down"/></svg>Get downloader</button>
-<button id="trial" class="text">Try <span data-trial>843 MB</span> first</button>
+<button id="send-plan" class="primary" hidden><svg class="ic" aria-hidden="true"><use href="#link"/></svg>Send to computer</button>
+<button class="primary" data-build><svg class="ic"><use href="#glass"/></svg>Review files</button>
+<button id="trial" class="text">See <span data-trial>843 MB</span> trial</button>
 </div>
+<p class="download-note" id="download-note"><a href="https://github.com/v-e-r-n-e/soverne">Free and open source</a> · No account or installation needed.</p>
+<p class="download-note" id="send-note" hidden>Share your plan or <button id="phone-review">review the files here</button>.</p>
 </div>
 </section>
-<noscript><p>Enable JavaScript for the interactive picker. You can also <a href="/downloads/">download a builder and standard plan</a> and follow the <a href="/guide/">field guide</a>.</p></noscript>
+<noscript><p>Enable JavaScript for the interactive picker. You can also <a href="/downloads/">view the catalog and download options</a> and follow the <a href="/guide/">field guide</a>.</p></noscript>
+<section class="start" id="start" aria-labelledby="how-title">
+<h2 id="how-title" class="sr-only">How it works</h2>
+<div class="steps">
+<article><h3>Choose what to keep</h3><p>Pick a size or try a small model, a Python manual and sample papers.</p></article>
+<article><h3>Download to your drive</h3><p>Open publisher links directly or save the list for your download manager.</p></article>
+<article><h3>Open it offline</h3><p>Use the <a href="/setups/">setup guide</a> to run a model. Try a search and a chat before disconnecting.</p></article>
+</div>
+</section>
 <section class="catalog" id="collections" aria-labelledby="coll-title">
 <div class="section-title"><div><h2 id="coll-title">Collections</h2>
 <p id="preset-explain"></p></div><button id="reset" class="quiet"><svg class="ic" aria-hidden="true"><use href="#reset-icon"/></svg>Reset</button></div>
-<fieldset class="systems" id="targets">
-<legend>Keep software for</legend>
+<fieldset class="systems" id="targets" aria-labelledby="targets-title" aria-describedby="target-info">
+<div class="target-head"><span id="targets-title">Keep software for</span><button id="target-shortcut" class="text" type="button" hidden></button></div>
 <div class="system-options">
 <label><input type="checkbox" name="target" value="linux" checked>Linux</label>
 <label><input type="checkbox" name="target" value="macos" checked>macOS</label>
 <label><input type="checkbox" name="target" value="windows" checked>Windows</label>
 <label><input type="checkbox" name="target" value="android" checked>Android</label>
 </div>
-<div class="target-footer"><p id="target-info" class="soft"></p><button id="target-shortcut" class="text" type="button" hidden></button></div>
+<p id="target-info" class="soft"></p>
 </fieldset>
-<details id="compatibility" class="compatibility" hidden>
-<summary id="compat-summary"></summary>
-<div class="compat-content">
-<p id="compat-message"></p><button class="outline" id="add-tools" hidden></button>
-<dl id="compat-list"></dl>
-<p>Open a collection for the source files and setup instructions. <a href="/guide/#serving">Serving guide</a></p>
-</div>
-</details>
+<div id="compatibility" hidden><span id="compat-summary"></span><button class="text" id="add-tools" hidden></button></div>
 <div class="browse">
 <aside>
 <button id="filter-menu" aria-expanded="false" aria-controls="filters"><span>All collections</span><svg class="ic" aria-hidden="true"><use href="#chev"/></svg></button>
@@ -105,77 +109,103 @@
 <small>Minimum at sustained speed. Allow extra time for disk writes, retries and verification.</small></div>
 </aside>
 <div class="list">
-<div class="search-line"><label class="search"><svg class="ic"><use href="#glass"/></svg><input type="search" id="query" placeholder="Search collections or tags" aria-label="Search collections or tags" autocomplete="off"></label>
+<div class="search-line"><label class="search"><svg class="ic"><use href="#glass"/></svg><input type="search" id="query" placeholder="Search collections" aria-label="Search collections or tags" autocomplete="off"></label>
 <label class="switch"><input type="checkbox" id="selected-only"><span>Selected only</span></label></div>
-<div class="hardware-line"><label for="hardware">Hardware</label><select id="hardware">
-<option value="">All hardware</option><option value="cpu">CPU</option><option value="cuda">NVIDIA CUDA</option><option value="blackwell">NVIDIA Blackwell</option><option value="metal">Apple silicon</option><option value="rocm">AMD ROCm</option><option value="vulkan">Vulkan</option></select>
-<span>Filter the list only</span></div>
+<fieldset class="hardware-line">
+<legend class="sr-only">Filter collections</legend>
+<label id="chip-field">Hardware
+<select id="hardware" aria-describedby="filter-hint">
+<option value="">All hardware</option><option value="cpu">CPU</option><option value="metal">Apple silicon</option><option value="cuda">NVIDIA CUDA</option><option value="blackwell">NVIDIA Blackwell</option><option value="gb10">DGX Spark</option><option value="rtxpro">RTX PRO 6000</option><option value="h100">H100</option><option value="h200">H200</option><option value="b200">B200</option><option value="b300">B300</option><option value="rocm">AMD Strix Halo</option><option value="vulkan">Vulkan tools</option>
+</select></label>
+<label id="source-field">Download source
+<select id="route">
+<option value="">All sources</option><option value="full">Full HTTPS mirror</option><option value="mirror">Any HTTPS mirror</option><option value="modelscope">ModelScope</option><option value="torrent">Torrent</option><option value="openface">OpenFace</option><option value="pirateface">Pirate Face</option><option value="duke">Duke’s Archives</option><option value="ipfs">IPFS</option>
+</select></label>
+<label id="memory-field" hidden><span id="memory-label">Memory</span>
+<select id="memory" aria-describedby="filter-hint"></select></label>
+<label id="cards-field" hidden>Cards
+<select id="cards" aria-describedby="filter-hint"><option value="">Any</option><option>1</option><option>2</option><option>3</option><option>4</option><option>8</option></select></label>
+<label id="host-field" hidden>Host RAM
+<select id="host-memory" aria-describedby="filter-hint"></select></label>
+</fieldset>
+<div class="filter-summary"><p class="filter-hint" id="filter-hint">Filters leave your selection unchanged.</p><a href="/setups/">Model setups <svg class="ic" aria-hidden="true"><use href="#arrow"/></svg></a></div>
 <div id="scope-note" hidden></div>
 <div class="list-top"><button class="text" id="toggle-visible"></button><span id="count" role="status"></span></div>
 <div id="groups"></div>
 <button id="more" class="outline" hidden>Show more</button>
 <div class="no-results" hidden><p>No collections found. Try another search or category.</p><button class="outline" id="clear-search">Clear filters</button></div>
-<p class="contribute" id="contribute"><a href="https://github.com/v-e-r-n-e/sovereign/issues/new?template=collection.yml">Suggest a collection</a> or <a href="https://github.com/v-e-r-n-e/sovereign/blob/main/CONTRIBUTING.md">contribute on GitHub</a>.</p>
+<p class="contribute" id="contribute"><a href="https://github.com/v-e-r-n-e/soverne/issues/new?template=collection.yml">Suggest a collection</a> or <a href="https://github.com/v-e-r-n-e/soverne/blob/main/CONTRIBUTING.md">contribute on GitHub</a>.</p>
 </div>
 </div>
 </section>
-<section class="start" id="start">
-<h2>Using the library</h2>
-<div class="steps">
-<article><span>01</span><h3>Get the downloader</h3><p>Select a size or start with the trial. Download the ZIP for your computer and extract it onto your drive.</p></article>
-<article><span>02</span><h3>Download your files</h3><p>Confirm the destination and size. The builder downloads from the source hosts and checks each file. Run it again to resume.</p></article>
-<article><span>03</span><h3>Test it offline</h3><p>Disconnect, then open <code>Library/START.html</code>. Try a model, find an article or export a paper.</p></article>
-</div>
+<div class="more-guides">
 <a href="/guide/" class="more-link">Read the field guide <svg class="ic"><use href="#arrow"/></svg></a>
 <a class="more-link kit-link" href="/downloads/#recovery">Save a recovery pack <svg class="ic"><use href="#down"/></svg></a>
-</section>
+</div>
 <section class="questions" id="faq">
 <h2>Before you start</h2>
-<details><summary>What can I run on a laptop?</summary><p>Start with the trial. A small Qwen model runs on a CPU with llama.cpp. Kiwix and the paper reader work without a GPU. Larger models need enough memory for both the weights and the working context. Treat the biggest original checkpoints as preservation copies unless you have suitable hardware.</p></details>
-<details><summary>Why is ultra smaller than 24 TB?</summary><p>A 24 TB drive holds about 21.83 TiB before formatting. The all-system preset leaves about %%FREE%% before formatting for the filesystem, indexes and updates. The builder checks the free space on your actual drive. If it already holds other files, remove collections to fit.</p></details>
-<details><summary>Do I need to train anything?</summary><p>No. The small models are ready for inference with a compatible runtime. For facts, search the library and give the model a short excerpt. The training sets are optional for evaluation, research and small adaptations. The builder does not automatically connect models to your files.</p></details>
+<details><summary>What can I run on a laptop?</summary><p>Start with the trial. A small Qwen model runs on a CPU with llama.cpp. Kiwix and the paper reader work without a GPU. Larger models need enough memory for both the weights and the working context. See <a href="/setups/">model setups</a> for chip and memory estimates.</p></details>
+<details><summary>Why is ultra smaller than 24 TB?</summary><p>A 24 TB drive holds about 21.83 TiB before formatting. The all-system preset leaves about %%FREE%% before formatting for the filesystem, indexes and updates. The downloader checks the free space on your actual drive. If it already holds other files, remove collections to fit.</p></details>
+<details><summary>Do I need to train anything?</summary><p>No. The small models are ready for inference with a compatible runtime. For facts, search the library and give the model a short excerpt. The training sets are optional for evaluation, research and small adaptations. Soverne does not automatically connect models to your files.</p></details>
 <details><summary>How do I back it up?</summary><p>Point <code>fetch --backup</code> at a second drive or run <code>backup --to</code> later. The downloader copies complete library files and checks them against the catalog. <a href="/guide/#backup">Restore a copy</a> with the same program and plan, even without internet access.</p></details>
-<details><summary>What if a publisher takes a file down?</summary><p>Files already on your disk remain available locally. The builder can only fetch accessible editions. If one disappears, it reports the missing file and keeps completed transfers. Keep a separate backup and follow the applicable license and local law.</p></details>
-<details><summary>Where do the downloads come from?</summary><p>Verne hosts the builder and its catalog. After you confirm the plan on your computer, the builder downloads directly from Hugging Face, Kiwix, GitHub, Debian, Ubuntu, PyPI, PyTorch, NVIDIA, OpenAI and their mirrors. The <a href="https://huggingface.co/datasets/secemp9/arxiv-complete">arXiv snapshot</a> is a community archive hosted on Hugging Face. Open a collection to inspect its sources, file URLs and checksums.</p></details>
-<details><summary>Where do my selections go?</summary><p>The picker builds your plan in your browser. If you copy a share link, it contains the selected OSes and collection IDs for custom plans. The software makes direct requests to the upstream hosts when you confirm a download. The <a href="/sources/">sources and method</a> explain what is verified.</p></details>
+<details><summary>What if a publisher takes a file down?</summary><p>Files already on your disk remain available locally. If a source disappears, try a matching HTTPS mirror, or import a verified copy from a backup, torrent or IPFS with <code>soverne import --from DIR</code>. Completed files stay on disk. Keep a separate backup and follow the applicable license and local law.</p></details>
+<details><summary>Where do the downloads come from?</summary><p>Verne hosts the downloader and its catalog. After you confirm the plan on your computer, Soverne downloads directly from Hugging Face, ModelScope, Kiwix, GitHub, Debian, Ubuntu, PyPI, PyTorch, NVIDIA, OpenAI and their mirrors. The <a href="https://huggingface.co/datasets/secemp9/arxiv-complete">arXiv snapshot</a> is a community archive hosted on Hugging Face. Open a collection to inspect its sources, file URLs and checksums. For <a href="/sources/#alternate">torrents and IPFS</a>, use a separate client and import finished files.</p></details>
+<details><summary>Where do my selections go?</summary><p>The picker builds your plan in your browser. Viewing the list does not contact any of the file hosts. If you copy a share link, it contains the selected OSes and collection IDs for custom plans. The software makes direct requests to the upstream hosts when you confirm a download. The <a href="/sources/">sources and method</a> explain what is verified.</p></details>
 </section>
 </div>
 </main>
-<footer class="wrap"><a href="https://verne.sh/" class="brand"><img src="/mark.svg" alt="" width="25" height="25">Verne</a><span>Edition %%EDITION%%</span><a href="/guide/">Field guide</a><a href="/sources/">Sources</a><a href="/downloads/">All downloads</a><a href="https://github.com/v-e-r-n-e/sovereign">GitHub</a></footer>
+<footer class="wrap"><a href="https://verne.sh/" class="brand"><img src="/mark.svg" alt="" width="25" height="25">Verne</a><span>Edition %%EDITION%%</span><a href="/guide/">Field guide</a><a href="/setups/">Model setups</a><a href="/sources/">Sources</a><a href="/downloads/">All downloads</a><a href="https://github.com/v-e-r-n-e/soverne">GitHub</a></footer>
 <div class="bottom" id="bottom" hidden><div class="wrap">
 <div><strong id="sum"></strong><span class="soft" id="sum2"></span></div>
 <div class="bottom-tools"><button id="share" class="quiet" aria-label="Copy a link to this selection"><svg class="ic"><use href="#link"/></svg><span>Share plan</span></button>
-<button class="primary" data-build><svg class="ic"><use href="#down"/></svg>Get downloader</button></div>
+<button class="primary" data-build><svg class="ic"><use href="#glass"/></svg>Review files</button></div>
 </div></div>
 <dialog id="bundle" aria-labelledby="bundle-title">
 <div class="dialog-body">
 <div class="modal-top"><span id="bundle-mode" class="eyebrow"></span><button data-close="bundle" class="close" aria-label="Close"><svg class="ic"><use href="#cross"/></svg></button></div>
-<h2 id="bundle-title">Get downloader</h2>
+<h2 id="bundle-title">Your download list</h2>
 <p id="bundle-info"></p>
-<div id="bundle-size"><div><span>Library download</span><strong id="bundle-total"></strong></div><div><span>Collections</span><strong id="bundle-count"></strong></div><div><span>Files</span><strong id="bundle-files"></strong></div></div>
+<div id="bundle-size"><div><span>Library size</span><strong id="bundle-total"></strong></div><div><span>Collections</span><strong id="bundle-count"></strong></div><div><span>Files</span><strong id="bundle-files"></strong></div></div>
 <p class="tip" id="bundle-targets"></p>
 <p class="tip" id="bundle-warning" hidden></p>
-<label class="os" for="os">Run the downloader on</label>
+<div class="review-actions">
+<button class="primary" id="save-links" data-export="links"><svg class="ic"><use href="#down"/></svg>Save links (.txt)</button>
+<button id="share-review" class="quiet"><svg class="ic"><use href="#link"/></svg><span>Share plan</span></button>
+</div>
+<p id="list-result" class="tip" role="status"></p>
+<details class="batch" id="bulk"><summary>Download in bulk</summary>
+<p>Already use a download manager? Save a Metalink file with the selected paths, publisher URLs, mirrors and SHA-256 checksums. Opening it in a compatible app can start the entire transfer.</p>
+<div class="exports"><button data-export="meta4">Save Metalink (.meta4)</button><a href="/guide/#manager">How to use it with aria2</a></div>
+<p id="meta-result" class="tip" role="status"></p>
+<details id="native"><summary>Optional Soverne downloader</summary>
+<p>One standalone program adds resume, verified backups, offline guides and paper search. The ZIP contains the program and your plan. It is unsigned. Review the <a href="https://github.com/v-e-r-n-e/soverne">source</a> and <a href="/guide/#trust">verification steps</a> before running it.</p>
+<label class="os" for="os">Run Soverne on</label>
 <select id="os" aria-describedby="os-tip"></select>
-<label class="os" for="flavor">Downloader</label>
-<select id="flavor" aria-describedby="flavor-tip">
-<option value="compact">Compact · uses system curl</option>
-<option value="binaries">Full · includes paper search</option>
-</select>
-<button id="download" class="primary"><svg class="ic"><use href="#down"/></svg><span>Download ZIP</span></button>
+<button id="download" class="primary"><svg class="ic"><use href="#down"/></svg><span>Download Soverne</span></button>
 <p id="action-result" role="status" class="tip"></p>
-<p class="tip" id="flavor-tip"></p>
 <p id="os-tip" class="tip"></p>
+<p id="release-hash" class="tip"></p>
 <div id="post" hidden>
-<h3>Open your ZIP</h3>
-<ol><li>Extract everything into one folder on the drive. Keep the plan and program together.</li>
-<li id="launch"></li><li>Check the destination and type <code>DOWNLOAD</code> to begin. Press Ctrl+C to pause and repeat the command to resume.</li></ol>
+<h3>Run Soverne</h3>
+<ol><li>Extract both files into one folder. Keep the program and plan together.</li>
+<li id="launch"></li>
+<li>Choose a folder on your drive. Review the plan and type <code>DOWNLOAD</code> to start. Press Ctrl+C to pause and repeat to resume.</li></ol>
 <p class="tip">To make a second copy as you download, use <code>fetch --backup</code> with a separate drive. <a href="/guide/#backup">Backup and restore commands</a></p>
 </div>
-<details class="extras"><summary>Plan, source and checksums</summary>
-<div class="exports"><button data-export="plan">Plan JSON</button><button data-export="csv">File list CSV</button><button data-export="sha">SHA-256 list</button><a href="/downloads/">Source and builds</a><a href="/downloads/#recovery">All-platform recovery pack</a></div>
-<p id="release-hash" class="tip"></p></details>
-<p class="smallprint">Unsigned builds. <a href="https://github.com/v-e-r-n-e/sovereign">View the source</a>. Review <a href="/guide/#trust">verification steps</a> and <a href="/sources/#terms">source terms</a> before use. No software installs automatically.</p>
+</details>
+</details>
+<details class="extras"><summary>Plan, checksums and other sources</summary>
+<div class="exports"><button data-export="plan">Plan JSON</button><button data-export="csv">File list CSV</button><button data-export="sha">SHA-256 list</button><a href="/downloads/">Source and downloads</a><a href="/downloads/#recovery">All-platform recovery pack</a></div>
+<p class="tip" id="alternate-info"></p>
+<div class="exports" id="magnet-action" hidden><button data-export="magnets">Save magnet links</button></div>
+<p class="tip" id="peer-hint" hidden></p>
+<p class="tip" id="export-result" role="status"></p>
+<a class="terms" href="/sources/#terms">Source terms</a></details>
+<div class="review-files">
+<label class="search"><svg class="ic"><use href="#glass"/></svg><input type="search" id="review-search" placeholder="Search files or publishers" aria-label="Search selected files or publishers" autocomplete="off"></label>
+<p id="review-count" class="soft" role="status"></p>
+<div id="review-rows"></div><button id="next-review" class="outline" hidden>Show more files</button>
+</div>
 </div>
 </dialog>
 <dialog id="files" aria-labelledby="file-title">

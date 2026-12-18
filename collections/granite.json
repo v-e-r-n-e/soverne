@@ -24,6 +24,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ibm-granite/granite-4.0-micro-GGUF/resolve/bb5a9b25c67223d12051cb4a6814ad6854cf0e1e/README.md"
       ]
     },
     {
@@ -35,6 +38,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ibm-granite/granite-4.0-micro-GGUF/resolve/bb5a9b25c67223d12051cb4a6814ad6854cf0e1e/granite-4.0-micro-Q4_K_M.sig"
       ]
     },
     {
@@ -46,24 +52,47 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ibm-granite/granite-4.0-micro-GGUF/resolve/bb5a9b25c67223d12051cb4a6814ad6854cf0e1e/granite-4.0-micro-Q4_K_M.gguf"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "llama.cpp",
+      "engine": "llama.cpp b13435",
+      "hardware": "CPU · 8 GB RAM · Linux or Windows x64/ARM64, Apple silicon macOS",
+      "status": "reviewed",
+      "note": "The .sig file is separate verification material. Only the GGUF is passed to the server.",
+      "needs": [
+        "runners"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "Allow 8 GB system or unified memory",
-      "status": "candidate",
-      "needs": [
-        "runners"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 8,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        }
       ],
-      "note": "Point llama-server at the GGUF and start with 2,048 tokens. Check the model card for its chat template."
+      "setup": "Extract runners/llama.cpp/llama-b13435-bin-ubuntu-x64.tar.gz under runners/llama.cpp/ for this example. On another target use its own archive, preserve all libraries, and adjust the executable path. Load granite-4.0-micro-Q4_K_M.gguf and use the local chat API with its built-in Granite template.",
+      "command": "(cd \"$LIB\" &&\n  ./runners/llama.cpp/llama-b13435/llama-server --offline --host 127.0.0.1 --port 8182 --cors-origins localhost -ngl 0 -np 1 -c 2048 -m \"granite/granite-4.0-micro-GGUF/granite-4.0-micro-Q4_K_M.gguf\" --jinja)",
+      "references": [
+        "https://huggingface.co/ibm-granite/granite-4.0-micro-GGUF/blob/55cded3dcb8ab9f0fdd5373f4e960ffb7fda1c61/README.md",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L101-L113",
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L181-L202"
+      ]
     }
   ]
 }

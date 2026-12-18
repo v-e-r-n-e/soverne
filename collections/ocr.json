@@ -11,7 +11,16 @@
       "name": "ggml-org/granite-docling-258M-GGUF",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/ggml-org/granite-docling-258M-GGUF/tree/684c1800c5fbd614e29b4d1a82177e6c122af1f3",
-      "version": "684c1800c5fbd614e29b4d1a82177e6c122af1f3"
+      "version": "684c1800c5fbd614e29b4d1a82177e6c122af1f3",
+      "torrents": [
+        {
+          "provider": "pirateface",
+          "name": "granite-docling-258M-GGUF",
+          "v1": "4b0dbe5b24fc9d2b4274c92c444ce94929740237",
+          "bytes": 803360750,
+          "files": 5
+        }
+      ]
     }
   ],
   "files": [
@@ -24,6 +33,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ggml-org/granite-docling-258M-GGUF/resolve/ed76b089508a799a6121d6ba4151000264674857/README.md"
       ]
     },
     {
@@ -35,7 +47,11 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ggml-org/granite-docling-258M-GGUF/resolve/ed76b089508a799a6121d6ba4151000264674857/granite-docling-258M-Q8_0.gguf"
+      ],
+      "cid": "bafybeificzsfiqwzpxpewtqrh2rkghgpdr6so5uwxcetos4z6xbmqpndsi"
     },
     {
       "path": "ocr/granite-docling-258M-GGUF/mmproj-granite-docling-258M-Q8_0.gguf",
@@ -46,24 +62,47 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ggml-org/granite-docling-258M-GGUF/resolve/ed76b089508a799a6121d6ba4151000264674857/mmproj-granite-docling-258M-Q8_0.gguf"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "llama.cpp",
+      "engine": "llama.cpp b13435",
+      "hardware": "CPU · 4 GB RAM · Linux or Windows x64/ARM64, Apple silicon macOS",
+      "status": "reviewed",
+      "note": "Supply the Idefics3 projector from this directory. Rasterize PDF pages first. Converting DocTags to Markdown or a document needs a separate parser.",
+      "needs": [
+        "runners"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "Allow 4 GB system or unified memory",
-      "status": "candidate",
-      "needs": [
-        "runners"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 4,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        }
       ],
-      "note": "Pair the main GGUF with its matching mmproj for media input. Confirm multimodal support in this build."
+      "setup": "Extract runners/llama.cpp/llama-b13435-bin-ubuntu-x64.tar.gz under runners/llama.cpp/ for this example. On another target use its own archive, preserve all libraries, and adjust the executable path. POST one page image as a local data URL followed by “Convert this page to docling.” to the chat API. Expect DocTags.",
+      "command": "(cd \"$LIB\" &&\n  ./runners/llama.cpp/llama-b13435/llama-server --offline --host 127.0.0.1 --port 8182 --cors-origins localhost -ngl 0 -np 1 -c 8192 -m \"ocr/granite-docling-258M-GGUF/granite-docling-258M-Q8_0.gguf\" --jinja --mmproj \"ocr/granite-docling-258M-GGUF/mmproj-granite-docling-258M-Q8_0.gguf\" --no-mmproj-offload)",
+      "references": [
+        "https://huggingface.co/ggml-org/granite-docling-258M-GGUF/blob/684c1800c5fbd614e29b4d1a82177e6c122af1f3/README.md",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L101-L113",
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L181-L202"
+      ]
     }
   ]
 }

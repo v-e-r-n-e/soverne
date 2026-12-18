@@ -38,6 +38,28 @@ func watchFolders(paths ...string) (func() error, error) {
 	}, nil
 }
 
+// Reject equivalent or nested paths by identity, including mount aliases.
+func requireOutside(parent os.FileInfo, folder string) error {
+	here, err := filepath.EvalSymlinks(folder)
+	if err != nil {
+		return err
+	}
+	for {
+		info, err := os.Stat(here)
+		if err != nil {
+			return err
+		}
+		if os.SameFile(parent, info) {
+			return errors.New("choose separate folders. The source and destination must not overlap")
+		}
+		up := filepath.Dir(here)
+		if up == here {
+			return nil
+		}
+		here = up
+	}
+}
+
 func copyPreflight(src, dst string, sel Selection, other int64) error {
 	if src == "" || dst == "" {
 		return errors.New("backup needs --to PATH and restore needs --from PATH. Both folders must already exist")
@@ -56,21 +78,12 @@ func copyPreflight(src, dst string, sel Selection, other int64) error {
 		}
 	}
 	for i, p := range paths {
-		first, _ := os.Stat(p)
-		otherPath := paths[1-i]
-		for {
-			here, err := os.Stat(otherPath)
-			if err != nil {
-				return err
-			}
-			if os.SameFile(first, here) {
-				return errors.New("choose separate folders. The source and destination must not overlap")
-			}
-			up := filepath.Dir(otherPath)
-			if up == otherPath {
-				break
-			}
-			otherPath = up
+		first, err := os.Stat(p)
+		if err != nil {
+			return err
+		}
+		if err = requireOutside(first, paths[1-i]); err != nil {
+			return err
 		}
 	}
 	need, free, err := preflight(dst, sel)
@@ -92,26 +105,52 @@ func copyPreflight(src, dst string, sel Selection, other int64) error {
 	return nil
 }
 
-// A local transfer can read only the selected catalog path. It has no HTTP fallback.
-func readLocal(ctx context.Context, r *os.Root, f File, w *partialWriter, p *progress) error {
-	if err := safeDirs(r, f.Path, false); err != nil {
-		return err
+// Use only a library path or a verified import candidate. Recheck the
+// file identity on both sides of open so a replacement cannot pass unnoticed.
+func openLocal(r *os.Root, f File) (*os.File, error) {
+	name := f.Path
+	if f.origin != nil {
+		name = f.origin.path
 	}
-	st, err := inspect(r, f.Path)
+	if err := safeDirs(r, name, false); err != nil {
+		return nil, err
+	}
+	st, err := inspect(r, name)
 	if err != nil {
-		return err
+		return nil, err
 	}
 	if st == nil || st.Size() != f.Size {
-		return fmt.Errorf("missing or incomplete source %s", f.Path)
+		return nil, fmt.Errorf("missing or incomplete source for %s", f.Path)
 	}
-	source, err := r.Open(filepath.FromSlash(f.Path))
+	if prev := f.origin; prev != nil && (!os.SameFile(prev.info, st) || !prev.info.ModTime().Equal(st.ModTime())) {
+		return nil, errors.New("import source changed since the scan")
+	}
+	source, err := r.Open(filepath.FromSlash(name))
+	if err != nil {
+		return nil, err
+	}
+	cur, err := source.Stat()
+	if err != nil || !os.SameFile(st, cur) || !cur.Mode().IsRegular() || cur.Size() != f.Size || !cur.ModTime().Equal(st.ModTime()) {
+		source.Close()
+		return nil, errors.New("source file changed")
+	}
+	return source, nil
+}
+
+func readLocal(ctx context.Context, r *os.Root, f File, w *partialWriter, p *progress) error {
+	source, err := openLocal(r, f)
 	if err != nil {
 		return err
 	}
 	defer source.Close()
-	cur, err := source.Stat()
-	if err != nil || !os.SameFile(st, cur) || !cur.Mode().IsRegular() {
-		return errors.New("source file changed")
+	if f.origin != nil && w.pos > 0 {
+		prefix, err := digest(ctx, source, w.pos)
+		if err != nil {
+			return err
+		}
+		if prefix != fmt.Sprintf("%x", w.h.Sum(nil)) {
+			return errors.New("existing partial file differs from the import source. Move it aside first")
+		}
 	}
 	if _, err := source.Seek(w.pos, io.SeekStart); err != nil {
 		return err
@@ -129,6 +168,12 @@ type backupJob struct {
 }
 
 func beginBackup(ctx context.Context, c *Catalog, src *os.Root, dst string, sel Selection) (*backupJob, error) {
+	return beginCopy(ctx, c, src, dst, sel, sel.Files)
+}
+
+// The guide covers the whole plan. An import only queues files with verified
+// local sources and only needs space for that subset.
+func beginCopy(ctx context.Context, c *Catalog, src *os.Root, dst string, sel Selection, files []File) (*backupJob, error) {
 	root, err := archiveRoot(dst, true)
 	if err != nil {
 		return nil, err
@@ -157,12 +202,12 @@ func beginBackup(ctx context.Context, c *Catalog, src *os.Root, dst string, sel 
 	if e1 != nil || e2 != nil || os.SameFile(old, fresh) {
 		return nil, errors.New("the copy would overlap the source")
 	}
-	need, free, err := preflight(dst, sel)
+	need, free, err := preflight(dst, Selection{Files: files})
 	if err != nil {
 		return nil, err
 	}
 	if free < need+reserve {
-		return nil, errors.New("not enough space at the second location")
+		return nil, errors.New("not enough space at the destination")
 	}
 	log, err := openJournal(root)
 	if err != nil {
@@ -179,7 +224,7 @@ func beginBackup(ctx context.Context, c *Catalog, src *os.Root, dst string, sel 
 	}
 	fmt.Printf("  Copy guide   %s\n", filepath.Join(dst, "Library", guide))
 	// A slow or disconnected backup disk must not stall verified primary transfers.
-	job := &backupJob{jobs: make(chan File, len(sel.Files)), done: make(chan error, 1)}
+	job := &backupJob{jobs: make(chan File, len(files)), done: make(chan error, 1)}
 	setup = false
 	go func() {
 		result := func() error {
@@ -205,17 +250,17 @@ func beginBackup(ctx context.Context, c *Catalog, src *os.Root, dst string, sel 
 					fmt.Fprintf(os.Stderr, "COPY FAILED  %s  %v\n", f.Path, err)
 					var disk *os.PathError
 					if errors.As(err, &disk) {
-						return fmt.Errorf("second copy stopped after a filesystem error: %w", err)
+						return fmt.Errorf("copy stopped after a filesystem error: %w", err)
 					}
 					continue
 				}
 				n := job.copied.Add(1)
 				if n < 5 || n%100 == 0 || f.Size > 1e9 {
-					fmt.Printf("  Copied and checked %d/%d   %s\n", n, len(sel.Files), f.Path)
+					fmt.Printf("  Copied and checked %d/%d   %s\n", n, len(files), f.Path)
 				}
 			}
-			if failures != 0 || job.copied.Load() != int64(len(sel.Files)) {
-				return fmt.Errorf("incomplete second copy. Verified %d of %s", job.copied.Load(), quantity(len(sel.Files), "file"))
+			if failures != 0 || job.copied.Load() != int64(len(files)) {
+				return fmt.Errorf("incomplete copy. Verified %d of %s", job.copied.Load(), quantity(len(files), "file"))
 			}
 			return nil
 		}()

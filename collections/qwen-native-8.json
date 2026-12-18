@@ -11,7 +11,25 @@
       "name": "Qwen/Qwen3-8B",
       "rights": "apache-2.0",
       "version": "b968826d9c46dd6066d109eabc6255188de91218",
-      "url": "https://huggingface.co/Qwen/Qwen3-8B/tree/b968826d9c46dd6066d109eabc6255188de91218"
+      "url": "https://huggingface.co/Qwen/Qwen3-8B/tree/b968826d9c46dd6066d109eabc6255188de91218",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "71fc4a625b81c18df6b04841abace031555d3221",
+          "v2": "e2805923c519f554cee0c34d39897fe473e3fb3d1779a21571283a559be43157",
+          "name": "Qwen--Qwen3-8B@b968826d9c46",
+          "files": 15,
+          "bytes": 16397461266,
+          "url": "https://openface.co/api/v1/torrents/e2805923c519f554cee0c34d39897fe473e3fb3d1779a21571283a559be43157.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "Qwen__Qwen3-8B",
+          "v1": "956124202ef43ee5b03f8033ab29c220e9815a09",
+          "bytes": 16397459696,
+          "files": 14
+        }
+      ]
     }
   ],
   "files": [
@@ -24,7 +42,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-8B/resolve/26028140be3ee69b82b1d1450179ab71bb1121b9/LICENSE"
       ]
     },
     {
@@ -36,7 +58,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-8B/resolve/26028140be3ee69b82b1d1450179ab71bb1121b9/README.md"
       ]
     },
     {
@@ -48,7 +74,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-8B/resolve/26028140be3ee69b82b1d1450179ab71bb1121b9/config.json"
       ]
     },
     {
@@ -60,7 +90,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-8B/resolve/26028140be3ee69b82b1d1450179ab71bb1121b9/generation_config.json"
       ]
     },
     {
@@ -72,7 +106,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-8B/resolve/26028140be3ee69b82b1d1450179ab71bb1121b9/merges.txt"
       ]
     },
     {
@@ -84,7 +122,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-8B/resolve/26028140be3ee69b82b1d1450179ab71bb1121b9/model-00001-of-00005.safetensors"
       ]
     },
     {
@@ -96,7 +138,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-8B/resolve/26028140be3ee69b82b1d1450179ab71bb1121b9/model-00002-of-00005.safetensors"
       ]
     },
     {
@@ -108,7 +154,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-8B/resolve/26028140be3ee69b82b1d1450179ab71bb1121b9/model-00003-of-00005.safetensors"
       ]
     },
     {
@@ -120,7 +170,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-8B/resolve/26028140be3ee69b82b1d1450179ab71bb1121b9/model-00004-of-00005.safetensors"
       ]
     },
     {
@@ -132,7 +186,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-8B/resolve/26028140be3ee69b82b1d1450179ab71bb1121b9/model-00005-of-00005.safetensors"
       ]
     },
     {
@@ -144,7 +202,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-8B/resolve/26028140be3ee69b82b1d1450179ab71bb1121b9/model.safetensors.index.json"
       ]
     },
     {
@@ -156,7 +218,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-8B/resolve/26028140be3ee69b82b1d1450179ab71bb1121b9/tokenizer.json"
       ]
     },
     {
@@ -168,7 +234,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-8B/resolve/26028140be3ee69b82b1d1450179ab71bb1121b9/tokenizer_config.json"
       ]
     },
     {
@@ -180,7 +250,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-8B/resolve/26028140be3ee69b82b1d1450179ab71bb1121b9/vocab.json"
       ]
     }
   ],
@@ -194,19 +268,47 @@
   "serving": [
     {
       "source": 0,
-      "engine": "Transformers or vLLM",
+      "engine": "Transformers 5.27.1",
+      "hardware": "Plan 32 GiB CPU RAM in BF16, or one 24 GiB NVIDIA GPU with the Linux studio lock.",
+      "status": "reviewed",
+      "note": "Qwen3 8B. Load the five BF16 shards and use its embedded Qwen2 chat template with enable_thinking=False for a short response.",
+      "needs": [
+        "serve-python",
+        "workbench"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "CPU with 32 GB RAM or Linux CUDA with headroom",
-      "status": "documented",
-      "needs": [
-        "serve-python",
-        "workbench"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 32,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        },
+        {
+          "device": "cuda",
+          "memory": 24,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
       ],
-      "note": "Use a CPU lock for Transformers or a vLLM lock for the GPU server. Load the local folder, including its tokenizer."
+      "setup": "Use cpu-linux-x64, cpu-linux-arm64, studio-macos-arm64, studio-windows-x64, studio-linux-x64 according to your system. For Linux x86-64 use the CPU lock. Apple silicon and Windows x64 have studio locks, which can use the CPU path. Keep each environment isolated. For a CPU without usable BF16 operators, use torch.float32 and reserve at least twice the tensor storage plus room for the OS, cache and loading.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/qwen-native-8\" <<'PY'\nimport sys, torch\nfrom transformers import AutoTokenizer, AutoModelForCausalLM\nroot = sys.argv[1]\ndevice = \"cpu\"\nprocessor = AutoTokenizer.from_pretrained(root, local_files_only=True, trust_remote_code=False)\nmodel = AutoModelForCausalLM.from_pretrained(\n    root, local_files_only=True, trust_remote_code=False, use_kernels=False,\n    use_safetensors=True, dtype=torch.bfloat16, device_map={\"\": device}\n).eval()\ninputs = processor.apply_chat_template(\n    [{\"role\": \"user\", \"content\": \"Name a planet.\"}],\n    add_generation_prompt=True, tokenize=True, return_dict=True, return_tensors=\"pt\", enable_thinking=False\n)\ninputs = inputs.to(device)\nwith torch.inference_mode():\n    output = model.generate(**inputs, max_new_tokens=32, do_sample=False)\nprint(processor.decode(output[0, inputs[\"input_ids\"].shape[-1]:], skip_special_tokens=True))\nPY",
+      "references": [
+        "https://huggingface.co/Qwen/Qwen3-8B/blob/b968826d9c46dd6066d109eabc6255188de91218/README.md",
+        "https://docs.nvidia.com/deploy/cuda-compatibility/minor-version-compatibility.html",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/qwen3/modeling_qwen3.py",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/auto/modeling_auto.py#L967"
+      ]
     }
   ]
 }

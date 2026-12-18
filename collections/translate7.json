@@ -11,7 +11,18 @@
       "name": "tencent/Hy-MT2-7B-GGUF",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/tencent/Hy-MT2-7B-GGUF/tree/0924f827befbb4f3db4cea8a07dc74fa94024662",
-      "version": "0924f827befbb4f3db4cea8a07dc74fa94024662"
+      "version": "0924f827befbb4f3db4cea8a07dc74fa94024662",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "0fd785abf137f3cf7979c99fc88562caa9ff7454",
+          "v2": "55250334f0e275d2421ac7bc25376df2bde1fa9016a4210672d692ea30e9070f",
+          "name": "tencent--Hy-MT2-7B-GGUF@0924f827befb",
+          "files": 47,
+          "bytes": 18775286218,
+          "url": "https://openface.co/api/v1/torrents/55250334f0e275d2421ac7bc25376df2bde1fa9016a4210672d692ea30e9070f.torrent"
+        }
+      ]
     }
   ],
   "files": [
@@ -24,6 +35,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy-MT2-7B-GGUF/resolve/7019bb81473c14dee243f4a762fd32ad4319dfe7/LICENSE.txt"
       ]
     },
     {
@@ -35,6 +49,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy-MT2-7B-GGUF/resolve/7019bb81473c14dee243f4a762fd32ad4319dfe7/README.md"
       ]
     },
     {
@@ -46,6 +63,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy-MT2-7B-GGUF/resolve/7019bb81473c14dee243f4a762fd32ad4319dfe7/README_CN.md"
       ]
     },
     {
@@ -57,24 +77,47 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy-MT2-7B-GGUF/resolve/7019bb81473c14dee243f4a762fd32ad4319dfe7/Hy-MT2-7B-Q4_K_M.gguf"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "llama.cpp",
+      "engine": "llama.cpp b13435",
+      "hardware": "CPU · 12 GB RAM · Linux or Windows x64/ARM64, Apple silicon macOS",
+      "status": "reviewed",
+      "note": "The 7B Q4_K_M contains only F32, Q4_K and Q6_K tensors. The STQ1_0 kernel discussed for 1.25-bit files is unnecessary here. Leave the system prompt empty.",
+      "needs": [
+        "runners"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "Allow 12 GB system or unified memory",
-      "status": "candidate",
-      "needs": [
-        "runners"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 12,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        }
       ],
-      "note": "Point llama-server at the GGUF and start with 2,048 tokens. Check the model card for its chat template."
+      "setup": "Extract runners/llama.cpp/llama-b13435-bin-ubuntu-x64.tar.gz under runners/llama.cpp/ for this example. On another target use its own archive, preserve all libraries, and adjust the executable path. Use the embedded translation template. Name the target language in the user message, ask for only the translation, then add the source passage.",
+      "command": "(cd \"$LIB\" &&\n  ./runners/llama.cpp/llama-b13435/llama-server --offline --host 127.0.0.1 --port 8182 --cors-origins localhost -ngl 0 -np 1 -c 2048 -m \"translate7/Hy-MT2-7B-GGUF/Hy-MT2-7B-Q4_K_M.gguf\" --jinja)",
+      "references": [
+        "https://huggingface.co/tencent/Hy-MT2-7B-GGUF/blob/0924f827befbb4f3db4cea8a07dc74fa94024662/README.md",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L101-L113",
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L181-L202"
+      ]
     }
   ]
 }

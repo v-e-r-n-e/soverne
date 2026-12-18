@@ -58,11 +58,15 @@ func writeGuide(c *Catalog, r *os.Root, s Selection) (string, error) {
 	var csvBuf, sums bytes.Buffer
 	locks := map[string][]string{}
 	csvFile := csv.NewWriter(&csvBuf)
-	csvFile.Write([]string{"path", "bytes", "sha256", "url", "source", "revision", "rights", "tags", "environments"})
+	csvFile.Write([]string{"path", "bytes", "sha256", "url", "source", "revision", "rights", "tags", "environments", "mirrors", "ipfs_cid", "magnets"})
 	for _, g := range s.Groups {
 		for _, f := range g.Files {
 			sc := g.Sources[f.Source]
-			csvFile.Write([]string{f.Path, strconv.FormatInt(f.Size, 10), f.SHA, f.URL, sc.URL, sc.Version, sc.Rights, strings.Join(f.Tags, " "), strings.Join(f.Locks, " ")})
+			var magnets []string
+			for _, t := range sc.Torrents {
+				magnets = append(magnets, t.magnet())
+			}
+			csvFile.Write([]string{f.Path, strconv.FormatInt(f.Size, 10), f.SHA, f.URL, sc.URL, sc.Version, sc.Rights, strings.Join(f.Tags, " "), strings.Join(f.Locks, " "), strings.Join(f.Mirrors, " "), f.CID, strings.Join(magnets, " ")})
 			for _, id := range f.Locks {
 				// Use paths to distinguish CPU and accelerator variants of the same version.
 				locks[id] = append(locks[id], "./"+f.Path+" --hash=sha256:"+f.SHA+"  # "+f.Name)

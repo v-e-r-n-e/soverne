@@ -11,7 +11,18 @@
       "name": "mistralai/Mistral-Small-4-119B-2603",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/tree/7ecb947bde3885a67436a956c76681660eb32456",
-      "version": "7ecb947bde3885a67436a956c76681660eb32456"
+      "version": "7ecb947bde3885a67436a956c76681660eb32456",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "b466a51c32cf1e9820af03d3ef36d9e504ec40c6",
+          "v2": "dc04a943bd261613a6d3e942563249ad92be730a60574ec0d099982e2a0aadca",
+          "name": "mistralai--Mistral-Small-4-119B-2603@7ecb947bde38",
+          "files": 28,
+          "bytes": 241889514561,
+          "url": "https://openface.co/api/v1/torrents/dc04a943bd261613a6d3e942563249ad92be730a60574ec0d099982e2a0aadca.torrent"
+        }
+      ]
     }
   ],
   "files": [
@@ -25,6 +36,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/README.md"
       ]
     },
     {
@@ -37,6 +51,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/SYSTEM_PROMPT.txt"
       ]
     },
     {
@@ -49,6 +66,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/chat_template.jinja"
       ]
     },
     {
@@ -61,6 +81,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/config.json"
       ]
     },
     {
@@ -73,6 +96,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/consolidated.safetensors.index.json"
       ]
     },
     {
@@ -85,6 +111,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/generation_config.json"
       ]
     },
     {
@@ -97,6 +126,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/images/aime.png"
       ]
     },
     {
@@ -109,6 +141,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/images/image2.png"
       ]
     },
     {
@@ -121,6 +156,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/images/image3.png"
       ]
     },
     {
@@ -133,6 +171,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/images/lcr.png"
       ]
     },
     {
@@ -145,6 +186,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/images/livecode.png"
       ]
     },
     {
@@ -157,6 +201,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/model.safetensors.index.json"
       ]
     },
     {
@@ -169,6 +216,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/params.json"
       ]
     },
     {
@@ -181,6 +231,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/processor_config.json"
       ]
     },
     {
@@ -193,6 +246,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/tokenizer_config.json"
       ]
     },
     {
@@ -205,6 +261,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/consolidated-00001-of-00007.safetensors"
       ]
     },
     {
@@ -217,6 +276,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/consolidated-00002-of-00007.safetensors"
       ]
     },
     {
@@ -229,6 +291,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/consolidated-00003-of-00007.safetensors"
       ]
     },
     {
@@ -241,6 +306,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/consolidated-00004-of-00007.safetensors"
       ]
     },
     {
@@ -253,6 +321,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/consolidated-00005-of-00007.safetensors"
       ]
     },
     {
@@ -265,6 +336,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/consolidated-00006-of-00007.safetensors"
       ]
     },
     {
@@ -277,6 +351,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/consolidated-00007-of-00007.safetensors"
       ]
     },
     {
@@ -289,6 +366,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/model-00001-of-00003.safetensors"
       ]
     },
     {
@@ -301,6 +381,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/model-00002-of-00003.safetensors"
       ]
     },
     {
@@ -313,6 +396,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/model-00003-of-00003.safetensors"
       ]
     },
     {
@@ -325,6 +411,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/tekken.json"
       ]
     },
     {
@@ -337,25 +426,46 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Small-4-119B-2603/resolve/7c9fd72ad8ffb6f5b07a4e51908f40746ae5ddda/tokenizer.json"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "vLLM / SGLang",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "Linux CUDA · plan 384 GiB aggregate memory across server GPUs",
-      "status": "candidate",
+      "engine": "vLLM 0.35.0",
+      "hardware": "Linux x64 · 2 × H200",
+      "status": "reviewed",
+      "note": "The two FP8 layouts each contain about 113 GiB of weights. The seven consolidated shards use the Mistral loader. The other three use the Transformers layout.",
       "needs": [
         "serve-python",
         "workbench",
         "gpu-kernels",
         "host-tools"
       ],
-      "note": "Check Mistral3ForConditionalGeneration and the publisher’s recipe. The vLLM registry lists this architecture. Validate the exact format and context."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "h200",
+          "memory": 141,
+          "count": 2,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "setup": "Install the vllm-linux-x64 and vllmcache-linux-x64 locks together on Linux with a compatible NVIDIA driver and CUDA 13 toolchain. Keep params.json, tekken.json, the consolidated index and its seven shards together. The vLLM lock includes mistral-common 2.0.0rc1. Start without a separate draft model.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/vllm\" serve \"$LIB/mistral/Mistral-Small-4-119B-2603\" --host 127.0.0.1 --port 8000 --max-model-len 32768 --max-num-seqs 1 --tensor-parallel-size 2 --attention-backend FLASH_ATTN_MLA",
+      "references": [
+        "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/7ecb947bde3885a67436a956c76681660eb32456/README.md",
+        "https://recipes.vllm.ai/mistralai/Mistral-Small-4-119B-2603?hardware=h200&strategy=single_node_tp&features=none",
+        "https://github.com/vllm-project/vllm/blob/v0.35.0/vllm/model_executor/model_loader/default_loader.py#L175-L203",
+        "https://github.com/vllm-project/vllm/blob/v0.35.0/vllm/model_executor/models/mistral3.py#L435-L469"
+      ]
     }
   ]
 }

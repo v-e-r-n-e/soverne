@@ -11,13 +11,56 @@
       "name": "openai/gpt-oss-20b",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/openai/gpt-oss-20b/tree/6cee5e81ee83917806bbde320786a8fb61efebee",
-      "version": "6cee5e81ee83917806bbde320786a8fb61efebee"
+      "version": "6cee5e81ee83917806bbde320786a8fb61efebee",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "ff7676e94ef1aeb07f6a4ad25ab2b87a4cb1caf4",
+          "v2": "655554317e739b9b552de79fa1214dc7f62ba9d4e24194907b9f6e80f29b67de",
+          "name": "openai--gpt-oss-20b@6cee5e81ee83",
+          "files": 18,
+          "bytes": 41301465516,
+          "url": "https://openface.co/api/v1/torrents/655554317e739b9b552de79fa1214dc7f62ba9d4e24194907b9f6e80f29b67de.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "openai__gpt-oss-20b",
+          "v1": "ca98a92c3e779ff724fca69a334790847624dec0",
+          "bytes": 41301463946,
+          "files": 17
+        }
+      ]
     },
     {
       "name": "openai/gpt-oss-120b",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/openai/gpt-oss-120b/tree/b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
-      "version": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a"
+      "version": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "e2d1628bd9cb311682f12848484b4e7a29f4bca2",
+          "v2": "841e1b2d7439c08d0acf9fc19a7571106413fa156cbdcc2e1a0139ded928f64b",
+          "name": "openai--gpt-oss-120b@b5c939de8f75",
+          "files": 37,
+          "bytes": 195764040609,
+          "url": "https://openface.co/api/v1/torrents/841e1b2d7439c08d0acf9fc19a7571106413fa156cbdcc2e1a0139ded928f64b.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "gpt-oss-120b",
+          "v1": "6913767f251b2760587759593f0ac4d6fc7b5a58",
+          "bytes": 195764039039,
+          "files": 36
+        },
+        {
+          "provider": "duke",
+          "name": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+          "v1": "5fb003aa9eb70a095b94eb53be7b9aa4a21209f5",
+          "bytes": 195764040609,
+          "files": 37
+        }
+      ]
     }
   ],
   "files": [
@@ -31,7 +74,11 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/LICENSE"
+      ],
+      "cid": "bafkreicy2hqx77srbgt24klmvl6k37n6nj6ro3ylysvqdyjkncnqjgoyxu"
     },
     {
       "path": "openai-original/gpt-oss-120b/README.md",
@@ -43,6 +90,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/README.md"
       ]
     },
     {
@@ -55,6 +105,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/USAGE_POLICY"
       ]
     },
     {
@@ -67,6 +120,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/chat_template.jinja"
       ]
     },
     {
@@ -79,6 +135,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/config.json"
       ]
     },
     {
@@ -91,6 +150,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/generation_config.json"
       ]
     },
     {
@@ -103,6 +165,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/model.safetensors.index.json"
       ]
     },
     {
@@ -115,6 +180,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/special_tokens_map.json"
       ]
     },
     {
@@ -127,6 +195,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/tokenizer_config.json"
       ]
     },
     {
@@ -139,7 +210,11 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-20b/resolve/148d19c3b6901533ce9b95bc509742b692f92a41/LICENSE"
+      ],
+      "cid": "bafkreicy2hqx77srbgt24klmvl6k37n6nj6ro3ylysvqdyjkncnqjgoyxu"
     },
     {
       "path": "openai-original/gpt-oss-20b/README.md",
@@ -151,6 +226,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-20b/resolve/148d19c3b6901533ce9b95bc509742b692f92a41/README.md"
       ]
     },
     {
@@ -163,6 +241,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-20b/resolve/148d19c3b6901533ce9b95bc509742b692f92a41/USAGE_POLICY"
       ]
     },
     {
@@ -175,6 +256,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-20b/resolve/148d19c3b6901533ce9b95bc509742b692f92a41/chat_template.jinja"
       ]
     },
     {
@@ -187,6 +271,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-20b/resolve/148d19c3b6901533ce9b95bc509742b692f92a41/config.json"
       ]
     },
     {
@@ -199,6 +286,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-20b/resolve/148d19c3b6901533ce9b95bc509742b692f92a41/generation_config.json"
       ]
     },
     {
@@ -211,6 +301,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-20b/resolve/148d19c3b6901533ce9b95bc509742b692f92a41/model.safetensors.index.json"
       ]
     },
     {
@@ -223,6 +316,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-20b/resolve/148d19c3b6901533ce9b95bc509742b692f92a41/special_tokens_map.json"
       ]
     },
     {
@@ -235,6 +331,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-20b/resolve/148d19c3b6901533ce9b95bc509742b692f92a41/tokenizer_config.json"
       ]
     },
     {
@@ -247,6 +346,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/model-00000-of-00014.safetensors"
       ]
     },
     {
@@ -259,6 +361,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/model-00001-of-00014.safetensors"
       ]
     },
     {
@@ -271,6 +376,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/model-00002-of-00014.safetensors"
       ]
     },
     {
@@ -283,6 +391,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/model-00003-of-00014.safetensors"
       ]
     },
     {
@@ -295,6 +406,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/model-00004-of-00014.safetensors"
       ]
     },
     {
@@ -307,6 +421,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/model-00005-of-00014.safetensors"
       ]
     },
     {
@@ -319,6 +436,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/model-00006-of-00014.safetensors"
       ]
     },
     {
@@ -331,6 +451,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/model-00007-of-00014.safetensors"
       ]
     },
     {
@@ -343,6 +466,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/model-00008-of-00014.safetensors"
       ]
     },
     {
@@ -355,6 +481,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/model-00009-of-00014.safetensors"
       ]
     },
     {
@@ -367,6 +496,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/model-00010-of-00014.safetensors"
       ]
     },
     {
@@ -379,6 +511,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/model-00011-of-00014.safetensors"
       ]
     },
     {
@@ -391,6 +526,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/model-00012-of-00014.safetensors"
       ]
     },
     {
@@ -403,6 +541,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/model-00013-of-00014.safetensors"
       ]
     },
     {
@@ -415,6 +556,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/model-00014-of-00014.safetensors"
       ]
     },
     {
@@ -427,6 +571,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-120b/resolve/c277606d255c96750c8e87a220bc46bcb5d9caa6/tokenizer.json"
       ]
     },
     {
@@ -439,6 +586,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-20b/resolve/148d19c3b6901533ce9b95bc509742b692f92a41/model-00000-of-00002.safetensors"
       ]
     },
     {
@@ -451,6 +601,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-20b/resolve/148d19c3b6901533ce9b95bc509742b692f92a41/model-00001-of-00002.safetensors"
       ]
     },
     {
@@ -463,6 +616,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-20b/resolve/148d19c3b6901533ce9b95bc509742b692f92a41/model-00002-of-00002.safetensors"
       ]
     },
     {
@@ -475,18 +631,19 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/gpt-oss-20b/resolve/148d19c3b6901533ce9b95bc509742b692f92a41/tokenizer.json"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "vLLM / SGLang",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "Linux CUDA · plan 16 GiB aggregate memory",
-      "status": "candidate",
+      "engine": "vLLM 0.35.0",
+      "hardware": "Plan one 24 GiB CUDA GPU for the short test. The publisher gives about 16 GB in supported MXFP4 configurations.",
+      "status": "reviewed",
+      "note": "Use the local HF-format MXFP4 shards. The vLLM environment includes oss-harmony 0.0.12 with embedded vocabularies. Unset TIKTOKEN_ENCODINGS_BASE before checking the Harmony import and starting vLLM.",
       "needs": [
         "serve-python",
         "workbench",
@@ -494,16 +651,34 @@
         "gpu-kernels",
         "host-tools"
       ],
-      "note": "Check GptOssForCausalLM and the publisher’s recipe. The vLLM registry lists this architecture. Validate the exact format and context. Prepare the offline Harmony encodings."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "cuda",
+          "memory": 24,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "setup": "Use vllm-linux-x64, vllmcache-linux-x64 according to your system. Use a Linux x86-64 CUDA 13.0 host with matching NVIDIA drivers, compiler and headers. Install the Python 3.12 vLLM and matching FlashInfer cache locks together. Warm the selected backend offline on the exact GPU before relying on it.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\nunset TIKTOKEN_ENCODINGS_BASE\n\"$ENV/bin/python\" -c 'import openai_harmony as h; h.load_harmony_encoding(h.HarmonyEncodingName.HARMONY_GPT_OSS)' &&\n\"$ENV/bin/vllm\" serve \"$LIB/openai-original/gpt-oss-20b\" --host 127.0.0.1 --port 8000 --max-model-len 2048 --max-num-seqs 1 --enforce-eager",
+      "references": [
+        "https://huggingface.co/openai/gpt-oss-20b/blob/6cee5e81ee83917806bbde320786a8fb61efebee/README.md",
+        "https://docs.nvidia.com/nim/large-language-models/deployment/air-gap-deployment",
+        "https://github.com/vllm-project/vllm/blob/v0.35.0/requirements/common.txt#L53",
+        "https://github.com/vllm-project/vllm/blob/v0.35.0/vllm/model_executor/models/gpt_oss.py#L559"
+      ]
     },
     {
       "source": 1,
-      "engine": "vLLM / SGLang",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "Linux CUDA · plan 80 GiB aggregate memory",
-      "status": "candidate",
+      "engine": "vLLM 0.35.0",
+      "hardware": "Plan one 80 GB H100 for a short context with native MXFP4 loading. Extra cache and concurrency can require more memory.",
+      "status": "reviewed",
+      "note": "Use the local HF-format MXFP4 shards. The vLLM environment includes oss-harmony 0.0.12 with embedded vocabularies. Unset TIKTOKEN_ENCODINGS_BASE before checking the Harmony import and starting vLLM.",
       "needs": [
         "serve-python",
         "workbench",
@@ -511,7 +686,27 @@
         "gpu-kernels",
         "host-tools"
       ],
-      "note": "Check GptOssForCausalLM and the publisher’s recipe. The vLLM registry lists this architecture. Validate the exact format and context. Prepare the offline Harmony encodings."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "h100",
+          "memory": 80,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "setup": "Use vllm-linux-x64, vllmcache-linux-x64 according to your system. Use a Linux x86-64 CUDA 13.0 host with matching NVIDIA drivers, compiler and headers. Install the Python 3.12 vLLM and matching FlashInfer cache locks together. Warm the selected backend offline on the exact GPU before relying on it.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\nunset TIKTOKEN_ENCODINGS_BASE\n\"$ENV/bin/python\" -c 'import openai_harmony as h; h.load_harmony_encoding(h.HarmonyEncodingName.HARMONY_GPT_OSS)' &&\n\"$ENV/bin/vllm\" serve \"$LIB/openai-original/gpt-oss-120b\" --host 127.0.0.1 --port 8000 --max-model-len 2048 --max-num-seqs 1 --enforce-eager",
+      "references": [
+        "https://huggingface.co/openai/gpt-oss-120b/blob/b5c939de8f754692c1647ca79fbf85e8c1e70f8a/README.md",
+        "https://docs.nvidia.com/nim/large-language-models/deployment/air-gap-deployment",
+        "https://github.com/vllm-project/vllm/blob/v0.35.0/requirements/common.txt#L53",
+        "https://github.com/vllm-project/vllm/blob/v0.35.0/vllm/model_executor/models/gpt_oss.py#L559"
+      ]
     }
   ]
 }

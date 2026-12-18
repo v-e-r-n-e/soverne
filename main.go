@@ -1,4 +1,4 @@
-// Sovereign is a local downloader for an immutable catalog.
+// Soverne is a local downloader for an immutable catalog.
 // A plan selects IDs only. It never supplies a URL, path, command or script.
 package main
 
@@ -27,33 +27,49 @@ import (
 //go:embed catalog.json.gz
 var packed []byte
 
-const version = "1.1.0"
+const version = "1.2.0"
 
 type Source struct {
-	Name    string `json:"name"`
-	URL     string `json:"url"`
-	Rights  string `json:"rights"`
-	Version string `json:"version"`
+	Torrents []Torrent `json:"torrents,omitempty"`
+	Name     string    `json:"name"`
+	URL      string    `json:"url"`
+	Rights   string    `json:"rights"`
+	Version  string    `json:"version"`
 }
 type File struct {
-	Path    string   `json:"path"`
-	Size    int64    `json:"size"`
-	SHA     string   `json:"sha256"`
-	URL     string   `json:"url"`
-	Mirrors []string `json:"mirrors,omitempty"`
-	Source  int      `json:"source"`
-	Name    string   `json:"name,omitempty"`
-	Tags    []string `json:"tags"`
-	Locks   []string `json:"locks,omitempty"`
+	origin              *importSource
+	CID                 string `json:"cid,omitempty"`
+	noHub, mirrorsFirst bool
+	Path                string   `json:"path"`
+	Size                int64    `json:"size"`
+	SHA                 string   `json:"sha256"`
+	URL                 string   `json:"url"`
+	Mirrors             []string `json:"mirrors,omitempty"`
+	Source              int      `json:"source"`
+	Name                string   `json:"name,omitempty"`
+	Tags                []string `json:"tags"`
+	Locks               []string `json:"locks,omitempty"`
+}
+type HardwareProfile struct {
+	Device  string   `json:"device"`
+	Memory  int      `json:"memory"`
+	Count   int      `json:"count"`
+	Host    int      `json:"host,omitempty"`
+	Systems []string `json:"systems"`
 }
 type Serving struct {
-	Systems  []string `json:"systems"`
-	Source   int      `json:"source"`
-	Engine   string   `json:"engine"`
-	Hardware string   `json:"hardware"`
-	Status   string   `json:"status"`
-	Note     string   `json:"note"`
-	Needs    []string `json:"needs"`
+	BySystem   map[string][]string `json:"bySystem,omitempty"`
+	Setup      string              `json:"setup"`
+	Command    string              `json:"command,omitempty"`
+	References []string            `json:"references,omitempty"`
+	Profiles   []HardwareProfile   `json:"profiles"`
+	Systems    []string            `json:"systems"`
+	Source     int                 `json:"source"`
+	Engine     string              `json:"engine"`
+	Hardware   string              `json:"hardware"`
+	Status     string              `json:"status"`
+	Note       string              `json:"note"`
+	Needs      []string            `json:"needs"`
 }
 type Group struct {
 	Serving []Serving `json:"serving,omitempty"`
@@ -191,7 +207,7 @@ func (c *Catalog) readPlan(path string) (Selection, error) {
 	}
 	token, e = d.Token()
 	if e != nil || token != json.Delim('}') || d.Decode(&struct{}{}) != io.EOF || p.Format != 1 || p.Catalog != c.Hash {
-		return Selection{}, errors.New("plan and catalog differ. Use the builder and plan from the same ZIP")
+		return Selection{}, errors.New("plan and catalog differ. Use a program and plan from the same edition")
 	}
 	s, err := c.selectGroups("", p.Groups)
 	if err != nil {
@@ -218,35 +234,43 @@ func human(n int64) string {
 	return fmt.Sprintf("%d B", n)
 }
 func help() {
-	fmt.Print(`Sovereign • personal offline library
-  sovereign                      Preview the plan next to the program and confirm
-  sovereign plan                 Show sizes and free space without changes
-  sovereign fetch                Resume or start, with confirmation
-  sovereign status               Show saved progress without using the network
-  sovereign verify               Read and SHA-256 check every selected file offline
-  sovereign backup --to PATH     Copy the selection to another folder offline
-  sovereign restore --from PATH  Recover a selection from a backup offline
-  sovereign list                 Show available collection IDs and sizes
-  sovereign papers "solar cells" Find titles in the local index or sample (Full)
-  sovereign text 0707.3139       Extract one paper to the Exports folder (Full)
-  sovereign pdf 0707.3139        Extract the latest locally held PDF (Full)
-  sovereign version              Print program and catalog versions
+	fmt.Print(`Soverne • personal offline library
+  soverne                      Choose a destination, preview the plan and confirm
+  soverne plan                 Show sizes and free space without changes
+  soverne fetch                Resume or start, with confirmation
+  soverne status               Show saved progress without using the network
+  soverne verify               Read and SHA-256 check every selected file offline
+  soverne backup --to PATH     Copy the selection to another folder offline
+  soverne import --from PATH   Verify and copy matches from a local folder offline
+  soverne restore --from PATH  Recover a selection from a backup offline
+  soverne list                 Show available collection IDs and sizes
+  soverne catalog [words]      Search the embedded catalog without a network
+  soverne setup [words]        Read local setup instructions for a model
+  soverne sources              Show the origins and torrents in the plan
+  soverne papers "solar cells" Find titles in the local index or sample
+  soverne text 0707.3139       Extract one paper to the Exports folder
+  soverne pdf 0707.3139        Extract the latest locally held PDF
+  soverne licenses             Read program and dependency notices offline
+  soverne version              Print program and catalog versions
 
 Options follow the command and come before any search words
   --dir PATH        Existing folder on your drive. Defaults to the program folder.
                     The program stores downloads in its Library subfolder.
   --profile NAME    trial, large, extra-large or ultra
   --only IDS        Comma-separated collection IDs instead of a plan
-  --plan FILE       Explicit plan path instead of sovereign-plan.json
+  --plan FILE       Choose a saved plan instead of soverne-plan.json
   --os SYSTEMS      Target files for linux,macos,windows,android (all by default).
                     Use with --profile or --only. A plan saves its target systems.
   --backup PATH     Check both drives with plan. Write a second copy during fetch.
+  --magnets         Print matching magnet links only (sources). No peer traffic.
+  --prefer-mirrors  Try catalog mirrors first, then the original URL (plan/fetch)
+  --no-hf           Skip Hub URLs + redirects in fetch/plan. List gaps in sources
   --jobs N          Simultaneous transfers, 1 to 6. Default 2.
   --yes             Skip the transfer confirmation
   --abstract        Search abstracts as well as titles for papers
   --limit N         Results to show, 1 to 200. Default 20.
 
-Keep the program, plan and Library folder together. Stop with Ctrl+C.
+Keep the matching program and plan together. Stop with Ctrl+C.
 Rerun the same command to resume. Verify after copying to a second drive.
 No downloaded software is installed or executed.
 `)
@@ -260,7 +284,7 @@ func main() {
 	err := run(ctx, os.Args[1:], reader)
 	stop()
 	if err != nil {
-		fmt.Fprintln(os.Stderr, "\nSovereign:", err)
+		fmt.Fprintln(os.Stderr, "\nSoverne:", err)
 	}
 	if interactive && runtime.GOOS == "windows" {
 		fmt.Print("Press Enter to close. ")
@@ -271,33 +295,39 @@ func main() {
 	}
 }
 func run(ctx context.Context, args []string, input *bufio.Reader) error {
+	interactive := len(args) == 0
 	cmd := "fetch"
 	if len(args) != 0 {
 		cmd = args[0]
 		args = args[1:]
 	}
 	switch cmd {
+	case "licenses":
+		fmt.Print(license, "\n", notices)
+		return nil
 	case "-h", "--help", "help":
 		help()
 		return nil
-	case "version", "list", "fetch", "plan", "verify", "status", "backup", "restore", "papers", "text", "pdf":
+	case "version", "list", "catalog", "setup", "sources", "fetch", "plan", "verify", "status", "backup", "restore", "import", "papers", "text", "pdf":
 	default:
-		return fmt.Errorf("unknown command %q. Run sovereign help", cmd)
+		return fmt.Errorf("unknown command %q. Run soverne help", cmd)
 	}
 	c, err := loadCatalog()
 	if err != nil {
 		return err
 	}
 	if cmd == "version" {
-		fmt.Printf("Sovereign %s • edition %s • %s/%s\nCatalog SHA-256 %s\n", version, c.Edition, runtime.GOOS, runtime.GOARCH, c.Hash)
+		fmt.Printf("Soverne %s • edition %s • %s/%s\nCatalog SHA-256 %s\n", version, c.Edition, runtime.GOOS, runtime.GOARCH, c.Hash)
 		fmt.Println(buildDescription)
 		return nil
 	}
-	if cmd == "list" {
-		for _, g := range c.Groups {
-			fmt.Printf("%-20s %12s  %s\n", g.ID, human(g.Bytes), g.Title)
+	if cmd == "list" || cmd == "catalog" || cmd == "setup" {
+		for _, q := range args {
+			if strings.HasPrefix(q, "-") {
+				return errors.New("use catalog or setup with optional search words")
+			}
 		}
-		return nil
+		return c.browse(os.Stdout, args, cmd == "setup")
 	}
 	exe, err := os.Executable()
 	if err != nil {
@@ -311,12 +341,15 @@ func run(ctx context.Context, args []string, input *bufio.Reader) error {
 	only := flags.String("only", "", "collection IDs")
 	systems := flags.String("os", "", "target operating systems")
 	to := flags.String("to", "", "backup destination")
-	from := flags.String("from", "", "backup to restore")
+	from := flags.String("from", "", "backup to restore or folder to import")
 	backup := flags.String("backup", "", "second copy during fetch")
 	jobs := flags.Int("jobs", 2, "concurrent transfers")
 	yes := flags.Bool("yes", false, "accept transfers")
 	abstract := flags.Bool("abstract", false, "search abstracts")
 	limit := flags.Int("limit", 20, "number of papers")
+	magnets := flags.Bool("magnets", false, "print matching magnet URIs")
+	noHub := flags.Bool("no-hf", false, "avoid Hugging Face hosts")
+	mirrorsFirst := flags.Bool("prefer-mirrors", false, "try reviewed HTTPS mirrors first")
 	flags.Usage = help
 	if err := flags.Parse(args); err != nil {
 		if errors.Is(err, flag.ErrHelp) {
@@ -324,14 +357,38 @@ func run(ctx context.Context, args []string, input *bufio.Reader) error {
 		}
 		return err
 	}
+	if *magnets && cmd != "sources" {
+		return errors.New("use --magnets with sources")
+	}
+	if *noHub && *magnets {
+		return errors.New("choose --no-hf to list gaps or --magnets to export torrent identities")
+	}
+	if (*noHub && cmd != "sources" || *mirrorsFirst) && cmd != "fetch" && cmd != "plan" {
+		return errors.New("use --no-hf with sources, plan or fetch. Use --prefer-mirrors with plan or fetch")
+	}
 	if *jobs < 1 || *jobs > 6 || *limit < 1 || *limit > 200 {
 		return errors.New("use 1–6 jobs and 1–200 search results")
 	}
-	if *backup != "" && cmd != "fetch" && cmd != "plan" || *to != "" && cmd != "backup" || *from != "" && cmd != "restore" {
-		return errors.New("use --backup with plan or fetch, --to with backup and --from with restore")
+	if *backup != "" && cmd != "fetch" && cmd != "plan" || *to != "" && cmd != "backup" || *from != "" && cmd != "restore" && cmd != "import" {
+		return errors.New("use --backup with plan or fetch, --to with backup and --from with restore or import")
 	}
 	if *systems != "" && *only == "" && *profile == "" {
 		return errors.New("use --os only with a profile or --only. Saved plans already contain their targets")
+	}
+	var sel Selection
+	if interactive {
+		sel, err = c.defaultSelection(exe, true, input, os.Stdout)
+		if err == nil {
+			fmt.Printf("\nSelected %s • %s\n", quantity(len(sel.Groups), "collection"), human(sel.Bytes))
+			*dest, err = chooseFolder(home, input, os.Stdout)
+		}
+		if errors.Is(err, errCancelled) {
+			fmt.Println("Cancelled. No files written.")
+			return nil
+		}
+		if err != nil {
+			return err
+		}
 	}
 	if *dest == "" {
 		return errors.New("choose an existing destination folder")
@@ -351,25 +408,22 @@ func run(ctx context.Context, args []string, input *bufio.Reader) error {
 		return paperCommand(ctx, c, dir, cmd, strings.TrimSpace(strings.Join(flags.Args(), " ")), *abstract, *limit)
 	}
 	if flags.NArg() != 0 {
-		return errors.New("unexpected argument. Run sovereign help")
+		return errors.New("unexpected argument. Run soverne help")
 	}
 	if *profile != "" && *only != "" || *plan != "" && (*profile != "" || *only != "") {
 		return errors.New("choose one of --profile, --only or --plan")
 	}
-	var sel Selection
 	switch {
+	case interactive:
+		// Selected above so the user can choose a drive of the right size.
 	case *profile != "":
 		sel, err = c.selectGroups(*profile, nil)
 	case *only != "":
 		sel, err = c.selectGroups("", strings.Split(*only, ","))
-	default:
-		if *plan == "" {
-			*plan = filepath.Join(home, "sovereign-plan.json")
-		}
+	case *plan != "":
 		sel, err = c.readPlan(*plan)
-		if os.IsNotExist(err) {
-			return errors.New("no sovereign-plan.json next to the program. Extract the whole ZIP or run sovereign plan --profile trial")
-		}
+	default:
+		sel, err = c.defaultSelection(exe, false, input, os.Stdout)
 	}
 	if err != nil {
 		return err
@@ -380,9 +434,18 @@ func run(ctx context.Context, args []string, input *bufio.Reader) error {
 			return err
 		}
 	}
-	fmt.Printf("\nSOVEREIGN   /   %s\n\n", c.Edition)
+	if cmd == "sources" {
+		if *noHub {
+			return sel.listGaps(os.Stdout)
+		}
+		return sel.showSources(os.Stdout, *magnets)
+	}
+	fmt.Printf("\nSOVERNE   /   %s\n\n", c.Edition)
 	if len(sel.Systems) > 0 {
 		fmt.Println("  Saved for", strings.Join(sel.Systems, ", "))
+	}
+	if cmd == "import" {
+		return importCommand(ctx, c, sel, *from, dir, input, *yes)
 	}
 	if cmd == "restore" || cmd == "backup" {
 		src, dst := dir, *to
@@ -419,6 +482,15 @@ func run(ctx context.Context, args []string, input *bufio.Reader) error {
 	if notes := sel.servingNotes(); notes != "" {
 		fmt.Print(notes)
 	}
+	missing, missingBytes := sel.sourcePolicy(*noHub, *mirrorsFirst)
+	if *noHub {
+		fmt.Println("  Hugging Face hosts disabled, including redirects.")
+		if missing > 0 {
+			fmt.Printf("  %s (%s) have no alternate HTTPS route. Use sources --no-hf to list them.\n", quantity(missing, "file"), human(missingBytes))
+		}
+	} else if *mirrorsFirst {
+		fmt.Println("  Trying HTTPS mirrors before the publisher.")
+	}
 	checkDrives, err := watchFolders(dir, *backup)
 	if err != nil {
 		return err
@@ -440,7 +512,7 @@ func run(ctx context.Context, args []string, input *bufio.Reader) error {
 		fmt.Println("No files written. Use fetch to begin.")
 		return nil
 	}
-	fmt.Println("Transfers go to publishers and their mirrors. Review their terms before use.\nNo software will run automatically. Press Ctrl+C to pause and rerun to resume.")
+	fmt.Println("Transfers use HTTPS from publishers and catalog mirrors. Review terms with sources first.\nNo software will run automatically. Press Ctrl+C to pause and rerun to resume.")
 	if !*yes {
 		fmt.Print("\nType DOWNLOAD to start, or Enter to cancel > ")
 		a, err := input.ReadString('\n')

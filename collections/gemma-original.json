@@ -11,19 +11,66 @@
       "name": "google/gemma-4-E4B-it",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/google/gemma-4-E4B-it/tree/4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
-      "version": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c"
+      "version": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "e7a1a5c56641750affc01aa9ae255029be8db42f",
+          "v2": "2dee71762120f2ff63976c1ba66712676d7772e4998fa416a1d09f4ed47d8195",
+          "name": "google--gemma-4-E4B-it@4ecc2ba63bca",
+          "files": 9,
+          "bytes": 16024810531,
+          "url": "https://openface.co/api/v1/torrents/2dee71762120f2ff63976c1ba66712676d7772e4998fa416a1d09f4ed47d8195.torrent"
+        }
+      ]
     },
     {
       "name": "google/gemma-4-26B-A4B-it",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/google/gemma-4-26B-A4B-it/tree/4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
-      "version": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52"
+      "version": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "070392006e62a9ff2f9322f823a8094c3d15d173",
+          "v2": "f7e6b1a62dd23d2050b09c08e3a7c00ec1774d91ced3fed996d42824121a72b1",
+          "name": "google--gemma-4-26B-A4B-it@4d7ae4984b7d",
+          "files": 12,
+          "bytes": 51644340088,
+          "url": "https://openface.co/api/v1/torrents/f7e6b1a62dd23d2050b09c08e3a7c00ec1774d91ced3fed996d42824121a72b1.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "google__gemma-4-26B-A4B-it",
+          "v1": "30e7006b1cf7c3042488146c466ab69778bc4b87",
+          "bytes": 51644338194,
+          "files": 10
+        }
+      ]
     },
     {
       "name": "google/gemma-4-31B-it",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/google/gemma-4-31B-it/tree/842da3794eaa0b77d5f08bae87a17459d91ff475",
-      "version": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+      "version": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "030dd67ea9f2c681c37f886b827a9de2bb645940",
+          "v2": "5595c51959d8e210579081cf231d439532caa3108f9db10eb9d1b295a687cdd5",
+          "name": "google--gemma-4-31B-it@842da3794eaa",
+          "files": 12,
+          "bytes": 62578686256,
+          "url": "https://openface.co/api/v1/torrents/5595c51959d8e210579081cf231d439532caa3108f9db10eb9d1b295a687cdd5.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "google__gemma-4-31B-it",
+          "v1": "54d1336385950069b2d43ad0b35a0bc7ed16dafc",
+          "bytes": 62578684366,
+          "files": 10
+        }
+      ]
     }
   ],
   "files": [
@@ -37,6 +84,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-26B-A4B-it/resolve/d8ff96c27eee2faa7bb19430d2331a534535c73f/README.md"
       ]
     },
     {
@@ -49,6 +99,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-26B-A4B-it/resolve/d8ff96c27eee2faa7bb19430d2331a534535c73f/chat_template.jinja"
       ]
     },
     {
@@ -61,6 +114,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-26B-A4B-it/resolve/d8ff96c27eee2faa7bb19430d2331a534535c73f/config.json"
       ]
     },
     {
@@ -73,6 +129,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-26B-A4B-it/resolve/d8ff96c27eee2faa7bb19430d2331a534535c73f/generation_config.json"
       ]
     },
     {
@@ -85,6 +144,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-26B-A4B-it/resolve/d8ff96c27eee2faa7bb19430d2331a534535c73f/model.safetensors.index.json"
       ]
     },
     {
@@ -97,6 +159,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-26B-A4B-it/resolve/d8ff96c27eee2faa7bb19430d2331a534535c73f/processor_config.json"
       ]
     },
     {
@@ -109,6 +174,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-26B-A4B-it/resolve/d8ff96c27eee2faa7bb19430d2331a534535c73f/tokenizer_config.json"
       ]
     },
     {
@@ -121,6 +189,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-31B-it/resolve/c7a493cd69771548e767c0273cc19fe1c15d7513/README.md"
       ]
     },
     {
@@ -133,6 +204,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-31B-it/resolve/c7a493cd69771548e767c0273cc19fe1c15d7513/chat_template.jinja"
       ]
     },
     {
@@ -145,6 +219,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-31B-it/resolve/c7a493cd69771548e767c0273cc19fe1c15d7513/config.json"
       ]
     },
     {
@@ -157,6 +234,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-31B-it/resolve/c7a493cd69771548e767c0273cc19fe1c15d7513/generation_config.json"
       ]
     },
     {
@@ -169,6 +249,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-31B-it/resolve/c7a493cd69771548e767c0273cc19fe1c15d7513/model.safetensors.index.json"
       ]
     },
     {
@@ -181,6 +264,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-31B-it/resolve/c7a493cd69771548e767c0273cc19fe1c15d7513/processor_config.json"
       ]
     },
     {
@@ -193,6 +279,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-31B-it/resolve/c7a493cd69771548e767c0273cc19fe1c15d7513/tokenizer_config.json"
       ]
     },
     {
@@ -205,6 +294,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-E4B-it/resolve/7be97628b8d5b94ab7bf249ef6ede14d17defd5c/README.md"
       ]
     },
     {
@@ -217,6 +309,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-E4B-it/resolve/7be97628b8d5b94ab7bf249ef6ede14d17defd5c/chat_template.jinja"
       ]
     },
     {
@@ -229,6 +324,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-E4B-it/resolve/7be97628b8d5b94ab7bf249ef6ede14d17defd5c/config.json"
       ]
     },
     {
@@ -241,6 +339,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-E4B-it/resolve/7be97628b8d5b94ab7bf249ef6ede14d17defd5c/generation_config.json"
       ]
     },
     {
@@ -253,6 +354,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-E4B-it/resolve/7be97628b8d5b94ab7bf249ef6ede14d17defd5c/processor_config.json"
       ]
     },
     {
@@ -265,6 +369,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-E4B-it/resolve/7be97628b8d5b94ab7bf249ef6ede14d17defd5c/tokenizer_config.json"
       ]
     },
     {
@@ -277,6 +384,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-26B-A4B-it/resolve/d8ff96c27eee2faa7bb19430d2331a534535c73f/model-00001-of-00002.safetensors"
       ]
     },
     {
@@ -289,6 +399,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-26B-A4B-it/resolve/d8ff96c27eee2faa7bb19430d2331a534535c73f/model-00002-of-00002.safetensors"
       ]
     },
     {
@@ -301,6 +414,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-26B-A4B-it/resolve/d8ff96c27eee2faa7bb19430d2331a534535c73f/tokenizer.json"
       ]
     },
     {
@@ -313,6 +429,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-31B-it/resolve/c7a493cd69771548e767c0273cc19fe1c15d7513/model-00001-of-00002.safetensors"
       ]
     },
     {
@@ -325,6 +444,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-31B-it/resolve/c7a493cd69771548e767c0273cc19fe1c15d7513/model-00002-of-00002.safetensors"
       ]
     },
     {
@@ -337,6 +459,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-31B-it/resolve/c7a493cd69771548e767c0273cc19fe1c15d7513/tokenizer.json"
       ]
     },
     {
@@ -349,6 +474,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-E4B-it/resolve/7be97628b8d5b94ab7bf249ef6ede14d17defd5c/model.safetensors"
       ]
     },
     {
@@ -361,57 +489,114 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/google/gemma-4-E4B-it/resolve/7be97628b8d5b94ab7bf249ef6ede14d17defd5c/tokenizer.json"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "vLLM / Transformers",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "Linux CUDA · plan 24 GiB aggregate memory",
-      "status": "candidate",
+      "engine": "Transformers 5.27.1",
+      "hardware": "Plan one 24 GiB BF16-capable NVIDIA GPU for short input. Images, video and longer contexts need additional headroom.",
+      "status": "reviewed",
+      "note": "E4B supports text, images, video frames and audio. For audio, start with short local mono samples at 16 kHz.",
       "needs": [
         "serve-python",
         "workbench",
         "gpu-kernels",
         "host-tools"
       ],
-      "note": "Check Gemma4ForConditionalGeneration and the publisher’s recipe. The vLLM registry lists this architecture. Validate the exact format and context."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "cuda",
+          "memory": 24,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "setup": "Use studio-linux-x64 according to your system. Use a BF16-capable NVIDIA GPU on Linux x86-64 with a compatible CUDA 13.0 driver and the studio lock. Start with batch one and a short text prompt.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/gemma-original/gemma-4-E4B-it\" <<'PY'\nimport sys, torch\nfrom transformers import AutoProcessor, AutoModelForMultimodalLM\nroot = sys.argv[1]\ndevice = \"cuda:0\"\nprocessor = AutoProcessor.from_pretrained(root, local_files_only=True, trust_remote_code=False)\nmodel = AutoModelForMultimodalLM.from_pretrained(\n    root, local_files_only=True, trust_remote_code=False, use_kernels=False,\n    use_safetensors=True, dtype=torch.bfloat16, device_map={\"\": device}\n).eval()\ninputs = processor.apply_chat_template(\n    [{\"role\": \"user\", \"content\": [{\"type\": \"text\", \"text\": \"Name a planet.\"}]}],\n    add_generation_prompt=True, tokenize=True, return_dict=True, return_tensors=\"pt\", enable_thinking=False\n)\ninputs = inputs.to(device)\nwith torch.inference_mode():\n    output = model.generate(**inputs, max_new_tokens=32, do_sample=False)\nprint(processor.decode(output[0, inputs[\"input_ids\"].shape[-1]:], skip_special_tokens=True))\nPY",
+      "references": [
+        "https://huggingface.co/google/gemma-4-E4B-it/blob/4ecc2ba63bcac23ba4a767fc87025b1450f84c9c/README.md",
+        "https://docs.nvidia.com/deploy/cuda-compatibility/minor-version-compatibility.html",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/gemma4/modeling_gemma4.py#L2601",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/gemma4/processing_gemma4.py"
+      ]
     },
     {
       "source": 1,
-      "engine": "vLLM / Transformers",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "Linux CUDA · plan 64 GiB aggregate memory",
-      "status": "candidate",
+      "engine": "Transformers 5.27.1",
+      "hardware": "Plan one 64 GiB BF16-capable NVIDIA GPU for short input. Images, video and longer contexts need additional headroom.",
+      "status": "reviewed",
+      "note": "The 26B A4B model accepts text, images and video frames. Keep all experts present, even though only a subset runs per token.",
       "needs": [
         "serve-python",
         "workbench",
         "gpu-kernels",
         "host-tools"
       ],
-      "note": "Check Gemma4ForConditionalGeneration and the publisher’s recipe. The vLLM registry lists this architecture. Validate the exact format and context."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "cuda",
+          "memory": 64,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "setup": "Use studio-linux-x64 according to your system. Use a BF16-capable NVIDIA GPU on Linux x86-64 with a compatible CUDA 13.0 driver and the studio lock. Start with batch one and a short text prompt.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/gemma-original/gemma-4-26B-A4B-it\" <<'PY'\nimport sys, torch\nfrom transformers import AutoProcessor, AutoModelForMultimodalLM\nroot = sys.argv[1]\ndevice = \"cuda:0\"\nprocessor = AutoProcessor.from_pretrained(root, local_files_only=True, trust_remote_code=False)\nmodel = AutoModelForMultimodalLM.from_pretrained(\n    root, local_files_only=True, trust_remote_code=False, use_kernels=False,\n    use_safetensors=True, dtype=torch.bfloat16, device_map={\"\": device}\n).eval()\ninputs = processor.apply_chat_template(\n    [{\"role\": \"user\", \"content\": [{\"type\": \"text\", \"text\": \"Name a planet.\"}]}],\n    add_generation_prompt=True, tokenize=True, return_dict=True, return_tensors=\"pt\", enable_thinking=False\n)\ninputs = inputs.to(device)\nwith torch.inference_mode():\n    output = model.generate(**inputs, max_new_tokens=32, do_sample=False)\nprint(processor.decode(output[0, inputs[\"input_ids\"].shape[-1]:], skip_special_tokens=True))\nPY",
+      "references": [
+        "https://huggingface.co/google/gemma-4-26B-A4B-it/blob/4d7ae4984b7db7de8f8457170b3f1a419ee76d52/README.md",
+        "https://docs.nvidia.com/deploy/cuda-compatibility/minor-version-compatibility.html",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/gemma4/modeling_gemma4.py#L2601",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/gemma4/processing_gemma4.py"
+      ]
     },
     {
       "source": 2,
-      "engine": "vLLM / Transformers",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "Linux CUDA · plan 80 GiB aggregate memory",
-      "status": "candidate",
+      "engine": "Transformers 5.27.1",
+      "hardware": "Plan one 80 GiB BF16-capable NVIDIA GPU for short input. Images, video and longer contexts need additional headroom.",
+      "status": "reviewed",
+      "note": "The dense 31B model accepts text, images and video frames. Start with text before adding a local image.",
       "needs": [
         "serve-python",
         "workbench",
         "gpu-kernels",
         "host-tools"
       ],
-      "note": "Check Gemma4ForConditionalGeneration and the publisher’s recipe. The vLLM registry lists this architecture. Validate the exact format and context."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "cuda",
+          "memory": 80,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "setup": "Use studio-linux-x64 according to your system. Use a BF16-capable NVIDIA GPU on Linux x86-64 with a compatible CUDA 13.0 driver and the studio lock. Start with batch one and a short text prompt.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/gemma-original/gemma-4-31B-it\" <<'PY'\nimport sys, torch\nfrom transformers import AutoProcessor, AutoModelForMultimodalLM\nroot = sys.argv[1]\ndevice = \"cuda:0\"\nprocessor = AutoProcessor.from_pretrained(root, local_files_only=True, trust_remote_code=False)\nmodel = AutoModelForMultimodalLM.from_pretrained(\n    root, local_files_only=True, trust_remote_code=False, use_kernels=False,\n    use_safetensors=True, dtype=torch.bfloat16, device_map={\"\": device}\n).eval()\ninputs = processor.apply_chat_template(\n    [{\"role\": \"user\", \"content\": [{\"type\": \"text\", \"text\": \"Name a planet.\"}]}],\n    add_generation_prompt=True, tokenize=True, return_dict=True, return_tensors=\"pt\", enable_thinking=False\n)\ninputs = inputs.to(device)\nwith torch.inference_mode():\n    output = model.generate(**inputs, max_new_tokens=32, do_sample=False)\nprint(processor.decode(output[0, inputs[\"input_ids\"].shape[-1]:], skip_special_tokens=True))\nPY",
+      "references": [
+        "https://huggingface.co/google/gemma-4-31B-it/blob/842da3794eaa0b77d5f08bae87a17459d91ff475/README.md",
+        "https://docs.nvidia.com/deploy/cuda-compatibility/minor-version-compatibility.html",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/gemma4/modeling_gemma4.py#L2601",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/gemma4/processing_gemma4.py"
+      ]
     }
   ]
 }

@@ -22,10 +22,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/LICENSE",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/LICENSE"
       ]
     },
     {
@@ -35,8 +36,6 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/README.md",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
       ]
@@ -48,8 +47,6 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/README_CN.md",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
       ]
@@ -61,10 +58,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/assets/benchmark.png",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/assets/benchmark.png"
       ]
     },
     {
@@ -74,10 +72,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/assets/blind-evaluation-en.png",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/assets/blind-evaluation-en.png"
       ]
     },
     {
@@ -87,10 +86,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/assets/blind-evaluation-zh.png",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/assets/blind-evaluation-zh.png"
       ]
     },
     {
@@ -100,10 +100,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/assets/dfly2.png",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/assets/dfly2.png"
       ]
     },
     {
@@ -113,10 +114,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/assets/logo-en.png",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/assets/logo-en.png"
       ]
     },
     {
@@ -126,10 +128,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/assets/logo-zh.png",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/assets/logo-zh.png"
       ]
     },
     {
@@ -139,10 +142,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/assets/performance-cost-open-benchmarks.png",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/assets/performance-cost-open-benchmarks.png"
       ]
     },
     {
@@ -152,10 +156,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/assets/performance-cost-workindex.png",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/assets/performance-cost-workindex.png"
       ]
     },
     {
@@ -165,10 +170,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/assets/workindex-cost.png",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/assets/workindex-cost.png"
       ]
     },
     {
@@ -178,10 +184,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/chat_template.jinja",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/chat_template.jinja"
       ]
     },
     {
@@ -191,8 +198,6 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/config.json",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
       ]
@@ -204,10 +209,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/README.md",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/README.md"
       ]
     },
     {
@@ -217,10 +223,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/README_CN.md",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/README_CN.md"
       ]
     },
     {
@@ -230,10 +237,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/data/example_data.jsonl",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/data/example_data.jsonl"
       ]
     },
     {
@@ -243,10 +251,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/data/example_vl_data.jsonl",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/data/example_vl_data.jsonl"
       ]
     },
     {
@@ -256,10 +265,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/deepspeed_support/ds_zero2_no_offload.json",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/deepspeed_support/ds_zero2_no_offload.json"
       ]
     },
     {
@@ -269,10 +279,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/deepspeed_support/ds_zero2_offload.json",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/deepspeed_support/ds_zero2_offload.json"
       ]
     },
     {
@@ -282,10 +293,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/deepspeed_support/ds_zero3_no_offload.json",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/deepspeed_support/ds_zero3_no_offload.json"
       ]
     },
     {
@@ -295,10 +307,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/deepspeed_support/ds_zero3_offload.json",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/deepspeed_support/ds_zero3_offload.json"
       ]
     },
     {
@@ -308,10 +321,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/deepspeed_support/train_llm.sh",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/deepspeed_support/train_llm.sh"
       ]
     },
     {
@@ -321,10 +335,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/deepspeed_support/train_vl.py",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/deepspeed_support/train_vl.py"
       ]
     },
     {
@@ -334,10 +349,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/deepspeed_support/train_vl.sh",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/deepspeed_support/train_vl.sh"
       ]
     },
     {
@@ -347,10 +363,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/llama_factory_support/dataset_info.json",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/llama_factory_support/dataset_info.json"
       ]
     },
     {
@@ -360,10 +377,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/llama_factory_support/hy_v4_flash_full_sft.yaml",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/llama_factory_support/hy_v4_flash_full_sft.yaml"
       ]
     },
     {
@@ -373,10 +391,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/llama_factory_support/hy_v4_flash_lora_sft.yaml",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/llama_factory_support/hy_v4_flash_lora_sft.yaml"
       ]
     },
     {
@@ -386,10 +405,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/llama_factory_support/hy_v4_flash_vl_full_sft.yaml",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/llama_factory_support/hy_v4_flash_vl_full_sft.yaml"
       ]
     },
     {
@@ -399,10 +419,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/llama_factory_support/hy_v4_flash_vl_lora_sft.yaml",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/llama_factory_support/hy_v4_flash_vl_lora_sft.yaml"
       ]
     },
     {
@@ -412,10 +433,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/llama_factory_support/hy_v4_patches.py",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/llama_factory_support/hy_v4_patches.py"
       ]
     },
     {
@@ -425,10 +447,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/llama_factory_support/hy_v4_template.py",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/llama_factory_support/hy_v4_template.py"
       ]
     },
     {
@@ -438,10 +461,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/llama_factory_support/train_hy_v4.py",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/llama_factory_support/train_hy_v4.py"
       ]
     },
     {
@@ -451,10 +475,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/llama_factory_support/train_lf.sh",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/llama_factory_support/train_lf.sh"
       ]
     },
     {
@@ -464,10 +489,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/llama_factory_support/train_lf_llm.sh",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/llama_factory_support/train_lf_llm.sh"
       ]
     },
     {
@@ -477,10 +503,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/llama_factory_support/train_lf_lora.sh",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/llama_factory_support/train_lf_lora.sh"
       ]
     },
     {
@@ -490,10 +517,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/llama_factory_support/train_lf_lora_llm.sh",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/llama_factory_support/train_lf_lora_llm.sh"
       ]
     },
     {
@@ -503,10 +531,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/ms_swift_support/fsdp_hy_v4_flash.json",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/ms_swift_support/fsdp_hy_v4_flash.json"
       ]
     },
     {
@@ -516,10 +545,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/ms_swift_support/hy_v4_flash_swift_patches.py",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/ms_swift_support/hy_v4_flash_swift_patches.py"
       ]
     },
     {
@@ -529,10 +559,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/ms_swift_support/sft_train.sh",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/ms_swift_support/sft_train.sh"
       ]
     },
     {
@@ -542,10 +573,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/ms_swift_support/sft_train_lora.sh",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/ms_swift_support/sft_train_lora.sh"
       ]
     },
     {
@@ -555,10 +587,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/ms_swift_support/sft_train_vl.sh",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/ms_swift_support/sft_train_vl.sh"
       ]
     },
     {
@@ -568,10 +601,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/ms_swift_support/sft_train_vl_lora.sh",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/ms_swift_support/sft_train_vl_lora.sh"
       ]
     },
     {
@@ -581,10 +615,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/finetune/requirements.txt",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/finetune/requirements.txt"
       ]
     },
     {
@@ -594,10 +629,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/generation_config.json",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/generation_config.json"
       ]
     },
     {
@@ -607,10 +643,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00061-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00061-of-00148.safetensors"
       ]
     },
     {
@@ -620,10 +657,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00072-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00072-of-00148.safetensors"
       ]
     },
     {
@@ -633,10 +671,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00127-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00127-of-00148.safetensors"
       ]
     },
     {
@@ -646,10 +685,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00147-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00147-of-00148.safetensors"
       ]
     },
     {
@@ -659,10 +699,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model.safetensors.index.json",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model.safetensors.index.json"
       ]
     },
     {
@@ -672,10 +713,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/pretrained-model-bpb.png",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/pretrained-model-bpb.png"
       ]
     },
     {
@@ -685,10 +727,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/processor_config.json",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/processor_config.json"
       ]
     },
     {
@@ -698,10 +741,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/tokenizer_config.json",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/tokenizer_config.json"
       ]
     },
     {
@@ -711,10 +755,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00001-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00001-of-00148.safetensors"
       ]
     },
     {
@@ -724,10 +769,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00002-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00002-of-00148.safetensors"
       ]
     },
     {
@@ -737,10 +783,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00003-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00003-of-00148.safetensors"
       ]
     },
     {
@@ -750,10 +797,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00004-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00004-of-00148.safetensors"
       ]
     },
     {
@@ -763,10 +811,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00005-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00005-of-00148.safetensors"
       ]
     },
     {
@@ -776,10 +825,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00006-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00006-of-00148.safetensors"
       ]
     },
     {
@@ -789,10 +839,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00007-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00007-of-00148.safetensors"
       ]
     },
     {
@@ -802,10 +853,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00008-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00008-of-00148.safetensors"
       ]
     },
     {
@@ -815,10 +867,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00009-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00009-of-00148.safetensors"
       ]
     },
     {
@@ -828,10 +881,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00010-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00010-of-00148.safetensors"
       ]
     },
     {
@@ -841,10 +895,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00011-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00011-of-00148.safetensors"
       ]
     },
     {
@@ -854,10 +909,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00012-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00012-of-00148.safetensors"
       ]
     },
     {
@@ -867,10 +923,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00013-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00013-of-00148.safetensors"
       ]
     },
     {
@@ -880,10 +937,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00014-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00014-of-00148.safetensors"
       ]
     },
     {
@@ -893,10 +951,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00015-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00015-of-00148.safetensors"
       ]
     },
     {
@@ -906,10 +965,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00016-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00016-of-00148.safetensors"
       ]
     },
     {
@@ -919,10 +979,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00017-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00017-of-00148.safetensors"
       ]
     },
     {
@@ -932,10 +993,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00018-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00018-of-00148.safetensors"
       ]
     },
     {
@@ -945,10 +1007,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00019-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00019-of-00148.safetensors"
       ]
     },
     {
@@ -958,10 +1021,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00020-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00020-of-00148.safetensors"
       ]
     },
     {
@@ -971,10 +1035,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00021-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00021-of-00148.safetensors"
       ]
     },
     {
@@ -984,10 +1049,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00022-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00022-of-00148.safetensors"
       ]
     },
     {
@@ -997,10 +1063,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00023-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00023-of-00148.safetensors"
       ]
     },
     {
@@ -1010,10 +1077,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00024-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00024-of-00148.safetensors"
       ]
     },
     {
@@ -1023,10 +1091,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00025-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00025-of-00148.safetensors"
       ]
     },
     {
@@ -1036,10 +1105,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00026-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00026-of-00148.safetensors"
       ]
     },
     {
@@ -1049,10 +1119,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00027-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00027-of-00148.safetensors"
       ]
     },
     {
@@ -1062,10 +1133,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00028-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00028-of-00148.safetensors"
       ]
     },
     {
@@ -1075,10 +1147,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00029-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00029-of-00148.safetensors"
       ]
     },
     {
@@ -1088,10 +1161,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00030-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00030-of-00148.safetensors"
       ]
     },
     {
@@ -1101,10 +1175,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00031-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00031-of-00148.safetensors"
       ]
     },
     {
@@ -1114,10 +1189,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00032-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00032-of-00148.safetensors"
       ]
     },
     {
@@ -1127,10 +1203,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00033-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00033-of-00148.safetensors"
       ]
     },
     {
@@ -1140,10 +1217,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00034-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00034-of-00148.safetensors"
       ]
     },
     {
@@ -1153,10 +1231,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00035-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00035-of-00148.safetensors"
       ]
     },
     {
@@ -1166,10 +1245,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00036-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00036-of-00148.safetensors"
       ]
     },
     {
@@ -1179,10 +1259,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00037-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00037-of-00148.safetensors"
       ]
     },
     {
@@ -1192,10 +1273,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00038-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00038-of-00148.safetensors"
       ]
     },
     {
@@ -1205,10 +1287,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00039-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00039-of-00148.safetensors"
       ]
     },
     {
@@ -1218,10 +1301,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00040-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00040-of-00148.safetensors"
       ]
     },
     {
@@ -1231,10 +1315,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00041-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00041-of-00148.safetensors"
       ]
     },
     {
@@ -1244,10 +1329,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00042-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00042-of-00148.safetensors"
       ]
     },
     {
@@ -1257,10 +1343,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00043-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00043-of-00148.safetensors"
       ]
     },
     {
@@ -1270,10 +1357,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00044-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00044-of-00148.safetensors"
       ]
     },
     {
@@ -1283,10 +1371,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00045-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00045-of-00148.safetensors"
       ]
     },
     {
@@ -1296,10 +1385,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00046-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00046-of-00148.safetensors"
       ]
     },
     {
@@ -1309,10 +1399,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00047-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00047-of-00148.safetensors"
       ]
     },
     {
@@ -1322,10 +1413,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00048-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00048-of-00148.safetensors"
       ]
     },
     {
@@ -1335,10 +1427,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00049-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00049-of-00148.safetensors"
       ]
     },
     {
@@ -1348,10 +1441,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00050-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00050-of-00148.safetensors"
       ]
     },
     {
@@ -1361,10 +1455,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00051-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00051-of-00148.safetensors"
       ]
     },
     {
@@ -1374,10 +1469,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00052-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00052-of-00148.safetensors"
       ]
     },
     {
@@ -1387,10 +1483,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00053-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00053-of-00148.safetensors"
       ]
     },
     {
@@ -1400,10 +1497,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00054-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00054-of-00148.safetensors"
       ]
     },
     {
@@ -1413,10 +1511,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00055-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00055-of-00148.safetensors"
       ]
     },
     {
@@ -1426,10 +1525,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00056-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00056-of-00148.safetensors"
       ]
     },
     {
@@ -1439,10 +1539,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00057-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00057-of-00148.safetensors"
       ]
     },
     {
@@ -1452,10 +1553,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00058-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00058-of-00148.safetensors"
       ]
     },
     {
@@ -1465,10 +1567,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00059-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00059-of-00148.safetensors"
       ]
     },
     {
@@ -1478,10 +1581,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00060-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00060-of-00148.safetensors"
       ]
     },
     {
@@ -1491,10 +1595,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00062-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00062-of-00148.safetensors"
       ]
     },
     {
@@ -1504,10 +1609,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00063-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00063-of-00148.safetensors"
       ]
     },
     {
@@ -1517,10 +1623,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00064-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00064-of-00148.safetensors"
       ]
     },
     {
@@ -1530,10 +1637,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00065-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00065-of-00148.safetensors"
       ]
     },
     {
@@ -1543,10 +1651,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00066-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00066-of-00148.safetensors"
       ]
     },
     {
@@ -1556,10 +1665,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00067-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00067-of-00148.safetensors"
       ]
     },
     {
@@ -1569,10 +1679,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00068-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00068-of-00148.safetensors"
       ]
     },
     {
@@ -1582,10 +1693,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00069-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00069-of-00148.safetensors"
       ]
     },
     {
@@ -1595,10 +1707,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00070-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00070-of-00148.safetensors"
       ]
     },
     {
@@ -1608,10 +1721,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00071-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00071-of-00148.safetensors"
       ]
     },
     {
@@ -1621,10 +1735,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00073-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00073-of-00148.safetensors"
       ]
     },
     {
@@ -1634,10 +1749,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00074-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00074-of-00148.safetensors"
       ]
     },
     {
@@ -1647,10 +1763,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00075-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00075-of-00148.safetensors"
       ]
     },
     {
@@ -1660,10 +1777,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00076-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00076-of-00148.safetensors"
       ]
     },
     {
@@ -1673,10 +1791,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00077-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00077-of-00148.safetensors"
       ]
     },
     {
@@ -1686,10 +1805,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00078-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00078-of-00148.safetensors"
       ]
     },
     {
@@ -1699,10 +1819,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00079-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00079-of-00148.safetensors"
       ]
     },
     {
@@ -1712,10 +1833,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00080-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00080-of-00148.safetensors"
       ]
     },
     {
@@ -1725,10 +1847,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00081-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00081-of-00148.safetensors"
       ]
     },
     {
@@ -1738,10 +1861,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00082-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00082-of-00148.safetensors"
       ]
     },
     {
@@ -1751,10 +1875,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00083-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00083-of-00148.safetensors"
       ]
     },
     {
@@ -1764,10 +1889,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00084-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00084-of-00148.safetensors"
       ]
     },
     {
@@ -1777,10 +1903,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00085-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00085-of-00148.safetensors"
       ]
     },
     {
@@ -1790,10 +1917,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00086-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00086-of-00148.safetensors"
       ]
     },
     {
@@ -1803,10 +1931,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00087-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00087-of-00148.safetensors"
       ]
     },
     {
@@ -1816,10 +1945,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00088-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00088-of-00148.safetensors"
       ]
     },
     {
@@ -1829,10 +1959,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00089-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00089-of-00148.safetensors"
       ]
     },
     {
@@ -1842,10 +1973,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00090-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00090-of-00148.safetensors"
       ]
     },
     {
@@ -1855,10 +1987,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00091-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00091-of-00148.safetensors"
       ]
     },
     {
@@ -1868,10 +2001,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00092-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00092-of-00148.safetensors"
       ]
     },
     {
@@ -1881,10 +2015,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00093-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00093-of-00148.safetensors"
       ]
     },
     {
@@ -1894,10 +2029,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00094-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00094-of-00148.safetensors"
       ]
     },
     {
@@ -1907,10 +2043,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00095-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00095-of-00148.safetensors"
       ]
     },
     {
@@ -1920,10 +2057,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00096-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00096-of-00148.safetensors"
       ]
     },
     {
@@ -1933,10 +2071,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00097-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00097-of-00148.safetensors"
       ]
     },
     {
@@ -1946,10 +2085,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00098-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00098-of-00148.safetensors"
       ]
     },
     {
@@ -1959,10 +2099,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00099-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00099-of-00148.safetensors"
       ]
     },
     {
@@ -1972,10 +2113,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00100-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00100-of-00148.safetensors"
       ]
     },
     {
@@ -1985,10 +2127,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00101-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00101-of-00148.safetensors"
       ]
     },
     {
@@ -1998,10 +2141,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00102-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00102-of-00148.safetensors"
       ]
     },
     {
@@ -2011,10 +2155,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00103-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00103-of-00148.safetensors"
       ]
     },
     {
@@ -2024,10 +2169,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00104-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00104-of-00148.safetensors"
       ]
     },
     {
@@ -2037,10 +2183,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00105-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00105-of-00148.safetensors"
       ]
     },
     {
@@ -2050,10 +2197,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00106-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00106-of-00148.safetensors"
       ]
     },
     {
@@ -2063,10 +2211,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00107-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00107-of-00148.safetensors"
       ]
     },
     {
@@ -2076,10 +2225,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00108-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00108-of-00148.safetensors"
       ]
     },
     {
@@ -2089,10 +2239,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00109-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00109-of-00148.safetensors"
       ]
     },
     {
@@ -2102,10 +2253,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00110-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00110-of-00148.safetensors"
       ]
     },
     {
@@ -2115,10 +2267,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00111-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00111-of-00148.safetensors"
       ]
     },
     {
@@ -2128,10 +2281,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00112-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00112-of-00148.safetensors"
       ]
     },
     {
@@ -2141,10 +2295,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00113-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00113-of-00148.safetensors"
       ]
     },
     {
@@ -2154,10 +2309,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00114-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00114-of-00148.safetensors"
       ]
     },
     {
@@ -2167,10 +2323,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00115-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00115-of-00148.safetensors"
       ]
     },
     {
@@ -2180,10 +2337,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00116-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00116-of-00148.safetensors"
       ]
     },
     {
@@ -2193,10 +2351,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00117-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00117-of-00148.safetensors"
       ]
     },
     {
@@ -2206,10 +2365,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00118-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00118-of-00148.safetensors"
       ]
     },
     {
@@ -2219,10 +2379,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00119-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00119-of-00148.safetensors"
       ]
     },
     {
@@ -2232,10 +2393,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00120-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00120-of-00148.safetensors"
       ]
     },
     {
@@ -2245,10 +2407,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00121-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00121-of-00148.safetensors"
       ]
     },
     {
@@ -2258,10 +2421,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00122-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00122-of-00148.safetensors"
       ]
     },
     {
@@ -2271,10 +2435,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00123-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00123-of-00148.safetensors"
       ]
     },
     {
@@ -2284,10 +2449,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00124-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00124-of-00148.safetensors"
       ]
     },
     {
@@ -2297,10 +2463,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00125-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00125-of-00148.safetensors"
       ]
     },
     {
@@ -2310,10 +2477,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00126-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00126-of-00148.safetensors"
       ]
     },
     {
@@ -2323,10 +2491,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00128-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00128-of-00148.safetensors"
       ]
     },
     {
@@ -2336,10 +2505,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00129-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00129-of-00148.safetensors"
       ]
     },
     {
@@ -2349,10 +2519,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00130-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00130-of-00148.safetensors"
       ]
     },
     {
@@ -2362,10 +2533,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00131-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00131-of-00148.safetensors"
       ]
     },
     {
@@ -2375,10 +2547,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00132-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00132-of-00148.safetensors"
       ]
     },
     {
@@ -2388,10 +2561,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00133-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00133-of-00148.safetensors"
       ]
     },
     {
@@ -2401,10 +2575,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00134-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00134-of-00148.safetensors"
       ]
     },
     {
@@ -2414,10 +2589,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00135-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00135-of-00148.safetensors"
       ]
     },
     {
@@ -2427,10 +2603,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00136-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00136-of-00148.safetensors"
       ]
     },
     {
@@ -2440,10 +2617,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00137-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00137-of-00148.safetensors"
       ]
     },
     {
@@ -2453,10 +2631,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00138-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00138-of-00148.safetensors"
       ]
     },
     {
@@ -2466,10 +2645,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00139-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00139-of-00148.safetensors"
       ]
     },
     {
@@ -2479,10 +2659,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00140-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00140-of-00148.safetensors"
       ]
     },
     {
@@ -2492,10 +2673,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00141-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00141-of-00148.safetensors"
       ]
     },
     {
@@ -2505,10 +2687,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00142-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00142-of-00148.safetensors"
       ]
     },
     {
@@ -2518,10 +2701,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00143-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00143-of-00148.safetensors"
       ]
     },
     {
@@ -2531,10 +2715,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00144-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00144-of-00148.safetensors"
       ]
     },
     {
@@ -2544,10 +2729,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00145-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00145-of-00148.safetensors"
       ]
     },
     {
@@ -2557,10 +2743,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00146-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00146-of-00148.safetensors"
       ]
     },
     {
@@ -2570,10 +2757,11 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/model-00148-of-00148.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/model-00148-of-00148.safetensors"
       ]
     },
     {
@@ -2583,29 +2771,49 @@
       "source": 0,
       "url": "https://huggingface.co/tencent/Hy4-flash/resolve/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/tokenizer.json",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Tencent-Hunyuan/Hy4-flash/resolve/6a5a77a4280af99097fbe3a4f0fb7405c8796628/tokenizer.json"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "vLLM / SGLang",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "Linux CUDA · plan 512 GiB aggregate memory across server GPUs",
-      "status": "archive",
+      "engine": "vLLM 0.35.0 · FlashInfer 0.7.6.post1",
+      "hardware": "Linux x64 · 8 × H200 141 GB · over 128 GB free host RAM",
+      "status": "reviewed",
+      "note": "Use the BF16 multimodal loader with tensor parallelism across eight GPUs. Reserve about 128 GB of host RAM for the embedding tables alone.",
       "needs": [
-        "serve-python",
         "workbench",
+        "serve-python",
         "gpu-kernels",
         "host-tools"
       ],
-      "note": "Check HYV4FlashForConditionalGeneration and the publisher’s recipe. The published recipe may require a newer build or a custom backend. Save a compatible environment first."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "h200",
+          "memory": 141,
+          "count": 8,
+          "systems": [
+            "linux"
+          ],
+          "host": 160
+        }
+      ],
+      "setup": "Install vllm-linux-x64 and vllmcache-linux-x64 together with a CUDA 13 driver and matching compiler. Warm the backend on your exact GPUs. Check that CUDA can address pinned host RAM and that your locked-memory limit permits it.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/vllm\" serve \"$LIB/hunyuan/Hy4-flash\" --dtype bfloat16 --max-model-len 8192 --max-num-seqs 4 --max-num-batched-tokens 8192 --limit-mm-per-prompt '{\"image\":1,\"video\":0}' --tensor-parallel-size 8 --host 127.0.0.1",
+      "references": [
+        "https://huggingface.co/tencent/Hy4-flash/blob/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/README.md",
+        "https://recipes.vllm.ai/tencent/Hy4-flash.json?hardware=h200&variant=default&strategy=single_node_tp&features=none",
+        "https://github.com/vllm-project/vllm/blob/4cc0dd4cb95e7cbe783e2532778520cfda95b914/vllm/model_executor/models/registry.py",
+        "https://github.com/vllm-project/vllm/blob/4cc0dd4cb95e7cbe783e2532778520cfda95b914/vllm/transformers_utils/config.py"
+      ]
     }
   ]
 }

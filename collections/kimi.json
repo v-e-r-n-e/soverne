@@ -25,6 +25,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/LICENSE"
       ]
     },
     {
@@ -37,6 +40,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/README.md"
       ]
     },
     {
@@ -49,6 +55,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/assets/kimi-logo.png"
       ]
     },
     {
@@ -61,6 +70,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/config.json"
       ]
     },
     {
@@ -73,6 +85,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/configuration_kimi_k3.py"
       ]
     },
     {
@@ -85,6 +100,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/encoding_k3.py"
       ]
     },
     {
@@ -97,6 +115,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/generation_config.json"
       ]
     },
     {
@@ -109,6 +130,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/kimi_k3_processor.py"
       ]
     },
     {
@@ -121,6 +145,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/kimi_k3_vision_processing.py"
       ]
     },
     {
@@ -133,6 +160,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/media_utils.py"
       ]
     },
     {
@@ -145,6 +175,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/preprocessor_config.json"
       ]
     },
     {
@@ -157,6 +190,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/tiktoken.model"
       ]
     },
     {
@@ -169,6 +205,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/tokenization_kimi.py"
       ]
     },
     {
@@ -181,6 +220,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/tokenizer_config.json"
       ]
     },
     {
@@ -193,6 +235,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00001-of-000096.safetensors"
       ]
     },
     {
@@ -205,6 +250,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00002-of-000096.safetensors"
       ]
     },
     {
@@ -217,6 +265,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00003-of-000096.safetensors"
       ]
     },
     {
@@ -229,6 +280,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00004-of-000096.safetensors"
       ]
     },
     {
@@ -241,6 +295,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00005-of-000096.safetensors"
       ]
     },
     {
@@ -253,6 +310,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00006-of-000096.safetensors"
       ]
     },
     {
@@ -265,6 +325,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00007-of-000096.safetensors"
       ]
     },
     {
@@ -277,6 +340,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00008-of-000096.safetensors"
       ]
     },
     {
@@ -289,6 +355,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00009-of-000096.safetensors"
       ]
     },
     {
@@ -301,6 +370,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00010-of-000096.safetensors"
       ]
     },
     {
@@ -313,6 +385,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00011-of-000096.safetensors"
       ]
     },
     {
@@ -325,6 +400,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00012-of-000096.safetensors"
       ]
     },
     {
@@ -337,6 +415,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00013-of-000096.safetensors"
       ]
     },
     {
@@ -349,6 +430,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00014-of-000096.safetensors"
       ]
     },
     {
@@ -361,6 +445,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00015-of-000096.safetensors"
       ]
     },
     {
@@ -373,6 +460,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00016-of-000096.safetensors"
       ]
     },
     {
@@ -385,6 +475,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00017-of-000096.safetensors"
       ]
     },
     {
@@ -397,6 +490,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00018-of-000096.safetensors"
       ]
     },
     {
@@ -409,6 +505,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00019-of-000096.safetensors"
       ]
     },
     {
@@ -421,6 +520,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00020-of-000096.safetensors"
       ]
     },
     {
@@ -433,6 +535,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00021-of-000096.safetensors"
       ]
     },
     {
@@ -445,6 +550,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00022-of-000096.safetensors"
       ]
     },
     {
@@ -457,6 +565,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00023-of-000096.safetensors"
       ]
     },
     {
@@ -469,6 +580,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00024-of-000096.safetensors"
       ]
     },
     {
@@ -481,6 +595,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00025-of-000096.safetensors"
       ]
     },
     {
@@ -493,6 +610,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00026-of-000096.safetensors"
       ]
     },
     {
@@ -505,6 +625,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00027-of-000096.safetensors"
       ]
     },
     {
@@ -517,6 +640,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00028-of-000096.safetensors"
       ]
     },
     {
@@ -529,6 +655,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00029-of-000096.safetensors"
       ]
     },
     {
@@ -541,6 +670,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00030-of-000096.safetensors"
       ]
     },
     {
@@ -553,6 +685,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00031-of-000096.safetensors"
       ]
     },
     {
@@ -565,6 +700,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00032-of-000096.safetensors"
       ]
     },
     {
@@ -577,6 +715,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00033-of-000096.safetensors"
       ]
     },
     {
@@ -589,6 +730,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00034-of-000096.safetensors"
       ]
     },
     {
@@ -601,6 +745,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00035-of-000096.safetensors"
       ]
     },
     {
@@ -613,6 +760,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00036-of-000096.safetensors"
       ]
     },
     {
@@ -625,6 +775,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00037-of-000096.safetensors"
       ]
     },
     {
@@ -637,6 +790,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00038-of-000096.safetensors"
       ]
     },
     {
@@ -649,6 +805,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00039-of-000096.safetensors"
       ]
     },
     {
@@ -661,6 +820,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00040-of-000096.safetensors"
       ]
     },
     {
@@ -673,6 +835,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00041-of-000096.safetensors"
       ]
     },
     {
@@ -685,6 +850,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00042-of-000096.safetensors"
       ]
     },
     {
@@ -697,6 +865,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00043-of-000096.safetensors"
       ]
     },
     {
@@ -709,6 +880,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00044-of-000096.safetensors"
       ]
     },
     {
@@ -721,6 +895,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00045-of-000096.safetensors"
       ]
     },
     {
@@ -733,6 +910,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00046-of-000096.safetensors"
       ]
     },
     {
@@ -745,6 +925,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00047-of-000096.safetensors"
       ]
     },
     {
@@ -757,6 +940,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00048-of-000096.safetensors"
       ]
     },
     {
@@ -769,6 +955,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00049-of-000096.safetensors"
       ]
     },
     {
@@ -781,6 +970,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00050-of-000096.safetensors"
       ]
     },
     {
@@ -793,6 +985,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00051-of-000096.safetensors"
       ]
     },
     {
@@ -805,6 +1000,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00052-of-000096.safetensors"
       ]
     },
     {
@@ -817,6 +1015,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00053-of-000096.safetensors"
       ]
     },
     {
@@ -829,6 +1030,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00054-of-000096.safetensors"
       ]
     },
     {
@@ -841,6 +1045,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00055-of-000096.safetensors"
       ]
     },
     {
@@ -853,6 +1060,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00056-of-000096.safetensors"
       ]
     },
     {
@@ -865,6 +1075,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00057-of-000096.safetensors"
       ]
     },
     {
@@ -877,6 +1090,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00058-of-000096.safetensors"
       ]
     },
     {
@@ -889,6 +1105,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00059-of-000096.safetensors"
       ]
     },
     {
@@ -901,6 +1120,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00060-of-000096.safetensors"
       ]
     },
     {
@@ -913,6 +1135,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00061-of-000096.safetensors"
       ]
     },
     {
@@ -925,6 +1150,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00062-of-000096.safetensors"
       ]
     },
     {
@@ -937,6 +1165,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00063-of-000096.safetensors"
       ]
     },
     {
@@ -949,6 +1180,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00064-of-000096.safetensors"
       ]
     },
     {
@@ -961,6 +1195,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00065-of-000096.safetensors"
       ]
     },
     {
@@ -973,6 +1210,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00066-of-000096.safetensors"
       ]
     },
     {
@@ -985,6 +1225,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00067-of-000096.safetensors"
       ]
     },
     {
@@ -997,6 +1240,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00068-of-000096.safetensors"
       ]
     },
     {
@@ -1009,6 +1255,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00069-of-000096.safetensors"
       ]
     },
     {
@@ -1021,6 +1270,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00070-of-000096.safetensors"
       ]
     },
     {
@@ -1033,6 +1285,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00071-of-000096.safetensors"
       ]
     },
     {
@@ -1045,6 +1300,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00072-of-000096.safetensors"
       ]
     },
     {
@@ -1057,6 +1315,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00073-of-000096.safetensors"
       ]
     },
     {
@@ -1069,6 +1330,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00074-of-000096.safetensors"
       ]
     },
     {
@@ -1081,6 +1345,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00075-of-000096.safetensors"
       ]
     },
     {
@@ -1093,6 +1360,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00076-of-000096.safetensors"
       ]
     },
     {
@@ -1105,6 +1375,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00077-of-000096.safetensors"
       ]
     },
     {
@@ -1117,6 +1390,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00078-of-000096.safetensors"
       ]
     },
     {
@@ -1129,6 +1405,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00079-of-000096.safetensors"
       ]
     },
     {
@@ -1141,6 +1420,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00080-of-000096.safetensors"
       ]
     },
     {
@@ -1153,6 +1435,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00081-of-000096.safetensors"
       ]
     },
     {
@@ -1165,6 +1450,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00082-of-000096.safetensors"
       ]
     },
     {
@@ -1177,6 +1465,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00083-of-000096.safetensors"
       ]
     },
     {
@@ -1189,6 +1480,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00084-of-000096.safetensors"
       ]
     },
     {
@@ -1201,6 +1495,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00085-of-000096.safetensors"
       ]
     },
     {
@@ -1213,6 +1510,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00086-of-000096.safetensors"
       ]
     },
     {
@@ -1225,6 +1525,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00087-of-000096.safetensors"
       ]
     },
     {
@@ -1237,6 +1540,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00088-of-000096.safetensors"
       ]
     },
     {
@@ -1249,6 +1555,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00089-of-000096.safetensors"
       ]
     },
     {
@@ -1261,6 +1570,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00090-of-000096.safetensors"
       ]
     },
     {
@@ -1273,6 +1585,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00091-of-000096.safetensors"
       ]
     },
     {
@@ -1285,6 +1600,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00092-of-000096.safetensors"
       ]
     },
     {
@@ -1297,6 +1615,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00093-of-000096.safetensors"
       ]
     },
     {
@@ -1309,6 +1630,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00094-of-000096.safetensors"
       ]
     },
     {
@@ -1321,6 +1645,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00095-of-000096.safetensors"
       ]
     },
     {
@@ -1333,6 +1660,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model-00096-of-000096.safetensors"
       ]
     },
     {
@@ -1345,25 +1675,46 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro/resolve/040fdc7b4497734a4f4bd4841a5171b608ef8699/model.safetensors.index.json"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "vLLM / SGLang",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "Linux CUDA · plan 1920 GiB aggregate memory across server GPUs",
-      "status": "candidate",
+      "engine": "vLLM 0.35.0",
+      "hardware": "Linux x64 · 8 × B300",
+      "status": "reviewed",
+      "note": "The 96 shards hold about 1,454 GiB. Keep tiktoken.model and the processor Python with the weights. A B200 deployment requires more than one eight-GPU node.",
       "needs": [
         "serve-python",
         "workbench",
         "gpu-kernels",
         "host-tools"
       ],
-      "note": "Check KimiK31ForConditionalGeneration and the publisher’s recipe. The vLLM registry lists this architecture. Validate the exact format and context."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "b300",
+          "memory": 288,
+          "count": 8,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "setup": "Review the included Python files before allowing custom code. Install the vllm-linux-x64 and vllmcache-linux-x64 locks together on Linux with a compatible NVIDIA driver and CUDA 13 toolchain. Inspect tokenization_kimi.py, the vision processor and other local Python files before allowing custom code. Use a writable tokenizer cache. The vLLM lock includes tiktoken 0.14.0 and fastsafetensors 0.5.0.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\nVLLM_ENGINE_READY_TIMEOUT_S=3600 \"$ENV/bin/vllm\" serve \"$LIB/kimi/Kimi-K3.1-Pro\" --host 127.0.0.1 --port 8000 --max-model-len 32768 --max-num-seqs 1 --trust-remote-code --tensor-parallel-size 8 --load-format fastsafetensors --disable-flashinfer-autotune --override-generation-config '{\"temperature\":1.0,\"top_p\":0.95}'",
+      "references": [
+        "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/c51ef0766d2cef8b78c972f97710245f9866c939/README.md",
+        "https://recipes.vllm.ai/moonshotai/Kimi-K3.1-Pro?hardware=b300&strategy=single_node_tp&features=none",
+        "https://github.com/vllm-project/vllm/blob/v0.35.0/vllm/model_executor/models/registry.py#L494-L497",
+        "https://github.com/vllm-project/vllm/blob/v0.35.0/vllm/models/kimi_k3/nvidia/model.py#L1672"
+      ]
     }
   ]
 }

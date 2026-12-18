@@ -11,7 +11,25 @@
       "name": "Qwen/Qwen3-0.6B-GGUF",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/tree/23749fefcc72300e3a2ad315e1317431b06b590a",
-      "version": "23749fefcc72300e3a2ad315e1317431b06b590a"
+      "version": "23749fefcc72300e3a2ad315e1317431b06b590a",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "5e45204cd8dcf54361b01662191e6f36350bed29",
+          "v2": "9058d36cc0370a6a1f4e29f521dcc7d902d210fb749572434153b1671542debc",
+          "name": "Qwen--Qwen3-0.6B-GGUF@23749fefcc72",
+          "files": 5,
+          "bytes": 639466546,
+          "url": "https://openface.co/api/v1/torrents/9058d36cc0370a6a1f4e29f521dcc7d902d210fb749572434153b1671542debc.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "Qwen3-0.6B-GGUF",
+          "v1": "d7192b394e63b95757e75d6d59a8f931aa079515",
+          "bytes": 639464738,
+          "files": 4
+        }
+      ]
     }
   ],
   "files": [
@@ -24,7 +42,11 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-0.6B-GGUF/resolve/32d6327dd2a5b42f7ce0fe5e6b6f25346b0ee8f9/LICENSE"
+      ],
+      "cid": "bafkreic54nszjqiihf4ivdcysrb2r345rogrprs2dnmaoidk4a37ynwgxu"
     },
     {
       "path": "first/Qwen3-0.6B-GGUF/README.md",
@@ -35,6 +57,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-0.6B-GGUF/resolve/32d6327dd2a5b42f7ce0fe5e6b6f25346b0ee8f9/README.md"
       ]
     },
     {
@@ -46,6 +71,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-0.6B-GGUF/resolve/32d6327dd2a5b42f7ce0fe5e6b6f25346b0ee8f9/params"
       ]
     },
     {
@@ -57,24 +85,48 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-0.6B-GGUF/resolve/32d6327dd2a5b42f7ce0fe5e6b6f25346b0ee8f9/Qwen3-0.6B-Q8_0.gguf"
+      ],
+      "cid": "bafybeieqadg5erkuq54mnikbstsnm3uz6ntpvuaci4akuonc7zwumkrhhq"
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "llama.cpp",
+      "engine": "llama.cpp b13435",
+      "hardware": "CPU · 4 GB RAM · Linux or Windows x64/ARM64, Apple silicon macOS",
+      "status": "trial",
+      "note": "The Linux x64 CPU trial used Q8_0, one slot and a 2,048-token context. Use a larger machine for longer prompts.",
+      "needs": [
+        "runners"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "Allow 4 GB system or unified memory",
-      "status": "trial",
-      "needs": [
-        "runners"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 4,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        }
       ],
-      "note": "Q8_0 with 2,048 tokens and GPU layers disabled was tried on Linux x64. Other targets are untested."
+      "setup": "Extract runners/llama.cpp/llama-b13435-bin-ubuntu-x64.tar.gz under runners/llama.cpp/ for this example. On another target use its own archive, preserve all libraries, and adjust the executable path. Open the local chat page. Try “What is 12 + 7? /no_think” with the embedded Qwen3 template.",
+      "command": "(cd \"$LIB\" &&\n  ./runners/llama.cpp/llama-b13435/llama-server --offline --host 127.0.0.1 --port 8182 --cors-origins localhost -ngl 0 -np 1 -c 2048 -m \"first/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q8_0.gguf\" --jinja)",
+      "references": [
+        "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/blob/23749fefcc72300e3a2ad315e1317431b06b590a/README.md",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L101-L113",
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L181-L202"
+      ]
     }
   ]
 }

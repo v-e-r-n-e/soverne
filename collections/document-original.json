@@ -11,7 +11,16 @@
       "name": "PaddlePaddle/PP-DocLayoutV3",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/PaddlePaddle/PP-DocLayoutV3/tree/241f8bdfc77a7c7bee915a5057aaee58c235a8d3",
-      "version": "241f8bdfc77a7c7bee915a5057aaee58c235a8d3"
+      "version": "241f8bdfc77a7c7bee915a5057aaee58c235a8d3",
+      "torrents": [
+        {
+          "provider": "pirateface",
+          "name": "PP-DocLayoutV3",
+          "v1": "82466735845af7b0f17db68b310c3e47ef5fa102",
+          "bytes": 132017036,
+          "files": 4
+        }
+      ]
     },
     {
       "name": "PaddlePaddle/PaddleOCR-VL-1.6",
@@ -23,7 +32,25 @@
       "name": "allenai/olmOCR-2-7B-1025",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025/tree/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e",
-      "version": "7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e"
+      "version": "7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "3bbf002e69d1a77136f1d1de794fea978051f7f0",
+          "v2": "d5854e922b72b1c1ffa943a0c7340d317ccc1774991daa10b5db6bfa6db06dda",
+          "name": "allenai--olmOCR-2-7B-1025@7c6fa1611328",
+          "files": 22,
+          "bytes": 16596007216,
+          "url": "https://openface.co/api/v1/torrents/d5854e922b72b1c1ffa943a0c7340d317ccc1774991daa10b5db6bfa6db06dda.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "olmOCR-2-7B-1025",
+          "v1": "7f4dcd53623ece323690173a929dec2fdf6d72df",
+          "bytes": 16596005534,
+          "files": 20
+        }
+      ]
     },
     {
       "name": "ibm-granite/granite-docling-258M",
@@ -35,7 +62,18 @@
       "name": "zai-org/GLM-OCR",
       "rights": "mit",
       "url": "https://huggingface.co/zai-org/GLM-OCR/tree/2e85a62840ccac27daa451df36c736c4636b8628",
-      "version": "2e85a62840ccac27daa451df36c736c4636b8628"
+      "version": "2e85a62840ccac27daa451df36c736c4636b8628",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "67354eed89256507028aeb226e03f440b7f545a9",
+          "v2": "7ec685cac4a549e5faead736792592c4e594e101d1868fac93d186eb4e8ca444",
+          "name": "zai-org--GLM-OCR@2e85a62840cc",
+          "files": 12,
+          "bytes": 2657442283,
+          "url": "https://openface.co/api/v1/torrents/7ec685cac4a549e5faead736792592c4e594e101d1868fac93d186eb4e8ca444.torrent"
+        }
+      ]
     }
   ],
   "files": [
@@ -48,8 +86,13 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-OCR/resolve/4fc71b7cf3eb2c7f81c1e0f051de6f8532805a81/README.md"
+      ],
+      "cid": "bafkreiaxem2ejhb57gdfbpe2ij4byjkmmte5izvuidrmvdhdd6myfeqswi"
     },
     {
       "path": "document-original/GLM-OCR/chat_template.jinja",
@@ -60,7 +103,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-OCR/resolve/4fc71b7cf3eb2c7f81c1e0f051de6f8532805a81/chat_template.jinja"
       ]
     },
     {
@@ -72,7 +119,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-OCR/resolve/4fc71b7cf3eb2c7f81c1e0f051de6f8532805a81/config.json"
       ]
     },
     {
@@ -84,7 +135,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-OCR/resolve/4fc71b7cf3eb2c7f81c1e0f051de6f8532805a81/generation_config.json"
       ]
     },
     {
@@ -96,7 +151,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-OCR/resolve/4fc71b7cf3eb2c7f81c1e0f051de6f8532805a81/preprocessor_config.json"
       ]
     },
     {
@@ -108,7 +167,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-OCR/resolve/4fc71b7cf3eb2c7f81c1e0f051de6f8532805a81/processor_config.json"
       ]
     },
     {
@@ -120,7 +183,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-OCR/resolve/4fc71b7cf3eb2c7f81c1e0f051de6f8532805a81/tokenizer_config.json"
       ]
     },
     {
@@ -130,8 +197,11 @@
       "source": 0,
       "url": "https://huggingface.co/PaddlePaddle/PP-DocLayoutV3/resolve/241f8bdfc77a7c7bee915a5057aaee58c235a8d3/README.md",
       "tags": [
-        "availability:archive",
-        "engine:transformers"
+        "engine:paddleocr",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PP-DocLayoutV3/resolve/dbba231171332d465ad68584117b94dc4f0b9d07/README.md"
       ]
     },
     {
@@ -141,8 +211,11 @@
       "source": 0,
       "url": "https://huggingface.co/PaddlePaddle/PP-DocLayoutV3/resolve/241f8bdfc77a7c7bee915a5057aaee58c235a8d3/inference.json",
       "tags": [
-        "availability:archive",
-        "engine:transformers"
+        "engine:paddleocr",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PP-DocLayoutV3/resolve/dbba231171332d465ad68584117b94dc4f0b9d07/inference.json"
       ]
     },
     {
@@ -152,8 +225,11 @@
       "source": 0,
       "url": "https://huggingface.co/PaddlePaddle/PP-DocLayoutV3/resolve/241f8bdfc77a7c7bee915a5057aaee58c235a8d3/inference.yml",
       "tags": [
-        "availability:archive",
-        "engine:transformers"
+        "engine:paddleocr",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PP-DocLayoutV3/resolve/dbba231171332d465ad68584117b94dc4f0b9d07/inference.yml"
       ]
     },
     {
@@ -165,7 +241,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PaddleOCR-VL-1.6/resolve/aaf808ca92141c56fedd74c911e84516a1f47340/LICENSE"
       ]
     },
     {
@@ -177,7 +257,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PaddleOCR-VL-1.6/resolve/aaf808ca92141c56fedd74c911e84516a1f47340/README.md"
       ]
     },
     {
@@ -189,7 +273,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PaddleOCR-VL-1.6/resolve/aaf808ca92141c56fedd74c911e84516a1f47340/added_tokens.json"
       ]
     },
     {
@@ -201,7 +289,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PaddleOCR-VL-1.6/resolve/aaf808ca92141c56fedd74c911e84516a1f47340/chat_template.jinja"
       ]
     },
     {
@@ -213,7 +305,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PaddleOCR-VL-1.6/resolve/aaf808ca92141c56fedd74c911e84516a1f47340/config.json"
       ]
     },
     {
@@ -225,7 +321,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PaddleOCR-VL-1.6/resolve/aaf808ca92141c56fedd74c911e84516a1f47340/configuration_paddleocr_vl.py"
       ]
     },
     {
@@ -237,7 +337,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PaddleOCR-VL-1.6/resolve/aaf808ca92141c56fedd74c911e84516a1f47340/generation_config.json"
       ]
     },
     {
@@ -249,7 +353,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PaddleOCR-VL-1.6/resolve/aaf808ca92141c56fedd74c911e84516a1f47340/image_processing_paddleocr_vl.py"
       ]
     },
     {
@@ -261,7 +369,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PaddleOCR-VL-1.6/resolve/aaf808ca92141c56fedd74c911e84516a1f47340/inference.yml"
       ]
     },
     {
@@ -273,7 +385,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PaddleOCR-VL-1.6/resolve/aaf808ca92141c56fedd74c911e84516a1f47340/modeling_paddleocr_vl.py"
       ]
     },
     {
@@ -285,7 +401,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PaddleOCR-VL-1.6/resolve/aaf808ca92141c56fedd74c911e84516a1f47340/preprocessor_config.json"
       ]
     },
     {
@@ -297,7 +417,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PaddleOCR-VL-1.6/resolve/aaf808ca92141c56fedd74c911e84516a1f47340/processing_paddleocr_vl.py"
       ]
     },
     {
@@ -309,7 +433,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PaddleOCR-VL-1.6/resolve/aaf808ca92141c56fedd74c911e84516a1f47340/processor_config.json"
       ]
     },
     {
@@ -321,7 +449,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PaddleOCR-VL-1.6/resolve/aaf808ca92141c56fedd74c911e84516a1f47340/special_tokens_map.json"
       ]
     },
     {
@@ -333,7 +465,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PaddleOCR-VL-1.6/resolve/aaf808ca92141c56fedd74c911e84516a1f47340/tokenizer.model"
       ]
     },
     {
@@ -345,7 +481,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PaddleOCR-VL-1.6/resolve/aaf808ca92141c56fedd74c911e84516a1f47340/tokenizer_config.json"
       ]
     },
     {
@@ -355,7 +495,11 @@
       "source": 3,
       "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/README.md",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ibm-granite/granite-docling-258M/resolve/0914b4b86d3307856d5d460f93681cbf6b09c2ce/README.md"
       ]
     },
     {
@@ -365,7 +509,11 @@
       "source": 3,
       "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/added_tokens.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ibm-granite/granite-docling-258M/resolve/0914b4b86d3307856d5d460f93681cbf6b09c2ce/added_tokens.json"
       ]
     },
     {
@@ -375,7 +523,11 @@
       "source": 3,
       "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/assets/granite_docling_split_page.png",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ibm-granite/granite-docling-258M/resolve/0914b4b86d3307856d5d460f93681cbf6b09c2ce/assets/granite_docling_split_page.png"
       ]
     },
     {
@@ -385,7 +537,11 @@
       "source": 3,
       "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/assets/new_arxiv.png",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ibm-granite/granite-docling-258M/resolve/0914b4b86d3307856d5d460f93681cbf6b09c2ce/assets/new_arxiv.png"
       ]
     },
     {
@@ -395,7 +551,11 @@
       "source": 3,
       "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/chat_template.jinja",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ibm-granite/granite-docling-258M/resolve/0914b4b86d3307856d5d460f93681cbf6b09c2ce/chat_template.jinja"
       ]
     },
     {
@@ -405,7 +565,11 @@
       "source": 3,
       "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ibm-granite/granite-docling-258M/resolve/0914b4b86d3307856d5d460f93681cbf6b09c2ce/config.json"
       ]
     },
     {
@@ -415,7 +579,11 @@
       "source": 3,
       "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/generation_config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ibm-granite/granite-docling-258M/resolve/0914b4b86d3307856d5d460f93681cbf6b09c2ce/generation_config.json"
       ]
     },
     {
@@ -425,7 +593,11 @@
       "source": 3,
       "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/granite_docling.png",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ibm-granite/granite-docling-258M/resolve/0914b4b86d3307856d5d460f93681cbf6b09c2ce/granite_docling.png"
       ]
     },
     {
@@ -435,7 +607,11 @@
       "source": 3,
       "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/merges.txt",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ibm-granite/granite-docling-258M/resolve/0914b4b86d3307856d5d460f93681cbf6b09c2ce/merges.txt"
       ]
     },
     {
@@ -445,7 +621,11 @@
       "source": 3,
       "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/preprocessor_config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ibm-granite/granite-docling-258M/resolve/0914b4b86d3307856d5d460f93681cbf6b09c2ce/preprocessor_config.json"
       ]
     },
     {
@@ -455,7 +635,11 @@
       "source": 3,
       "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/processor_config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ibm-granite/granite-docling-258M/resolve/0914b4b86d3307856d5d460f93681cbf6b09c2ce/processor_config.json"
       ]
     },
     {
@@ -465,7 +649,11 @@
       "source": 3,
       "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/special_tokens_map.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ibm-granite/granite-docling-258M/resolve/0914b4b86d3307856d5d460f93681cbf6b09c2ce/special_tokens_map.json"
       ]
     },
     {
@@ -475,7 +663,11 @@
       "source": 3,
       "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/tokenizer_config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ibm-granite/granite-docling-258M/resolve/0914b4b86d3307856d5d460f93681cbf6b09c2ce/tokenizer_config.json"
       ]
     },
     {
@@ -485,7 +677,11 @@
       "source": 3,
       "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/vocab.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ibm-granite/granite-docling-258M/resolve/0914b4b86d3307856d5d460f93681cbf6b09c2ce/vocab.json"
       ]
     },
     {
@@ -497,7 +693,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/olmOCR-2-7B-1025/resolve/091f6758521f7deb249ecf1898fa765e3328b893/README.md"
       ]
     },
     {
@@ -509,7 +709,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/olmOCR-2-7B-1025/resolve/091f6758521f7deb249ecf1898fa765e3328b893/added_tokens.json"
       ]
     },
     {
@@ -521,7 +725,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/olmOCR-2-7B-1025/resolve/091f6758521f7deb249ecf1898fa765e3328b893/chat_template.jinja"
       ]
     },
     {
@@ -533,7 +741,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/olmOCR-2-7B-1025/resolve/091f6758521f7deb249ecf1898fa765e3328b893/chat_template.json"
       ]
     },
     {
@@ -545,7 +757,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/olmOCR-2-7B-1025/resolve/091f6758521f7deb249ecf1898fa765e3328b893/config.json"
       ]
     },
     {
@@ -557,7 +773,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/olmOCR-2-7B-1025/resolve/091f6758521f7deb249ecf1898fa765e3328b893/generation_config.json"
       ]
     },
     {
@@ -569,7 +789,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/olmOCR-2-7B-1025/resolve/091f6758521f7deb249ecf1898fa765e3328b893/latest"
       ]
     },
     {
@@ -581,7 +805,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/olmOCR-2-7B-1025/resolve/091f6758521f7deb249ecf1898fa765e3328b893/merges.txt"
       ]
     },
     {
@@ -593,7 +821,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/olmOCR-2-7B-1025/resolve/091f6758521f7deb249ecf1898fa765e3328b893/model.safetensors.index.json"
       ]
     },
     {
@@ -605,7 +837,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/olmOCR-2-7B-1025/resolve/091f6758521f7deb249ecf1898fa765e3328b893/preprocessor_config.json"
       ]
     },
     {
@@ -617,7 +853,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/olmOCR-2-7B-1025/resolve/091f6758521f7deb249ecf1898fa765e3328b893/special_tokens_map.json"
       ]
     },
     {
@@ -629,7 +869,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/olmOCR-2-7B-1025/resolve/091f6758521f7deb249ecf1898fa765e3328b893/tokenizer_config.json"
       ]
     },
     {
@@ -641,7 +885,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/olmOCR-2-7B-1025/resolve/091f6758521f7deb249ecf1898fa765e3328b893/video_preprocessor_config.json"
       ]
     },
     {
@@ -653,7 +901,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/olmOCR-2-7B-1025/resolve/091f6758521f7deb249ecf1898fa765e3328b893/vocab.json"
       ]
     },
     {
@@ -665,7 +917,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/olmOCR-2-7B-1025/resolve/091f6758521f7deb249ecf1898fa765e3328b893/zero_to_fp32.py"
       ]
     },
     {
@@ -677,7 +933,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-OCR/resolve/4fc71b7cf3eb2c7f81c1e0f051de6f8532805a81/model.safetensors"
       ]
     },
     {
@@ -689,7 +949,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-OCR/resolve/4fc71b7cf3eb2c7f81c1e0f051de6f8532805a81/tokenizer.json"
       ]
     },
     {
@@ -699,8 +963,11 @@
       "source": 0,
       "url": "https://huggingface.co/PaddlePaddle/PP-DocLayoutV3/resolve/241f8bdfc77a7c7bee915a5057aaee58c235a8d3/inference.pdiparams",
       "tags": [
-        "availability:archive",
-        "engine:transformers"
+        "engine:paddleocr",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PP-DocLayoutV3/resolve/dbba231171332d465ad68584117b94dc4f0b9d07/inference.pdiparams"
       ]
     },
     {
@@ -712,7 +979,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PaddleOCR-VL-1.6/resolve/aaf808ca92141c56fedd74c911e84516a1f47340/model.safetensors"
       ]
     },
     {
@@ -724,7 +995,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/PaddlePaddle/PaddleOCR-VL-1.6/resolve/aaf808ca92141c56fedd74c911e84516a1f47340/tokenizer.json"
       ]
     },
     {
@@ -734,7 +1009,11 @@
       "source": 3,
       "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/model.safetensors",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ibm-granite/granite-docling-258M/resolve/0914b4b86d3307856d5d460f93681cbf6b09c2ce/model.safetensors"
       ]
     },
     {
@@ -744,7 +1023,11 @@
       "source": 3,
       "url": "https://huggingface.co/ibm-granite/granite-docling-258M/resolve/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/tokenizer.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ibm-granite/granite-docling-258M/resolve/0914b4b86d3307856d5d460f93681cbf6b09c2ce/tokenizer.json"
       ]
     },
     {
@@ -756,7 +1039,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/olmOCR-2-7B-1025/resolve/091f6758521f7deb249ecf1898fa765e3328b893/model-00001-of-00004.safetensors"
       ]
     },
     {
@@ -768,7 +1055,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/olmOCR-2-7B-1025/resolve/091f6758521f7deb249ecf1898fa765e3328b893/model-00002-of-00004.safetensors"
       ]
     },
     {
@@ -780,7 +1071,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/olmOCR-2-7B-1025/resolve/091f6758521f7deb249ecf1898fa765e3328b893/model-00003-of-00004.safetensors"
       ]
     },
     {
@@ -792,7 +1087,11 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/olmOCR-2-7B-1025/resolve/091f6758521f7deb249ecf1898fa765e3328b893/model-00004-of-00004.safetensors"
       ]
     },
     {
@@ -804,90 +1103,216 @@
       "tags": [
         "engine:transformers",
         "engine:vllm",
+        "hardware:cpu",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/olmOCR-2-7B-1025/resolve/091f6758521f7deb249ecf1898fa765e3328b893/tokenizer.json"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "Paddle or Transformers",
-      "systems": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "hardware": "Document images · allow 4 GB plus image buffers",
-      "status": "archive",
+      "engine": "PaddlePaddle 3.3.1 · PaddleOCR 3.8.0",
+      "hardware": "Linux x64 · CPU · 4 GB RAM",
+      "status": "tested",
+      "note": "The native Paddle model detected a heading on an offline sample page. It returns layout boxes. Use a text recognizer to read their contents.",
       "needs": [
-        "serve-python",
-        "workbench"
+        "workbench",
+        "serve-python"
       ],
-      "note": "Use the local processor. Rasterize a page first. Check model-specific preprocessing and additional packages in the source card."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 4,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "setup": "Use paddle-linux-x64 with Python 3.12 and the native .pdiparams file. Keep inference.json and inference.yml beside it. Provide a local page.png. The example uses the static CPU engine with one OpenCV thread.",
+      "command": "export PADDLE_PDX_DISABLE_MODEL_SOURCE_CHECK=True\nexport HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/document-original/PP-DocLayoutV3\" <<'PY'\nimport sys\nroot = sys.argv[1]\nimport cv2\ncv2.setNumThreads(1)\nfrom paddleocr import LayoutDetection\nm = LayoutDetection(model_name=\"PP-DocLayoutV3\", model_dir=root,\n    device=\"cpu\", engine=\"paddle_static\", enable_mkldnn=False, cpu_threads=2)\nfor page in m.predict(\"page.png\", batch_size=1):\n    print(page[\"boxes\"])\nPY",
+      "references": [
+        "https://huggingface.co/PaddlePaddle/PP-DocLayoutV3/blob/241f8bdfc77a7c7bee915a5057aaee58c235a8d3/README.md",
+        "https://github.com/PaddlePaddle/PaddleOCR/blob/5cf92330404ea5860077b488557bdce2268e980e/paddleocr/_models/layout_detection.py",
+        "https://github.com/PaddlePaddle/PaddleOCR/blob/5cf92330404ea5860077b488557bdce2268e980e/paddleocr/_models/base.py",
+        "https://huggingface.co/PaddlePaddle/PP-DocLayoutV3/blob/241f8bdfc77a7c7bee915a5057aaee58c235a8d3/inference.yml"
+      ]
     },
     {
       "source": 1,
-      "engine": "vLLM or Transformers",
+      "engine": "torch 2.14.0 · transformers 5.27.1 · AutoProcessor + AutoModelForImageTextToText",
+      "hardware": "8 GB RAM or VRAM plus image buffers. About 1 megapixel for OCR.",
+      "status": "reviewed",
+      "note": "Use built-in PaddleOCRVL with trust_remote_code=False. Pass a local image crop before the text OCR: in its chat template. Decode only new tokens.",
+      "needs": [
+        "serve-python",
+        "workbench"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "Document images · allow 8 GB plus image buffers",
-      "status": "candidate",
-      "needs": [
-        "serve-python",
-        "workbench"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 8,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        },
+        {
+          "device": "cuda",
+          "memory": 8,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
       ],
-      "note": "Use the local processor. Rasterize a page first. Check model-specific preprocessing and additional packages in the source card."
+      "setup": "Choose the studio-* environment for CPython 3.12. CPU on Linux x64 or ARM64, Windows x64 or Apple Silicon. CUDA option on Linux with a compatible R580+ driver and BF16-capable GPU. The publisher supports element recognition or spotting here. Full page layout orchestration requires separate components. Use the specific table, formula, chart or spotting prompt for those tasks. Supply a local page.png. The example defaults to CPU. Use device=\"cuda:0\" on supported Linux GPUs.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/document-original/PaddleOCR-VL-1.6\" <<'PY'\nimport sys\nroot = sys.argv[1]\ndef precision(device):\n    import torch\n    return torch.float32 if device == \"cpu\" else torch.bfloat16\n\ndef page(root, image, task, device=\"cpu\"):\n    from transformers import AutoProcessor, AutoModelForImageTextToText\n    prompt = 'OCR:'\n    p = AutoProcessor.from_pretrained(root, local_files_only=True, trust_remote_code=False)\n    m = AutoModelForImageTextToText.from_pretrained(root, local_files_only=True, trust_remote_code=False, dtype=precision(device)).to(device).eval()\n    items = [{\"type\": \"image\"}, {\"type\": \"text\", \"text\": prompt}]\n    if task == \"olm\":\n        items.reverse()\n    text = p.apply_chat_template([{\"role\": \"user\", \"content\": items}], tokenize=False, add_generation_prompt=True)\n    x = p(text=[text], images=[image], return_tensors=\"pt\").to(device, m.dtype)\n    y = m.generate(**x, max_new_tokens=512)\n    return p.batch_decode(y[:, x[\"input_ids\"].shape[1]:], skip_special_tokens=task != \"docling\")[0]\n\nfrom PIL import Image\nimage = Image.open(\"page.png\").convert(\"RGB\")\nprint(page(root, image, 'paddle'))\nPY",
+      "references": [
+        "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/blob/806a2faf97cd343d5b5072a34f38bcb8dc3fe2be/README.md",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/paddleocr_vl/processing_paddleocr_vl.py"
+      ]
     },
     {
       "source": 2,
-      "engine": "vLLM or Transformers",
+      "engine": "torch 2.14.0 · transformers 5.27.1 · AutoProcessor + AutoModelForImageTextToText",
+      "hardware": "24 GB BF16 VRAM or 48 GB FP32 host RAM for one page.",
+      "status": "reviewed",
+      "note": "Use the local Qwen2.5-VL processor and all four shards. The six matching processor files have the same upstream object IDs as Qwen2.5-VL-7B-Instruct. Render one page to RGB at 1288 px along its long edge. Put the v4 YAML prompt before the image.",
+      "needs": [
+        "serve-python",
+        "workbench"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "Document images · allow 24 GB plus image buffers",
-      "status": "candidate",
-      "needs": [
-        "serve-python",
-        "workbench"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 48,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        },
+        {
+          "device": "cuda",
+          "memory": 24,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
       ],
-      "note": "Use the local processor. Rasterize a page first. Check model-specific preprocessing and additional packages in the source card."
+      "setup": "Choose the studio-* environment for CPython 3.12. CPU on Linux x64 or ARM64, Windows x64 or Apple Silicon. CUDA option on Linux with a compatible R580+ driver and BF16-capable GPU. The snippet uses a paraphrase for a short example. Save the exact v4 prompt for fidelity. The toolkit, PDF renderer and document assembly are separate. Increase output tokens for dense pages. Supply a local page.png. The example defaults to CPU. Use device=\"cuda:0\" on supported Linux GPUs.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/document-original/olmOCR-2-7B-1025\" <<'PY'\nimport sys\nroot = sys.argv[1]\ndef precision(device):\n    import torch\n    return torch.float32 if device == \"cpu\" else torch.bfloat16\n\ndef page(root, image, task, device=\"cpu\"):\n    from transformers import AutoProcessor, AutoModelForImageTextToText\n    prompt = 'Render this page in reading order as Markdown. Equations use LaTeX and tables use HTML. For figures use ![description](page_startx_starty_width_height.png). Start with YAML front matter containing primary_language, is_rotation_valid, rotation_correction, is_table and is_diagram.'\n    p = AutoProcessor.from_pretrained(root, local_files_only=True, trust_remote_code=False)\n    m = AutoModelForImageTextToText.from_pretrained(root, local_files_only=True, trust_remote_code=False, dtype=precision(device)).to(device).eval()\n    items = [{\"type\": \"image\"}, {\"type\": \"text\", \"text\": prompt}]\n    if task == \"olm\":\n        items.reverse()\n    text = p.apply_chat_template([{\"role\": \"user\", \"content\": items}], tokenize=False, add_generation_prompt=True)\n    x = p(text=[text], images=[image], return_tensors=\"pt\").to(device, m.dtype)\n    y = m.generate(**x, max_new_tokens=512)\n    return p.batch_decode(y[:, x[\"input_ids\"].shape[1]:], skip_special_tokens=task != \"docling\")[0]\n\nfrom PIL import Image\nimage = Image.open(\"page.png\").convert(\"RGB\")\nprint(page(root, image, 'olm'))\nPY",
+      "references": [
+        "https://huggingface.co/allenai/olmOCR-2-7B-1025/blob/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e/README.md",
+        "https://github.com/allenai/olmocr/blob/f7cfe4c22098b154c76b6ec950d1c0a464eecf8d/olmocr/prompts/prompts.py#L164-L170",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/qwen2_5_vl/processing_qwen2_5_vl.py",
+        "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/tree/cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      ]
     },
     {
       "source": 3,
-      "engine": "Transformers",
+      "engine": "torch 2.14.0 · transformers 5.27.1 · AutoProcessor + AutoModelForImageTextToText",
+      "hardware": "4–8 GB host RAM or 4 GB VRAM plus image buffers.",
+      "status": "reviewed",
+      "note": "Built-in Idefics3. Send one RGB page followed by Convert this page to docling. Retain special tokens when decoding the generated DocTags.",
+      "needs": [
+        "serve-python",
+        "workbench"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "Document images · allow 4 GB plus image buffers",
-      "status": "candidate",
-      "needs": [
-        "serve-python",
-        "workbench"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 8,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        },
+        {
+          "device": "cuda",
+          "memory": 4,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
       ],
-      "note": "Use the local processor. Rasterize a page first. Check model-specific preprocessing and additional packages in the source card."
+      "setup": "Choose the studio-* environment for CPython 3.12. CPU on Linux x64 or ARM64, Windows x64 or Apple Silicon. CUDA option on Linux with a compatible R580+ driver and BF16-capable GPU. 8,192 positions including the page and output. The docling-core package is separate for structured export. The publisher’s vLLM example uses a different untied revision. Supply a local page.png. The example defaults to CPU. Use device=\"cuda:0\" on supported Linux GPUs.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/document-original/granite-docling-258M\" <<'PY'\nimport sys\nroot = sys.argv[1]\ndef precision(device):\n    import torch\n    return torch.float32 if device == \"cpu\" else torch.bfloat16\n\ndef page(root, image, task, device=\"cpu\"):\n    from transformers import AutoProcessor, AutoModelForImageTextToText\n    prompt = 'Convert this page to docling.'\n    p = AutoProcessor.from_pretrained(root, local_files_only=True, trust_remote_code=False)\n    m = AutoModelForImageTextToText.from_pretrained(root, local_files_only=True, trust_remote_code=False, dtype=precision(device)).to(device).eval()\n    items = [{\"type\": \"image\"}, {\"type\": \"text\", \"text\": prompt}]\n    if task == \"olm\":\n        items.reverse()\n    text = p.apply_chat_template([{\"role\": \"user\", \"content\": items}], tokenize=False, add_generation_prompt=True)\n    x = p(text=[text], images=[image], return_tensors=\"pt\").to(device, m.dtype)\n    y = m.generate(**x, max_new_tokens=512)\n    return p.batch_decode(y[:, x[\"input_ids\"].shape[1]:], skip_special_tokens=task != \"docling\")[0]\n\nfrom PIL import Image\nimage = Image.open(\"page.png\").convert(\"RGB\")\nprint(page(root, image, 'docling'))\nPY",
+      "references": [
+        "https://huggingface.co/ibm-granite/granite-docling-258M/blob/cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a/README.md",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/idefics3/modeling_idefics3.py"
+      ]
     },
     {
       "source": 4,
-      "engine": "vLLM or Transformers",
+      "engine": "torch 2.14.0 · transformers 5.27.1 · AutoProcessor + AutoModelForImageTextToText",
+      "hardware": "12 GB CPU RAM or 8 GB VRAM plus image buffers for a short task.",
+      "status": "reviewed",
+      "note": "Built-in GlmOcrForConditionalGeneration and Glm46VProcessor. Send an RGB image with Text Recognition:, Formula Recognition: or Table Recognition: through the chat template.",
+      "needs": [
+        "serve-python",
+        "workbench"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "Document images · allow 8 GB plus image buffers",
-      "status": "candidate",
-      "needs": [
-        "serve-python",
-        "workbench"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 12,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        },
+        {
+          "device": "cuda",
+          "memory": 8,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
       ],
-      "note": "Use the local processor. Rasterize a page first. Check model-specific preprocessing and additional packages in the source card."
+      "setup": "Choose the studio-* environment for CPython 3.12. CPU on Linux x64 or ARM64, Windows x64 or Apple Silicon. CUDA option on Linux with a compatible R580+ driver and BF16-capable GPU. Standalone recognition. The end-to-end pipeline needs a layout detector. Use a bounded image size and output budget instead of the tokenizer maximum. Supply a local page.png. The example defaults to CPU. Use device=\"cuda:0\" on supported Linux GPUs.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/document-original/GLM-OCR\" <<'PY'\nimport sys\nroot = sys.argv[1]\ndef precision(device):\n    import torch\n    return torch.float32 if device == \"cpu\" else torch.bfloat16\n\ndef page(root, image, task, device=\"cpu\"):\n    from transformers import AutoProcessor, AutoModelForImageTextToText\n    prompt = 'Text Recognition:'\n    p = AutoProcessor.from_pretrained(root, local_files_only=True, trust_remote_code=False)\n    m = AutoModelForImageTextToText.from_pretrained(root, local_files_only=True, trust_remote_code=False, dtype=precision(device)).to(device).eval()\n    items = [{\"type\": \"image\"}, {\"type\": \"text\", \"text\": prompt}]\n    if task == \"olm\":\n        items.reverse()\n    text = p.apply_chat_template([{\"role\": \"user\", \"content\": items}], tokenize=False, add_generation_prompt=True)\n    x = p(text=[text], images=[image], return_tensors=\"pt\").to(device, m.dtype)\n    y = m.generate(**x, max_new_tokens=512)\n    return p.batch_decode(y[:, x[\"input_ids\"].shape[1]:], skip_special_tokens=task != \"docling\")[0]\n\nfrom PIL import Image\nimage = Image.open(\"page.png\").convert(\"RGB\")\nprint(page(root, image, 'glm'))\nPY",
+      "references": [
+        "https://huggingface.co/zai-org/GLM-OCR/blob/2e85a62840ccac27daa451df36c736c4636b8628/README.md",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/glm_ocr/modeling_glm_ocr.py"
+      ]
     }
   ]
 }

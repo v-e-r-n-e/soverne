@@ -1,47 +1,40 @@
 <h1>Downloads</h1>
-<p class="lede">The <a href="/#builder">picker</a> gives you one ZIP with your plan inside. For a manual setup, get a program and a plan below. Both must come from this edition.</p>
+<p class="lede">Start with the <a href="/#builder">download list</a>. You can open a publisher’s link, save a plain text list of URLs or use a <a href="/guide/#manager">Metalink-compatible download manager</a>. All three work without installing Soverne.</p>
 <div class="copy">
+<h2 id="program">Soverne downloader</h2>
+<p>Use the optional command-line program for resumable transfers, verified backups, offline setup instructions and paper search. It has its own HTTPS client and catalog. One executable per platform. No installer, administrator access or account required.</p>
+<p>Version %%VERSION%% is unsigned. You can <a href="https://github.com/v-e-r-n-e/soverne">inspect the code</a> and <a href="https://github.com/v-e-r-n-e/soverne/blob/main/DEVELOPMENT.md">build it yourself</a>. Compare your file to the published SHA-256 before running it. This checks that the bytes match the release. <a href="/guide/#trust">What to check before running software</a></p>
+<table class="verified"><thead><tr><th>Executable</th><th>Program SHA-256</th></tr></thead><tbody>
+%%ROWS%%
+</tbody></table>
+<p>Linux x64 was tested on a small transfer. The other five programs were cross-compiled. An Intel Mac can download the library. The trial’s Mac llama.cpp runtime requires Apple silicon.</p>
+<h2 id="plans">Choose a library</h2>
+<p>Open the program to choose a preset and a destination. It checks free space and asks you to type <code>DOWNLOAD</code> before fetching library files. To resume, use the same selection and destination.</p>
+<p>To reuse an exact selection, save a plan as <code>soverne-plan.json</code> next to the program or use <code>--plan</code> with its path. Each of these plans includes software for all systems. A plan is a small JSON document. The size shown is the later transfer.</p>
+<div class="plan-cards">%%PLANS%%</div>
+<p>For a custom plan, <a href="/#collections">choose collections</a> and select <strong>Review files</strong>. Under <strong>Download in bulk</strong>, open <strong>Optional Soverne downloader</strong> to get a ZIP with this same program and the selected plan. See the <a href="/guide/">field guide</a> for launch instructions and offline recovery.</p>
 <!--kit-start-->
 <section class="note" id="recovery">
 <h3>Keep a recovery copy</h3>
-<p>Save the offline picker, guides, catalog, both downloader builds for six platforms and their source in one ZIP. On a replacement computer, extract it and open <code>START.html</code>. Your choice of models, books and datasets downloads separately.</p>
+<p>This optional ZIP includes the offline picker, guides, catalog, the downloader for all six platforms and vendored source. Extract it and open <code>START.html</code>. Back up the library files separately.</p>
 <button id="save-kit" class="primary">Download recovery pack · %%KITBYTES%%</button>
 <p class="kit-state" role="status" id="kit-state"></p>
-<noscript>JavaScript assembles the full ZIP. You can also save the <a href="/recovery/core.zip">offline pages</a> and the separate programs below.</noscript>
+<noscript>JavaScript assembles the recovery archive. You can also save the individual programs, plans, catalog and source.</noscript>
 </section>
 <script id="kit-config" type="application/json">%%KITCONFIG%%</script>
 <script src="/pack.js?v=%%BUILD%%" defer></script><script src="/recovery.js?v=%%BUILD%%" defer></script>
 <!--kit-end-->
-<h2>1. Choose the program</h2>
-<p>Version %%VERSION%%. These ZIPs contain the builder, instructions and software notices. The hashes below are for the <strong>extracted program</strong>. Verify them before use. These builds are unsigned. <a href="/guide/#trust">How to check a build</a></p>
-<h3>Compact</h3>
-<p>Uses the system copy of curl for HTTPS. Includes checkpointing, backup, restore and verification. On Linux, check for <code>/usr/bin/curl</code> or <code>/bin/curl</code>.</p>
-<table class="verified"><thead><tr><th>Compact ZIP</th><th>Program SHA-256</th></tr></thead><tbody>
-%%COMPACT%%
-</tbody></table>
-<h3>Full</h3>
-<p>Includes its own HTTPS client, local paper search, text and PDF export. Works with the same plans, checkpoints and library as Compact.</p>
-<table class="verified"><thead><tr><th>Full ZIP</th><th>Program SHA-256</th></tr></thead><tbody>
-%%ROWS%%
-</tbody></table>
-<p>The Linux x64 builds were checked on a small transfer. The other targets were cross-compiled. The Intel Mac builder can download the entire collection. The trial’s Mac llama.cpp runtime requires Apple silicon.</p>
-<h2>2. Save a plan</h2>
-<p>Extract the builder onto your drive, then save your choice below as <code>sovereign-plan.json</code> in the same folder. The size on each link is the later transfer. These plans include all operating systems. A custom plan can select fewer targets.</p>
-<div class="plan-cards">%%PLANS%%</div>
-<p>Open a terminal there. Use <code>.\sovereign.exe</code> in PowerShell or <code>./sovereign</code> on macOS and Linux. Running the program previews the size and destination. It waits for confirmation before writing anything.</p>
-<p>See the <a href="/guide/">field guide</a> for custom paths, resuming, verifying and starting up offline.</p>
-<h2 id="source">Source and integrity</h2>
-<p>The <a href="https://github.com/v-e-r-n-e/sovereign">GitHub repository</a> contains the builder, website, collection manifests and tests. You can <a href="https://github.com/v-e-r-n-e/sovereign/blob/main/CONTRIBUTING.md">propose a change</a> without downloading any library files.</p>
+<h2 id="source">Source and checksums</h2>
+<p>The <a href="https://github.com/v-e-r-n-e/soverne">GitHub repository</a> contains the downloader, website, collection manifests and tests. You can <a href="https://github.com/v-e-r-n-e/soverne/blob/main/CONTRIBUTING.md">propose a change</a> without downloading library files.</p>
 <ul>
-<li><a href="%%SOURCE%%" download>Builder source ZIP</a> with the catalog, tests and vendored Go dependencies.</li>
-<li><a href="%%URL%%SHA256SUMS.txt">SHA256SUMS</a> for the plain release ZIPs, source, catalog, plans and release data.</li>
-<li><a href="%%URL%%release.json">Release JSON</a> with the program hashes, ZIP hashes and sizes.</li>
-<li><a href="%%URL%%catalog.json" download>Full catalog JSON</a> with %%COUNT%% paths, file tags, serving notes, source URLs, sizes, licenses and SHA-256 digests.</li>
+<li><a href="%%URL%%catalog.json" download>Full catalog JSON</a> with %%COUNT%% paths, file tags, setup instructions, source URLs, sizes, licenses and SHA-256 digests.</li>
+<li><a href="%%SOURCE%%" download>Source ZIP</a> with the catalog, tests and vendored Go dependencies for offline builds.</li>
+<li><a href="%%URL%%SHA256SUMS.txt">SHA256SUMS</a> for executables, source, catalog, plans and release metadata.</li>
+<li><a href="%%URL%%release.json">Release JSON</a> with program hashes, file locations and sizes.</li>
 </ul>
 <h3>Source ZIP SHA-256</h3>
 <pre>%%SOURCEHASH%%</pre>
 <h3>Catalog SHA-256</h3>
 <pre>%%CATALOG%%</pre>
-<p>For an older library, match the program to the catalog hash in your saved plan. Keep the original recovery pack. See the <a href="https://github.com/v-e-r-n-e/sovereign/tree/1c2471ae8b2a3beae59dc1ceb4fb25d5175fe1cc/docs">1.0.0 source and checksums</a>.</p>
-<p>The ZIP assembled by your browser contains an extra plan file and therefore has a different checksum from the plain ZIP. Its program should match the table above.</p>
+<p>Keep a matching copy of the program and plan for each edition. For earlier libraries see the <a href="https://github.com/v-e-r-n-e/soverne/tree/35b9d817fe86b17b23ca7a29a18788b46c4f29d3/docs">1.1.0 checksums</a> and <a href="https://github.com/v-e-r-n-e/soverne/tree/1c2471ae8b2a3beae59dc1ceb4fb25d5175fe1cc/docs">1.0.0 checksums</a>.</p>
 </div>

@@ -442,7 +442,7 @@ for k in range(3):
         blue,
         0.003,
     )
-label(-0.38, -1.881, 0.265, "SOVEREIGN", 0.171)
+label(-0.38, -1.881, 0.265, "SOVERNE", 0.171)
 label(-0.327, -2.227, 0.265, "VERNE.SH", 0.089, ink)
 for x, y in [
     (-1.48, -1.007),

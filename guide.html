@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Sovereign • Your offline library</title>
+<title>Soverne • Your offline library</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'">
 <style>
@@ -18,6 +18,10 @@ details{border-top:1px solid var(--line);padding:13px 0}
 summary{cursor:pointer;font-weight:600}summary:hover{color:var(--blue)}
 input,select,pre,button{background:#10151e;color:inherit;border:1px solid #353c49;padding:12px 14px;border-radius:5px;font:inherit}
 pre,code{font:14px/1.5 ui-monospace,monospace;color:#c4e1ff;white-space:pre-wrap;overflow-wrap:anywhere}
+select{appearance:none;-webkit-appearance:none;padding-right:44px;background-image:linear-gradient(45deg,transparent 49%,currentColor 51%),linear-gradient(135deg,currentColor 49%,transparent 51%);background-position:calc(100% - 21px) 52%,calc(100% - 15px) 52%;background-repeat:no-repeat;background-size:6px 6px}
+@media(forced-colors:active){select{appearance:auto;background-image:none}}
+details{min-width:0;overflow-wrap:anywhere}.recipe{margin:10px 0;padding-left:14px;border-left:2px solid var(--line)}.recipe summary{color:var(--blue)}
+.file .origin,.origin{display:inline-block;color:var(--blue);font-size:14px;margin:8px 18px 0 0}
 pre{user-select:all}input{width:100%;min-width:0}button{cursor:pointer;color:var(--blue)}
 .tools{display:flex;gap:.5rem;flex-wrap:wrap}.tools>input{flex:1 1 230px}
 .file{padding:9px 0;border-top:1px dotted var(--line);overflow-wrap:anywhere}.file a{display:block}.file code{font-size:12px;color:#99a8bd}
@@ -28,7 +32,7 @@ pre{user-select:all}input{width:100%;min-width:0}button{cursor:pointer;color:var
 </style>
 </head>
 <body>
-<header><span>Sovereign</span><span class="mono">Offline / {{.Edition}}</span></header>
+<header><span>Soverne</span><span class="mono">Offline / {{.Edition}}</span></header>
 <h1>Your offline library</h1>
 <p><strong>{{.Used}} &nbsp;·&nbsp; {{.Count}} selected</strong></p>
 <p>This page works without an internet connection. It lists your plan, including files still in progress. Keep it in the Library folder. Run <code>verify</code> to confirm what’s on disk.</p>
@@ -36,23 +40,34 @@ pre{user-select:all}input{width:100%;min-width:0}button{cursor:pointer;color:var
 <h2>First steps</h2>
 <details><summary>Back up or restore this selection</summary>
 <p>Keep the matching program with this drive. From the directory containing Library, check the saved plan and use an existing, separate drive folder. These commands never contact a publisher.</p>
-<pre>./sovereign status --plan "Library/{{.Plan}}"
-./sovereign backup --plan "Library/{{.Plan}}" --to "/backup"
-./sovereign restore --plan "/backup/Library/{{.Plan}}" --from "/backup" --dir "/recovered"</pre>
+<pre>./soverne status --plan "Library/{{.Plan}}"
+./soverne backup --plan "Library/{{.Plan}}" --to "/backup"
+./soverne restore --plan "/backup/Library/{{.Plan}}" --from "/backup" --dir "/recovered"</pre>
 <p>Rerun the same command after an interruption. Copies include selected files, plan, checksums and guides. Back up personal files, the executable and any installed environments separately. A second folder on this disk cannot protect against a failed drive.</p></details>
-<p>Start in the folder containing the Sovereign program and plan. On macOS and Linux the command is <code>./sovereign</code>. On Windows use <code>.\sovereign.exe</code> in PowerShell. If you chose a separate location, add <code>--dir "your folder"</code> after the command name.</p>
+<p>Start in the folder containing the Soverne program and plan. On macOS and Linux the command is <code>./soverne</code>. On Windows use <code>.\soverne.exe</code> in PowerShell. If you chose a separate location, add <code>--dir "your folder"</code> after the command name.</p>
 <details open><summary>Check a download or resume it</summary>
 <p>The verification command rereads all selected files. On large disks this can take days. Leave your drive attached and prevent sleep.</p>
-<pre>./sovereign verify</pre>
-<p>To continue an interrupted transfer, keep the .part files in place and run the builder again with the same plan. A rejected file stays separate. Move damaged finished files aside first.</p>
-<pre>./sovereign fetch</pre>
-<p>Sovereign checks file integrity. Before running any downloaded software, check its publisher and any available signatures. Never enable remote model code by default. Install and test necessary drivers, libraries and packages while you have a connection.</p>
+<pre>./soverne verify</pre>
+<p>To continue an interrupted transfer, keep the .part files in place and run the downloader again with the same plan. A rejected file stays separate. Move damaged finished files aside first.</p>
+<pre>./soverne fetch</pre>
+<p>Soverne checks file integrity. Before running any downloaded software, check its publisher and any available signatures. Never enable remote model code by default. Install and test necessary drivers, libraries and packages while you have a connection.</p>
+</details>
+<details><summary>Use mirrors or check files from another source</summary>
+<p>These first three commands work without a connection. Browse the embedded catalog, inspect a setup and check which selected files lack an alternate HTTPS source.</p>
+<pre>./soverne catalog qwen
+./soverne setup qwen4
+./soverne sources --no-hf</pre>
+<p>When connected, <code>fetch --prefer-mirrors</code> tries approved mirrors first. Use <code>fetch --no-hf</code> to skip known Hugging Face hosts, including redirects to them.</p>
+<p>To reuse permitted files from another folder, run the import command with an absolute path. Soverne checks each match against the catalog, asks before copying and leaves the source in place. Recheck the plan afterwards.</p>
+<pre>./soverne import --from "/path/to/completed"
+./soverne verify</pre>
+<p>Magnet links and IPFS IDs are plain text. Use a separate client only if you understand its sharing settings and the rights for the files. Peers can see your address. A torrent can include additional files.</p>
 </details>
 <details id="serving"><summary>Choose a server and prepare its software</summary>{{.Environments}}{{.Serving}}</details>
 <details data-for="runners first"><summary>Ask a local model</summary>
 <p>Extract the matching llama.cpp archive from <code>Library/runners/llama.cpp</code> to a folder on your computer. Use a native disk that supports symbolic links. Leave the libraries beside the programs. Choose the CPU version first. Open a terminal in the extracted folder containing llama-server.</p>
 <p>Replace the quoted path with the absolute location of the GGUF file. Use <code>.\llama-server.exe</code> on Windows.</p>
-<pre>./llama-server --host 127.0.0.1 --port 8182 --cors-origins localhost -ngl 0 -c 2048 -m "/path/to/Library/first/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q8_0.gguf"</pre>
+<pre>./llama-server --offline --host 127.0.0.1 --port 8182 --cors-origins localhost -ngl 0 -c 2048 -m "/path/to/Library/first/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q8_0.gguf"</pre>
 <p>Keep that window open. Visit <a href="http://127.0.0.1:8182/">127.0.0.1:8182</a> on this computer and try <code>What is 12 + 7? /no_think</code>. If the web interface is unavailable, run llama-cli with <code>-m</code> and the same local file. Press Ctrl+C to stop. The small model is for testing. Models can make errors and cannot see this library automatically.</p>
 </details>
 <details data-for="readers reader-apps"><summary>Read a book, map or manual</summary>
@@ -62,12 +77,12 @@ pre{user-select:all}input{width:100%;min-width:0}button{cursor:pointer;color:var
 <p>Visit <a href="http://127.0.0.1:8181/">127.0.0.1:8181</a> locally. Keep both local servers bound to this computer. Press Ctrl+C to stop.</p>
 </details>
 <details data-for="paper-sample paper-index paper-pdf paper-text"><summary>Find papers and export individual files</summary>
-<p>Use the full Sovereign program in the recovery pack for these commands. Search local titles or add <code>--abstract</code> to include abstracts. The reader uses the full index if present and otherwise searches the sample. Use an arXiv ID without a version. The following text example is in the sample.</p>
-<pre>./sovereign papers "multiprojective space"
-./sovereign papers --abstract --limit 5 "solar cells"
-./sovereign text 0707.3139</pre>
+<p>Search local titles or add <code>--abstract</code> to include abstracts. The reader uses the full index if present and otherwise searches the sample. Use an arXiv ID without a version. The following text example is in the sample.</p>
+<pre>./soverne papers "multiprojective space"
+./soverne papers --abstract --limit 5 "solar cells"
+./soverne text 0707.3139</pre>
 <p>To retrieve the latest held version of a PDF if you have its shard, use the PDF command. Files go into <code>Library/Exports</code>.</p>
-<pre>./sovereign pdf 0705.1101</pre>
+<pre>./soverne pdf 0705.1101</pre>
 <p>Opening large rows can need substantial RAM. Some entries lack matching files. TeX is exported as plain text. Treat documents as untrusted. Preprints may be unreviewed. Check rights for the specific work and version.</p>
 </details>
 <details data-for="loc sql edu common-pile"><summary>Query text and datasets</summary>
@@ -98,13 +113,44 @@ const el=(tag,txt,cl)=>{const e=document.createElement(tag);if(txt)e.textContent
 const bytes=n=>{let i=0;while(n>=1000&&i<4){n/=1000;i++}return n.toLocaleString('en',{maximumFractionDigits:2})+' '+['B','kB','MB','GB','TB'][i]};
 for(const detail of document.querySelectorAll('[data-for]'))detail.hidden=!groups.some(g=>detail.dataset.for.split(' ').includes(g.id));
 Object.keys(sections).forEach(k=>{if(groups.some(g=>g.section===k))$('sections').add(new Option(sections[k],k))});
+function link(label,url){
+ const a=el('a',label,'origin');
+ a.href=url;a.rel='noopener noreferrer';a.target='_blank';return a;
+}
+const statusText={tested:'Offline CPU check on Linux x64',trial:'Original offline CPU trial on Linux x64',external:'Separate container required',reviewed:'Reviewed setup'};
+function modelEntry(g,m){
+ const recipe=el('details','','recipe'),usable=m.systems.filter(os=>systems.includes(os));
+ const needs=new Set([...m.needs,...usable.flatMap(os=>m.bySystem?.[os]||[])]);
+ const missing=[...needs].filter(id=>!groups.some(x=>x.id===id));
+ recipe.append(el('summary',g.sources[m.source].name+' · '+m.engine));
+ recipe.append(el('p',m.hardware),el('small',statusText[m.status]));
+ if(!usable.length)recipe.append(el('p','This setup uses '+m.systems.join(' or ')+'. Your plan targets '+systems.join(', ')+'.'));
+ if(missing.length)recipe.append(el('p','Missing collections in this plan — '+missing.join(', ')+'.'));
+ recipe.append(el('p',m.note),el('p',m.setup),el('p','Use a Unix shell. Set LIB to the absolute path of your Library folder.'+(m.command.includes('$ENV')?' Set ENV to the prepared Python environment.':'')),el('pre',m.command));
+ recipe.append(el('p','Online references'));
+ for(const url of m.references)recipe.append(link(new URL(url).hostname,url));
+ return recipe;
+}
+function sourceNotes(g){
+ const d=el('details','','recipe');
+ d.append(el('summary','Publisher links and alternate sources'));
+ for(const [i,src] of g.sources.entries()){
+  if(!g.files.some(f=>f.source===i))continue;
+  d.append(link(src.name,src.url),el('p',src.rights),el('code',src.version));
+  for(const t of src.torrents||[]){
+   const id='magnet:?xt=urn:btih:'+t.v1+(t.v2?'&xt=urn:btmh:1220'+t.v2:'')+'&dn='+encodeURIComponent(t.name);
+   d.append(el('p',t.provider+' · '+quantity(t.files,'file')+' · '+bytes(t.bytes)),el('pre',id));
+  }
+ }
+ return d;
+}
 function display(){
  let n=0,count=0;
  const q=$('filter').value.toLowerCase().trim();
  $('records').replaceChildren();
  groups.forEach(g=>{
   if($('sections').value&&$('sections').value!==g.section)return;
-  const matches=[g.id,g.title,g.note].join(' ').toLowerCase().includes(q);
+  const matches=[g.id,g.title,g.note,...g.sources.map(s=>s.name),...(g.serving||[]).flatMap(m=>[m.engine,m.hardware])].join(' ').toLowerCase().includes(q);
   const files=matches?g.files:g.files.filter(f=>(f.path+' '+(f.name||'')+' '+(f.tags||[]).join(' ')+' '+(f.locks||[]).join(' ')).toLowerCase().includes(q));
   if(!files.length)return;
   n++;count+=files.length;
@@ -113,10 +159,9 @@ function display(){
   d.append(s,el('p',g.note),el('p',g.use));
   for(const m of g.serving||[]){
    if(!g.files.some(f=>f.source===m.source))continue;
-   const unsupported=!m.systems.some(os=>systems.includes(os));
-   const missing=m.needs.filter(id=>!groups.some(x=>x.id===id));
-   d.append(el('p',g.sources[m.source].name+' · '+m.engine+' · '+m.hardware+' · '+(m.status==='archive'||unsupported?'Preservation only for this plan':m.status==='trial'&&systems.includes('linux')?'Linux x64 CPU trial':'Unverified on your machine')+'. '+m.note+(missing.length&&!unsupported?' Missing from this plan — '+missing.join(', ')+'.':'')));
+   d.append(modelEntry(g,m));
   }
+  d.append(sourceNotes(g));
   let show=0;
   const more=el('button','Show more files');
   function load(){
@@ -125,6 +170,9 @@ function display(){
       const record=el('div','','file'),a=el('a',f.path);
       a.href=f.path.split('/').map(encodeURIComponent).join('/');a.setAttribute('download','');
       record.append(a,el('small',bytes(f.size)+' · '+g.sources[f.source].rights),el('br'),el('small',f.tags.join(' · ')),el('br'),el('code',f.sha256));
+      record.append(el('br'),link('Publisher file',f.url));
+      for(const url of f.mirrors||[])record.append(link('Mirror · '+new URL(url).hostname,url));
+      if(f.cid)record.append(el('p','IPFS CID'),el('code',f.cid));
       d.append(record);show++
     }
     if(show<files.length)d.append(more)

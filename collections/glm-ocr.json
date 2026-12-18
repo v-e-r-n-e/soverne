@@ -11,7 +11,18 @@
       "name": "ggml-org/GLM-OCR-GGUF",
       "rights": "See GLM-OCR terms",
       "url": "https://huggingface.co/ggml-org/GLM-OCR-GGUF/tree/65a42de1148dbed2297e922b5dbc7d9b70c36578",
-      "version": "65a42de1148dbed2297e922b5dbc7d9b70c36578"
+      "version": "65a42de1148dbed2297e922b5dbc7d9b70c36578",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "bed8995ef1d9cda16a1144c65b2e6b60f193a350",
+          "v2": "7ec2aac19f2331464fa853effd587ab5a534a2f1b31333de508258b06c52bf4b",
+          "name": "ggml-org--GLM-OCR-GGUF@65a42de1148d",
+          "files": 5,
+          "bytes": 3220610686,
+          "url": "https://openface.co/api/v1/torrents/7ec2aac19f2331464fa853effd587ab5a534a2f1b31333de508258b06c52bf4b.torrent"
+        }
+      ]
     }
   ],
   "files": [
@@ -24,6 +35,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ggml-org/GLM-OCR-GGUF/resolve/3ed9f460089d7d655134c5344496a63c03a1f13f/README.md"
       ]
     },
     {
@@ -35,7 +49,11 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ggml-org/GLM-OCR-GGUF/resolve/3ed9f460089d7d655134c5344496a63c03a1f13f/GLM-OCR-Q8_0.gguf"
+      ],
+      "cid": "bafybeid7rbpmpnqbuviykb52elz3ethsy7p4fprqesavh77sajbhiyyvgi"
     },
     {
       "path": "glm-ocr/GLM-OCR-GGUF/mmproj-GLM-OCR-Q8_0.gguf",
@@ -46,24 +64,48 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ggml-org/GLM-OCR-GGUF/resolve/3ed9f460089d7d655134c5344496a63c03a1f13f/mmproj-GLM-OCR-Q8_0.gguf"
+      ],
+      "cid": "bafybeieolwns5scz6r7aqsmuydswktwy3igbmouimqxlnqugtpen6yrjsy"
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "llama.cpp",
+      "engine": "llama.cpp b13435",
+      "hardware": "CPU · 8 GB RAM · Linux or Windows x64/ARM64, Apple silicon macOS",
+      "status": "reviewed",
+      "note": "Keep the GLM4V projector beside its main file. For task-specific recognition, follow the upstream text, formula or table prompt format.",
+      "needs": [
+        "runners"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "Allow 8 GB system or unified memory",
-      "status": "candidate",
-      "needs": [
-        "runners"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 8,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        }
       ],
-      "note": "Pair the main GGUF with its matching mmproj for media input. Confirm multimodal support in this build."
+      "setup": "Extract runners/llama.cpp/llama-b13435-bin-ubuntu-x64.tar.gz under runners/llama.cpp/ for this example. On another target use its own archive, preserve all libraries, and adjust the executable path. POST a chat message with the text “OCR” first, followed by one base64 image data URL. This is the llama.cpp maintainer’s request order.",
+      "command": "(cd \"$LIB\" &&\n  ./runners/llama.cpp/llama-b13435/llama-server --offline --host 127.0.0.1 --port 8182 --cors-origins localhost -ngl 0 -np 1 -c 8192 -m \"glm-ocr/GLM-OCR-GGUF/GLM-OCR-Q8_0.gguf\" --jinja --mmproj \"glm-ocr/GLM-OCR-GGUF/mmproj-GLM-OCR-Q8_0.gguf\" --no-mmproj-offload)",
+      "references": [
+        "https://huggingface.co/ggml-org/GLM-OCR-GGUF/blob/65a42de1148dbed2297e922b5dbc7d9b70c36578/README.md",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L101-L113",
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L181-L202"
+      ]
     }
   ]
 }

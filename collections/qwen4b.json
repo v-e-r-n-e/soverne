@@ -11,7 +11,18 @@
       "name": "Qwen/Qwen3-4B-GGUF",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/tree/bc640142c66e1fdd12af0bd68f40445458f3869b",
-      "version": "bc640142c66e1fdd12af0bd68f40445458f3869b"
+      "version": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "dd19f56cad86f642eb5b01fc74edeb3ba02e22cf",
+          "v2": "287651220dcdea13c7cbfd3dbb4ba518a5c9c1f8c19b02e1a0a1932fa3f263e1",
+          "name": "Qwen--Qwen3-4B-GGUF@bc640142c66e",
+          "files": 9,
+          "bytes": 15797191012,
+          "url": "https://openface.co/api/v1/torrents/287651220dcdea13c7cbfd3dbb4ba518a5c9c1f8c19b02e1a0a1932fa3f263e1.torrent"
+        }
+      ]
     }
   ],
   "files": [
@@ -24,7 +35,11 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-4B-GGUF/resolve/427bc8a4f1b2ca5e8e900591485fc1ab7a73af6e/LICENSE"
+      ],
+      "cid": "bafkreic54nszjqiihf4ivdcysrb2r345rogrprs2dnmaoidk4a37ynwgxu"
     },
     {
       "path": "qwen4b/Qwen3-4B-GGUF/README.md",
@@ -35,6 +50,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-4B-GGUF/resolve/427bc8a4f1b2ca5e8e900591485fc1ab7a73af6e/README.md"
       ]
     },
     {
@@ -46,6 +64,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-4B-GGUF/resolve/427bc8a4f1b2ca5e8e900591485fc1ab7a73af6e/params"
       ]
     },
     {
@@ -57,24 +78,48 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-4B-GGUF/resolve/427bc8a4f1b2ca5e8e900591485fc1ab7a73af6e/Qwen3-4B-Q4_K_M.gguf"
+      ],
+      "cid": "bafybeigdp4ll3dj4d5gmnobxgq53kibl4dr753s4vrobvpndnwmvnarpwi"
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "llama.cpp",
+      "engine": "llama.cpp b13435",
+      "hardware": "CPU · 8 GB RAM · Linux or Windows x64/ARM64, Apple silicon macOS",
+      "status": "reviewed",
+      "note": "The model card demonstrates a Q8_0 variant. This plan stores the separate Q4_K_M variant.",
+      "needs": [
+        "runners"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "Allow 8 GB system or unified memory",
-      "status": "candidate",
-      "needs": [
-        "runners"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 8,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        }
       ],
-      "note": "Point llama-server at the GGUF and start with 2,048 tokens. Check the model card for its chat template."
+      "setup": "Extract runners/llama.cpp/llama-b13435-bin-ubuntu-x64.tar.gz under runners/llama.cpp/ for this example. On another target use its own archive, preserve all libraries, and adjust the executable path. Start the single Q4_K_M file. Use the Qwen3 chat template and append /no_think for short answers.",
+      "command": "(cd \"$LIB\" &&\n  ./runners/llama.cpp/llama-b13435/llama-server --offline --host 127.0.0.1 --port 8182 --cors-origins localhost -ngl 0 -np 1 -c 2048 -m \"qwen4b/Qwen3-4B-GGUF/Qwen3-4B-Q4_K_M.gguf\" --jinja)",
+      "references": [
+        "https://huggingface.co/Qwen/Qwen3-4B-GGUF/blob/bc640142c66e1fdd12af0bd68f40445458f3869b/README.md",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L101-L113",
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L181-L202"
+      ]
     }
   ]
 }

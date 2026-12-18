@@ -47,7 +47,8 @@
   "tags": [
     "engine:dwarfstar",
     "hardware:metal",
-    "hardware:cuda"
+    "hardware:cuda",
+    "hardware:rocm"
   ],
   "systems": [
     "linux",
@@ -61,18 +62,57 @@
   "serving": [
     {
       "source": 0,
-      "engine": "DwarfStar",
-      "systems": [
-        "linux",
-        "macos"
-      ],
-      "hardware": "128 GB Mac or Spark with SSD streaming · larger memory for resident weights",
-      "status": "documented",
+      "engine": "DwarfStar f9d70f7b2b",
+      "hardware": "128 GB Apple silicon, DGX Spark or Strix Halo · fast SSD · images on Metal",
+      "status": "reviewed",
+      "note": "Use 1214 Q2 with --ssd-streaming. The main weights account for 151.77 GiB and the disk-backed Engram tables for 188.83 GiB. Add the bundled 1214 vision encoder on Metal only.",
       "needs": [
         "dwarfstar",
         "compile"
       ],
-      "note": "Use the 1214 Q2 main file with the documented SSD mode. Check backend support for the vision encoder. Build ds4 for the target first."
+      "systems": [
+        "linux",
+        "macos"
+      ],
+      "profiles": [
+        {
+          "device": "metal",
+          "memory": 128,
+          "count": 1,
+          "systems": [
+            "macos"
+          ]
+        },
+        {
+          "device": "gb10",
+          "memory": 128,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        },
+        {
+          "device": "strix",
+          "memory": 128,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "bySystem": {
+        "linux": [
+          "host-tools"
+        ]
+      },
+      "setup": "Extract dwarfstar/ds4-f9d70f7b2b.tar.gz into a writable directory. Build and run in the extracted source tree so the kernels are available. On Apple silicon install Xcode Command Line Tools before disconnecting and run make. Use make cuda-spark with a matching NVIDIA driver, host C/C++ compiler, make, nvcc, CUDA runtime and cuBLAS on a DGX Spark. On supported Strix Halo use make strix-halo with ROCm development headers, hipcc, HIP, hipBLAS, hipBLASLt, rocBLAS, rocWMMA and hipCUB. Verify gfx1151, /dev/kfd access and the GPU-visible memory pool. Keep the CUDA kit for NVIDIA. Supply the platform SDK and make separately where needed.",
+      "command": "# Apple silicon\n./ds4-server --host 127.0.0.1 --port 8000 -m \"$LIB/ds4-next/DeepSeek-V4.1-Flash-1214-IQ2_XXS-Q2_K-imatrix.gguf\" --ssd-streaming --ctx 32768 --vision \"$LIB/ds4-next/DeepSeek-V4.1-Flash-1214-Vision.gguf\"\n\n# DGX Spark text instead\n# ./ds4-server --host 127.0.0.1 --port 8000 --cuda -m \"$LIB/ds4-next/DeepSeek-V4.1-Flash-1214-IQ2_XXS-Q2_K-imatrix.gguf\" --ssd-streaming --ctx 32768",
+      "references": [
+        "https://huggingface.co/antirez/deepseek-v4.1-flash-gguf/blob/430c6440ef58ddb561e43d8e7b13ecc0e4a8cc2a/README.md",
+        "https://github.com/antirez/ds4/blob/f9d70f7b2b962523c4d93624d1ff1651153031df/docs/MODELS.md#deepseek-v41-flash",
+        "https://github.com/antirez/ds4/blob/f9d70f7b2b962523c4d93624d1ff1651153031df/docs/STRIX_HALO.md#deepseek-v41-flash",
+        "https://huggingface.co/antirez/deepseek-v4.1-flash-gguf/tree/430c6440ef58ddb561e43d8e7b13ecc0e4a8cc2a"
+      ]
     }
   ]
 }

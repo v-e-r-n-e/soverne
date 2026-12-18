@@ -17,25 +17,69 @@
       "name": "openai/gsm8k",
       "rights": "mit",
       "url": "https://huggingface.co/datasets/openai/gsm8k/tree/740312add88f781978c0658806c59bc2815b9866",
-      "version": "740312add88f781978c0658806c59bc2815b9866"
+      "version": "740312add88f781978c0658806c59bc2815b9866",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "36df2e8ca00b8c5b29126146e2e474184637a1dc",
+          "v2": "9b05751783629433a3015e0228cb081635dd97e4f2caf8aa8e849f20bb27e74d",
+          "name": "openai--gsm8k@740312add88f",
+          "files": 7,
+          "bytes": 5900352,
+          "url": "https://openface.co/api/v1/torrents/9b05751783629433a3015e0228cb081635dd97e4f2caf8aa8e849f20bb27e74d.torrent"
+        }
+      ]
     },
     {
       "name": "openai/openai_humaneval",
       "rights": "mit",
       "url": "https://huggingface.co/datasets/openai/openai_humaneval/tree/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
-      "version": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544"
+      "version": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "e774924cc057740159243e6c598d4e88d7bdd739",
+          "v2": "97fb81c66837dd0fcc469fbb526c6f2a6aa90d4a3ed664415a4b08b536974b39",
+          "name": "openai--openai_humaneval@7dce6050a7d6",
+          "files": 3,
+          "bytes": 91617,
+          "url": "https://openface.co/api/v1/torrents/97fb81c66837dd0fcc469fbb526c6f2a6aa90d4a3ed664415a4b08b536974b39.torrent"
+        }
+      ]
     },
     {
       "name": "allenai/ai2_arc",
       "rights": "cc-by-sa-4.0",
       "url": "https://huggingface.co/datasets/allenai/ai2_arc/tree/210d026faf9955653af8916fad021475a3f00453",
-      "version": "210d026faf9955653af8916fad021475a3f00453"
+      "version": "210d026faf9955653af8916fad021475a3f00453",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "3fdb7c55d295cd09e09d6abdea5c72399a0d7d03",
+          "v2": "c722b41fa00280e656ac0b2b5aac34a51f1fe89fd0d1d88903db3565d5284d59",
+          "name": "allenai--ai2_arc@210d026faf99",
+          "files": 8,
+          "bytes": 1222570,
+          "url": "https://openface.co/api/v1/torrents/c722b41fa00280e656ac0b2b5aac34a51f1fe89fd0d1d88903db3565d5284d59.torrent"
+        }
+      ]
     },
     {
       "name": "openai/MMMLU",
       "rights": "mit",
       "url": "https://huggingface.co/datasets/openai/MMMLU/tree/325a01dc3e173cac1578df94120499aaca2e2504",
-      "version": "325a01dc3e173cac1578df94120499aaca2e2504"
+      "version": "325a01dc3e173cac1578df94120499aaca2e2504",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "2416c4b10057cb5bb7448db9afde55b83c076086",
+          "v2": "45d94076d85bc295cdcb6e938454a58bbb57ac11bf2fecd1e286aed14cc7f7dc",
+          "name": "openai--MMMLU@325a01dc3e17",
+          "files": 16,
+          "bytes": 124875074,
+          "url": "https://openface.co/api/v1/torrents/45d94076d85bc295cdcb6e938454a58bbb57ac11bf2fecd1e286aed14cc7f7dc.torrent"
+        }
+      ]
     },
     {
       "name": "BeIR/scifact",

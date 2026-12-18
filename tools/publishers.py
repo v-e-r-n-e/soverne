@@ -774,7 +774,7 @@ snapshot(
     "Query subsets with DuckDB. Scores are automated and source rights vary. Inspect both before any training use.",
     "HuggingFaceFW/finepdfs-edu",
 )
-ORIGINAL = "Keep the source card, tokenizer and configs together. Rehearse with a compatible runtime and your own dependency cache. Downloaded code is never executed by Sovereign."
+ORIGINAL = "Keep the source card, tokenizer and configs together. Rehearse with a compatible runtime and your own dependency cache. Downloaded code is never executed by Soverne."
 HEAVY = "Preservation copy for a server or future hardware. Check the publisher’s memory, runtime and license requirements. Disk space alone cannot run it."
 
 

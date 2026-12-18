@@ -24,6 +24,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/unsloth/gemma-4-31B-it-GGUF/resolve/d688bf242b474c358acf80d8c25e82e3181809ff/README.md"
       ]
     },
     {
@@ -35,6 +38,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/unsloth/gemma-4-31B-it-GGUF/resolve/d688bf242b474c358acf80d8c25e82e3181809ff/config.json"
       ]
     },
     {
@@ -46,6 +52,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/unsloth/gemma-4-31B-it-GGUF/resolve/d688bf242b474c358acf80d8c25e82e3181809ff/gemma-4-31B-it-Q4_K_M.gguf"
       ]
     },
     {
@@ -57,24 +66,47 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/unsloth/gemma-4-31B-it-GGUF/resolve/d688bf242b474c358acf80d8c25e82e3181809ff/mmproj-F16.gguf"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "llama.cpp",
+      "engine": "llama.cpp b13435",
+      "hardware": "CPU · 32 GB RAM · Linux or Windows x64/ARM64, Apple silicon macOS",
+      "status": "reviewed",
+      "note": "The 5,376-dimensional projector is vision-only. Do not substitute the E4B or Qwen3.8 projector.",
+      "needs": [
+        "runners"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "Allow 32 GB system or unified memory",
-      "status": "candidate",
-      "needs": [
-        "runners"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 32,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        }
       ],
-      "note": "Pair the main GGUF with its matching mmproj for media input. Confirm multimodal support in this build."
+      "setup": "Extract runners/llama.cpp/llama-b13435-bin-ubuntu-x64.tar.gz under runners/llama.cpp/ for this example. On another target use its own archive, preserve all libraries, and adjust the executable path. Load the 31B Q4_K_M file and the matching F16 projector from the same folder. Attach an image to local chat.",
+      "command": "(cd \"$LIB\" &&\n  ./runners/llama.cpp/llama-b13435/llama-server --offline --host 127.0.0.1 --port 8182 --cors-origins localhost -ngl 0 -np 1 -c 8192 -m \"gemma31/gemma-4-31B-it-GGUF/gemma-4-31B-it-Q4_K_M.gguf\" --jinja --mmproj \"gemma31/gemma-4-31B-it-GGUF/mmproj-F16.gguf\" --no-mmproj-offload)",
+      "references": [
+        "https://huggingface.co/unsloth/gemma-4-31B-it-GGUF/blob/c1ac76e99d5513b141e8adde7288b85c3f9c32ec/README.md",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L101-L113",
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L181-L202"
+      ]
     }
   ]
 }

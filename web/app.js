@@ -4,8 +4,9 @@
  const all=selector=>Array.from(document.querySelectorAll(selector));
  const config=JSON.parse($('config').textContent);
  const {groups,edition,release,sha256,manifest}=config;
- const pack=window.SovereignPack;
+ const pack=window.SovernePack;
  const offline=!!config.offline;
+ let onPhone=false,restored=false;
  const categories=[
   ['weights','Original weights','Publisher checkpoints for conversion, adaptation or preservation. Many require server hardware. Leave these out if you only want ready-to-run models.'],
   ['papers','Research papers','Search titles and abstracts with the index. The text and PDF collections add the actual papers. Individual works and versions have different terms.'],
@@ -22,13 +23,6 @@
   'Extra large adds original weights, more languages, training sets and the text of research papers.',
   'Ultra includes every collection, from small local models to original weights and research PDFs.'
  ];
- // The original and the routed GGUF have independent files and launch paths.
- const original=groups.find(g=>g.id==='qwen-original');
- original.title='Qwen · original weights including Qwen4';
- original.note='Qwen4-35B-A3B at c93e56b · 113.68 GB in 33 shards. The 66.25 GB DwarfStar GGUF is a separate collection.';
- const conversion=groups.find(g=>g.id==='ds4-qwen');
- conversion.note='DwarfStar GGUF c62113c · routed experts in Q4_K, BF16 vision and a disk-backed n-gram table.';
- conversion.use='This conversion uses Qwen revision 849378c. The original checkpoint in this library is c93e56b, with updated multi-token prediction weights. '+conversion.use;
  const map=new Map(groups.map(g=>[g.id,g]));
  const number=n=>n.toLocaleString('en-US');
  function bytes(n,precision=2){
@@ -54,115 +48,203 @@
    g.bytes=total(active);g.count=count(active);
    g.tags=[...new Set(active.flatMap(v=>v.tags))].filter(t=>!t.startsWith('os:')||t==='os:all'||systems.includes(t.slice(3))).sort();
    g.shown=new Set(active.flatMap(v=>v.sources));
-   index.set(g.id,normalized([g.title,g.note,g.use,g.id,g.section,...g.sources.filter((s,i)=>g.shown.has(i)).map(s=>s.name),g.keywords||'',...g.tags,...annotated(g).flatMap(m=>[m.engine,m.hardware,m.status])].join(' ')));
+   g.routes={};
+   for(const v of active)for(const [i,record] of Object.entries(v.routes)){
+    const acc=g.routes[i]||(g.routes[i]={});
+    for(const [key,n] of Object.entries(record))acc[key]=(acc[key]||0)+n;
+   }
+   index.set(g.id,normalized([g.title,g.note,g.use,g.id,g.section,...g.sources.filter((s,i)=>g.shown.has(i)).map(s=>s.name),g.keywords||'',...g.tags,...annotated(g).flatMap(m=>[m.engine,m.hardware,m.status,...m.profiles.map(profileLabel)])].join(' ')));
   }
   trial=groups.filter(g=>g.trial&&g.count);
   all('[data-trial]').forEach(node=>node.textContent=bytes(total(trial)));
   $('target-info').textContent=systems.length===1&&systems[0]==='android'?
     'Use a computer to download. For mobile reading and chat, keep Kiwix for Android and a GGUF app. The trial alone contains data only.':
-    'Shared files count once. Check the serving notes for hardware requirements.';
+    'Shared files count once. OS choices change which software gets saved.';
   const shortcut=$('target-shortcut');
   const allSystems=systems.length===targets.length;
   shortcut.hidden=!currentOS&&allSystems;
   shortcut.textContent=allSystems?'Only '+(platforms[currentOS]||'this system'):'All systems';
   shortcut.onclick=()=>{targetSystems(allSystems?[currentOS]:targets);visible=12;render();summary()};
  }
- // Supplemental setup notes for the six original 1.1 checkpoints.
- // Keys are source repositories, never display names or model family aliases.
- const setups=new Map([
-  ['allenai/olmicro-275m-base',{
-   hardware:'Linux x64 · CPU fallback or a BF16-capable NVIDIA GPU',
-   engine:'PyTorch 2.11.0 · Transformers 5.15.1',extra:true,
-   note:'Save the older packages in a separate Python 3.12 environment. Review the local OLMicro Python files before loading them. Use plain text for this base model.'
-  }],
-  ['PaddlePaddle/PP-DocLayoutV3',{
-   hardware:'Linux x64 · CPU · allow 4 GB plus image buffers',
-   engine:'PaddlePaddle 3.3.1 · PaddleOCR and PaddleX 3.8.0',extra:true,
-   note:'Save the CPU packages before disconnecting. Point LayoutDetection at the local directory with inference.pdiparams and pass a page image.'
-  }],
-  ['Qwen/Qwen4-35B-A3B',{
-   hardware:'Linux x64 · one B200 with 180 GB for a short prompt',
-   engine:'Studio · Transformers 5.27.1',
-   note:'Use the included studio-linux-x64 environment with tiktoken. Keep all 33 shards together and review the local tokenizer code. DwarfStar loads the separate GGUF.'
-  }],
-  ['tencent/Hy4-flash',{
-   hardware:'Linux x64 · 8 × H200 · about 128 GB of host RAM for embeddings alone',
-   engine:'vLLM 0.35.0 · BF16',
-   note:'Install the included vllm-linux-x64 and vllmcache-linux-x64 packages. Use tensor parallelism across eight GPUs and enable CUDA unified virtual addressing for CPU offload.'
-  }],
-  ['Amazon-FMR/Ergo',{
-   hardware:'Linux x64 · 8 × B300 · high-bandwidth GPU links',
-   engine:'Ergo MXFP4 · NVIDIA container runtime',extra:true,
-   note:'Save the vllm/vllm-openai:amazon-fmr-ergo image separately before disconnecting. Use the local MXFP4 directory with eight-way tensor and expert parallelism. The stock vLLM wheel lacks this loader.'
-  }],
-  ['mistralai/Mistral-Large-4-1T-A52B',{
-   hardware:'Linux x64 · 8 × B300 on one server',
-   engine:'vLLM 0.35.0 · FP8',
-   note:'Install the included vllm-linux-x64 and vllmcache-linux-x64 packages. Use eight-way tensor parallelism and set tokenizer mode, config format and load format to mistral.'
-  }]
- ]);
+ // Keep the card count, OS and memory on the same documented configuration.
+ // Two smaller cards cannot substitute for a larger one in a single-card setup.
+ const chipSets={cuda:['cuda','gb10','rtxpro','h100','h200','b200','b300'],
+  blackwell:['gb10','rtxpro','b200','b300'],rocm:['strix','rocm']};
+ const graphics=new Set(['cuda','blackwell','rtxpro','h100','h200','b200','b300']);
+ const hwLabels={cpu:'CPU',cuda:'NVIDIA CUDA',gb10:'DGX Spark',rtxpro:'RTX PRO 6000 Blackwell',
+  metal:'Apple silicon',strix:'Strix Halo',h100:'H100',h200:'H200',b200:'B200',b300:'B300'};
+ const filterFields=['hardware','route','memory','cards','host-memory'];
+ for(const id of ['memory','host-memory']){
+  const field=$(id);
+  field.add(new Option('Any',''));
+  for(const gb of [4,6,8,12,16,24,32,48,64,80,96,128,141,160,180,192,256,288,384,512,768,1024]){
+   field.add(new Option(number(gb)+' GB',String(gb)));
+  }
+ }
+ function resetFilterFields(){
+  for(const id of filterFields)$(id).value='';
+ }
+ function reading(){
+  const chip=$('hardware').value;
+  return {chip,mem:Number($('memory').value),cards:Number($('cards').value),host:Number($('host-memory').value),route:$('route').value};
+ }
+ function filtersChanged(field){
+  if(field==='hardware')for(const id of ['memory','cards','host-memory'])$(id).value='';
+  visible=12;render();
+ }
+ function matchProfile(p,filter){
+  const {chip,mem,cards,host}=filter;
+  if(!chip)return true;
+  const same=(chipSets[chip]||[chip]).includes(p.device);
+  const appleCPU=chip==='metal'&&p.device==='cpu'&&p.systems.includes('macos')&&systems.includes('macos');
+  if(!(same||appleCPU)||!p.systems.some(os=>systems.includes(os)))return false;
+  const shared=['gb10','metal','strix'].includes(p.device);
+  // A per-card limit applies to discrete cards only. Spark is unified.
+  if(mem&&(shared&&graphics.has(chip)||p.memory>mem))return false;
+  if(!shared&&cards&&p.count>cards)return false;
+  if(host&&p.host&&p.host>host)return false;
+  return true;
+ }
+ const providers={openface:'OpenFace',pirateface:'Pirate Face',duke:'Duke’s Archives'};
+ const anyTorrent=(s,r)=>(s.torrents||[]).some(t=>r==='torrent'||t.provider===r);
+ function sourceFits(s,stats,r){
+  if(!r)return true;
+  if(r==='full')return stats.mirrors===stats.count;
+  if(r==='mirror')return stats.mirrors>0;
+  if(r==='modelscope')return stats.mirrors>0&&s.url.startsWith('https://huggingface.co/');
+  if(r==='ipfs')return stats.ipfs>0;
+  return anyTorrent(s,r);
+ }
+ function matchingProfiles(g,m,f){
+  return sourceFits(g.sources[m.source],g.routes[m.source],f.route)?m.profiles.filter(p=>matchProfile(p,f)):[];
+ }
+ function fits(g,f){
+  const rows=annotated(g);
+  if(rows.length)return rows.some(m=>matchingProfiles(g,m,f).length);
+  if(f.chip&&(g.section!=='tools'||!g.tags.includes('hardware:'+f.chip)||f.mem||f.cards||f.host))return false;
+  return !f.route||[...g.shown].some(i=>sourceFits(g.sources[i],g.routes[i],f.route));
+ }
+ function profileLabel(p){
+  const device=hwLabels[p.device]||p.device;
+  const shared=['gb10','metal','strix'].includes(p.device);
+  const unit=p.device==='cpu'?' RAM':shared?' unified':'';
+  return (p.count>1?p.count+' × ':'')+device+' · '+p.memory+' GB'+unit+(p.host?' · '+p.host+' GB host RAM':'');
+ }
+ function updateFilters(f){
+  const cards=graphics.has(f.chip);
+  const models=!['reference','papers','learning'].includes(category);
+  $('chip-field').hidden=!models;
+  $('memory-field').hidden=!models||!f.chip||f.chip==='vulkan';
+  $('memory-label').textContent=cards?'Memory per card':f.chip==='cpu'?'RAM':'Unified memory';
+  $('cards-field').hidden=$('host-field').hidden=!models||!cards;
+  $('filter-hint').textContent=!f.chip&&!f.route?'Filters leave your selection unchanged.':
+   f.chip==='vulkan'?'Vulkan tools only. No model recipes specify Vulkan. Your selection stays the same.':
+   (f.chip?'Estimates for one setup on a selected OS. '+(cards?'Memory is per card. Host RAM limits apply where specified. ':''):'')+
+   (f.route?'A source may cover part of a collection. ':'')+'Filters leave your selection unchanged.';
+ }
+ const needs=(m,os)=>[...new Set([...m.needs,...os.flatMap(k=>m.bySystem?.[k]||[])])];
  function compatibility(gs){
-  const ids=new Set(gs.map(g=>g.id)),missing=new Set(),notes=[];
-  let models=0,incomplete=0,otherOS=0,extra=0;
+  const ids=new Set(gs.map(g=>g.id)),missing=new Set();
+  let incomplete=0,otherOS=0,extra=0;
   for(const g of gs)for(const m of annotated(g)){
-   models++;
-   const label=g.sources[m.source].name,setup=setups.get(label);
-   const targets=setup?['linux']:m.systems;
-   const matches=systems.some(os=>targets.includes(os)&&m.needs.every(id=>map.get(id).variants.some(v=>!v.systems.length||v.systems.includes(os))));
-   const gap=matches?m.needs.filter(id=>!ids.has(id)):[];
-   const lines=[];
-   if(setup)lines.push(setup.hardware,setup.engine,setup.note);
-   if(!matches){
-    otherOS++;
-    if(!setup)lines.push(m.hardware,m.engine+' · '+targets.map(k=>platforms[k]).join(' or '));
-    lines.push('This setup uses software for a system outside your selection.');
-   }else if(gap.length){
+   const compatible=systems.filter(os=>m.systems.includes(os)&&needs(m,[os]).every(id=>map.get(id).variants.some(v=>!v.systems.length||v.systems.includes(os))));
+   if(!compatible.length){otherOS++;continue}
+   const gap=needs(m,compatible).filter(id=>!ids.has(id));
+   if(gap.length){
     incomplete++;
-    lines.push('Add '+gap.map(id=>map.get(id).title).join(' and ')+'.');
     for(const id of gap)missing.add(id);
    }
-   if(matches&&setup?.extra)extra++;
-   if(lines.length)notes.push({label,lines});
+   if(m.status==='external')extra++;
   }
   const warnings=[];
-  if(incomplete)warnings.push(incomplete+' missing software');
-  if(extra)warnings.push(extra+(extra===1?' model needs':' models need')+' extra software');
+  if(incomplete)warnings.push(incomplete+(incomplete===1?' model needs':' models need')+' companion tools');
+  if(extra)warnings.push(extra+(extra===1?' model needs':' models need')+' a separate container');
   if(otherOS)warnings.push(otherOS+(otherOS===1?' model uses':' models use')+' another system');
-  return {models,missing,notes,warnings};
+  return {incomplete,missing,warnings,otherOS,extra};
  }
  function updateCompatibility(gs){
   const audit=compatibility(gs);
-  $('compatibility').hidden=!audit.models;
-  $('compat-summary').textContent=['Setup guide for '+number(audit.models)+(audit.models===1?' model':' models'),...audit.warnings].join(' · ');
-  $('compat-message').textContent=audit.notes.length?'Suggested hardware and software for these checkpoints. Save any extra packages you need before going offline.':'Open a model below to see its hardware and software requirements.';
   const tools=[...audit.missing].map(id=>map.get(id));
+  $('compatibility').hidden=!tools.length;
+  $('compat-summary').textContent=tools.length?'Missing software for '+audit.incomplete+(audit.incomplete===1?' model':' models'):'';
   $('add-tools').hidden=!tools.length;
-  $('add-tools').textContent='Add missing software · '+bytes(total(tools));
+  $('add-tools').textContent='Add tools · '+bytes(total(tools));
   $('add-tools').onclick=()=>{
    for(const tool of tools)selected.add(tool.id);
    render();summary();
-   $('compat-summary').focus({preventScroll:true});
+   $('query').focus({preventScroll:true});tip('Companion tools added');
   };
-  $('compat-list').replaceChildren(...audit.notes.flatMap(({label,lines})=>{
-   const desc=el('dd');
-   desc.append(...lines.map(line=>el('p','',line)));
-   return [el('dt','',label),desc];
-  }));
+ }
+ function copyButton(label,value){
+  return button(label,'text copy-value',async()=>{
+   try{await navigator.clipboard.writeText(value);tip('Copied to clipboard')}
+   catch{window.prompt('Copy this value',value)}
+  });
  }
  function addServing(panel,m,g){
-  const suggestion=setups.get(g.sources[m.source].name);
-  if(suggestion)m={...m,...suggestion,systems:['linux'],status:suggestion.extra?'extra':'documented'};
-  const labels={extra:'Save extra software first',documented:'Documented pairing',trial:'Linux x64 CPU trial',candidate:'Suggested pairing'};
   const row=el('div','serving-note');
-  const matches=m.systems.some(os=>systems.includes(os));
-  row.append(el('strong','',m.engine+' · '+(matches?labels[m.status]:'Uses another system')),el('p','',m.hardware),el('p','',m.note));
-  const need=el('span','',m.systems.map(os=>platforms[os]).join(' / ')+' · '+m.needs.map(id=>map.get(id).title).join(' + '));
-  row.append(need);
-  if(!offline){
-   const params=new URLSearchParams({template:'hardware.yml',version:release.version+' ('+edition+')',collection:g.id+' · '+g.sources[m.source].name});
-   row.append(external('Share a hardware result','https://github.com/v-e-r-n-e/sovereign/issues/new?'+params));
-  }
+  const f=reading(),profiles=matchingProfiles(g,m,f);
+  const target=(offline?'setups.html':'/setups/')+'#'+g.id+'-'+m.source;
+  const link=el('a','setup-link','View setup');
+  link.href=target;link.setAttribute('aria-label','View setup for '+g.sources[m.source].name);
+  link.append(icon('arrow'));
+  const prefix=(f.chip||f.route)&&!profiles.length?'Also included · ':'';
+  const profile=profiles[0]||m.profiles[0];
+  row.append(el('span','',prefix+profileLabel(profile)+(m.profiles.length>1?' and other options':'')),link);
   panel.append(row);
+ }
+ function magnet(t){
+  return 'magnet:?xt=urn:btih:'+t.v1+(t.v2?'&xt=urn:btmh:1220'+t.v2:'')+'&dn='+encodeURIComponent(t.name);
+ }
+ const peerNote='A torrent client can expose your IP address and upload to peers. Check the license and file selection before starting.';
+ function addRoutes(panel,g,i,s){
+  const info=g.routes[i],torrents=s.torrents||[];
+  if(!info.mirrors&&!info.ipfs&&!torrents.length)return;
+  const area=el('details','source-routes');
+  const provider=s.url.startsWith('https://huggingface.co/')?'ModelScope':'HTTPS mirror';
+  const labels=[];
+  if(info.mirrors)labels.push(provider+' '+number(info.mirrors)+'/'+number(info.count));
+  if(torrents.length)labels.push(torrents.length===1?'1 torrent':torrents.length+' torrents');
+  if(info.ipfs)labels.push('IPFS '+number(info.ipfs)+'/'+number(info.count));
+  area.append(el('summary','',labels.join(' · ')));
+  if(info.mirrors){
+   const gap=info.count-info.mirrors;
+   const status=gap?number(gap)+(gap===1?' file needs':' files need')+' another source ('+bytes(info.bytes-info.mirrorBytes)+').':'Every file has a matching mirror.';
+   area.append(el('p','',provider+' covers '+bytes(info.mirrorBytes)+' of '+bytes(info.bytes)+'. '+status+' The downloader checks SHA-256 whichever source it uses.'));
+   area.append(el('p','',provider==='ModelScope'?'Run plan --no-hf to find gaps or fetch --prefer-mirrors to try mirrors first.':'Use fetch --prefer-mirrors to try alternate HTTPS links first.'));
+  }
+  if(info.ipfs)area.append(el('p','',number(info.ipfs)+(info.ipfs===1?' file has an IPFS identifier.':' files have IPFS identifiers.')+' Use the file list to copy a CID. Public gateways and peers can see requests.'));
+  if(info.mirrors||info.ipfs)area.append(button('View file sources','text',()=>browseFiles(g)));
+  if(torrents.length){
+   area.append(el('p','peer-note',peerNote));
+   for(const t of torrents){
+    const route=el('div','torrent');
+    const extras=t.files-info.count;
+    route.append(el('strong','',providers[t.provider]+' · '+bytes(t.bytes)+' total'),
+     el('p','',number(info.count)+' of '+number(t.files)+' files in the plan · '+bytes(info.bytes)+(extras?'. Skip '+number(extras)+(extras===1?' extra file.':' extra files.'):' selected.')),
+     el('code','',t.v1),copyButton('Copy magnet',magnet(t)));
+    if(t.url)route.append(external('OpenFace .torrent',t.url));
+    area.append(route);
+   }
+   area.append(el('p','', 'Use your own client, then run soverne import --from DIR on the completed folder. Soverne never starts a torrent or seeds files.'));
+  }
+  const chosen=$('route').value;
+  area.open=!!chosen&&sourceFits(s,info,chosen);
+  panel.append(area);
+ }
+ function planSourceInfo(gs){
+  const links=new Map();
+  let gap=0,bytesMissing=0;
+  for(const g of gs){
+   for(const i of g.shown){
+    const s=g.sources[i],r=g.routes[i];
+    for(const t of s.torrents||[])links.set(t.v1,magnet(t));
+    if(s.url.startsWith('https://huggingface.co/')){
+     gap+=r.count-r.mirrors;bytesMissing+=r.bytes-r.mirrorBytes;
+    }
+   }
+  }
+  return {links:[...links.values()],gap,bytesMissing};
  }
  const el=(tag,cl='',value='')=>{const node=document.createElement(tag);if(cl)node.className=cl;if(value)node.textContent=value;return node};
  const icon=id=>{const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('class','ic');svg.setAttribute('aria-hidden','true');const ref=document.createElementNS(svg.namespaceURI,'use');ref.setAttribute('href','#'+id);svg.append(ref);return svg};
@@ -175,6 +257,7 @@
  const changed=()=>systems.length!==targets.length||groups.some(g=>(g.tier<=tier)!==selected.has(g.id));
  const planText=(arr,wanted)=>JSON.stringify({format:1,catalog:sha256,groups:arr.map(g=>g.id),...(wanted.length===targets.length?{}:{systems:wanted})},null,2)+'\n';
  function tip(text){
+  restored=false;
   clearTimeout(shareTimeout);
   $('toast').hidden=false;$('toast').textContent=text;
   shareTimeout=setTimeout(()=>$('toast').hidden=true,4000);
@@ -187,21 +270,23 @@
   $('duration').textContent=d?number(d)+'d '+h+'h':h?h+'h '+m+'m':m+' min';
  }
  function summary(){
+  if(restored){restored=false;clearTimeout(shareTimeout);$('toast').hidden=true}
   const gs=planned(),amount=total(gs),capacity=sizes[tier]*1e12;
   const rest=capacity-amount;
   const counts={};for(const g of gs)counts[g.section]=(counts[g.section]||0)+g.bytes;
   $('planned').textContent=bytes(amount);
+  $('send-plan').disabled=$('share').disabled=!amount;
   $('changed').hidden=!changed();
   $('preset-explain').textContent=changed()
    ?number(gs.length)+' of '+number(groups.filter(g=>g.count).length)+' collections selected for this drive.'
    :briefs[tier];
   all('[data-cap]').forEach(n=>n.textContent=sizes[tier]+' TB');
   $('sum').textContent=bytes(amount);
-  $('sum2').textContent=rest<0?'Over by '+bytes(-rest):bytes(rest)+' free';
+  $('sum2').textContent=rest<0?'Over by '+bytes(-rest):bytes(rest)+' left in plan';
   $('budget-note').hidden=rest>=capacity*.02&&amount>0;
   $('budget-note').textContent=amount===0?'Choose at least one collection, or reset this drive size.':rest<0?'Over capacity by '+bytes(-rest)+'. Remove collections or choose a larger drive.':'Leave room for formatting, updates and local indexes. This selection nearly fills the drive.';
   all('[data-build]').forEach(b=>b.disabled=!amount);
-  $('space-left').textContent=rest<0?bytes(-rest)+' over capacity':bytes(rest)+' free on this drive';
+  $('space-left').textContent=rest<0?bytes(-rest)+' over capacity':bytes(rest)+' left in this plan';
   all('#filters button').forEach(btn=>{
    const k=btn.dataset.key;
    const n=k?gs.filter(g=>g.section===k).length:gs.length;
@@ -219,7 +304,7 @@
   $('drive').src=(offline?'':'/')+'drive-'+sizes[tier]+'.webp';
   selected.clear();
   for(const g of groups)if(custom?custom.has(g.id):g.tier<=tier)selected.add(g.id);
-  category='';$('hardware').value='';$('query').value='';$('selected-only').checked=false;expanded.clear();visible=12;
+  category='';resetFilterFields();$('query').value='';$('selected-only').checked=false;expanded.clear();visible=12;
   render();summary();
  }
  function filterMenu(open){
@@ -230,7 +315,7 @@
    $('filter-menu').focus({preventScroll:true});
   }
   filterMenu(false);
-  category=k;$('hardware').value='';$('query').value='';$('selected-only').checked=false;visible=12;
+  category=k;resetFilterFields();$('query').value='';$('selected-only').checked=false;visible=12;
   render();summary();
  }
  function initFilters(){
@@ -242,10 +327,9 @@
   }
  }
  function render(){
-  document.querySelector('.hardware-line').hidden=['reference','papers'].includes(category);
-  const hardware=$('hardware').value;
+  const filter=reading();updateFilters(filter);
   const terms=normalized($('query').value.trim()).split(/\s+/).filter(Boolean);
-  results=groups.filter(g=>g.count&&(!hardware||g.tags.includes('hardware:'+hardware))&&(!category||g.section===category)&&(!$('selected-only').checked||selected.has(g.id))&&terms.every(w=>index.get(g.id).includes(w)));
+  results=groups.filter(g=>g.count&&fits(g,filter)&&(!category||g.section===category)&&(!$('selected-only').checked||selected.has(g.id))&&terms.every(w=>index.get(g.id).includes(w)));
   const note=categories.find(k=>k[0]===category)?.[2]||'';
   $('scope-note').hidden=!note;$('scope-note').textContent=note;
   $('groups').replaceChildren(...results.slice(0,visible).map(makeRow));
@@ -267,6 +351,13 @@
   select.append(box,icon('check'));
   const show=button('','expand');
   const main=el('span');main.append(el('strong','',g.title),el('span','desc',g.note));
+  const f=reading(),entries=annotated(g);
+  if(entries.length&&(f.chip||f.route)){
+   const matches=entries.filter(m=>matchingProfiles(g,m,f).length);
+   const profile=matchingProfiles(g,matches[0],f)[0];
+   const text=entries.length>1?matches.length+' of '+entries.length+' models match · saves the whole collection':f.chip?profileLabel(profile):'';
+   if(text)main.append(el('span','fit-info',text));
+  }
   show.append(main,el('span','size',bytes(g.bytes)),icon('chev'));
   show.setAttribute('aria-controls','detail-'+g.id);
   const head=el('div','row-top');head.append(select,show);
@@ -279,8 +370,8 @@
     panel.append(el('p','',g.use));
     for(const [i,s] of g.sources.entries()){
      if(!g.shown.has(i))continue;
-     const line=el('div','source-line');line.append(external(s.name,s.url),el('span','',s.rights));
-     panel.append(line);
+     const line=el('div','source-line');line.append(external(s.name,s.url),el('span','',bytes(g.routes[i].bytes)+' · '+s.rights));
+     panel.append(line);addRoutes(panel,g,i,s);
      for(const m of annotated(g))if(m.source===i)addServing(panel,m,g);
     }
     const tags=el('details','group-tags');
@@ -302,13 +393,19 @@
  }
  function refreshBottom(){
   const here=$('collections').getBoundingClientRect();
-  const main=document.querySelector('.cta [data-build]').getBoundingClientRect();
+  const main=document.querySelector('.cta').getBoundingClientRect();
   $('bottom').hidden=main.bottom>=main.height/2||here.bottom<90||!!document.querySelector('dialog[open]');
  }
- async function share(){
-  const u=new URL(offline?'https://sovereign.verne.sh/':location.origin+'/');
+ async function share(native=false,isTrial=false){
+  const u=new URL(offline||location.hostname==='sovereign.verne.sh'?'https://so.verne.sh/':location.origin+'/');
   const part=new URLSearchParams({size:names[tier].replace(' ','-')});
-  if(changed()){
+  if(isTrial){
+   if(systems.length===targets.length)u.hash='trial';
+   else{
+    part.set('size','large');part.set('pick',trial.map(g=>g.id).join(','));
+    part.set('systems',systems.join(','));part.set('edition',edition);
+   }
+  }else if(changed()){
    const out=groups.filter(g=>!selected.has(g.id));
    const inc=groups.filter(g=>selected.has(g.id));
    if(out.length<inc.length)part.set('omit',out.map(g=>g.id).join(','));
@@ -316,19 +413,23 @@
    part.set('edition',edition);
    if(systems.length!==targets.length)part.set('systems',systems.join(','));
   }
-  u.hash=part.toString().replaceAll('%2C',',');
-  try{await navigator.clipboard.writeText(u.href);tip('Plan link copied')}catch{window.prompt('Copy your plan link',u.href)}
+  if(!u.hash)u.hash=part.toString().replaceAll('%2C',',');
+  if(native===true&&navigator.share){
+   try{await navigator.share({title:isTrial?'Soverne trial':'Soverne · '+sizes[tier]+' TB plan',url:u.href});return}
+   catch(err){if(err.name==='AbortError')return}
+  }
+  try{await navigator.clipboard.writeText(u.href);tip(native===true?'Link copied. Open it on your computer.':'Plan link copied')}catch{window.prompt('Copy your plan link',u.href)}
  }
  function loadHash(){
   const q=new URLSearchParams(location.hash.slice(1));
   const size=q.get('size')||new URLSearchParams(location.search).get('size')||'';
   const t=names.indexOf(size.replace('-',' '));
-  let wanted,platformsWanted=targets;
+  let wanted,platformsWanted=targets,valid=true;
   if(q.has('pick')||q.has('omit')||q.has('systems')){
    const set=new Set((q.get('pick')??q.get('omit')??'').split(',').filter(Boolean));
    const os=q.has('systems')?q.get('systems').split(','):targets;
    if(q.get('edition')!==edition||Array.from(set).some(x=>!map.has(x))||os.some(x=>!targets.includes(x))||os.length!==new Set(os).size||q.has('pick')&&q.has('omit')){
-    tip('This shared plan uses a different catalog. Showing the standard preset.')
+    valid=false;tip('This shared plan uses a different catalog. Showing the standard preset.')
    }else{
     if(q.has('pick')||q.has('omit'))wanted=q.has('pick')?set:new Set(groups.filter(g=>!set.has(g.id)).map(g=>g.id));
     platformsWanted=os;
@@ -336,6 +437,7 @@
   }
   targetSystems(platformsWanted);
   applyTier(t>0?t:3,wanted);
+  if(valid&&q.has('size')&&t>0){tip('Plan restored · '+bytes(total(planned())));restored=true}
  }
  let full=null;
  async function details(){
@@ -348,26 +450,33 @@
   }).catch(e=>{full=null;throw e});
   return full;
  }
- async function browseFiles(g){
-  const dialog=$('files');
-  currentFiles=g.id;$('file-title').textContent=g.title;$('file-search').value='';
-  $('file-rows').replaceChildren();$('next-files').hidden=true;
-  $('file-count').textContent='Checking catalog…';
-  dialog.showModal();dialog.scrollTop=0;refreshBottom();
+ function browseFiles(g){
+  $('file-title').textContent=g.title;
+  $('files').showModal();$('files').scrollTop=0;refreshBottom();
+  displayFiles([g],'file');
+ }
+ async function displayFiles(chosen,prefix){
+  const key=currentFiles={},search=$(prefix+'-search'),rows=$(prefix+'-rows'),next=$('next-'+(prefix==='file'?'files':'review')),note=$(prefix+'-count');
+  search.value='';search.oninput=null;
+  rows.replaceChildren();next.hidden=true;
+  note.textContent='Checking catalog…';
   try{
    const data=await details();
-   if(currentFiles!==g.id)return;
-   const files=data.get(g.id).files.filter(f=>matchesOS(f));
+   if(currentFiles!==key)return;
+   const files=chosen.flatMap(g=>{
+    const entry=data.get(g.id);
+    return entry.files.filter(f=>matchesOS(f)).map(f=>({f,source:entry.sources[f.source],hasMirror:g.tags.includes('source:modelscope')}));
+   });
    let limit=40;
    function renderFiles(){
-    const q=normalized($('file-search').value).trim().split(/\s+/).filter(Boolean);
-    const found=files.filter(f=>{
-     const text=normalized([f.path,f.name||'',...f.tags,...lockNames(f)].join(' '));
+    const q=normalized(search.value).trim().split(/\s+/).filter(Boolean);
+    const found=q.length?files.filter(({f,source})=>{
+     const text=normalized([f.path,f.url,source.name,f.name||'',...f.tags,...lockNames(f),f.sha256,f.cid||'',...(f.mirrors||[])].join(' '));
      return q.every(t=>text.includes(t));
-    });
-    $('file-count').textContent=number(found.length)+' of '+number(files.length)+(files.length===1?' file · ':' files · ')+bytes(found.reduce((n,f)=>n+f.size,0));
-    $('file-rows').replaceChildren();
-    for(const f of found.slice(0,limit)){
+    }):files;
+    note.textContent=number(found.length)+' of '+number(files.length)+(files.length===1?' file · ':' files · ')+bytes(found.reduce((n,{f})=>n+f.size,0));
+    rows.replaceChildren();
+    for(const {f,source,hasMirror} of found.slice(0,limit)){
      const item=el('div','file-row'),top=el('div','file-top');
      top.append(el('strong','',f.path),el('span','',bytes(f.size)));
      const hash=el('div','file-hash');hash.append(el('code','',f.sha256));
@@ -375,7 +484,10 @@
      const copy=button('Copy SHA-256','',async()=>{
       try{await navigator.clipboard.writeText(f.sha256);copy.textContent='Copied'}catch{copy.textContent='Select the hash above'}
      });
-     actions.append(external('Download '+bytes(f.size),f.url),copy);
+     actions.append(external(new URL(f.url).hostname,f.url),copyButton('Copy link',f.url),copy);
+     for(const mirror of f.mirrors||[])actions.append(external('Mirror · '+new URL(mirror).hostname,mirror));
+     if(f.cid)actions.append(copyButton('Copy IPFS CID',f.cid));
+     if(hasMirror&&!f.mirrors?.length)hash.append(el('span','missing-mirror','Publisher only on HTTPS'));
      if(!offline){
       // Pass the public catalog path only. A local drive and plan stay private.
       const params=new URLSearchParams({
@@ -383,18 +495,23 @@
        version:release.version+' ('+edition+')',
        collection:f.path
       });
-      const report=external('Report a problem','https://github.com/v-e-r-n-e/sovereign/issues/new?'+params);
+      const report=external('Report a problem','https://github.com/v-e-r-n-e/soverne/issues/new?'+params);
       report.className='report';
       actions.append(report);
      }
-     item.append(top,el('p','asset-tags',[...f.tags,...lockNames(f)].join(' · ')),hash,actions);$('file-rows').append(item);
+     if(prefix==='review'){
+      const info=el('details','file-info');
+      info.append(el('summary','','File details'),el('p','asset-tags',source.name+' · '+source.rights),el('code','file-url',f.url),hash);
+      item.append(top,actions,info);
+     }else item.append(top,el('p','asset-tags',[...f.tags,...lockNames(f)].join(' · ')),hash,actions);
+     rows.append(item);
     }
-    $('next-files').hidden=found.length<=limit;
+    next.hidden=found.length<=limit;
    }
-   $('file-search').oninput=()=>{limit=40;renderFiles()};
-   $('next-files').onclick=()=>{limit+=40;renderFiles()};
+   search.oninput=()=>{limit=40;renderFiles()};
+   next.onclick=()=>{limit+=40;renderFiles()};
    renderFiles();
-  }catch(err){$('file-count').textContent=err.message}
+  }catch(err){if(currentFiles===key)note.textContent=err.message}
  }
 
 function initPlatform(){
@@ -404,26 +521,52 @@ function initPlatform(){
   $('os').add(new Option('Choose a computer…',''));
   for(const b of release.binaries)$('os').add(new Option(b.label,b.id));
   $('os').value=suggested;
+  if(mobile&&!offline){
+   onPhone=true;
+   document.body.classList.add('on-phone');
+   $('share').className='primary';
+   $('share').setAttribute('aria-label','Send this plan to a computer');
+   $('share').querySelector('span').textContent='Send to computer';
+   const quick=document.querySelector('.bottom [data-build]');
+   quick.className='quiet';
+   quick.setAttribute('aria-label','Review files');
+   quick.replaceChildren(icon('glass'));
+   $('send-plan').hidden=$('send-note').hidden=false;
+   $('download-note').hidden=true;
+   $('send-plan').onclick=()=>share(true);
+   $('phone-review').onclick=()=>showBundle(false);
+  }
+  if(offline)$('download-note').hidden=true;
   currentOS=/Android/i.test(ua)?'android':suggested.split('-')[0].replace('darwin','macos');
  }
- const buildInfo=()=>release[$('flavor').value].find(b=>b.id===$('os').value);
+ function showLaunch(b,name){
+  const win=b.id.startsWith('windows');
+  const launch=$('launch');
+  launch.textContent=win?'After verifying the download, double-click the .exe file or run it from PowerShell in its folder.':'After verifying the download, open a terminal in its folder and run this command.';
+  const cmd=win?'.\\'+name:'chmod +x ./'+name+' && ./'+name;
+  launch.append(el('pre','',cmd),copyButton('Copy command',cmd));
+ }
+ const buildInfo=()=>release.binaries.find(b=>b.id===$('os').value);
  function updateOS(){
   const b=buildInfo();
   $('post').hidden=true;$('action-result').textContent='';
   $('download').disabled=!b;
-  $('flavor-tip').textContent=$('flavor').value==='compact'?'Both builds resume, verify, back up and restore. Compact uses the system copy of curl. Full adds paper search and export.':'Includes its own HTTPS client and offline paper reader. Same checkpoint and backup tools.';
+  $('download').querySelector('use').setAttribute('href',onPhone&&!b?'#link':'#down');
   $('download').querySelector('span').textContent=b?'Download ZIP · '+bytes(b.size):'Download ZIP';
-  $('release-hash').textContent=b?'SHA-256 of the program inside the ZIP\n'+b.digest:'';
-  $('os-tip').textContent=!b?'Use a desktop or laptop to run the builder. You can save a plan on mobile.':b.id==='darwin-amd64'?'For Intel Macs. The included llama.cpp Mac runtime is Apple silicon only. Test an Intel-compatible runtime separately.':b.id==='darwin-arm64'?'For Macs with an Apple chip. Check About This Mac. The program is unsigned and macOS may block it.':b.id.startsWith('windows')?'For Windows. Check System type in Settings → System → About. Windows may flag unsigned programs.':'For a 64-bit Linux system. Check your architecture with uname -m.';
-  $('launch').textContent=b?.id.startsWith('windows')?'Open PowerShell in that folder and run the program.':'Open a terminal in that folder and run the program.';
-  $('launch').append(el('pre','',b?.id.startsWith('windows')?'.\\sovereign.exe':'./sovereign'));
+  $('release-hash').textContent=b?'Program SHA-256\n'+b.sha256:'';
+  $('os-tip').textContent=!b?'Use a desktop or laptop to run Soverne. You can save a plan on mobile.':b.id==='darwin-amd64'?'For Intel Macs. The included llama.cpp Mac runtime is Apple silicon only. Test an Intel-compatible runtime separately.':b.id==='darwin-arm64'?'For Macs with an Apple chip. Check About This Mac. macOS may block unsigned programs.':b.id.startsWith('windows')?'For Windows. Check System type in Settings → System → About. Windows may flag unsigned programs.':'For a 64-bit Linux system. Check your architecture with uname -m.';
+  if(onPhone&&!b){
+   $('download').disabled=false;
+   $('download').querySelector('span').textContent='Send to computer';
+   $('os-tip').textContent='Open the link on a computer. To save the program here, choose the computer that will run it.';
+  }
   if(offline){
    $('download').disabled=false;
    $('download').querySelector('span').textContent='Save plan JSON';
-   $('os-tip').textContent='Find your platform ZIP in the release folder of this recovery pack.';
+   $('os-tip').textContent='Find your program in the release folder of the recovery pack.';
    if(b){
-    const link=el('a','','Open '+b.label+' ZIP');
-    link.href='release/'+b.url.split('/').pop();link.download='';
+    const link=el('a','','Save Soverne for '+b.label);
+    link.href='release/'+b.url.split('/').pop();link.download=b.id.startsWith('windows')?'soverne.exe':'soverne';
     $('os-tip').append(' ',link);
    }
   }
@@ -433,77 +576,109 @@ function initPlatform(){
   const gs=isTrial?trial:planned();
   if(!gs.length)return;
   const id=isTrial?'trial':changed()?'custom':names[tier].replace(' ','-');
-  activePlan={groups:gs,id,systems:systems.slice()};
-  $('flavor').value=isTrial?'binaries':'compact';
+  const alt=planSourceInfo(gs);
+  activePlan={groups:gs,id,systems:systems.slice(),magnets:alt.links};
+  $('alternate-info').textContent=alt.gap?number(alt.gap)+(alt.gap===1?' file has':' files have')+' no HTTPS route outside Hugging Face ('+bytes(alt.bytesMissing)+'). Run plan --no-hf to review availability.':'Every selected file has a listed HTTPS route outside Hugging Face. Use fetch --no-hf to skip Hub hosts.';
+  $('magnet-action').hidden=$('peer-hint').hidden=!alt.links.length;
+  $('peer-hint').textContent=peerNote+' A torrent may include extra files.';
+  document.querySelector('[data-export="magnets"]').textContent='Save '+number(alt.links.length)+(alt.links.length===1?' magnet link':' magnet links');
   const audit=compatibility(gs);
-  $('bundle-targets').textContent='Saving software for '+systems.map(k=>platforms[k]).join(', ');
+  $('bundle-targets').textContent='Software targets · '+systems.map(k=>platforms[k]).join(', ');
   $('bundle-warning').hidden=!audit.warnings.length;
-  const setupLink=button('View setup guide','text',()=>{
-   $('bundle').close();
-   $('compatibility').open=true;
-   $('compat-summary').focus();
-   $('compatibility').scrollIntoView({block:'start'});
-  });
+  const setupLink=el('a','','View setups');
+  setupLink.href=offline?'setups.html':'/setups/';
+  if(audit.extra&&!audit.otherOS&&!audit.incomplete)setupLink.href+='#ergo-0';
+  setupLink.target='_blank';setupLink.rel='noopener';
   $('bundle-warning').replaceChildren(...(audit.warnings.length?[audit.warnings.join(' · ')+' ',setupLink]:[]));
   $('bundle-mode').textContent=isTrial?'Small trial':sizes[tier]+' TB drive'+(changed()?' (custom)':'');
-  $('bundle-title').textContent=isTrial?'Try the library':'Get downloader';
+  $('bundle-title').textContent=isTrial?'Trial files':'Your download list';
   const over=total(gs)>sizes[tier]*1e12;
-  $('bundle-info').textContent=isTrial?'Try Qwen, a Python manual and sample papers. The ZIP holds your downloader and plan.':over?'This selection exceeds the drive size. Reduce it or use a larger drive. The ZIP contains only the builder and your plan.':'The ZIP holds your downloader and plan. File transfers start after you confirm on your computer.';
+  $('bundle-info').textContent=isTrial?'Open a publisher link below to get a file, or save the list for later.':over?'This selection exceeds the drive size. Reduce it or use a larger drive.':'Open a publisher link to get one file, or save the full list as plain text. No app required.';
   if(isTrial&&systems.length===1&&systems[0]==='android')$('bundle-info').textContent='Data only. Use a desktop computer to download. For Android readers and GGUF apps choose a custom plan.';
   if(offline){
    $('bundle-title').textContent='Save this plan';
-   $('bundle-info').textContent='Extract the matching program ZIP from the release folder. Put sovereign-plan.json next to the program. New library files still require access to their publishers.';
+   $('bundle-info').textContent='Copy the program for your computer from the release folder. Put soverne-plan.json next to the program. New library files still require access to their publishers.';
   }
   $('bundle-total').textContent=bytes(total(gs));
   $('bundle-count').textContent=number(gs.length);$('bundle-files').textContent=number(count(gs));
+  for(const id of ['list-result','meta-result','export-result'])$(id).textContent='';
+  $('bulk').open=$('native').open=offline;
+  $('bulk').querySelector('summary').textContent=offline?'Use the recovery pack':'Download in bulk';
+  $('native').querySelector('summary').textContent=offline?'Save a local plan':'Optional Soverne downloader';
+  $('native').querySelector('p').hidden=offline;
+  $('share-review').querySelector('span').textContent=onPhone?'Send to computer':'Share plan';
+  $('share-review').onclick=()=>share(onPhone,isTrial);
+  $('bundle').querySelector('.extras').open=false;
+  displayFiles(gs,'review');
   updateOS();
   $('bundle').showModal();$('bundle').scrollTop=0;refreshBottom();
  }
- async function downloadZip(){
+ async function downloadProgram(){
   const plan=activePlan,b=buildInfo();
   if(offline&&plan){
-   pack.save('sovereign-plan.json',planText(plan.groups,plan.systems),'application/json');
-   $('action-result').textContent='Save the plan next to the extracted program.';return;
+   pack.save('soverne-plan.json',planText(plan.groups,plan.systems),'application/json');
+   $('action-result').textContent='Save the plan next to the program.';return;
   }
+  if(onPhone&&!b&&plan){await share(true,plan.id==='trial');return}
   if(!b||!plan)return;
   const token=++dialogGeneration;
-  $('download').disabled=true;$('os').disabled=true;$('flavor').disabled=true;
-  $('action-result').textContent='Downloading and checking the builder…';
+  $('download').disabled=true;$('os').disabled=true;
+  $('action-result').textContent='Checking the downloader…';
   try{
    const base=await pack.fetchChecked(b.url,b.sha256);
    if(token!==dialogGeneration)return;
-   const result=pack.build(base,planText(plan.groups,plan.systems));
-   pack.save('sovereign-'+plan.id+'-'+($('flavor').value==='compact'?'compact-':'')+b.id+'.zip',result);
-   $('action-result').textContent='Builder checksum verified. Check your downloads for the ZIP.';
+   const win=b.id.startsWith('windows');
+   const zip=pack.bundle(base,win,planText(plan.groups,plan.systems));
+   pack.save('soverne-'+plan.id+'-'+b.id+'.zip',zip);
+   showLaunch(b,win?'soverne.exe':'soverne');
+   $('action-result').textContent='Program checksum verified. Your ZIP includes the selected plan.';
    $('post').hidden=false;
    $('download').querySelector('span').textContent='Download again';
    $('post').scrollIntoView({block:'nearest'});
   }catch(err){$('action-result').textContent=err.message}
-  finally{if(token===dialogGeneration){$('download').disabled=false;$('os').disabled=false;$('flavor').disabled=false}}
+  finally{if(token===dialogGeneration){$('download').disabled=false;$('os').disabled=false}}
  }
  async function exportPlan(type){
   const plan=activePlan;if(!plan)return;
-  if(type==='plan'){
-   pack.save('sovereign-plan.json',planText(plan.groups,plan.systems),'application/json');
+  if(type==='magnets'){
+   if(plan.magnets.length)pack.save('soverne-'+plan.id+'-magnets.txt',plan.magnets.join('\n')+'\n','text/plain');
    return;
   }
-  $('action-result').textContent='Checking the file list…';
+  if(type==='plan'){
+   pack.save('soverne-plan.json',planText(plan.groups,plan.systems),'application/json');
+   return;
+  }
+  const result=$(type==='links'?'list-result':type==='meta4'?'meta-result':'export-result');
+  result.textContent='Checking the file list…';
   try{
    const data=await details();
    if(plan!==activePlan)return;
-   const csv=type==='csv',out=csv?['path,bytes,sha256,url,source,revision,rights,tags,environments\r\n']:[];
+   if(type==='links'||type==='meta4'){
+    const files=plan.groups.flatMap(g=>data.get(g.id).files.filter(f=>matchesOS(f,plan.systems)));
+    if(files.length!==count(plan.groups)||files.reduce((n,f)=>n+f.size,0)!==total(plan.groups))throw new Error('Selection differs from the catalog.');
+    const base='soverne-'+plan.id;
+    if(type==='links'){
+     pack.save(base+'-links.txt',files.map(f=>f.url).join('\n')+'\n');
+     result.textContent=number(files.length)+(files.length===1?' link':' links')+' saved as text. No library files downloaded.';
+    }else{
+     pack.save(base+'.meta4',pack.metalink(files),'application/metalink4+xml');
+     result.textContent='List saved. Review '+bytes(total(plan.groups))+' and the destination in your download manager before starting.';
+    }
+    return;
+   }
+   const csv=type==='csv',out=csv?['path,bytes,sha256,url,source,revision,rights,tags,environments,mirrors,ipfs_cid,magnets\r\n']:[];
    const quote=v=>'"'+String(v).replaceAll('"','""')+'"';
    for(const group of plan.groups){
     const g=data.get(group.id);
     for(const f of g.files){
      if(!matchesOS(f,plan.systems))continue;
      const src=g.sources[f.source];
-     out.push(csv?[f.path,f.size,f.sha256,f.url,src.url,src.version,src.rights,f.tags.join(' '),lockNames(f,plan.systems).join(' ')].map(quote).join(',')+'\r\n':f.sha256+'  '+f.path+'\n');
+     out.push(csv?[f.path,f.size,f.sha256,f.url,src.url,src.version,src.rights,f.tags.join(' '),lockNames(f,plan.systems).join(' '),(f.mirrors||[]).join(' '),f.cid||'',(src.torrents||[]).map(magnet).join(' ')].map(quote).join(',')+'\r\n':f.sha256+'  '+f.path+'\n');
     }
    }
-   pack.save('sovereign-'+plan.id+(csv?'.csv':'.sha256'),out.join(''),csv?'text/csv;charset=utf-8':'text/plain');
-   $('action-result').textContent='File list ready. Check your downloads.';
-  }catch(e){$('action-result').textContent=e.message}
+   pack.save('soverne-'+plan.id+(csv?'.csv':'.sha256'),out.join(''),csv?'text/csv;charset=utf-8':'text/plain');
+   result.textContent='File list ready. Check your downloads.';
+  }catch(e){if(plan===activePlan)result.textContent=e.message}
  }
 
  all('input[name=target]').forEach(input=>input.onchange=()=>{
@@ -511,7 +686,7 @@ function initPlatform(){
   if(!wanted.length){input.checked=true;tip('Keep at least one operating system.');return}
   targetSystems(wanted);visible=12;render();summary();
  });
- $('hardware').onchange=()=>{visible=12;render()};
+ for(const id of filterFields)$(id).onchange=()=>filtersChanged(id);
  all('input[name=capacity]').forEach(i=>i.onchange=()=>applyTier(Number(i.value)));
  $('filter-menu').onclick=()=>filterMenu($('filter-menu').getAttribute('aria-expanded')!=='true');
  $('filters').addEventListener('keydown',event=>{
@@ -527,22 +702,30 @@ function initPlatform(){
  $('clear-search').onclick=()=>filterBy('');
  $('toggle-visible').onclick=()=>{
   const clear=results.every(g=>selected.has(g.id));
-  if(clear&&!category&&!$('hardware').value&&!$('query').value.trim())selected.clear();
+  if(clear&&!category&&!$('hardware').value&&!$('route').value&&!$('query').value.trim()&&!$('selected-only').checked)selected.clear();
   else results.forEach(g=>clear?selected.delete(g.id):selected.add(g.id));
   render();summary();
  };
  $('speed').oninput=duration;
- $('share').onclick=share;
+ $('share').onclick=()=>share(onPhone);
  all('[data-build]').forEach(b=>b.onclick=()=>showBundle(false));
  $('trial').onclick=()=>showBundle(true);
- $('os').onchange=$('flavor').onchange=updateOS;
- $('download').onclick=downloadZip;
+ $('os').onchange=updateOS;
+ $('download').onclick=downloadProgram;
  all('[data-export]').forEach(b=>b.onclick=()=>exportPlan(b.dataset.export));
  all('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.close).close());
  for(const d of all('dialog')){
   d.addEventListener('click',ev=>{if(ev.target===d){const b=d.getBoundingClientRect();if(ev.clientY<b.top||ev.clientX<b.left||ev.clientY>b.bottom||ev.clientX>b.right)d.close()}});
   d.addEventListener('close',()=>{
-   dialogGeneration++;activePlan=null;currentFiles=null;$('os').disabled=false;$('flavor').disabled=false;refreshBottom();
+   if(d.open)return;
+   if(d.id==='bundle'){
+    dialogGeneration++;activePlan=null;$('os').disabled=false;
+    $('review-rows').replaceChildren();$('review-search').oninput=$('next-review').onclick=null;
+   }else{
+    $('file-rows').replaceChildren();$('file-search').oninput=$('next-files').onclick=null;
+   }
+   if(!document.querySelector('dialog[open]'))currentFiles=null;
+   refreshBottom();
   });
  }
  window.addEventListener('scroll',refreshBottom,{passive:true});

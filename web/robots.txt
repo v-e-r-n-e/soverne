@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://sovereign.verne.sh/sitemap.xml
+Sitemap: https://so.verne.sh/sitemap.xml
 

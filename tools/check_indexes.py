@@ -29,7 +29,7 @@ def retrieve(f):
             try:
                 with urlopen(
                     Request(
-                        f["url"], headers={"User-Agent": "Sovereign/1.0 catalog index verification"}
+                        f["url"], headers={"User-Agent": "Soverne/1.0 catalog index verification"}
                     ),
                     timeout=50,
                 ) as r:

@@ -11,7 +11,18 @@
       "name": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF/tree/13fb94bfda8c8cf22497dc57b78f391a9acb426a",
-      "version": "13fb94bfda8c8cf22497dc57b78f391a9acb426a"
+      "version": "13fb94bfda8c8cf22497dc57b78f391a9acb426a",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "373a85e85c0e6a591dff7565785db8550edb9ef6",
+          "v2": "eeb63af20b85af7d7f45d054867be32c758ad593cff74dc8a446c8ebe648d0f1",
+          "name": "Qwen--Qwen2.5-Coder-7B-Instruct-GGUF@13fb94bfda8c",
+          "files": 29,
+          "bytes": 100439273324,
+          "url": "https://openface.co/api/v1/torrents/eeb63af20b85af7d7f45d054867be32c758ad593cff74dc8a446c8ebe648d0f1.torrent"
+        }
+      ]
     }
   ],
   "files": [
@@ -24,6 +35,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/709c81d71044be046c7ee142d7ed619dc85c9aff/LICENSE"
       ]
     },
     {
@@ -35,6 +49,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/709c81d71044be046c7ee142d7ed619dc85c9aff/README.md"
       ]
     },
     {
@@ -46,24 +63,47 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/709c81d71044be046c7ee142d7ed619dc85c9aff/qwen2.5-coder-7b-instruct-q4_k_m.gguf"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "llama.cpp",
+      "engine": "llama.cpp b13435",
+      "hardware": "CPU · 12 GB RAM · Linux or Windows x64/ARM64, Apple silicon macOS",
+      "status": "reviewed",
+      "note": "The selected Q4_K_M is one complete file. No split-file merge is needed.",
+      "needs": [
+        "runners"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "Allow 12 GB system or unified memory",
-      "status": "candidate",
-      "needs": [
-        "runners"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 12,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        }
       ],
-      "note": "Point llama-server at the GGUF and start with 2,048 tokens. Check the model card for its chat template."
+      "setup": "Extract runners/llama.cpp/llama-b13435-bin-ubuntu-x64.tar.gz under runners/llama.cpp/ for this example. On another target use its own archive, preserve all libraries, and adjust the executable path. Open local chat and give the model a short coding request. Keep the embedded Qwen2.5 Instruct template.",
+      "command": "(cd \"$LIB\" &&\n  ./runners/llama.cpp/llama-b13435/llama-server --offline --host 127.0.0.1 --port 8182 --cors-origins localhost -ngl 0 -np 1 -c 2048 -m \"coder/Qwen2.5-Coder-7B-Instruct-GGUF/qwen2.5-coder-7b-instruct-q4_k_m.gguf\" --jinja)",
+      "references": [
+        "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF/blob/13fb94bfda8c8cf22497dc57b78f391a9acb426a/README.md",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L101-L113",
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L181-L202"
+      ]
     }
   ]
 }

@@ -1,8 +1,8 @@
 # Related projects
 
-Start with what needs to work after the network goes away. For a family or classroom that needs a shared library today, look at Project NOMAD or Internet-in-a-Box. To keep exact model revisions, runtime packages and references across several machines, use the [Sovereign picker](https://sovereign.verne.sh/). For a single model, a local model manager may be enough.
+Start with what needs to work after the network goes away. For a family or classroom that needs a shared library today, look at Project NOMAD or Internet-in-a-Box. To keep exact model revisions, runtime packages and references across several machines, use the [Soverne picker](https://so.verne.sh/). For a single model, a local model manager may be enough.
 
-Sovereign prepares a drive. It checks downloaded bytes, records where they came from and can restore a second copy offline. It leaves model execution, indexing, training and server administration to other tools. The [software inventory](SOFTWARE.md) lists which components are actually in the catalog. This comparison describes the linked projects’ published purposes. Inclusion here does not imply a benchmark, security review or offline test.
+Soverne prepares a drive. It checks downloaded bytes, records where they came from and can restore a second copy offline. It leaves model execution, indexing, training and server administration to other tools. The [software inventory](SOFTWARE.md) lists which components are actually in the catalog. This comparison describes the linked projects’ published purposes. Inclusion here does not imply a benchmark, security review or offline test.
 
 ## Closest alternatives
 
@@ -60,8 +60,21 @@ Review install scripts, upstream terms and host requirements before using any of
 | [Debian jigdo](https://www.debian.org/CD/jigdo-cd/) | You want to rebuild a specific Debian image while reusing files you already have. |
 | [Ninite](https://ninite.com/) and [balenaEtcher](https://etcher.balena.io/) | You need a Windows application installer or a tool to write boot media. Writing a disk image can erase the destination. Keep it separate from your library. |
 
+## Model sources and portable lists
+
+| Service or tool | How it fits |
+| --- | --- |
+| [ModelScope](https://github.com/modelscope/modelscope) | Fetch a specific revision from a second model registry. Check the exact bytes, since a repository with the same name can contain different files. |
+| [OpenFace](https://github.com/openface-ai/openface) | Discover torrent snapshots and inspect repository file lists and piece metadata. |
+| [Pirate Face](https://pirateface.co/how-it-works) and [Duke’s Archives](https://models.nir.rip/) | Find additional peer distribution records. Compare the revision, license and selected hashes first. |
+| [IPFS](https://docs.ipfs.tech/concepts/content-addressing/) | Identify an object by its CID. You still need a provider or a pinned copy and verification of the resulting file. |
+| [Metalink](https://www.rfc-editor.org/rfc/rfc5854.html) and [aria2](https://aria2.github.io/manual/en/html/aria2c.html) | Move a list of HTTPS sources, mirror priorities, expected paths and hashes into a general-purpose download manager. |
+| [llmfit](https://github.com/AlexsJones/llmfit) | Compare candidate models against a particular computer’s hardware. Keep the exact runtime and test it disconnected. |
+
+[Review the selected files](https://so.verne.sh/#builder) before transferring anything. You can inspect the URLs and hashes without executing Soverne. The [source notes](https://so.verne.sh/sources/#alternate) distinguish reviewed HTTPS routes, torrent metadata and file-level content identifiers.
+
 ## A fair offline comparison
 
 Pick the same machine, model, documents and time budget for every candidate. Record first-download bytes, working space, peak memory, time to first answer, the source of that answer and additional packages fetched on first use. Then disconnect the network, start with a fresh profile and repeat. Finally restore one model, one reader and one document onto a second machine. Record any missing dependencies, prompts, credentials or services.
 
-A useful contribution is a [hardware report](https://github.com/v-e-r-n-e/sovereign/issues/new?template=hardware.yml) with those results. Keep personal data and private network details out of public issues.
+A useful contribution is a [hardware report](https://github.com/v-e-r-n-e/soverne/issues/new?template=hardware.yml) with those results. Keep personal data and private network details out of public issues.

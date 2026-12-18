@@ -1,18 +1,18 @@
-# Contributing to Sovereign
+# Contributing to Soverne
 
 You can contribute without owning a large drive. A clear report about one file, a tested offline command or a correction to the field guide is useful.
 
 ## Without writing code
 
-- [Share a hardware result](https://github.com/v-e-r-n-e/sovereign/issues/new?template=hardware.yml) for one model, driver, runtime and offline setup. A failed attempt can reveal a missing dependency.
-- [Suggest a collection](https://github.com/v-e-r-n-e/sovereign/issues/new?template=collection.yml). Link the public source, explain one offline use and tell us what a reader needs to open it. A size estimate, license or version helps.
-- [Report an unavailable file](https://github.com/v-e-r-n-e/sovereign/issues/new?template=broken-file.yml). Include the edition and collection ID. A missing file and a checksum failure are different problems. Never replace a digest just to silence an error.
-- [Report a builder or website problem](https://github.com/v-e-r-n-e/sovereign/issues/new?template=bug.yml). A small reproduction on macOS, Windows or Linux is particularly helpful. You can test the plan command without downloading any models.
+- [Share a hardware result](https://github.com/v-e-r-n-e/soverne/issues/new?template=hardware.yml) for one model, driver, runtime and offline setup. A failed attempt can reveal a missing dependency.
+- [Suggest a collection](https://github.com/v-e-r-n-e/soverne/issues/new?template=collection.yml). Link the public source, explain one offline use and tell us what a reader needs to open it. A size estimate, license or version helps.
+- [Report an unavailable file](https://github.com/v-e-r-n-e/soverne/issues/new?template=broken-file.yml). Include the edition and collection ID. A missing file and a checksum failure are different problems. Never replace a digest just to silence an error.
+- [Report a builder or website problem](https://github.com/v-e-r-n-e/soverne/issues/new?template=bug.yml). A small reproduction on macOS, Windows or Linux is particularly helpful. You can test the plan command without downloading any models.
 - For sensitive reports, follow [SECURITY.md](SECURITY.md). Keep private paths, access tokens, temporary signed URLs and unredacted logs out of every issue and pull request.
 
 ## A first contribution
 
-Use GitHub's **Fork** button. Create a branch on your fork and change only the files relevant to the fix. When opening a pull request, set the base to `v-e-r-n-e/sovereign` on `main`. Describe what changes for someone working offline, how you checked it, and any limitations. Normal review happens on the pull request.
+Use GitHub's **Fork** button. Create a branch on your fork and change only the files relevant to the fix. When opening a pull request, set the base to `v-e-r-n-e/soverne` on `main`. Describe what changes for someone working offline, how you checked it, and any limitations. Normal review happens on the pull request.
 
 | Task | Start here | Smallest useful check |
 | --- | --- | --- |
@@ -47,8 +47,16 @@ Use a short lowercase ID such as `paperback`. Match it to the filename and the f
 | `sources` | Array of name, public page URL, rights and version. Use an empty version only when the source offers no revision identifier |
 | `files` | Array of relative path, HTTPS URL, byte size, lowercase SHA-256 and a zero-based `source` index. Optional `name` and `mirrors` fields add a label and equivalent HTTPS links |
 | `systems`, `arches`, `tags` | Optional hints on a collection or file. The catalog derives purpose, format, OS, architecture and category for every asset. See [tagging and runtime conventions](docs/SOFTWARE.md) |
-| `serving` | Required for models and original weights. Include one hardware and software note per source. Use [a small model](collections/first.json) for the structure |
+| `serving` | Required for models and original weights. Give each source a setup, an example command, references, OS and hardware profiles, dependencies and an evidence status. Use [a small model](collections/first.json) for the structure |
 | `locks` | Wheel environment IDs, with an exact package pin in `name`. Changes must include all dependencies on the target system |
+
+### Alternate sources and setups
+
+- Suggest a mirror with the exact upstream revision, byte length and SHA-256 for each selected path. A ModelScope URL must identify a full commit. Include enough public metadata to repeat the comparison. A similar filename is insufficient.
+- To propose a torrent, supply a public source, info hashes, revision, file count, byte sum and path comparison. Keep trackers, secrets and web seeds out of the manifest. A whole repository torrent can include extra files. Do not run or redistribute the payload to submit metadata.
+- For an IPFS `cid` include evidence connecting the object and the final file. A raw CID must embed the file’s SHA-256. A DAG-PB root describes a structure and requires an independent file digest.
+- For each model, include a minimal offline command, the exact working directory and any additional files, drivers or trust decisions needed. Distinguish source review from tests on real machines. Use `reviewed` unless an appropriate result or external dependency is documented. The executable presents these commands as text only.
+- See the [hardware and software fields](docs/SOFTWARE.md#checkpoint-evidence) and [review tools](DEVELOPMENT.md#reviewing-alternate-sources). Never commit a personal path, authorization token, command history or a live signed URL.
 
 ### What makes an entry reviewable
 

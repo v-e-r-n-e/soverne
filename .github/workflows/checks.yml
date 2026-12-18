@@ -22,6 +22,11 @@ jobs:
       - name: Install browser test dependencies
         run: npm ci --ignore-scripts --no-audit --no-fund
       - name: Test catalog, builder, website and offline recovery
-        run: python3 -B tools/check.py --race --build "$RUNNER_TEMP/sovereign" --browser
+        run: python3 -B tools/check.py --race --build "$RUNNER_TEMP/soverne" --browser
         env:
           CHROME_BIN: /usr/bin/google-chrome
+      - name: Show executable digests for independent comparison
+        shell: bash
+        run: |
+          cd "$RUNNER_TEMP/soverne/release/public/releases"
+          sha256sum */soverne-{linux,darwin}-{amd64,arm64} */soverne-windows-{amd64,arm64}.exe

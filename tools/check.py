@@ -1,4 +1,4 @@
-"""Run Sovereign's local checks or build the whole project in a separate directory."""
+"""Run Soverne's local checks or build the whole project in a separate directory."""
 
 import argparse
 import gzip
@@ -21,7 +21,7 @@ def run(*args, cwd=ROOT):
 
 
 def verify_release(output):
-    """Confirm all shipped archives, metadata and executable digests, for both builds."""
+    """Confirm all shipped archives, metadata and executable digests, for every platform."""
     recorded = json.loads((ROOT / "docs/release.json").read_bytes())
     release = output / "release/public/releases" / recorded["version"]
     sums = (ROOT / "docs/SHA256SUMS.txt").read_text(encoding="utf-8")
@@ -36,13 +36,12 @@ def verify_release(output):
             raise ValueError(f"release checksum mismatch for {name}")
     if json.loads((release / "release.json").read_bytes()) != recorded:
         raise ValueError("stale release.json")
-    for binary in recorded["binaries"] + recorded["compact"]:
+    for binary in recorded["binaries"]:
         key = binary["id"]
-        build = ("compact-" if binary in recorded["compact"] else "") + key
-        file = "sovereign.exe" if key.startswith("windows") else "sovereign"
+        file = "soverne.exe" if key.startswith("windows") else "soverne"
         if (
-            hashlib.sha256((output / "bin" / build / file).read_bytes()).hexdigest()
-            != binary["digest"]
+            hashlib.sha256((output / "bin" / key / file).read_bytes()).hexdigest()
+            != binary["sha256"]
         ):
             raise ValueError(f"executable checksum mismatch for {key}")
     print(
@@ -95,16 +94,8 @@ def main():
     if not args.web_only:
         run("go", "mod", "download")
         run("go", "mod", "verify")
-        for tags in ([], ["-tags", "compact"]):
-            run("go", "vet", *tags, "./...")
-            run(
-                "go",
-                "test",
-                "-count=1",
-                *tags,
-                *(["-race"] if args.race else []),
-                "./...",
-            )
+        run("go", "vet", "./...")
+        run("go", "test", "-count=1", *(["-race"] if args.race else []), "./...")
     if not args.build:
         return
     import release

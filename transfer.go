@@ -12,6 +12,8 @@ import (
 	"time"
 )
 
+var errNoOrigin = errors.New("no permitted HTTPS origin. Import this file locally or change the source options")
+
 type serverError struct {
 	code int
 	wait time.Duration
@@ -122,6 +124,12 @@ func transfer(ctx context.Context, r *os.Root, f File, log *journal, client *htt
 	if err != nil {
 		return false, err
 	}
+	// An empty file or a completed partial can be verified without any origin.
+	targets := f.endpoints()
+	offline := local == nil && len(targets) == 0
+	if offline && f.Size > 0 && (st == nil || st.Size() < f.Size) {
+		return false, errNoOrigin
+	}
 	// Windows append-only handles cannot truncate uncommitted bytes. The
 	// library lock serializes writers. resumeWriter sets the write position.
 	flags := os.O_RDWR
@@ -156,19 +164,21 @@ func transfer(ctx context.Context, r *os.Root, f File, log *journal, client *htt
 	}
 	h := w.h
 	pos = w.pos
-	targets := append([]string{f.URL}, f.Mirrors...)
 	for attempt := 0; pos < f.Size; attempt++ {
 		if err = ctx.Err(); err != nil {
 			return false, err
 		}
+		// The ledger may have rolled back an uncommitted tail.
+		if offline {
+			return false, errNoOrigin
+		}
 		if attempt >= 6 {
 			return false, errors.New("transfer retry limit reached")
 		}
-		target := targets[attempt%len(targets)]
 		if local != nil {
 			err = readLocal(ctx, local, f, w, p)
 		} else {
-			err = stream(ctx, client, target, f, w, h, pos, p)
+			err = stream(ctx, client, targets[attempt%len(targets)], f, w, h, pos, p)
 		}
 		if flushErr := w.commit(); flushErr != nil {
 			return false, flushErr

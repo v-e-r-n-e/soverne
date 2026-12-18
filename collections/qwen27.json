@@ -11,7 +11,18 @@
       "name": "unsloth/Qwen3.8-27B-GGUF",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/tree/4af51b3542f775b0a8e4b310bfb3f17e01c306c9",
-      "version": "4af51b3542f775b0a8e4b310bfb3f17e01c306c9"
+      "version": "4af51b3542f775b0a8e4b310bfb3f17e01c306c9",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "2a69b8cc439e85de19824bc37a0ddb365bbc0661",
+          "v2": "accf5b771fac9083fe79a913c38e96d619abd500ca939124d732d4b1269bb80e",
+          "name": "unsloth--Qwen3.8-27B-GGUF@4af51b3542f7",
+          "files": 34,
+          "bytes": 480390196319,
+          "url": "https://openface.co/api/v1/torrents/accf5b771fac9083fe79a913c38e96d619abd500ca939124d732d4b1269bb80e.torrent"
+        }
+      ]
     }
   ],
   "files": [
@@ -24,6 +35,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/unsloth/Qwen3.8-27B-GGUF/resolve/7cf492743b0ebab9b58f0a5dc04c7b810bf34d28/README.md"
       ]
     },
     {
@@ -35,6 +49,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/unsloth/Qwen3.8-27B-GGUF/resolve/7cf492743b0ebab9b58f0a5dc04c7b810bf34d28/config.json"
       ]
     },
     {
@@ -46,6 +63,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/unsloth/Qwen3.8-27B-GGUF/resolve/7cf492743b0ebab9b58f0a5dc04c7b810bf34d28/Qwen3.8-27B-UD-Q4_K_M.gguf"
       ]
     },
     {
@@ -57,24 +77,47 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/unsloth/Qwen3.8-27B-GGUF/resolve/7cf492743b0ebab9b58f0a5dc04c7b810bf34d28/mmproj-F16.gguf"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "llama.cpp",
+      "engine": "llama.cpp b13435",
+      "hardware": "CPU · 32 GB RAM · Linux or Windows x64/ARM64, Apple silicon macOS",
+      "status": "reviewed",
+      "note": "The checkpoint declares qwen35 and uses a 5,120-dimensional Qwen3-VL merger. Its mixed tensor types are present in the pinned ggml registry.",
+      "needs": [
+        "runners"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "Allow 32 GB system or unified memory",
-      "status": "candidate",
-      "needs": [
-        "runners"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 32,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        }
       ],
-      "note": "Point llama-server at the GGUF and start with 2,048 tokens. Check the model card for its chat template."
+      "setup": "Extract runners/llama.cpp/llama-b13435-bin-ubuntu-x64.tar.gz under runners/llama.cpp/ for this example. On another target use its own archive, preserve all libraries, and adjust the executable path. Load Qwen3.8 with its own mmproj-F16.gguf to ask about an image. Omit the projector for text-only chat.",
+      "command": "(cd \"$LIB\" &&\n  ./runners/llama.cpp/llama-b13435/llama-server --offline --host 127.0.0.1 --port 8182 --cors-origins localhost -ngl 0 -np 1 -c 8192 -m \"qwen27/Qwen3.8-27B-GGUF/Qwen3.8-27B-UD-Q4_K_M.gguf\" --jinja --mmproj \"qwen27/Qwen3.8-27B-GGUF/mmproj-F16.gguf\" --no-mmproj-offload)",
+      "references": [
+        "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/blob/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/README.md",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L101-L113",
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L181-L202"
+      ]
     }
   ]
 }

@@ -1,8 +1,9 @@
 # Build outputs and downloaded libraries
+/soverne
+/soverne.exe
+/soverne-plan.json
 /sovereign
 /sovereign.exe
-/sovereign-compact
-/sovereign-compact.exe
 /sovereign-plan.json
 /Library/
 /vendor/

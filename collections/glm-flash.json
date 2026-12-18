@@ -11,7 +11,18 @@
       "name": "zai-org/GLM-5.3-Flash",
       "rights": "mit",
       "url": "https://huggingface.co/zai-org/GLM-5.3-Flash/tree/46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
-      "version": "46a050bec13002ad29ee795c16e61cf4fa3c4a9c"
+      "version": "46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "9c61222d9099c114707e9cd5f08e2024a6642677",
+          "v2": "7baa3af0eb8a082728d0c47847dcaa7d6838fc8b16ed6e9260bd9c90e3d81048",
+          "name": "zai-org--GLM-5.3-Flash@46a050bec130",
+          "files": 74,
+          "bytes": 328366173639,
+          "url": "https://openface.co/api/v1/torrents/7baa3af0eb8a082728d0c47847dcaa7d6838fc8b16ed6e9260bd9c90e3d81048.torrent"
+        }
+      ]
     }
   ],
   "files": [
@@ -25,6 +36,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/LICENSE"
       ]
     },
     {
@@ -37,6 +51,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/README.md"
       ]
     },
     {
@@ -49,6 +66,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/chat_template.jinja"
       ]
     },
     {
@@ -61,6 +81,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/config.json"
       ]
     },
     {
@@ -73,6 +96,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/generation_config.json"
       ]
     },
     {
@@ -85,6 +111,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/processor_config.json"
       ]
     },
     {
@@ -97,6 +126,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/tokenizer_config.json"
       ]
     },
     {
@@ -109,6 +141,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00001-of-00062.safetensors"
       ]
     },
     {
@@ -121,6 +156,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00002-of-00062.safetensors"
       ]
     },
     {
@@ -133,6 +171,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00003-of-00062.safetensors"
       ]
     },
     {
@@ -145,6 +186,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00004-of-00062.safetensors"
       ]
     },
     {
@@ -157,6 +201,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00005-of-00062.safetensors"
       ]
     },
     {
@@ -169,6 +216,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00006-of-00062.safetensors"
       ]
     },
     {
@@ -181,6 +231,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00007-of-00062.safetensors"
       ]
     },
     {
@@ -193,6 +246,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00008-of-00062.safetensors"
       ]
     },
     {
@@ -205,6 +261,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00009-of-00062.safetensors"
       ]
     },
     {
@@ -217,6 +276,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00010-of-00062.safetensors"
       ]
     },
     {
@@ -229,6 +291,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00011-of-00062.safetensors"
       ]
     },
     {
@@ -241,6 +306,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00012-of-00062.safetensors"
       ]
     },
     {
@@ -253,6 +321,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00013-of-00062.safetensors"
       ]
     },
     {
@@ -265,6 +336,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00014-of-00062.safetensors"
       ]
     },
     {
@@ -277,6 +351,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00015-of-00062.safetensors"
       ]
     },
     {
@@ -289,6 +366,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00016-of-00062.safetensors"
       ]
     },
     {
@@ -301,6 +381,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00017-of-00062.safetensors"
       ]
     },
     {
@@ -313,6 +396,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00018-of-00062.safetensors"
       ]
     },
     {
@@ -325,6 +411,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00019-of-00062.safetensors"
       ]
     },
     {
@@ -337,6 +426,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00020-of-00062.safetensors"
       ]
     },
     {
@@ -349,6 +441,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00021-of-00062.safetensors"
       ]
     },
     {
@@ -361,6 +456,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00022-of-00062.safetensors"
       ]
     },
     {
@@ -373,6 +471,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00023-of-00062.safetensors"
       ]
     },
     {
@@ -385,6 +486,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00024-of-00062.safetensors"
       ]
     },
     {
@@ -397,6 +501,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00025-of-00062.safetensors"
       ]
     },
     {
@@ -409,6 +516,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00026-of-00062.safetensors"
       ]
     },
     {
@@ -421,6 +531,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00027-of-00062.safetensors"
       ]
     },
     {
@@ -433,6 +546,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00028-of-00062.safetensors"
       ]
     },
     {
@@ -445,6 +561,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00029-of-00062.safetensors"
       ]
     },
     {
@@ -457,6 +576,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00030-of-00062.safetensors"
       ]
     },
     {
@@ -469,6 +591,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00031-of-00062.safetensors"
       ]
     },
     {
@@ -481,6 +606,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00032-of-00062.safetensors"
       ]
     },
     {
@@ -493,6 +621,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00033-of-00062.safetensors"
       ]
     },
     {
@@ -505,6 +636,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00034-of-00062.safetensors"
       ]
     },
     {
@@ -517,6 +651,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00035-of-00062.safetensors"
       ]
     },
     {
@@ -529,6 +666,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00036-of-00062.safetensors"
       ]
     },
     {
@@ -541,6 +681,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00037-of-00062.safetensors"
       ]
     },
     {
@@ -553,6 +696,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00038-of-00062.safetensors"
       ]
     },
     {
@@ -565,6 +711,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00039-of-00062.safetensors"
       ]
     },
     {
@@ -577,6 +726,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00040-of-00062.safetensors"
       ]
     },
     {
@@ -589,6 +741,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00041-of-00062.safetensors"
       ]
     },
     {
@@ -601,6 +756,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00042-of-00062.safetensors"
       ]
     },
     {
@@ -613,6 +771,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00043-of-00062.safetensors"
       ]
     },
     {
@@ -625,6 +786,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00044-of-00062.safetensors"
       ]
     },
     {
@@ -637,6 +801,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00045-of-00062.safetensors"
       ]
     },
     {
@@ -649,6 +816,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00046-of-00062.safetensors"
       ]
     },
     {
@@ -661,6 +831,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00047-of-00062.safetensors"
       ]
     },
     {
@@ -673,6 +846,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00048-of-00062.safetensors"
       ]
     },
     {
@@ -685,6 +861,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00049-of-00062.safetensors"
       ]
     },
     {
@@ -697,6 +876,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00050-of-00062.safetensors"
       ]
     },
     {
@@ -709,6 +891,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00051-of-00062.safetensors"
       ]
     },
     {
@@ -721,6 +906,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00052-of-00062.safetensors"
       ]
     },
     {
@@ -733,6 +921,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00053-of-00062.safetensors"
       ]
     },
     {
@@ -745,6 +936,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00054-of-00062.safetensors"
       ]
     },
     {
@@ -757,6 +951,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00055-of-00062.safetensors"
       ]
     },
     {
@@ -769,6 +966,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00056-of-00062.safetensors"
       ]
     },
     {
@@ -781,6 +981,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00057-of-00062.safetensors"
       ]
     },
     {
@@ -793,6 +996,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00058-of-00062.safetensors"
       ]
     },
     {
@@ -805,6 +1011,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00059-of-00062.safetensors"
       ]
     },
     {
@@ -817,6 +1026,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00060-of-00062.safetensors"
       ]
     },
     {
@@ -829,6 +1041,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00061-of-00062.safetensors"
       ]
     },
     {
@@ -841,6 +1056,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model-00062-of-00062.safetensors"
       ]
     },
     {
@@ -853,6 +1071,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/model.safetensors.index.json"
       ]
     },
     {
@@ -865,25 +1086,46 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash/resolve/13a452149521ed1c24fe792dc6273ade596c0d5e/tokenizer.json"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "vLLM / SGLang",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "Linux CUDA · plan 384 GiB aggregate memory across server GPUs",
-      "status": "candidate",
+      "engine": "vLLM 0.35.0",
+      "hardware": "Linux x64 · 8 × H100 80 GB",
+      "status": "reviewed",
+      "note": "The 62 shards hold about 306 GiB. Text can use the packaged Rust frontend with glm5_next. For images or video set VLLM_USE_RUST_FRONTEND=0 and keep the processor files.",
       "needs": [
         "serve-python",
         "workbench",
         "gpu-kernels",
         "host-tools"
       ],
-      "note": "Check Glm5NextForConditionalGeneration and the publisher’s recipe. The vLLM registry lists this architecture. Validate the exact format and context."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "h100",
+          "memory": 80,
+          "count": 8,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "setup": "Install the vllm-linux-x64 and vllmcache-linux-x64 locks together on Linux with a compatible NVIDIA driver and CUDA 13 toolchain. Keep the full model folder and matching GPU kernel cache. Confirm the installed vllm-rs is executable before testing text. No additional draft weights are needed for this start.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\nVLLM_ENGINE_READY_TIMEOUT_S=3600 VLLM_USE_RUST_FRONTEND=1 \"$ENV/bin/vllm\" serve \"$LIB/glm-flash/GLM-5.3-Flash\" --host 127.0.0.1 --port 8000 --max-model-len 32768 --max-num-seqs 1 --tokenizer-mode glm5_next --tensor-parallel-size 8 --disable-flashinfer-autotune",
+      "references": [
+        "https://huggingface.co/zai-org/GLM-5.3-Flash/blob/46a050bec13002ad29ee795c16e61cf4fa3c4a9c/README.md",
+        "https://recipes.vllm.ai/zai-org/GLM-5.3-Flash?hardware=h100&strategy=single_node_tp&features=none",
+        "https://github.com/vllm-project/vllm/blob/v0.35.0/vllm/models/glm5next/common/model.py#L1369",
+        "https://github.com/vllm-project/vllm/blob/v0.35.0/vllm/tokenizers/registry.py#L56"
+      ]
     }
   ]
 }

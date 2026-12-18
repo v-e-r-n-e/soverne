@@ -11,7 +11,25 @@
       "name": "inclusionAI/Ling-3.2-flash",
       "rights": "mit",
       "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/tree/e3042e5f03c61d012b1574a0956bb03b16f464fc",
-      "version": "e3042e5f03c61d012b1574a0956bb03b16f464fc"
+      "version": "e3042e5f03c61d012b1574a0956bb03b16f464fc",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "6de17cf9326575613b091da26239fe726d0ed053",
+          "v2": "e4b8a45d66b35f09a07cef842ab403071e93a323ba77412fe7148eb52d994b21",
+          "name": "inclusionAI--Ling-3.2-flash@e3042e5f03c6",
+          "files": 71,
+          "bytes": 574712761975,
+          "url": "https://openface.co/api/v1/torrents/e4b8a45d66b35f09a07cef842ab403071e93a323ba77412fe7148eb52d994b21.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "Ling-3.2-flash",
+          "v1": "cdcfe8e54a3b54f55292c75a951f038dc2889e12",
+          "bytes": 574712761975,
+          "files": 71
+        }
+      ]
     }
   ],
   "files": [
@@ -25,6 +43,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/README.md"
       ]
     },
     {
@@ -37,6 +58,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/bailingmm_utils.py"
       ]
     },
     {
@@ -49,6 +73,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/bailingmm_utils_video.py"
       ]
     },
     {
@@ -61,6 +88,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/chat_template.jinja"
       ]
     },
     {
@@ -73,6 +103,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/config.json"
       ]
     },
     {
@@ -85,6 +118,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/configuration_bailing_moe_v3_vl.py"
       ]
     },
     {
@@ -97,6 +133,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/generation_config.json"
       ]
     },
     {
@@ -109,6 +148,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/image_processing_bailingmm2.py"
       ]
     },
     {
@@ -121,6 +163,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/modeling_bailing_moe_v3_vl.py"
       ]
     },
     {
@@ -133,6 +178,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/preprocessor_config.json"
       ]
     },
     {
@@ -145,6 +193,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/processing_bailingmm2.py"
       ]
     },
     {
@@ -157,6 +208,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/special_tokens_map.json"
       ]
     },
     {
@@ -169,6 +223,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/tokenization_bailing.py"
       ]
     },
     {
@@ -181,6 +238,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/tokenizer_config.json"
       ]
     },
     {
@@ -193,6 +253,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00001-of-00054.safetensors"
       ]
     },
     {
@@ -205,6 +268,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00002-of-00054.safetensors"
       ]
     },
     {
@@ -217,6 +283,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00003-of-00054.safetensors"
       ]
     },
     {
@@ -229,6 +298,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00004-of-00054.safetensors"
       ]
     },
     {
@@ -241,6 +313,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00005-of-00054.safetensors"
       ]
     },
     {
@@ -253,6 +328,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00006-of-00054.safetensors"
       ]
     },
     {
@@ -265,6 +343,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00007-of-00054.safetensors"
       ]
     },
     {
@@ -277,6 +358,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00008-of-00054.safetensors"
       ]
     },
     {
@@ -289,6 +373,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00009-of-00054.safetensors"
       ]
     },
     {
@@ -301,6 +388,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00010-of-00054.safetensors"
       ]
     },
     {
@@ -313,6 +403,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00011-of-00054.safetensors"
       ]
     },
     {
@@ -325,6 +418,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00012-of-00054.safetensors"
       ]
     },
     {
@@ -337,6 +433,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00013-of-00054.safetensors"
       ]
     },
     {
@@ -349,6 +448,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00014-of-00054.safetensors"
       ]
     },
     {
@@ -361,6 +463,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00015-of-00054.safetensors"
       ]
     },
     {
@@ -373,6 +478,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00016-of-00054.safetensors"
       ]
     },
     {
@@ -385,6 +493,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00017-of-00054.safetensors"
       ]
     },
     {
@@ -397,6 +508,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00018-of-00054.safetensors"
       ]
     },
     {
@@ -409,6 +523,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00019-of-00054.safetensors"
       ]
     },
     {
@@ -421,6 +538,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00020-of-00054.safetensors"
       ]
     },
     {
@@ -433,6 +553,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00021-of-00054.safetensors"
       ]
     },
     {
@@ -445,6 +568,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00022-of-00054.safetensors"
       ]
     },
     {
@@ -457,6 +583,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00023-of-00054.safetensors"
       ]
     },
     {
@@ -469,6 +598,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00024-of-00054.safetensors"
       ]
     },
     {
@@ -481,6 +613,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00025-of-00054.safetensors"
       ]
     },
     {
@@ -493,6 +628,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00026-of-00054.safetensors"
       ]
     },
     {
@@ -505,6 +643,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00027-of-00054.safetensors"
       ]
     },
     {
@@ -517,6 +658,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00028-of-00054.safetensors"
       ]
     },
     {
@@ -529,6 +673,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00029-of-00054.safetensors"
       ]
     },
     {
@@ -541,6 +688,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00030-of-00054.safetensors"
       ]
     },
     {
@@ -553,6 +703,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00031-of-00054.safetensors"
       ]
     },
     {
@@ -565,6 +718,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00032-of-00054.safetensors"
       ]
     },
     {
@@ -577,6 +733,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00033-of-00054.safetensors"
       ]
     },
     {
@@ -589,6 +748,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00034-of-00054.safetensors"
       ]
     },
     {
@@ -601,6 +763,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00035-of-00054.safetensors"
       ]
     },
     {
@@ -613,6 +778,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00036-of-00054.safetensors"
       ]
     },
     {
@@ -625,6 +793,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00037-of-00054.safetensors"
       ]
     },
     {
@@ -637,6 +808,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00038-of-00054.safetensors"
       ]
     },
     {
@@ -649,6 +823,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00039-of-00054.safetensors"
       ]
     },
     {
@@ -661,6 +838,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00040-of-00054.safetensors"
       ]
     },
     {
@@ -673,6 +853,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00041-of-00054.safetensors"
       ]
     },
     {
@@ -685,6 +868,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00042-of-00054.safetensors"
       ]
     },
     {
@@ -697,6 +883,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00043-of-00054.safetensors"
       ]
     },
     {
@@ -709,6 +898,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00044-of-00054.safetensors"
       ]
     },
     {
@@ -721,6 +913,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00045-of-00054.safetensors"
       ]
     },
     {
@@ -733,6 +928,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00046-of-00054.safetensors"
       ]
     },
     {
@@ -745,6 +943,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00047-of-00054.safetensors"
       ]
     },
     {
@@ -757,6 +958,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00048-of-00054.safetensors"
       ]
     },
     {
@@ -769,6 +973,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00049-of-00054.safetensors"
       ]
     },
     {
@@ -781,6 +988,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00050-of-00054.safetensors"
       ]
     },
     {
@@ -793,6 +1003,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00051-of-00054.safetensors"
       ]
     },
     {
@@ -805,6 +1018,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00052-of-00054.safetensors"
       ]
     },
     {
@@ -817,6 +1033,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00053-of-00054.safetensors"
       ]
     },
     {
@@ -829,6 +1048,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model-00054-of-00054.safetensors"
       ]
     },
     {
@@ -841,6 +1063,9 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/model.safetensors.index.json"
       ]
     },
     {
@@ -853,25 +1078,45 @@
         "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/inclusionAI/Ling-3.2-flash/resolve/a52c591ce23745f1a097704600469c743457ddc4/tokenizer.json"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "vLLM / SGLang",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "Linux CUDA · plan 640 GiB aggregate memory across server GPUs",
-      "status": "candidate",
+      "engine": "vLLM 0.35.0",
+      "hardware": "Linux x64 · 8 × H200",
+      "status": "reviewed",
+      "note": "The 54 shards hold about 535 GiB. Use a short context for the first test. The one-million-token instructions require the publisher’s additional YaRN settings.",
       "needs": [
         "serve-python",
         "workbench",
         "gpu-kernels",
         "host-tools"
       ],
-      "note": "Check BailingMoeV3VLForConditionalGeneration and the publisher’s recipe. The vLLM registry lists this architecture. Validate the exact format and context."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "h200",
+          "memory": 141,
+          "count": 8,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "setup": "Review the included Python files before allowing custom code. Install the vllm-linux-x64 and vllmcache-linux-x64 locks together on Linux with a compatible NVIDIA driver and CUDA 13 toolchain. Review the Python files before allowing custom code, including processing_bailingmm2.py and image_processing_bailingmm2.py. Keep preprocessor_config.json and the image and video helpers. Test with local media.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/vllm\" serve \"$LIB/ling/Ling-3.2-flash\" --host 127.0.0.1 --port 8000 --max-model-len 32768 --max-num-seqs 1 --trust-remote-code --tensor-parallel-size 8 --gpu-memory-utilization 0.85",
+      "references": [
+        "https://huggingface.co/inclusionAI/Ling-3.2-flash/blob/e3042e5f03c61d012b1574a0956bb03b16f464fc/README.md",
+        "https://github.com/vllm-project/vllm/blob/v0.35.0/vllm/model_executor/models/bailing_moe_v3_vl.py#L149-L157",
+        "https://github.com/vllm-project/vllm/blob/v0.35.0/vllm/model_executor/models/bailing_moe_v3_vl.py#L522-L534"
+      ]
     }
   ]
 }

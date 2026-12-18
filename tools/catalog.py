@@ -4,6 +4,7 @@ Uses only the Python standard library. No source URL is ever opened here.
 """
 
 import argparse
+import base64
 import gzip
 import hashlib
 import json
@@ -16,7 +17,7 @@ from urllib.parse import unquote, urlsplit
 import assets
 
 ROOT = Path(__file__).resolve().parents[1]
-EDITION = "2026.12.1"
+EDITION = "2026.12.2"
 SECTIONS = ("tools", "models", "reference", "papers", "learning", "weights")
 FIRST = (
     "first",
@@ -41,6 +42,7 @@ HOSTS = {
     "download.kiwix.org",
     "github.com",
     "huggingface.co",
+    "modelscope.cn",
     "lb.download.kiwix.org",
     "files.pythonhosted.org",
     "download-r2.pytorch.org",
@@ -197,7 +199,7 @@ def validate(group, group_id, paths, directories, urls):
     sources = group["sources"]
     require(isinstance(sources, list) and sources, "sources must be a nonempty array")
     for source in sources:
-        fields(source, SOURCE_KEYS)
+        fields(source, SOURCE_KEYS, {"torrents"})
         for k in ("name", "rights", "version"):
             text(source[k], k, allow_blank=k == "version")
         address(source["url"], SOURCE_HOSTS)
@@ -211,7 +213,9 @@ def validate(group, group_id, paths, directories, urls):
         for row in group["serving"]:
             fields(
                 row,
-                {"source", "engine", "hardware", "status", "note", "needs", "systems"},
+                {"source", "engine", "hardware", "status", "note", "needs", "systems",
+                 "profiles", "setup", "command", "references"},
+                {"bySystem"},
             )
             assets.check_list(row["systems"], assets.SYSTEMS, "model target")
             j = row["source"]
@@ -220,12 +224,13 @@ def validate(group, group_id, paths, directories, urls):
                 "invalid model source",
             )
             serving_sources.add(j)
-            for key in ("engine", "hardware", "note"):
+            for key in ("engine", "hardware", "note", "setup"):
                 text(row[key], key)
             require(
-                row["status"] in ("trial", "documented", "candidate", "archive"),
+                row["status"] in ("trial", "reviewed", "tested", "external"),
                 "unknown launch status",
             )
+            validate_recipe(row)
             names = row["needs"]
             require(
                 isinstance(names, list)
@@ -243,13 +248,13 @@ def validate(group, group_id, paths, directories, urls):
                 "expected one launch note per model source",
             )
     elif group["section"] in ("weights", "models"):
-        raise ValueError("model sources need launch or preservation notes")
+        raise ValueError("model sources need setup instructions")
     files = group["files"]
     require(isinstance(files, list) and files, "files must be a nonempty array")
     for i, f in enumerate(files):
         try:
             fields(
-                f, FILE_KEYS, {"mirrors", "name", "tags", "systems", "arches", "locks"}
+                f, FILE_KEYS, {"mirrors", "name", "tags", "systems", "arches", "locks", "cid"}
             )
             if "name" in f:
                 text(f["name"], "name")
@@ -273,12 +278,20 @@ def validate(group, group_id, paths, directories, urls):
             )
             j = f["source"]
             require(type(j) is int and 0 <= j < len(sources), "invalid source index")
+            if "cid" in f:
+                validate_cid(f)
             mirrors = f.get("mirrors", [])
             require(isinstance(mirrors, list), "mirrors must be an array of URLs")
             for url in [f["url"], *mirrors]:
                 parsed = address(url, HOSTS)
                 require(url not in urls, "duplicate URL")
                 urls.add(url)
+                if parsed.hostname == "modelscope.cn":
+                    require(
+                        url in mirrors and re.fullmatch(
+                            r"/models/[A-Za-z0-9._-]+/[A-Za-z0-9._-]+/resolve/[a-f0-9]{40}/.+", parsed.path
+                        ), "ModelScope mirrors must pin a specific commit"
+                    )
                 if parsed.hostname == "huggingface.co":
                     version = sources[j]["version"]
                     require(
@@ -288,6 +301,82 @@ def validate(group, group_id, paths, directories, urls):
                     )
         except ValueError as error:
             raise ValueError(f"files[{i}] {error}") from error
+
+    for i, source in enumerate(sources):
+        if "torrents" in source:
+            validate_torrents(source, [f for f in files if f["source"] == i])
+
+
+def validate_cid(f):
+    cid = f["cid"]
+    require(isinstance(cid, str) and re.fullmatch(r"b[a-z2-7]{58}", cid), "invalid CID")
+    # CIDv1, raw or dag-pb, with a 32-byte SHA-256 multihash.
+    decoded = base64.b32decode(cid[1:].upper() + "=" * 6)
+    require(
+        decoded[:4] in (bytes.fromhex("01551220"), bytes.fromhex("01701220"))
+        and cid == "b" + base64.b32encode(decoded).decode().rstrip("=").lower(),
+        "unsupported IPFS identifier",
+    )
+    if decoded[1] == 0x55:
+        require(decoded[4:].hex() == f["sha256"], "raw CID differs from file hash")
+
+
+def validate_torrents(source, selected):
+    routes = source["torrents"]
+    require(isinstance(routes, list) and routes and selected, "empty torrent listing")
+    require(re.fullmatch("[0-9a-f]{40}", source["version"]), "torrents need a pinned revision")
+    seen = set()
+    for t in routes:
+        fields(t, {"provider", "name", "v1", "bytes", "files"}, {"v2", "url"})
+        provider = t["provider"]
+        require(provider in {"openface", "pirateface", "duke"}, "unreviewed torrent index")
+        require(provider not in seen, "duplicate torrent provider")
+        seen.add(provider)
+        require(isinstance(t["name"], str) and re.fullmatch(r"[a-zA-Z0-9_][A-Za-z0-9_@.+-]{0,195}", t["name"]), "unsafe torrent name")
+        for key, size in (("v1", 40), ("v2", 64)):
+            if key == "v2" and key not in t:
+                continue
+            require(isinstance(t[key], str) and len(t[key]) == size and re.fullmatch("[0-9a-f]+", t[key]), "invalid info hash")
+        require(type(t["files"]) is int and len(selected) <= t["files"] < 10**7, "inconsistent torrent file count")
+        require(type(t["bytes"]) is int and sum(f["size"] for f in selected) <= t["bytes"] < 2**53, "inconsistent torrent size")
+        if provider == "openface":
+            require("v2" in t and t.get("url") == "https://openface.co/api/v1/torrents/" + t["v2"] + ".torrent", "unmatched torrent URL")
+        else:
+            # The other indexes are magnet-only. Never pass tracker or web seed parameters through.
+            require("url" not in t, "unexpected torrent URL")
+
+
+DEVICES = {"cpu", "metal", "cuda", "rocm", "vulkan", "gb10", "rtxpro", "h100", "h200", "b200", "b300", "strix"}
+EVIDENCE_HOSTS = {"github.com", "huggingface.co", "recipes.vllm.ai", "docs.vllm.ai", "docs.nvidia.com",
+                  "hub.docker.com", "pypi.org", "cookbook.openai.com", "www.paddleocr.ai"}
+
+
+def validate_recipe(row):
+    profiles = row["profiles"]
+    require(isinstance(profiles, list) and profiles, "missing hardware profiles")
+    covered = set()
+    for profile in profiles:
+        fields(profile, {"device", "memory", "count", "systems"}, {"host"})
+        require(profile["device"] in DEVICES, "unknown hardware")
+        for k in ("memory", "host", "count"):
+            n = profile.get(k, 1)
+            require(type(n) is int and 1 <= n <= (32 if k == "count" else 8192), "invalid hardware amount")
+        assets.check_list(profile["systems"], row["systems"], "hardware system")
+        covered.update(profile["systems"])
+    require(covered == set(row["systems"]), "missing hardware for a target system")
+    require(isinstance(row.get("bySystem", {}), dict), "invalid system dependencies")
+    for system, names in row.get("bySystem", {}).items():
+        require(system in covered and isinstance(names, list) and names, "invalid system dependencies")
+        require(all(isinstance(n, str) for n in names) and len(names) == len(set(names)), "invalid companion names")
+    refs = row["references"]
+    require(isinstance(refs, list) and 1 <= len(refs) <= 6, "expected setup references")
+    for ref in refs:
+        text(ref, "reference")
+        u = urlsplit(ref)
+        require(u.scheme == "https" and u.netloc in EVIDENCE_HOSTS and not any(c.isspace() or c == chr(92) for c in ref), "unreviewed reference URL")
+    command = row["command"]
+    require(isinstance(command, str) and len(command) <= 8192, "invalid command example")
+    text(command.replace(chr(10), " "), "command example")
 
 
 def compile_catalog(folder, proposals=None):
@@ -322,7 +411,8 @@ def compile_catalog(folder, proposals=None):
     by_id = {group["id"]: group for group in groups}
     for group in groups:
         for model in group.get("serving", []):
-            for tool in model["needs"]:
+            extras = [name for names in model.get("bySystem", {}).values() for name in names]
+            for tool in model["needs"] + extras:
                 require(
                     tool in by_id
                     and by_id[tool]["section"] == "tools"

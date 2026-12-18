@@ -11,7 +11,25 @@
       "name": "openai/whisper-large-v3-turbo",
       "rights": "mit",
       "url": "https://huggingface.co/openai/whisper-large-v3-turbo/tree/41f01f3fe87f28c78e2fbf8b568835947dd65ed9",
-      "version": "41f01f3fe87f28c78e2fbf8b568835947dd65ed9"
+      "version": "41f01f3fe87f28c78e2fbf8b568835947dd65ed9",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "61872c9727321105d639ad177c17d8df0e542c8e",
+          "v2": "f18607ef416d79e6501572a9749288ab6cca40ec82cd15e87aa4ea58e701207a",
+          "name": "openai--whisper-large-v3-turbo@41f01f3fe87f",
+          "files": 13,
+          "bytes": 1622466054,
+          "url": "https://openface.co/api/v1/torrents/f18607ef416d79e6501572a9749288ab6cca40ec82cd15e87aa4ea58e701207a.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "openai__whisper-large-v3-turbo",
+          "v1": "af1dc94a0de14b259794bff536307d42a142a20d",
+          "bytes": 1622464535,
+          "files": 12
+        }
+      ]
     },
     {
       "name": "CohereLabs/cohere-transcribe-2.0",
@@ -23,13 +41,49 @@
       "name": "Qwen/Qwen3-ASR-1.7B",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/tree/7278e1e70fe206f11671096ffdd38061171dd6e5",
-      "version": "7278e1e70fe206f11671096ffdd38061171dd6e5"
+      "version": "7278e1e70fe206f11671096ffdd38061171dd6e5",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "7d3390382ab28034db21d910217537f64798f98f",
+          "v2": "922264c49da3f1c048777d8d0849a30c0efa2ce626a68404f9470dc8d5c51bbf",
+          "name": "Qwen--Qwen3-ASR-1.7B@7278e1e70fe2",
+          "files": 12,
+          "bytes": 4703114308,
+          "url": "https://openface.co/api/v1/torrents/922264c49da3f1c048777d8d0849a30c0efa2ce626a68404f9470dc8d5c51bbf.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "Qwen__Qwen3-ASR-1.7B",
+          "v1": "0dd88e1dcc560e1dba97221b562ebc4b36e9a7e8",
+          "bytes": 4703112789,
+          "files": 11
+        }
+      ]
     },
     {
       "name": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/tree/0c0e3051f131929182e2c023b9537f8b1c68adfe",
-      "version": "0c0e3051f131929182e2c023b9537f8b1c68adfe"
+      "version": "0c0e3051f131929182e2c023b9537f8b1c68adfe",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "8a536f56b14dd3c6d8b90f4a22a7b6e48222a68a",
+          "v2": "9ec6fde7cc7593329df1d5520977e5b5c76599532bfd75efe6736f67a66e3baa",
+          "name": "Qwen--Qwen3-TTS-12Hz-1.7B-CustomVoice@0c0e3051f131",
+          "files": 13,
+          "bytes": 4520218951,
+          "url": "https://openface.co/api/v1/torrents/9ec6fde7cc7593329df1d5520977e5b5c76599532bfd75efe6736f67a66e3baa.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "Qwen__Qwen3-TTS-12Hz-1.7B-CustomVoice",
+          "v1": "36507debaedbae80fcb46b3d38f234d59843ae2c",
+          "bytes": 4520217432,
+          "files": 12
+        }
+      ]
     }
   ],
   "files": [
@@ -43,6 +97,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-ASR-1.7B/resolve/a04930dbe5419bfee073f7cade734f572689a3a8/README.md"
       ]
     },
     {
@@ -55,6 +112,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-ASR-1.7B/resolve/a04930dbe5419bfee073f7cade734f572689a3a8/chat_template.json"
       ]
     },
     {
@@ -67,6 +127,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-ASR-1.7B/resolve/a04930dbe5419bfee073f7cade734f572689a3a8/config.json"
       ]
     },
     {
@@ -79,6 +142,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-ASR-1.7B/resolve/a04930dbe5419bfee073f7cade734f572689a3a8/generation_config.json"
       ]
     },
     {
@@ -91,6 +157,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-ASR-1.7B/resolve/a04930dbe5419bfee073f7cade734f572689a3a8/merges.txt"
       ]
     },
     {
@@ -103,6 +172,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-ASR-1.7B/resolve/a04930dbe5419bfee073f7cade734f572689a3a8/model.safetensors.index.json"
       ]
     },
     {
@@ -115,6 +187,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-ASR-1.7B/resolve/a04930dbe5419bfee073f7cade734f572689a3a8/preprocessor_config.json"
       ]
     },
     {
@@ -127,6 +202,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-ASR-1.7B/resolve/a04930dbe5419bfee073f7cade734f572689a3a8/tokenizer_config.json"
       ]
     },
     {
@@ -139,6 +217,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-ASR-1.7B/resolve/a04930dbe5419bfee073f7cade734f572689a3a8/vocab.json"
       ]
     },
     {
@@ -150,7 +231,11 @@
       "tags": [
         "engine:qwen-tts",
         "hardware:cpu"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/54dfa57e196341bfa4994c97ad1f0f874964eeab/README.md"
+      ],
+      "cid": "bafkreide6zpibg2rzqgdl44t7o74ylltlqglh7n3y3z73rff43hfl2oqra"
     },
     {
       "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/config.json",
@@ -161,7 +246,11 @@
       "tags": [
         "engine:qwen-tts",
         "hardware:cpu"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/54dfa57e196341bfa4994c97ad1f0f874964eeab/config.json"
+      ],
+      "cid": "bafkreiaxub7ve6q4exvdbnhaeoqyisbkepj6e6ows6y5zanrxxsjruu47e"
     },
     {
       "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/generation_config.json",
@@ -172,7 +261,11 @@
       "tags": [
         "engine:qwen-tts",
         "hardware:cpu"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/54dfa57e196341bfa4994c97ad1f0f874964eeab/generation_config.json"
+      ],
+      "cid": "bafkreihrxefuke7twnggfbiqjhresll3jrmubwxre5xytsblr3yecj7tvi"
     },
     {
       "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/merges.txt",
@@ -183,7 +276,11 @@
       "tags": [
         "engine:qwen-tts",
         "hardware:cpu"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/54dfa57e196341bfa4994c97ad1f0f874964eeab/merges.txt"
+      ],
+      "cid": "bafybeidpai6onrrspzu2bzy2uow5bwrmeh7bbolielvn3ytvwgts7feoea"
     },
     {
       "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/preprocessor_config.json",
@@ -194,7 +291,11 @@
       "tags": [
         "engine:qwen-tts",
         "hardware:cpu"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/54dfa57e196341bfa4994c97ad1f0f874964eeab/preprocessor_config.json"
+      ],
+      "cid": "bafkreihp3xqqelvj25usrp32ttktcoitr5n2fzdg5a37bd3bawvrv4obde"
     },
     {
       "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/speech_tokenizer/config.json",
@@ -205,7 +306,11 @@
       "tags": [
         "engine:qwen-tts",
         "hardware:cpu"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/54dfa57e196341bfa4994c97ad1f0f874964eeab/speech_tokenizer/config.json"
+      ],
+      "cid": "bafkreihomw5zahehmzskxbyhysdrk6vbu3xfprszngzi7npmtxbbdzubm4"
     },
     {
       "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/speech_tokenizer/configuration.json",
@@ -216,7 +321,11 @@
       "tags": [
         "engine:qwen-tts",
         "hardware:cpu"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/54dfa57e196341bfa4994c97ad1f0f874964eeab/speech_tokenizer/configuration.json"
+      ],
+      "cid": "bafkreidlyjwwj22qes2ndwvvuurxdfmlikjfnvwj2wlyp4pvffffjygoxu"
     },
     {
       "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/speech_tokenizer/preprocessor_config.json",
@@ -227,7 +336,11 @@
       "tags": [
         "engine:qwen-tts",
         "hardware:cpu"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/54dfa57e196341bfa4994c97ad1f0f874964eeab/speech_tokenizer/preprocessor_config.json"
+      ],
+      "cid": "bafkreih4woaf4wl6pbwuaz3qnzqc6zuikjdeb6gthftzbyxatnmuf7f57m"
     },
     {
       "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/tokenizer_config.json",
@@ -238,7 +351,11 @@
       "tags": [
         "engine:qwen-tts",
         "hardware:cpu"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/54dfa57e196341bfa4994c97ad1f0f874964eeab/tokenizer_config.json"
+      ],
+      "cid": "bafkreig4hqy4hpno3vibmoblwpf6a4zdajtxllkr6wspwvsfawmsvzfgoa"
     },
     {
       "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/vocab.json",
@@ -249,7 +366,11 @@
       "tags": [
         "engine:qwen-tts",
         "hardware:cpu"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/54dfa57e196341bfa4994c97ad1f0f874964eeab/vocab.json"
+      ],
+      "cid": "bafybeibjlvfsy4e2b6gnpjjohhinsgiaiob7lyfouxmptgbx74kgmxycaa"
     },
     {
       "path": "sound-original/cohere-transcribe-2.0/README.md",
@@ -258,7 +379,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/README.md",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/README.md"
       ]
     },
     {
@@ -268,7 +393,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/alignment_tokenizer/tokenizer.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/alignment_tokenizer/tokenizer.json"
       ]
     },
     {
@@ -278,7 +407,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/alignment_tokenizer/tokenizer_config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/alignment_tokenizer/tokenizer_config.json"
       ]
     },
     {
@@ -288,7 +421,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/assets/human_eval.png",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/assets/human_eval.png"
       ]
     },
     {
@@ -298,7 +435,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/assets/lid_length.png",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/assets/lid_length.png"
       ]
     },
     {
@@ -308,7 +449,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/assets/pareto.png",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/assets/pareto.png"
       ]
     },
     {
@@ -318,7 +463,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/assets/summary.png",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/assets/summary.png"
       ]
     },
     {
@@ -328,7 +477,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/assets/vllm_rtfx.png",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/assets/vllm_rtfx.png"
       ]
     },
     {
@@ -338,7 +491,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/chat_template.jinja",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/chat_template.jinja"
       ]
     },
     {
@@ -348,7 +505,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/config.json"
       ]
     },
     {
@@ -358,7 +519,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/fp8_scales.safetensors",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/fp8_scales.safetensors"
       ]
     },
     {
@@ -368,7 +533,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/generation_config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/generation_config.json"
       ]
     },
     {
@@ -378,7 +547,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/processor_config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/processor_config.json"
       ]
     },
     {
@@ -388,7 +561,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/special_tokens_map.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/special_tokens_map.json"
       ]
     },
     {
@@ -398,7 +575,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/ar_eg-1672__row_000408.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/ar_eg-1672__row_000408.wav"
       ]
     },
     {
@@ -408,7 +589,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/ar_eg-1795__row_000336.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/ar_eg-1795__row_000336.wav"
       ]
     },
     {
@@ -418,7 +603,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/cmn_hans_cn-1759__row_000709.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/cmn_hans_cn-1759__row_000709.wav"
       ]
     },
     {
@@ -428,7 +617,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/cmn_hans_cn-1972__row_000562.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/cmn_hans_cn-1972__row_000562.wav"
       ]
     },
     {
@@ -438,7 +631,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/de_de-1756__row_000453.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/de_de-1756__row_000453.wav"
       ]
     },
     {
@@ -448,7 +645,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/de_de-1919__row_000298.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/de_de-1919__row_000298.wav"
       ]
     },
     {
@@ -458,7 +659,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/el_gr-1716__row_000235.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/el_gr-1716__row_000235.wav"
       ]
     },
     {
@@ -468,7 +673,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/el_gr-1752__row_000511.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/el_gr-1752__row_000511.wav"
       ]
     },
     {
@@ -478,7 +687,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/en_us-1671__row_000110.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/en_us-1671__row_000110.wav"
       ]
     },
     {
@@ -488,7 +701,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/en_us-1852__row_000300.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/en_us-1852__row_000300.wav"
       ]
     },
     {
@@ -498,7 +715,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/es_419-1664__row_000265.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/es_419-1664__row_000265.wav"
       ]
     },
     {
@@ -508,7 +729,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/es_419-1729__row_000047.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/es_419-1729__row_000047.wav"
       ]
     },
     {
@@ -518,7 +743,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/fr_fr-1735__row_000425.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/fr_fr-1735__row_000425.wav"
       ]
     },
     {
@@ -528,7 +757,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/fr_fr-1765__row_000184.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/fr_fr-1765__row_000184.wav"
       ]
     },
     {
@@ -538,7 +771,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/it_it-1694__row_000233.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/it_it-1694__row_000233.wav"
       ]
     },
     {
@@ -548,7 +785,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/it_it-1842__row_000443.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/it_it-1842__row_000443.wav"
       ]
     },
     {
@@ -558,7 +799,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/ja_jp-1744__row_000641.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/ja_jp-1744__row_000641.wav"
       ]
     },
     {
@@ -568,7 +813,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/ja_jp-1961__row_000592.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/ja_jp-1961__row_000592.wav"
       ]
     },
     {
@@ -578,7 +827,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/ko_kr-1670__row_000138.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/ko_kr-1670__row_000138.wav"
       ]
     },
     {
@@ -588,7 +841,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/ko_kr-1679__row_000071.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/ko_kr-1679__row_000071.wav"
       ]
     },
     {
@@ -598,7 +855,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/nl_nl-1689__row_000342.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/nl_nl-1689__row_000342.wav"
       ]
     },
     {
@@ -608,7 +869,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/nl_nl-1937__row_000351.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/nl_nl-1937__row_000351.wav"
       ]
     },
     {
@@ -618,7 +883,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/pl_pl-1735__row_000378.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/pl_pl-1735__row_000378.wav"
       ]
     },
     {
@@ -628,7 +897,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/pl_pl-1769__row_000040.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/pl_pl-1769__row_000040.wav"
       ]
     },
     {
@@ -638,7 +911,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/pt_br-1797__row_000323.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/pt_br-1797__row_000323.wav"
       ]
     },
     {
@@ -648,7 +925,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/pt_br-1829__row_000739.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/pt_br-1829__row_000739.wav"
       ]
     },
     {
@@ -658,7 +939,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/vi_vn-1675__row_000005.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/vi_vn-1675__row_000005.wav"
       ]
     },
     {
@@ -668,7 +953,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/audio/vi_vn-1813__row_000347.wav",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/audio/vi_vn-1813__row_000347.wav"
       ]
     },
     {
@@ -678,7 +967,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tests/samples.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tests/samples.json"
       ]
     },
     {
@@ -688,7 +981,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tokenizer.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tokenizer.json"
       ]
     },
     {
@@ -698,7 +995,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/tokenizer_config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/tokenizer_config.json"
       ]
     },
     {
@@ -708,7 +1009,11 @@
       "source": 0,
       "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/README.md",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/whisper-large-v3-turbo/resolve/b2fa57d6c5f9fd17c994540a6c28a83d6aae7e28/README.md"
       ]
     },
     {
@@ -718,7 +1023,11 @@
       "source": 0,
       "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/added_tokens.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/whisper-large-v3-turbo/resolve/b2fa57d6c5f9fd17c994540a6c28a83d6aae7e28/added_tokens.json"
       ]
     },
     {
@@ -728,7 +1037,11 @@
       "source": 0,
       "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/whisper-large-v3-turbo/resolve/b2fa57d6c5f9fd17c994540a6c28a83d6aae7e28/config.json"
       ]
     },
     {
@@ -738,7 +1051,11 @@
       "source": 0,
       "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/generation_config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/whisper-large-v3-turbo/resolve/b2fa57d6c5f9fd17c994540a6c28a83d6aae7e28/generation_config.json"
       ]
     },
     {
@@ -748,7 +1065,11 @@
       "source": 0,
       "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/merges.txt",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/whisper-large-v3-turbo/resolve/b2fa57d6c5f9fd17c994540a6c28a83d6aae7e28/merges.txt"
       ]
     },
     {
@@ -758,7 +1079,11 @@
       "source": 0,
       "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/normalizer.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/whisper-large-v3-turbo/resolve/b2fa57d6c5f9fd17c994540a6c28a83d6aae7e28/normalizer.json"
       ]
     },
     {
@@ -768,7 +1093,11 @@
       "source": 0,
       "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/preprocessor_config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/whisper-large-v3-turbo/resolve/b2fa57d6c5f9fd17c994540a6c28a83d6aae7e28/preprocessor_config.json"
       ]
     },
     {
@@ -778,7 +1107,11 @@
       "source": 0,
       "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/special_tokens_map.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/whisper-large-v3-turbo/resolve/b2fa57d6c5f9fd17c994540a6c28a83d6aae7e28/special_tokens_map.json"
       ]
     },
     {
@@ -788,7 +1121,11 @@
       "source": 0,
       "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/tokenizer.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/whisper-large-v3-turbo/resolve/b2fa57d6c5f9fd17c994540a6c28a83d6aae7e28/tokenizer.json"
       ]
     },
     {
@@ -798,7 +1135,11 @@
       "source": 0,
       "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/tokenizer_config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/whisper-large-v3-turbo/resolve/b2fa57d6c5f9fd17c994540a6c28a83d6aae7e28/tokenizer_config.json"
       ]
     },
     {
@@ -808,7 +1149,11 @@
       "source": 0,
       "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/vocab.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/whisper-large-v3-turbo/resolve/b2fa57d6c5f9fd17c994540a6c28a83d6aae7e28/vocab.json"
       ]
     },
     {
@@ -821,6 +1166,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-ASR-1.7B/resolve/a04930dbe5419bfee073f7cade734f572689a3a8/model-00001-of-00002.safetensors"
       ]
     },
     {
@@ -833,6 +1181,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-ASR-1.7B/resolve/a04930dbe5419bfee073f7cade734f572689a3a8/model-00002-of-00002.safetensors"
       ]
     },
     {
@@ -844,7 +1195,11 @@
       "tags": [
         "engine:qwen-tts",
         "hardware:cpu"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/54dfa57e196341bfa4994c97ad1f0f874964eeab/model.safetensors"
+      ],
+      "cid": "bafybeie4xf3uaqpxbbyt6waw4yk3fuhytr4rigiojcql5edleffthehzr4"
     },
     {
       "path": "sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice/speech_tokenizer/model.safetensors",
@@ -855,7 +1210,11 @@
       "tags": [
         "engine:qwen-tts",
         "hardware:cpu"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/resolve/54dfa57e196341bfa4994c97ad1f0f874964eeab/speech_tokenizer/model.safetensors"
+      ],
+      "cid": "bafybeie6swqscfbi47zzjdm2zyuvgn2untovfuiny3fbihoyqtnp66p3dq"
     },
     {
       "path": "sound-original/cohere-transcribe-2.0/model.safetensors",
@@ -864,7 +1223,11 @@
       "source": 1,
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/e7a14c47621a0b2f905fe22e42f601ac0e218201/model.safetensors",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/CohereLabs/cohere-transcribe-2.0/resolve/9644b1e7cd530d3d2ea7b8093862041e599a8f29/model.safetensors"
       ]
     },
     {
@@ -874,74 +1237,174 @@
       "source": 0,
       "url": "https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/model.safetensors",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/openai-mirror/whisper-large-v3-turbo/resolve/b2fa57d6c5f9fd17c994540a6c28a83d6aae7e28/model.safetensors"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "Transformers",
+      "engine": "torch 2.14.0 · transformers 5.27.1",
+      "hardware": "8 GB RAM or 4–8 GB VRAM for a short clip.",
+      "status": "reviewed",
+      "note": "AutoProcessor and AutoModelForSpeechSeq2Seq from the local directory. Pass 16 kHz mono float32 PCM. Generate transcription and batch-decode.",
+      "needs": [
+        "serve-python",
+        "workbench"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "CPU or GPU · allow 8 GB",
-      "status": "candidate",
-      "needs": [
-        "serve-python",
-        "workbench"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 8,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        },
+        {
+          "device": "cuda",
+          "memory": 8,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
       ],
-      "note": "Use a local speech recognition pipeline and an audio decoder."
+      "setup": "Choose the studio-* environment for CPython 3.12. CPU on Linux x64 or ARM64, Windows x64 or Apple Silicon. CUDA option on Linux with a compatible R580+ driver and BF16-capable GPU. 30 s acoustic windows and 448 decoder positions. Use long-form chunking for longer recordings. File-path pipelines may need system FFmpeg. PCM avoids that dependency. Supply audio.wav as a 0.5–30 second, 16 kHz mono PCM16 file. The example defaults to CPU. Use device=\"cuda:0\" on supported Linux GPUs.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/sound-original/whisper-large-v3-turbo\" <<'PY'\nimport sys\nroot = sys.argv[1]\ndef precision(device):\n    import torch\n    return torch.float32 if device == \"cpu\" else torch.bfloat16\n\ndef speech(root, device):\n    from transformers import AutoProcessor, AutoModelForSpeechSeq2Seq\n    p = AutoProcessor.from_pretrained(root, local_files_only=True)\n    m = AutoModelForSpeechSeq2Seq.from_pretrained(root, local_files_only=True, dtype=precision(device))\n    return p, m.to(device).eval()\n\ndef whisper(root, pcm, device=\"cpu\"):\n    p, m = speech(root, device)\n    assert 0 < len(pcm) <= 30 * 16000\n    x = p(pcm, sampling_rate=16000, return_tensors=\"pt\").to(device, m.dtype)\n    ids = m.generate(**x, task=\"transcribe\", max_new_tokens=256)\n    return p.batch_decode(ids, skip_special_tokens=True)[0]\n\nimport wave, numpy as np\nwith wave.open(\"audio.wav\", \"rb\") as wav:\n    assert (wav.getframerate(), wav.getnchannels(), wav.getsampwidth()) == (16000, 1, 2)\n    pcm = np.frombuffer(wav.readframes(30*16000), dtype=\"<i2\").astype(np.float32) / 32768\nprint(whisper(root, pcm))\nPY",
+      "references": [
+        "https://huggingface.co/openai/whisper-large-v3-turbo/blob/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/README.md",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/whisper/modeling_whisper.py"
+      ]
     },
     {
       "source": 1,
-      "engine": "Transformers",
+      "engine": "torch 2.14.0 · transformers 5.27.1",
+      "hardware": "16 GB CPU RAM or 8–12 GB VRAM for transcription.",
+      "status": "reviewed",
+      "note": "AutoProcessor.apply_transcription_request on mono 16 kHz PCM and AutoModelForSpeechSeq2Seq.generate. Pass audio_chunk_index into processor.decode. The catalog includes example WAVs.",
+      "needs": [
+        "serve-python",
+        "workbench"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "CPU or GPU · allow 12 GB",
-      "status": "candidate",
-      "needs": [
-        "serve-python",
-        "workbench"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 16,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        },
+        {
+          "device": "cuda",
+          "memory": 12,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
       ],
-      "note": "Use Transformers 5.27 or newer and the local processor."
+      "setup": "Choose the studio-* environment for CPython 3.12. CPU on Linux x64 or ARM64, Windows x64 or Apple Silicon. CUDA option on Linux with a compatible R580+ driver and BF16-capable GPU. Requires Transformers 5.27+ and Python 3.11+. Processor splits over 35 s. Word-level forced alignment needs torchaudio, absent in studio. The separate FP8 scales are optional for BF16. Supply audio.wav as a 0.5–30 second, 16 kHz mono PCM16 file. The example defaults to CPU. Use device=\"cuda:0\" on supported Linux GPUs.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/sound-original/cohere-transcribe-2.0\" <<'PY'\nimport sys\nroot = sys.argv[1]\ndef precision(device):\n    import torch\n    return torch.float32 if device == \"cpu\" else torch.bfloat16\n\ndef speech(root, device):\n    from transformers import AutoProcessor, AutoModelForSpeechSeq2Seq\n    p = AutoProcessor.from_pretrained(root, local_files_only=True)\n    m = AutoModelForSpeechSeq2Seq.from_pretrained(root, local_files_only=True, dtype=precision(device))\n    return p, m.to(device).eval()\n\ndef cohere(root, pcm, device=\"cpu\"):\n    p, m = speech(root, device)\n    x = p.apply_transcription_request(pcm, language=\"en\").to(device, m.dtype)\n    ids = m.generate(**x)\n    return p.decode(ids, skip_special_tokens=True, audio_chunk_index=x[\"audio_chunk_index\"])[0]\n\nimport wave, numpy as np\nwith wave.open(\"audio.wav\", \"rb\") as wav:\n    assert (wav.getframerate(), wav.getnchannels(), wav.getsampwidth()) == (16000, 1, 2)\n    pcm = np.frombuffer(wav.readframes(30*16000), dtype=\"<i2\").astype(np.float32) / 32768\nprint(cohere(root, pcm))\nPY",
+      "references": [
+        "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/blob/e7a14c47621a0b2f905fe22e42f601ac0e218201/README.md",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/cohere_asr_v2/processing_cohere_asr_v2.py"
+      ]
     },
     {
       "source": 2,
-      "engine": "vLLM or Transformers",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "Linux CUDA · allow 12 GB",
-      "status": "candidate",
+      "engine": "vLLM 0.35.0 · transformers 5.25.1",
+      "hardware": "12–16 GB VRAM planning range for one short input and 4K context.",
+      "status": "reviewed",
+      "note": "Local vLLM LLM with original two shards. Use one 16 kHz float32 mono array, the native audio placeholder and short generation. The pinned vLLM maps both thinker_config and thinker.* keys.",
       "needs": [
         "serve-python",
         "workbench",
         "gpu-kernels",
         "host-tools"
       ],
-      "note": "Use an ASR-compatible build and the audio processor."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "cuda",
+          "memory": 16,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "setup": "Choose the vllm-linux-* environment for CPython 3.12. Linux x64 or ARM64 with compatible NVIDIA CUDA 13.0 driver (R580 family or newer) and BF16 support. The qwen-asr package and vLLM audio extras are absent. Prefer predecoded PCM. The Qwen3ASR class in Transformers expects the separate -hf conversion. Forced alignment weights are separate. Supply audio.wav as a 0.5–30 second, 16 kHz mono PCM16 file.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/sound-original/Qwen3-ASR-1.7B\" <<'PY'\nimport sys\nroot = sys.argv[1]\ndef qwen_asr_original(root, pcm):\n    from vllm import LLM, SamplingParams\n    assert 8000 <= len(pcm) <= 30 * 16000\n    llm = LLM(model=root, tokenizer=root, max_model_len=4096, max_num_seqs=1, dtype=\"bfloat16\", enforce_eager=True)\n    prompt = \"<|im_start|>user\\n<|audio_start|><|audio_pad|><|audio_end|><|im_end|>\\n<|im_start|>assistant\\n\"\n    data = {\"prompt\": prompt, \"multi_modal_data\": {\"audio\": (pcm, 16000)}}\n    text = llm.generate([data], SamplingParams(temperature=0, max_tokens=256))[0].outputs[0].text\n    return text.split(\"<asr_text>\", 1)[-1]\n\nimport wave, numpy as np\nwith wave.open(\"audio.wav\", \"rb\") as wav:\n    assert (wav.getframerate(), wav.getnchannels(), wav.getsampwidth()) == (16000, 1, 2)\n    pcm = np.frombuffer(wav.readframes(30*16000), dtype=\"<i2\").astype(np.float32) / 32768\nprint(qwen_asr_original(root, pcm))\nPY",
+      "references": [
+        "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/blob/7278e1e70fe206f11671096ffdd38061171dd6e5/README.md",
+        "https://docs.nvidia.com/deploy/cuda-compatibility/minor-version-compatibility.html",
+        "https://github.com/vllm-project/vllm/blob/v0.35.0/vllm/transformers_utils/config.py#L445-L460",
+        "https://github.com/vllm-project/vllm/blob/v0.35.0/vllm/model_executor/models/qwen3_asr.py#L417-L425"
+      ]
     },
     {
       "source": 3,
-      "engine": "Qwen TTS",
+      "engine": "qwen-tts 0.1.1 · transformers 4.57.3 · accelerate 1.12.0",
+      "hardware": "16 GB CPU RAM or 12 GB VRAM for a short sentence.",
+      "status": "reviewed",
+      "note": "Qwen3TTSModel.from_pretrained on the complete local directory. Use generate_custom_voice with a listed speaker such as Ryan, then write the returned sample rate.",
+      "needs": [
+        "serve-python",
+        "workbench"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "CPU or GPU · start with 12 GB and a separate environment",
-      "status": "candidate",
-      "needs": [
-        "serve-python",
-        "workbench"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 16,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        },
+        {
+          "device": "cuda",
+          "memory": 12,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
       ],
-      "note": "Use the speech lock for qwen-tts 0.1.1. Keep the nested speech_tokenizer and prepare SoX and your audio libraries before disconnecting."
+      "setup": "Choose the speech-* environment for CPython 3.12. CPU on Linux x64 or ARM64, Windows x64 or Apple Silicon. CUDA option on Linux with a compatible R580+ driver and BF16-capable GPU. Isolate speech from studio. Use eager attention to avoid FlashAttention. Preserve nested 12 Hz tokenizer. Prepare host audio libraries and SoX if needed. Python sox is a wrapper. This is the preset-voice checkpoint. Save the output as library.wav. The example defaults to CPU. Use device=\"cuda:0\" on supported Linux GPUs.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/sound-original/Qwen3-TTS-12Hz-1.7B-CustomVoice\" <<'PY'\nimport sys\nroot = sys.argv[1]\ndef precision(device):\n    import torch\n    return torch.float32 if device == \"cpu\" else torch.bfloat16\n\ndef custom_voice(root, device=\"cpu\"):\n    from qwen_tts import Qwen3TTSModel\n    import soundfile as sf\n    m = Qwen3TTSModel.from_pretrained(root, local_files_only=True, device_map=device, dtype=precision(device), attn_implementation=\"eager\")\n    audio, sr = m.generate_custom_voice(text=\"The library is ready.\", speaker=\"Ryan\", language=\"English\")\n    sf.write(\"library.wav\", audio[0], sr)\n\ncustom_voice(root)\nPY",
+      "references": [
+        "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/blob/0c0e3051f131929182e2c023b9537f8b1c68adfe/README.md",
+        "https://pypi.org/project/qwen-tts/0.1.1/"
+      ]
     }
   ]
 }

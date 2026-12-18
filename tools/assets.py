@@ -14,6 +14,8 @@ ENVIRONMENTS = {
         "sglangcache": ["linux-x64", "linux-arm64"],
         "sglang": ["linux-x64", "linux-arm64"],
         "cpu": ["linux-x64", "linux-arm64"],
+        "paddle": ["linux-x64"],
+        "olmicro": ["linux-x64"],
         "studio": ["linux-x64", "linux-arm64", "windows-x64", "macos-arm64"],
         "mlx": ["macos-arm64"],
         "speech": ["linux-x64", "linux-arm64", "macos-arm64", "windows-x64"],
@@ -99,7 +101,7 @@ def purpose(group, f, fmt):
         return "projector"
     if fmt in ("iso", "wsl"):
         return "os-image"
-    if fmt in ("gguf", "safetensors") or (
+    if fmt in ("gguf", "safetensors", "pdiparams") or (
         fmt == "bin" and group["section"] in ("models", "weights")
     ):
         return "weights"
@@ -159,6 +161,27 @@ def annotate(group, f):
     systems = f.pop("systems", group.get("systems", []))
     arches = f.pop("arches", group.get("arches", ["any"]))
     tags = set(group.get("tags", [])) | set(f.pop("tags", []))
+    source = group["sources"][f["source"]]
+    for recipe in group.get("serving", []):
+        if f["source"] != recipe["source"]:
+            continue
+        tags.add("setup:" + recipe["status"])
+        for profile in recipe["profiles"]:
+            device = profile["device"]
+            tags.add("hardware:" + device)
+            if device in ("rtxpro", "gb10", "b200", "b300"):
+                tags.add("hardware:blackwell")
+            if device == "strix":
+                tags.add("hardware:rocm")
+    for route in source.get("torrents", []):
+        tags.add("source:" + route["provider"])
+        tags.add("source:torrent")
+    if "cid" in f:
+        tags.add("source:ipfs")
+    if f.get("mirrors"):
+        tags.add("source:mirror")
+        if any(urlsplit(m).hostname == "modelscope.cn" for m in f["mirrors"]):
+            tags.add("source:modelscope")
     if "locks" in f:
         check_list(f["locks"], ENVIRONMENTS, "wheel environment")
         if (
@@ -179,6 +202,8 @@ def annotate(group, f):
                     "studio": "transformers",
                     "cpu": "transformers",
                     "speech": "qwen-tts",
+                    "paddle": "paddleocr",
+                    "olmicro": "transformers",
                 }.get(engine, engine)
             )
         if any(
@@ -189,7 +214,7 @@ def annotate(group, f):
             tags.add("hardware:cuda")
         if any(e[0] == "macos" for e in env):
             tags.add("hardware:metal")
-        if any(e[2] == "cpu" or e[0] == "windows" for e in env):
+        if any(e[2] in ("cpu", "paddle", "olmicro") or e[0] == "windows" for e in env):
             tags.add("hardware:cpu")
     path = PurePosixPath(f["path"])
     fmt = extension(path)
@@ -231,6 +256,17 @@ def enrich(group):
         entry["count"] += 1
         entry["tags"].update(f["tags"])
         entry["sources"].add(f["source"])
+        # Counts for the active OS selection, including per-source coverage in mixed collections.
+        route = entry.setdefault("routes", {}).setdefault(
+            str(f["source"]), {"count": 0, "bytes": 0, "mirrors": 0, "mirrorBytes": 0, "ipfs": 0}
+        )
+        route["count"] += 1
+        route["bytes"] += f["size"]
+        if f.get("mirrors"):
+            route["mirrors"] += 1
+            route["mirrorBytes"] += f["size"]
+        if f.get("cid"):
+            route["ipfs"] += 1
     for entry in records.values():
         entry["tags"] = sorted(entry["tags"])
         entry["sources"] = sorted(entry["sources"])

@@ -20,7 +20,10 @@
       "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e68223f8cd995fff3d463a85e864f867d38e3e21/LICENSE",
       "size": 11432,
       "sha256": "4f321b887d0350e672e06c8a8bc85cff17ee2d1f3c360617079041ceee324c81",
-      "source": 0
+      "source": 0,
+      "mirrors": [
+        "https://modelscope.cn/models/local-inference-lab/Inkling-2-Mini-FLARE/resolve/d6b4d882628719798b4ebb66573c0a1fb7748846/LICENSE"
+      ]
     },
     {
       "path": "flare-rtx/README.md",
@@ -69,7 +72,10 @@
       "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e68223f8cd995fff3d463a85e864f867d38e3e21/publisher.json",
       "size": 480,
       "sha256": "4ff839ee27c45bf97b479146e75ee226f152f65d24533a73b0b3af618c4838ad",
-      "source": 0
+      "source": 0,
+      "mirrors": [
+        "https://modelscope.cn/models/local-inference-lab/Inkling-2-Mini-FLARE/resolve/d6b4d882628719798b4ebb66573c0a1fb7748846/publisher.json"
+      ]
     },
     {
       "path": "flare-rtx/weights/layer-000.safetensors",
@@ -263,16 +269,34 @@
   "serving": [
     {
       "source": 0,
-      "engine": "Flare 0.7.5",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "Linux · 1 × RTX PRO 6000 Blackwell 96 GB",
-      "status": "documented",
+      "engine": "NVIDIA Hyperflare 0.7.5",
+      "hardware": "1 × RTX PRO 6000 Blackwell 96 GB · SM120 · Linux x64 or ARM64",
+      "status": "reviewed",
+      "note": "Use the gb202-tp1 core on a single 96 GB RTX PRO 6000 Blackwell. Keep all layers, graphs and publisher.json beside model.safetensors.",
       "needs": [
         "flare"
       ],
-      "note": "Use the signed core for this topology and its publisher.json. Verify trust on the target while online."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "rtxpro",
+          "memory": 96,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "setup": "Extract flare-linux-amd64.tgz or flare-linux-arm64.tgz for the host and put the extracted flare/flare on PATH. Use Linux with glibc 2.35+ and a supported NVIDIA driver. Before going offline, check the publisher fingerprint against an independent official source and review the license. Run the local command once without --offline and accept the namespace interactively only if you trust it. Preserve the public profile, trust store and complete folder. The native runtime needs no CUDA SDK, Python or container.",
+      "command": "CORE=\"$LIB/flare-rtx\"\nflare run \"$CORE/model.safetensors\" --offline --publisher-keys \"$CORE/publisher.json\" --gpus 0 --max-concurrency 1 --host 127.0.0.1 --port 8000",
+      "references": [
+        "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/blob/e68223f8cd995fff3d463a85e864f867d38e3e21/README.md",
+        "https://github.com/NVIDIA/hyperflare-inference/blob/395a4a2185b16318098862e7cdcdc34799d68de8/QUICKSTART.md",
+        "https://github.com/NVIDIA/hyperflare-inference/releases/tag/v0.7.5",
+        "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/tree/e68223f8cd995fff3d463a85e864f867d38e3e21"
+      ]
     }
   ]
 }

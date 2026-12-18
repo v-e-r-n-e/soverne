@@ -11,19 +11,73 @@
       "name": "Qwen/Qwen-Image-2512",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/Qwen/Qwen-Image-2512/tree/25468b98e3276ca6700de15c6628e51b7de54a26",
-      "version": "25468b98e3276ca6700de15c6628e51b7de54a26"
+      "version": "25468b98e3276ca6700de15c6628e51b7de54a26",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "d97e4e4e20e7912beb38f61ac7fa4ecd57ab5fe5",
+          "v2": "923874ad55d669224ef8f6cee1b681410dd41da0cbeb58e3b43c3aa7804a0b0a",
+          "name": "Qwen--Qwen-Image-2512@25468b98e327",
+          "files": 30,
+          "bytes": 57704595735,
+          "url": "https://openface.co/api/v1/torrents/923874ad55d669224ef8f6cee1b681410dd41da0cbeb58e3b43c3aa7804a0b0a.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "Qwen-Image-2512",
+          "v1": "4f9f97bd2829ec890d4c0e49903eb53fbb9b091d",
+          "bytes": 57704594216,
+          "files": 29
+        }
+      ]
     },
     {
       "name": "Qwen/Qwen-Image-Edit-2511",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/Qwen/Qwen-Image-Edit-2511/tree/6f3ccc0b56e431dc6a0c2b2039706d7d26f22cb9",
-      "version": "6f3ccc0b56e431dc6a0c2b2039706d7d26f22cb9"
+      "version": "6f3ccc0b56e431dc6a0c2b2039706d7d26f22cb9",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "c8c2ddf3b1cdcf9a208fb603cf8f5682cf6b566e",
+          "v2": "5d987528b1f367cc8db23538351a92b3692ac90db3a548b4efa8a6a447613918",
+          "name": "Qwen--Qwen-Image-Edit-2511@6f3ccc0b56e4",
+          "files": 35,
+          "bytes": 57720463453,
+          "url": "https://openface.co/api/v1/torrents/5d987528b1f367cc8db23538351a92b3692ac90db3a548b4efa8a6a447613918.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "Qwen__Qwen-Image-Edit-2511",
+          "v1": "c956c3aee38fafd205a2a8758f58a2dcf34f0ee3",
+          "bytes": 57720461873,
+          "files": 34
+        }
+      ]
     },
     {
       "name": "black-forest-labs/FLUX.2-klein-4B",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B/tree/e7b7dc27f91deacad38e78976d1f2b499d76a294",
-      "version": "e7b7dc27f91deacad38e78976d1f2b499d76a294"
+      "version": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "d98aaa19a225bd01edb03a3a036f1761e47290c5",
+          "v2": "1b56223d667eb6ef88a8e02ea429eabf3ebb0d2b6a1c1f3dd8511299e5027cf5",
+          "name": "black-forest-labs--FLUX.2-klein-4B@e7b7dc27f91d",
+          "files": 25,
+          "bytes": 23740007447,
+          "url": "https://openface.co/api/v1/torrents/1b56223d667eb6ef88a8e02ea429eabf3ebb0d2b6a1c1f3dd8511299e5027cf5.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "black-forest-labs__FLUX.2-klein-4B",
+          "v1": "7dae7b20ad91c6ac08e3545166d477af4c165bc1",
+          "bytes": 23740005867,
+          "files": 24
+        }
+      ]
     }
   ],
   "files": [
@@ -36,7 +90,11 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/LICENSE.md"
+      ],
+      "cid": "bafkreigkak6fdeakwb3ytunxakbtfhtrg7227ghvcyochioid7byusxr7y"
     },
     {
       "path": "visual-original/FLUX.2-klein-4B/README.md",
@@ -47,6 +105,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/README.md"
       ]
     },
     {
@@ -58,6 +119,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/editing.jpg"
       ]
     },
     {
@@ -69,6 +133,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/model_index.json"
       ]
     },
     {
@@ -80,6 +147,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/others.jpg"
       ]
     },
     {
@@ -91,6 +161,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/realism.jpg"
       ]
     },
     {
@@ -102,6 +175,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/scheduler/scheduler_config.json"
       ]
     },
     {
@@ -113,6 +189,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/text_encoder/config.json"
       ]
     },
     {
@@ -124,6 +203,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/text_encoder/generation_config.json"
       ]
     },
     {
@@ -135,6 +217,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/text_encoder/model.safetensors.index.json"
       ]
     },
     {
@@ -146,6 +231,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/tokenizer/added_tokens.json"
       ]
     },
     {
@@ -157,6 +245,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/tokenizer/chat_template.jinja"
       ]
     },
     {
@@ -168,6 +259,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/tokenizer/merges.txt"
       ]
     },
     {
@@ -179,6 +273,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/tokenizer/special_tokens_map.json"
       ]
     },
     {
@@ -190,6 +287,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/tokenizer/tokenizer_config.json"
       ]
     },
     {
@@ -201,6 +301,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/tokenizer/vocab.json"
       ]
     },
     {
@@ -212,6 +315,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/transformer/config.json"
       ]
     },
     {
@@ -223,6 +329,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/vae/config.json"
       ]
     },
     {
@@ -234,6 +343,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/README.md"
       ]
     },
     {
@@ -245,6 +357,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/model_index.json"
       ]
     },
     {
@@ -256,6 +371,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/scheduler/scheduler_config.json"
       ]
     },
     {
@@ -267,6 +385,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/text_encoder/config.json"
       ]
     },
     {
@@ -278,6 +399,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/text_encoder/generation_config.json"
       ]
     },
     {
@@ -289,6 +413,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/text_encoder/model.safetensors.index.json"
       ]
     },
     {
@@ -300,6 +427,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/tokenizer/added_tokens.json"
       ]
     },
     {
@@ -311,6 +441,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/tokenizer/chat_template.jinja"
       ]
     },
     {
@@ -322,6 +455,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/tokenizer/merges.txt"
       ]
     },
     {
@@ -333,6 +469,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/tokenizer/special_tokens_map.json"
       ]
     },
     {
@@ -344,6 +483,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/tokenizer/tokenizer_config.json"
       ]
     },
     {
@@ -355,6 +497,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/tokenizer/vocab.json"
       ]
     },
     {
@@ -366,6 +511,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/transformer/config.json"
       ]
     },
     {
@@ -377,6 +525,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/transformer/diffusion_pytorch_model.safetensors.index.json"
       ]
     },
     {
@@ -388,6 +539,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/vae/config.json"
       ]
     },
     {
@@ -399,6 +553,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/README.md"
       ]
     },
     {
@@ -410,6 +567,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/model_index.json"
       ]
     },
     {
@@ -421,6 +581,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/processor/added_tokens.json"
       ]
     },
     {
@@ -432,6 +595,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/processor/chat_template.jinja"
       ]
     },
     {
@@ -443,6 +609,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/processor/merges.txt"
       ]
     },
     {
@@ -454,6 +623,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/processor/preprocessor_config.json"
       ]
     },
     {
@@ -465,6 +637,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/processor/special_tokens_map.json"
       ]
     },
     {
@@ -476,6 +651,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/processor/tokenizer_config.json"
       ]
     },
     {
@@ -487,6 +665,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/processor/video_preprocessor_config.json"
       ]
     },
     {
@@ -498,6 +679,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/processor/vocab.json"
       ]
     },
     {
@@ -509,6 +693,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/scheduler/scheduler_config.json"
       ]
     },
     {
@@ -520,6 +707,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/text_encoder/config.json"
       ]
     },
     {
@@ -531,6 +721,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/text_encoder/generation_config.json"
       ]
     },
     {
@@ -542,6 +735,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/text_encoder/model.safetensors.index.json"
       ]
     },
     {
@@ -553,6 +749,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/tokenizer/added_tokens.json"
       ]
     },
     {
@@ -564,6 +763,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/tokenizer/chat_template.jinja"
       ]
     },
     {
@@ -575,6 +777,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/tokenizer/merges.txt"
       ]
     },
     {
@@ -586,6 +791,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/tokenizer/special_tokens_map.json"
       ]
     },
     {
@@ -597,6 +805,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/tokenizer/tokenizer_config.json"
       ]
     },
     {
@@ -608,6 +819,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/tokenizer/vocab.json"
       ]
     },
     {
@@ -619,6 +833,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/transformer/config.json"
       ]
     },
     {
@@ -630,6 +847,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/transformer/diffusion_pytorch_model.safetensors.index.json"
       ]
     },
     {
@@ -641,6 +861,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/vae/config.json"
       ]
     },
     {
@@ -652,6 +875,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/flux-2-klein-4b.safetensors"
       ]
     },
     {
@@ -663,6 +889,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/text_encoder/model-00001-of-00002.safetensors"
       ]
     },
     {
@@ -674,6 +903,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/text_encoder/model-00002-of-00002.safetensors"
       ]
     },
     {
@@ -685,6 +917,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/tokenizer/tokenizer.json"
       ]
     },
     {
@@ -696,6 +931,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/transformer/diffusion_pytorch_model.safetensors"
       ]
     },
     {
@@ -707,6 +945,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4B/resolve/2bc2e0f64332317d1315dbc51d536f05b75df847/vae/diffusion_pytorch_model.safetensors"
       ]
     },
     {
@@ -718,6 +959,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/text_encoder/model-00001-of-00004.safetensors"
       ]
     },
     {
@@ -729,6 +973,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/text_encoder/model-00002-of-00004.safetensors"
       ]
     },
     {
@@ -740,6 +987,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/text_encoder/model-00003-of-00004.safetensors"
       ]
     },
     {
@@ -751,6 +1001,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/text_encoder/model-00004-of-00004.safetensors"
       ]
     },
     {
@@ -762,6 +1015,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/transformer/diffusion_pytorch_model-00001-of-00009.safetensors"
       ]
     },
     {
@@ -773,6 +1029,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/transformer/diffusion_pytorch_model-00002-of-00009.safetensors"
       ]
     },
     {
@@ -784,6 +1043,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/transformer/diffusion_pytorch_model-00003-of-00009.safetensors"
       ]
     },
     {
@@ -795,6 +1057,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/transformer/diffusion_pytorch_model-00004-of-00009.safetensors"
       ]
     },
     {
@@ -806,6 +1071,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/transformer/diffusion_pytorch_model-00005-of-00009.safetensors"
       ]
     },
     {
@@ -817,6 +1085,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/transformer/diffusion_pytorch_model-00006-of-00009.safetensors"
       ]
     },
     {
@@ -828,6 +1099,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/transformer/diffusion_pytorch_model-00007-of-00009.safetensors"
       ]
     },
     {
@@ -839,6 +1113,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/transformer/diffusion_pytorch_model-00008-of-00009.safetensors"
       ]
     },
     {
@@ -850,6 +1127,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/transformer/diffusion_pytorch_model-00009-of-00009.safetensors"
       ]
     },
     {
@@ -861,6 +1141,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-2512/resolve/ee3f7563eefa997af5a07dbe54a57e5babd3768b/vae/diffusion_pytorch_model.safetensors"
       ]
     },
     {
@@ -872,6 +1155,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/processor/tokenizer.json"
       ]
     },
     {
@@ -883,6 +1169,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/text_encoder/model-00001-of-00004.safetensors"
       ]
     },
     {
@@ -894,6 +1183,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/text_encoder/model-00002-of-00004.safetensors"
       ]
     },
     {
@@ -905,6 +1197,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/text_encoder/model-00003-of-00004.safetensors"
       ]
     },
     {
@@ -916,6 +1211,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/text_encoder/model-00004-of-00004.safetensors"
       ]
     },
     {
@@ -927,6 +1225,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/transformer/diffusion_pytorch_model-00001-of-00005.safetensors"
       ]
     },
     {
@@ -938,6 +1239,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/transformer/diffusion_pytorch_model-00002-of-00005.safetensors"
       ]
     },
     {
@@ -949,6 +1253,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/transformer/diffusion_pytorch_model-00003-of-00005.safetensors"
       ]
     },
     {
@@ -960,6 +1267,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/transformer/diffusion_pytorch_model-00004-of-00005.safetensors"
       ]
     },
     {
@@ -971,6 +1281,9 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/transformer/diffusion_pytorch_model-00005-of-00005.safetensors"
       ]
     },
     {
@@ -982,51 +1295,132 @@
       "tags": [
         "engine:diffusers",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen-Image-Edit-2511/resolve/f8403bcb7b827dab45d845cb71415ec9276e61d6/vae/diffusion_pytorch_model.safetensors"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "Diffusers",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "CUDA · plan 80 GB or use CPU offload",
-      "status": "candidate",
+      "engine": "diffusers 0.43.0 · transformers 5.27.1 · accelerate 1.16.0",
+      "hardware": "80 GB BF16 VRAM for full placement. Budget 48+ GB VRAM and at least 64 GB host RAM with model CPU offload. Increase for larger images.",
+      "status": "reviewed",
+      "note": "Load the complete QwenImagePipeline locally. Keep four text encoder and nine diffusion shards. Start with one 1024-square image, 50 steps, a negative prompt and true_cfg_scale=4.0.",
       "needs": [
         "serve-python",
         "workbench"
       ],
-      "note": "Load the full pipeline directory from disk with local_files_only=True. Include the VAE, scheduler, tokenizers and text encoders."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "cuda",
+          "memory": 80,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        },
+        {
+          "device": "cuda",
+          "memory": 48,
+          "count": 1,
+          "systems": [
+            "linux"
+          ],
+          "host": 64
+        }
+      ],
+      "setup": "Choose the studio-linux-* environment for CPython 3.12. Linux x64 or ARM64 with compatible NVIDIA CUDA 13.0 driver (R580 family or newer) and BF16 support. The diffusion backbone alone spans about 38 GiB. Model offload keeps one whole component resident. Smaller GPUs need finer offload or an independently validated quantization.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/visual-original/Qwen-Image-2512\" <<'PY'\nimport sys\nroot = sys.argv[1]\ndef diffusion(root, operation, prompt, image=None, offload=True):\n    \"\"\"One complete Diffusers directory. Use generate, edit or klein for the corresponding checkpoint.\"\"\"\n    import torch\n    from diffusers import QwenImagePipeline, QwenImageEditPlusPipeline, Flux2KleinPipeline\n    pipe_cls = {\"generate\": QwenImagePipeline, \"edit\": QwenImageEditPlusPipeline, \"klein\": Flux2KleinPipeline}[operation]\n    pipe = pipe_cls.from_pretrained(root, local_files_only=True, torch_dtype=torch.bfloat16)\n    if offload:\n        pipe.enable_model_cpu_offload()\n    else:\n        pipe.to(\"cuda\")\n    if operation == \"klein\":\n        opts = dict(height=1024, width=1024, guidance_scale=1.0, num_inference_steps=4)\n    elif operation == \"edit\":\n        assert image is not None\n        opts = dict(image=[image], negative_prompt=\" \", true_cfg_scale=4.0, guidance_scale=1.0, num_inference_steps=40)\n    else:\n        opts = dict(height=1024, width=1024, negative_prompt=\"blurry\", true_cfg_scale=4.0, num_inference_steps=50)\n    return pipe(prompt=prompt, **opts).images[0]\n\ndiffusion(root, 'generate', 'A brass telescope').save(\"result.png\")\nPY",
+      "references": [
+        "https://huggingface.co/Qwen/Qwen-Image-2512/blob/25468b98e3276ca6700de15c6628e51b7de54a26/README.md",
+        "https://docs.nvidia.com/deploy/cuda-compatibility/minor-version-compatibility.html",
+        "https://github.com/huggingface/diffusers/blob/v0.43.0/src/diffusers/pipelines/qwenimage/pipeline_qwenimage.py"
+      ]
     },
     {
       "source": 1,
-      "engine": "Diffusers",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "CUDA · plan 80 GB or use CPU offload",
-      "status": "candidate",
+      "engine": "diffusers 0.43.0 · transformers 5.27.1 · accelerate 1.16.0",
+      "hardware": "80 GB BF16 VRAM for full placement. Budget 48+ GB VRAM and at least 64 GB host RAM with model CPU offload. Increase for larger images.",
+      "status": "reviewed",
+      "note": "Select QwenImageEditPlusPipeline. Keep the separate processor, tokenizer, four encoder and five diffusion shards. Use one local RGB image, a short instruction, 40 steps, true_cfg_scale=4.0 and guidance_scale=1.0.",
       "needs": [
         "serve-python",
         "workbench"
       ],
-      "note": "Load the full pipeline directory from disk with local_files_only=True. Include the VAE, scheduler, tokenizers and text encoders."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "cuda",
+          "memory": 80,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        },
+        {
+          "device": "cuda",
+          "memory": 48,
+          "count": 1,
+          "systems": [
+            "linux"
+          ],
+          "host": 64
+        }
+      ],
+      "setup": "Choose the studio-linux-* environment for CPython 3.12. Linux x64 or ARM64 with compatible NVIDIA CUDA 13.0 driver (R580 family or newer) and BF16 support. This revision requires the Plus pipeline and Qwen2VLProcessor. Additional reference images increase memory. Model offload still stages the entire diffusion component. Supply a local page.png.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/visual-original/Qwen-Image-Edit-2511\" <<'PY'\nimport sys\nroot = sys.argv[1]\ndef diffusion(root, operation, prompt, image=None, offload=True):\n    \"\"\"One complete Diffusers directory. Use generate, edit or klein for the corresponding checkpoint.\"\"\"\n    import torch\n    from diffusers import QwenImagePipeline, QwenImageEditPlusPipeline, Flux2KleinPipeline\n    pipe_cls = {\"generate\": QwenImagePipeline, \"edit\": QwenImageEditPlusPipeline, \"klein\": Flux2KleinPipeline}[operation]\n    pipe = pipe_cls.from_pretrained(root, local_files_only=True, torch_dtype=torch.bfloat16)\n    if offload:\n        pipe.enable_model_cpu_offload()\n    else:\n        pipe.to(\"cuda\")\n    if operation == \"klein\":\n        opts = dict(height=1024, width=1024, guidance_scale=1.0, num_inference_steps=4)\n    elif operation == \"edit\":\n        assert image is not None\n        opts = dict(image=[image], negative_prompt=\" \", true_cfg_scale=4.0, guidance_scale=1.0, num_inference_steps=40)\n    else:\n        opts = dict(height=1024, width=1024, negative_prompt=\"blurry\", true_cfg_scale=4.0, num_inference_steps=50)\n    return pipe(prompt=prompt, **opts).images[0]\n\nfrom PIL import Image\nimage = Image.open(\"page.png\").convert(\"RGB\")\ndiffusion(root, 'edit', 'Change the blue vase to red', image).save(\"result.png\")\nPY",
+      "references": [
+        "https://huggingface.co/Qwen/Qwen-Image-Edit-2511/blob/6f3ccc0b56e431dc6a0c2b2039706d7d26f22cb9/README.md",
+        "https://docs.nvidia.com/deploy/cuda-compatibility/minor-version-compatibility.html",
+        "https://github.com/huggingface/diffusers/blob/v0.43.0/src/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py"
+      ]
     },
     {
       "source": 2,
-      "engine": "Diffusers",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "CUDA · plan 32 GB or use CPU offload",
-      "status": "candidate",
+      "engine": "diffusers 0.43.0 · transformers 5.27.1 · accelerate 1.16.0",
+      "hardware": "Publisher estimates about 13 GB VRAM. Plan 16 GB VRAM with CPU offload and 32 GB host RAM, or 24–32 GB VRAM fully resident.",
+      "status": "reviewed",
+      "note": "Flux2KleinPipeline from the local directory uses two Qwen3 encoder shards, tokenizer, scheduler, VAE and transformer. Start with 1024 square, four steps and guidance_scale=1.0.",
       "needs": [
         "serve-python",
         "workbench"
       ],
-      "note": "Load the full pipeline directory from disk with local_files_only=True. Include the VAE, scheduler, tokenizers and text encoders."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "cuda",
+          "memory": 32,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        },
+        {
+          "device": "cuda",
+          "memory": 16,
+          "count": 1,
+          "systems": [
+            "linux"
+          ],
+          "host": 32
+        }
+      ],
+      "setup": "Choose the studio-linux-* environment for CPython 3.12. Linux x64 or ARM64 with compatible NVIDIA CUDA 13.0 driver (R580 family or newer) and BF16 support. The 22.09 GiB of listed weights include a separate 7.22 GiB root file. Diffusers loads the component tree, about 14.87 GiB. The root file is an alternate format with a different SHA-256.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/visual-original/FLUX.2-klein-4B\" <<'PY'\nimport sys\nroot = sys.argv[1]\ndef diffusion(root, operation, prompt, image=None, offload=True):\n    \"\"\"One complete Diffusers directory. Use generate, edit or klein for the corresponding checkpoint.\"\"\"\n    import torch\n    from diffusers import QwenImagePipeline, QwenImageEditPlusPipeline, Flux2KleinPipeline\n    pipe_cls = {\"generate\": QwenImagePipeline, \"edit\": QwenImageEditPlusPipeline, \"klein\": Flux2KleinPipeline}[operation]\n    pipe = pipe_cls.from_pretrained(root, local_files_only=True, torch_dtype=torch.bfloat16)\n    if offload:\n        pipe.enable_model_cpu_offload()\n    else:\n        pipe.to(\"cuda\")\n    if operation == \"klein\":\n        opts = dict(height=1024, width=1024, guidance_scale=1.0, num_inference_steps=4)\n    elif operation == \"edit\":\n        assert image is not None\n        opts = dict(image=[image], negative_prompt=\" \", true_cfg_scale=4.0, guidance_scale=1.0, num_inference_steps=40)\n    else:\n        opts = dict(height=1024, width=1024, negative_prompt=\"blurry\", true_cfg_scale=4.0, num_inference_steps=50)\n    return pipe(prompt=prompt, **opts).images[0]\n\ndiffusion(root, 'klein', 'A brass telescope').save(\"result.png\")\nPY",
+      "references": [
+        "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B/blob/e7b7dc27f91deacad38e78976d1f2b499d76a294/README.md",
+        "https://docs.nvidia.com/deploy/cuda-compatibility/minor-version-compatibility.html",
+        "https://github.com/huggingface/diffusers/blob/v0.43.0/src/diffusers/pipelines/flux2/pipeline_flux2_klein.py"
+      ]
     }
   ]
 }

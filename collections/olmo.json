@@ -11,13 +11,40 @@
       "name": "allenai/Olmo-3-1025-7B",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/tree/a81bae42db3975be1671e27b9c9a56da1a9f980f",
-      "version": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+      "version": "a81bae42db3975be1671e27b9c9a56da1a9f980f",
+      "torrents": [
+        {
+          "provider": "pirateface",
+          "name": "allenai--Olmo-3-1025-7B@a81bae42db39",
+          "v1": "fe29b6c60f386a4e30764cc89e5678419c5569c9",
+          "bytes": 14605880134,
+          "files": 14
+        }
+      ]
     },
     {
       "name": "allenai/Olmo-3-7B-Instruct",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/tree/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc",
-      "version": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc"
+      "version": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "8528502a96b76809ef95c9bf80803c0b0b7bb265",
+          "v2": "98fae23402f96cdd00658b246e10abc228773895a57439acec05df9c71eb1c39",
+          "name": "allenai--Olmo-3-7B-Instruct@6e5971d9eba4",
+          "files": 15,
+          "bytes": 14605886599,
+          "url": "https://openface.co/api/v1/torrents/98fae23402f96cdd00658b246e10abc228773895a57439acec05df9c71eb1c39.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "allenai__Olmo-3-7B-Instruct",
+          "v1": "981366eeb13a94c7e0a3ccd90bc3fe4a49a5ff4a",
+          "bytes": 14605885026,
+          "files": 14
+        }
+      ]
     },
     {
       "name": "allenai/Dolci-Instruct-SFT",
@@ -67,7 +94,8 @@
       "source": 0,
       "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/README.md",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
       ]
     },
     {
@@ -77,7 +105,11 @@
       "source": 0,
       "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-1025-7B/resolve/185b526d73cbdd6b96686909f7ca7043df91df2b/config.json"
       ]
     },
     {
@@ -87,7 +119,11 @@
       "source": 0,
       "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/generation_config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-1025-7B/resolve/185b526d73cbdd6b96686909f7ca7043df91df2b/generation_config.json"
       ]
     },
     {
@@ -97,7 +133,11 @@
       "source": 0,
       "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/merges.txt",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-1025-7B/resolve/185b526d73cbdd6b96686909f7ca7043df91df2b/merges.txt"
       ]
     },
     {
@@ -107,7 +147,11 @@
       "source": 0,
       "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/model.safetensors.index.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-1025-7B/resolve/185b526d73cbdd6b96686909f7ca7043df91df2b/model.safetensors.index.json"
       ]
     },
     {
@@ -117,7 +161,11 @@
       "source": 0,
       "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/olmo-base.png",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-1025-7B/resolve/185b526d73cbdd6b96686909f7ca7043df91df2b/olmo-base.png"
       ]
     },
     {
@@ -127,7 +175,11 @@
       "source": 0,
       "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/olmo3-logo",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-1025-7B/resolve/185b526d73cbdd6b96686909f7ca7043df91df2b/olmo3-logo"
       ]
     },
     {
@@ -137,7 +189,11 @@
       "source": 0,
       "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/special_tokens_map.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-1025-7B/resolve/185b526d73cbdd6b96686909f7ca7043df91df2b/special_tokens_map.json"
       ]
     },
     {
@@ -147,7 +203,11 @@
       "source": 0,
       "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/tokenizer_config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-1025-7B/resolve/185b526d73cbdd6b96686909f7ca7043df91df2b/tokenizer_config.json"
       ]
     },
     {
@@ -157,7 +217,11 @@
       "source": 0,
       "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/vocab.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-1025-7B/resolve/185b526d73cbdd6b96686909f7ca7043df91df2b/vocab.json"
       ]
     },
     {
@@ -167,7 +231,11 @@
       "source": 1,
       "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/README.md",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-7B-Instruct/resolve/99289998c24e73b6e5155208547b1cc5aa16cd9c/README.md"
       ]
     },
     {
@@ -177,7 +245,11 @@
       "source": 1,
       "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/chat_template.jinja",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-7B-Instruct/resolve/99289998c24e73b6e5155208547b1cc5aa16cd9c/chat_template.jinja"
       ]
     },
     {
@@ -187,7 +259,11 @@
       "source": 1,
       "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-7B-Instruct/resolve/99289998c24e73b6e5155208547b1cc5aa16cd9c/config.json"
       ]
     },
     {
@@ -197,7 +273,11 @@
       "source": 1,
       "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/generation_config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-7B-Instruct/resolve/99289998c24e73b6e5155208547b1cc5aa16cd9c/generation_config.json"
       ]
     },
     {
@@ -207,7 +287,11 @@
       "source": 1,
       "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/merges.txt",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-7B-Instruct/resolve/99289998c24e73b6e5155208547b1cc5aa16cd9c/merges.txt"
       ]
     },
     {
@@ -217,7 +301,11 @@
       "source": 1,
       "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/model.safetensors.index.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-7B-Instruct/resolve/99289998c24e73b6e5155208547b1cc5aa16cd9c/model.safetensors.index.json"
       ]
     },
     {
@@ -227,7 +315,11 @@
       "source": 1,
       "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/olmo-instruct.png",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-7B-Instruct/resolve/99289998c24e73b6e5155208547b1cc5aa16cd9c/olmo-instruct.png"
       ]
     },
     {
@@ -237,7 +329,11 @@
       "source": 1,
       "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/special_tokens_map.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-7B-Instruct/resolve/99289998c24e73b6e5155208547b1cc5aa16cd9c/special_tokens_map.json"
       ]
     },
     {
@@ -247,7 +343,11 @@
       "source": 1,
       "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/tokenizer_config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-7B-Instruct/resolve/99289998c24e73b6e5155208547b1cc5aa16cd9c/tokenizer_config.json"
       ]
     },
     {
@@ -257,7 +357,11 @@
       "source": 1,
       "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/vocab.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-7B-Instruct/resolve/99289998c24e73b6e5155208547b1cc5aa16cd9c/vocab.json"
       ]
     },
     {
@@ -421,7 +525,11 @@
       "source": 0,
       "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/model-00001-of-00003.safetensors",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-1025-7B/resolve/185b526d73cbdd6b96686909f7ca7043df91df2b/model-00001-of-00003.safetensors"
       ]
     },
     {
@@ -431,7 +539,11 @@
       "source": 0,
       "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/model-00002-of-00003.safetensors",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-1025-7B/resolve/185b526d73cbdd6b96686909f7ca7043df91df2b/model-00002-of-00003.safetensors"
       ]
     },
     {
@@ -441,7 +553,11 @@
       "source": 0,
       "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/model-00003-of-00003.safetensors",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-1025-7B/resolve/185b526d73cbdd6b96686909f7ca7043df91df2b/model-00003-of-00003.safetensors"
       ]
     },
     {
@@ -451,7 +567,11 @@
       "source": 0,
       "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/tokenizer.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-1025-7B/resolve/185b526d73cbdd6b96686909f7ca7043df91df2b/tokenizer.json"
       ]
     },
     {
@@ -461,7 +581,11 @@
       "source": 1,
       "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/model-00001-of-00003.safetensors",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-7B-Instruct/resolve/99289998c24e73b6e5155208547b1cc5aa16cd9c/model-00001-of-00003.safetensors"
       ]
     },
     {
@@ -471,7 +595,11 @@
       "source": 1,
       "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/model-00002-of-00003.safetensors",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-7B-Instruct/resolve/99289998c24e73b6e5155208547b1cc5aa16cd9c/model-00002-of-00003.safetensors"
       ]
     },
     {
@@ -481,7 +609,11 @@
       "source": 1,
       "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/model-00003-of-00003.safetensors",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-7B-Instruct/resolve/99289998c24e73b6e5155208547b1cc5aa16cd9c/model-00003-of-00003.safetensors"
       ]
     },
     {
@@ -491,42 +623,102 @@
       "source": 1,
       "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/tokenizer.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/allenai/Olmo-3-7B-Instruct/resolve/99289998c24e73b6e5155208547b1cc5aa16cd9c/tokenizer.json"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "Transformers",
+      "engine": "Transformers 5.27.1",
+      "hardware": "Plan 32 GiB CPU RAM in BF16, or one 24 GiB NVIDIA GPU with the Linux studio lock.",
+      "status": "reviewed",
+      "note": "7B base. Complete a plain string with the local GPT-2-style tokenizer. No chat template is included.",
+      "needs": [
+        "serve-python",
+        "workbench"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "Allow 24 GB plus context",
-      "status": "candidate",
-      "needs": [
-        "serve-python",
-        "workbench"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 32,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        },
+        {
+          "device": "cuda",
+          "memory": 24,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
       ],
-      "note": "Keep each training stage separate. A base model does not imply chat support. Verify the architecture and local tokenizer first."
+      "setup": "Use cpu-linux-x64, cpu-linux-arm64, studio-macos-arm64, studio-windows-x64, studio-linux-x64 according to your system. For Linux x86-64 use the CPU lock. Apple silicon and Windows x64 have studio locks, which can use the CPU path. Keep each environment isolated. For a CPU without usable BF16 operators, use torch.float32 and reserve at least twice the tensor storage plus room for the OS, cache and loading.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/olmo/Olmo-3-1025-7B\" <<'PY'\nimport sys, torch\nfrom transformers import AutoTokenizer, AutoModelForCausalLM\nroot = sys.argv[1]\ndevice = \"cpu\"\nprocessor = AutoTokenizer.from_pretrained(root, local_files_only=True, trust_remote_code=False)\nmodel = AutoModelForCausalLM.from_pretrained(\n    root, local_files_only=True, trust_remote_code=False, use_kernels=False,\n    use_safetensors=True, dtype=torch.bfloat16, device_map={\"\": device}\n).eval()\ninputs = processor(\"The closest star to Earth is\", return_tensors=\"pt\")\ninputs = inputs.to(device)\nwith torch.inference_mode():\n    output = model.generate(**inputs, max_new_tokens=32, do_sample=False)\nprint(processor.decode(output[0, inputs[\"input_ids\"].shape[-1]:], skip_special_tokens=True))\nPY",
+      "references": [
+        "https://huggingface.co/allenai/Olmo-3-1025-7B/blob/a81bae42db3975be1671e27b9c9a56da1a9f980f/README.md",
+        "https://docs.nvidia.com/deploy/cuda-compatibility/minor-version-compatibility.html",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/olmo3/modeling_olmo3.py#L444",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/auto/modeling_auto.py#L951"
+      ]
     },
     {
       "source": 1,
-      "engine": "Transformers",
+      "engine": "Transformers 5.27.1",
+      "hardware": "Plan 32 GiB CPU RAM in BF16, or one 24 GiB NVIDIA GPU with the Linux studio lock.",
+      "status": "reviewed",
+      "note": "7B Instruct. Apply its local chat template with a user message and a generation prompt. Keep both stop tokens.",
+      "needs": [
+        "serve-python",
+        "workbench"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "Allow 24 GB plus context",
-      "status": "candidate",
-      "needs": [
-        "serve-python",
-        "workbench"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 32,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        },
+        {
+          "device": "cuda",
+          "memory": 24,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
       ],
-      "note": "Keep each training stage separate. A base model does not imply chat support. Verify the architecture and local tokenizer first."
+      "setup": "Use cpu-linux-x64, cpu-linux-arm64, studio-macos-arm64, studio-windows-x64, studio-linux-x64 according to your system. For Linux x86-64 use the CPU lock. Apple silicon and Windows x64 have studio locks, which can use the CPU path. Keep each environment isolated. For a CPU without usable BF16 operators, use torch.float32 and reserve at least twice the tensor storage plus room for the OS, cache and loading.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/olmo/Olmo-3-7B-Instruct\" <<'PY'\nimport sys, torch\nfrom transformers import AutoTokenizer, AutoModelForCausalLM\nroot = sys.argv[1]\ndevice = \"cpu\"\nprocessor = AutoTokenizer.from_pretrained(root, local_files_only=True, trust_remote_code=False)\nmodel = AutoModelForCausalLM.from_pretrained(\n    root, local_files_only=True, trust_remote_code=False, use_kernels=False,\n    use_safetensors=True, dtype=torch.bfloat16, device_map={\"\": device}\n).eval()\ninputs = processor.apply_chat_template(\n    [{\"role\": \"user\", \"content\": \"Name a planet.\"}],\n    add_generation_prompt=True, tokenize=True, return_dict=True, return_tensors=\"pt\"\n)\ninputs = inputs.to(device)\nwith torch.inference_mode():\n    output = model.generate(**inputs, max_new_tokens=32, do_sample=False)\nprint(processor.decode(output[0, inputs[\"input_ids\"].shape[-1]:], skip_special_tokens=True))\nPY",
+      "references": [
+        "https://huggingface.co/allenai/Olmo-3-7B-Instruct/blob/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/README.md",
+        "https://docs.nvidia.com/deploy/cuda-compatibility/minor-version-compatibility.html",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/olmo3/modeling_olmo3.py#L444",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/auto/modeling_auto.py#L951"
+      ]
     }
   ]
 }

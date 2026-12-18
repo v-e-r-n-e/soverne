@@ -262,16 +262,34 @@
   "serving": [
     {
       "source": 0,
-      "engine": "Flare 0.7.5",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "Linux ARM64 · 1 × DGX Spark GB10",
-      "status": "documented",
+      "engine": "NVIDIA Hyperflare 0.7.5",
+      "hardware": "1 × DGX Spark GB10 · SM121 · Linux ARM64 · 121 GiB unified memory",
+      "status": "reviewed",
+      "note": "Use the gb10-tp1 core and ARM64 Flare. Leave 8 GiB of unified memory free for the system. Keep all layers, graphs and publisher.json beside model.safetensors.",
       "needs": [
         "flare"
       ],
-      "note": "Use the signed core for this topology and its publisher.json. Verify trust on the target while online."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "gb10",
+          "memory": 128,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "setup": "Extract flare-linux-amd64.tgz or flare-linux-arm64.tgz for the host and put the extracted flare/flare on PATH. Use Linux with glibc 2.35+ and a supported NVIDIA driver. Before going offline, check the publisher fingerprint against an independent official source and review the license. Run the local command once without --offline and accept the namespace interactively only if you trust it. Preserve the public profile, trust store and complete folder. The native runtime needs no CUDA SDK, Python or container.",
+      "command": "CORE=\"$LIB/flare-spark\"\nflare run \"$CORE/model.safetensors\" --offline --publisher-keys \"$CORE/publisher.json\" --gpus 0 --memory-limit=-8G --max-concurrency 1 --host 127.0.0.1 --port 8000",
+      "references": [
+        "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/blob/e264413992f49c4e55b3b44d552014b819a60be8/README.md",
+        "https://github.com/NVIDIA/hyperflare-inference/blob/395a4a2185b16318098862e7cdcdc34799d68de8/QUICKSTART.md",
+        "https://github.com/NVIDIA/hyperflare-inference/releases/tag/v0.7.5",
+        "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/tree/e264413992f49c4e55b3b44d552014b819a60be8"
+      ]
     }
   ]
 }

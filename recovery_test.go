@@ -331,7 +331,7 @@ func TestAbruptCheckpoint(t *testing.T) {
 	}
 	const name = "fixture.part"
 	f := File{SHA: strings.Repeat("b", 64), Size: 2 * checkpointBytes, Path: "fixture"}
-	if os.Getenv("SOVEREIGN_TEST_CHILD") == "partial" {
+	if os.Getenv("SOVERNE_TEST_CHILD") == "partial" {
 		root, e := os.OpenRoot(".")
 		must(t, e)
 		data, e := root.OpenFile(name, os.O_CREATE|os.O_EXCL|os.O_RDWR, 0600)
@@ -350,7 +350,7 @@ func TestAbruptCheckpoint(t *testing.T) {
 	must(t, e)
 	cmd := exec.CommandContext(t.Context(), self, "-test.run=^TestAbruptCheckpoint$")
 	cmd.Dir = tmp
-	cmd.Env = append(os.Environ(), "SOVEREIGN_TEST_CHILD=partial")
+	cmd.Env = append(os.Environ(), "SOVERNE_TEST_CHILD=partial")
 	out, e := cmd.CombinedOutput()
 	var status *exec.ExitError
 	if !errors.As(e, &status) || status.ExitCode() != 71 {

@@ -1,8 +1,8 @@
 {
-  "name": "sovereign-browser-tests",
-  "version": "1.1.0",
+  "name": "soverne-browser-tests",
+  "version": "1.2.0",
   "private": true,
-  "description": "Browser checks for the Sovereign static site",
+  "description": "Browser checks for the Soverne static site",
   "devDependencies": {
     "playwright-core": "1.57.0"
   }

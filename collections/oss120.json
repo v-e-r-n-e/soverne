@@ -11,7 +11,25 @@
       "name": "ggml-org/gpt-oss-120b-GGUF",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/ggml-org/gpt-oss-120b-GGUF/tree/f59990363fbbb67f01bce03e5e7bf0929e3e320b",
-      "version": "f59990363fbbb67f01bce03e5e7bf0929e3e320b"
+      "version": "f59990363fbbb67f01bce03e5e7bf0929e3e320b",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "c1854e6ca47fec13fc7e87f8e959bfb1df82a2c8",
+          "v2": "710dae23597426e94e949e3949ba11acd7f95312a3ef9d4ec334795ed7c82670",
+          "name": "ggml-org--gpt-oss-120b-GGUF@f59990363fbb",
+          "files": 7,
+          "bytes": 65823453065,
+          "url": "https://openface.co/api/v1/torrents/710dae23597426e94e949e3949ba11acd7f95312a3ef9d4ec334795ed7c82670.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "gpt-oss-120b-MXFP4",
+          "v1": "e43d8138860d4fca5e9d5beea7a50a669037fa51",
+          "bytes": 63387346681,
+          "files": 2
+        }
+      ]
     }
   ],
   "files": [
@@ -24,6 +42,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ggml-org/gpt-oss-120b-GGUF/resolve/f1fa894aa6b0aae00ecb5759e00fa23c4499c383/README.md"
       ]
     },
     {
@@ -35,24 +56,48 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
-      ]
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ggml-org/gpt-oss-120b-GGUF/resolve/f1fa894aa6b0aae00ecb5759e00fa23c4499c383/gpt-oss-120b-MXFP4.gguf"
+      ],
+      "cid": "bafybeifyoeqcoae6kygxvonh5c5iydgb57vymi4w7ica2qwhdmrghup554"
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "llama.cpp",
+      "engine": "llama.cpp b13435",
+      "hardware": "CPU · 96 GB RAM · Linux or Windows x64/ARM64, Apple silicon macOS",
+      "status": "reviewed",
+      "note": "Budget for the entire 120B mixture of experts, including inactive experts, plus model state and context. No speculative decoder is required.",
+      "needs": [
+        "runners"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "Allow 96 GB system or unified memory",
-      "status": "candidate",
-      "needs": [
-        "runners"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 96,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        }
       ],
-      "note": "Point llama-server at the GGUF and start with 2,048 tokens. Check the model card for its chat template."
+      "setup": "Extract runners/llama.cpp/llama-b13435-bin-ubuntu-x64.tar.gz under runners/llama.cpp/ for this example. On another target use its own archive, preserve all libraries, and adjust the executable path. Start the single MXFP4 file. Send a chat request using its embedded Harmony template.",
+      "command": "(cd \"$LIB\" &&\n  ./runners/llama.cpp/llama-b13435/llama-server --offline --host 127.0.0.1 --port 8182 --cors-origins localhost -ngl 0 -np 1 -c 2048 -m \"oss120/gpt-oss-120b-GGUF/gpt-oss-120b-MXFP4.gguf\" --jinja)",
+      "references": [
+        "https://huggingface.co/ggml-org/gpt-oss-120b-GGUF/blob/f59990363fbbb67f01bce03e5e7bf0929e3e320b/README.md",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L101-L113",
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L181-L202"
+      ]
     }
   ]
 }

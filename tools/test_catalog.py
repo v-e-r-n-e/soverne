@@ -87,6 +87,8 @@ class ManifestChecks(unittest.TestCase):
             "sglang": "sglang",
             "mlx": "mlx-lm",
             "cpu": "torch",
+            "paddle": "paddlepaddle",
+            "olmicro": "torch",
             "studio": "peft",
             "speech": "qwen-tts",
         }
@@ -98,7 +100,10 @@ class ManifestChecks(unittest.TestCase):
                 self.assertIn("flashinfer-python", locks[lock.replace("cache-", "-")])
             else:
                 self.assertIn(anchors[engine], packages)
-                self.assertIn("transformers", packages)
+                if engine == "paddle":
+                    self.assertTrue({"paddleocr", "paddlex"} <= packages)
+                else:
+                    self.assertIn("transformers", packages)
 
     def test_reject_mismatched_wheels(self):
         g = json.loads((catalog.ROOT / "collections/serve-python.json").read_bytes())

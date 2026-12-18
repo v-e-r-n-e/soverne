@@ -25,7 +25,7 @@ def check(f):
         try:
             req = Request(
                 url.replace("/resolve/", "/raw/"),
-                headers={"User-Agent": "SovereignCatalog/1.0 (metadata verification)"},
+                headers={"User-Agent": "SoverneCatalog/1.0 (metadata verification)"},
             )
             with urlopen(req, timeout=25) as r:
                 assert urlsplit(r.geturl()).scheme == "https"

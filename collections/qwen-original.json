@@ -1,35 +1,100 @@
 {
   "id": "qwen-original",
-  "title": "Qwen · general models",
+  "title": "Qwen · original weights",
   "section": "weights",
   "tier": 2,
   "trial": false,
-  "note": "Qwen3.5 4B and 9B base models, plus Qwen3.8 27B and Qwen4 35B for conversion or adaptation.",
+  "note": "Original Qwen3.5, Qwen3.8 and Qwen4 checkpoints. Qwen4-35B-A3B alone has 33 weight shards.",
   "use": "Keep tokenizer, configuration, model card and all weight shards together. Use the hardware notes for each model below. Check any additional dependencies before going offline.",
   "sources": [
     {
       "name": "Qwen/Qwen3.5-4B-Base",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/Qwen/Qwen3.5-4B-Base/tree/1001bb4d826a52d1f399e183466143f4da7b741b",
-      "version": "1001bb4d826a52d1f399e183466143f4da7b741b"
+      "version": "1001bb4d826a52d1f399e183466143f4da7b741b",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "5ea0f9ae9f7ea580584b03857ef1340917dce224",
+          "v2": "a093f1f897e092c085dc31ac39cfebe9e9754b995d6acc5ba2768102eedde468",
+          "name": "Qwen--Qwen3.5-4B-Base@1001bb4d826a",
+          "files": 13,
+          "bytes": 9342824751,
+          "url": "https://openface.co/api/v1/torrents/a093f1f897e092c085dc31ac39cfebe9e9754b995d6acc5ba2768102eedde468.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "Qwen__Qwen3.5-4B-Base",
+          "v1": "bd79a9faccd2f5aba177595703f66fb8506460ce",
+          "bytes": 9342823181,
+          "files": 12
+        }
+      ]
     },
     {
       "name": "Qwen/Qwen3.5-9B-Base",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/Qwen/Qwen3.5-9B-Base/tree/68c46c4b3498877f3ef123c856ecfde50c39f404",
-      "version": "68c46c4b3498877f3ef123c856ecfde50c39f404"
+      "version": "68c46c4b3498877f3ef123c856ecfde50c39f404",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "3abf237410663777774e78b3d1da6ca4f2d5980e",
+          "v2": "58af9be132a064d6ea0312558f60166f75145c9afd8178311035995762291126",
+          "name": "Qwen--Qwen3.5-9B-Base@68c46c4b3498",
+          "files": 15,
+          "bytes": 19329310976,
+          "url": "https://openface.co/api/v1/torrents/58af9be132a064d6ea0312558f60166f75145c9afd8178311035995762291126.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "Qwen__Qwen3.5-9B-Base",
+          "v1": "8aca4aa2aa79052ad2af3d33cabb18a8ecd03f94",
+          "bytes": 19329309406,
+          "files": 14
+        }
+      ]
     },
     {
       "name": "Qwen/Qwen3.8-27B",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/Qwen/Qwen3.8-27B/tree/37561816e66b5b9153b1b64c10968c18c1e6f4a0",
-      "version": "37561816e66b5b9153b1b64c10968c18c1e6f4a0"
+      "version": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "ca9404bfa13458ea6ca0b52f735e4ba8b62c6cbc",
+          "v2": "48fd8db3dc2dfe83fa661bcacc6e24a8e462da4bcaa66f82ff589360ae00f1eb",
+          "name": "Qwen--Qwen3.8-27B@37561816e66b",
+          "files": 32,
+          "bytes": 55586107015,
+          "url": "https://openface.co/api/v1/torrents/48fd8db3dc2dfe83fa661bcacc6e24a8e462da4bcaa66f82ff589360ae00f1eb.torrent"
+        }
+      ]
     },
     {
       "name": "Qwen/Qwen4-35B-A3B",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/c93e56b88723044caa5fb44d752795e41f7a0cc8",
-      "version": "c93e56b88723044caa5fb44d752795e41f7a0cc8"
+      "version": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "c342de23c6591cf6c28023815945c5b84faf374a",
+          "v2": "7608715440b8f2dfe6e511cf74ab39dd57b0d1924ef088d0e8911c8eccb53395",
+          "name": "Qwen--Qwen4-35B-A3B@c93e56b88723",
+          "files": 55,
+          "bytes": 113675734170,
+          "url": "https://openface.co/api/v1/torrents/7608715440b8f2dfe6e511cf74ab39dd57b0d1924ef088d0e8911c8eccb53395.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "Qwen4-35B-A3B",
+          "v1": "085314b1060beaae0dd4d64e3fbbe374e13be638",
+          "bytes": 113675731822,
+          "files": 54
+        }
+      ]
     }
   ],
   "files": [
@@ -43,6 +108,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-4B-Base/resolve/549b91612e277ac065b0aa5e112ec39ab27b6d33/LICENSE"
       ]
     },
     {
@@ -55,6 +123,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-4B-Base/resolve/549b91612e277ac065b0aa5e112ec39ab27b6d33/README.md"
       ]
     },
     {
@@ -67,6 +138,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-4B-Base/resolve/549b91612e277ac065b0aa5e112ec39ab27b6d33/config.json"
       ]
     },
     {
@@ -79,6 +153,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-4B-Base/resolve/549b91612e277ac065b0aa5e112ec39ab27b6d33/merges.txt"
       ]
     },
     {
@@ -91,6 +168,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-4B-Base/resolve/549b91612e277ac065b0aa5e112ec39ab27b6d33/model.safetensors.index.json"
       ]
     },
     {
@@ -103,6 +183,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-4B-Base/resolve/549b91612e277ac065b0aa5e112ec39ab27b6d33/preprocessor_config.json"
       ]
     },
     {
@@ -115,6 +198,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-4B-Base/resolve/549b91612e277ac065b0aa5e112ec39ab27b6d33/tokenizer_config.json"
       ]
     },
     {
@@ -127,6 +213,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-4B-Base/resolve/549b91612e277ac065b0aa5e112ec39ab27b6d33/video_preprocessor_config.json"
       ]
     },
     {
@@ -139,6 +228,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-9B-Base/resolve/f3507de96f70f0056e2d441fe4cc6e9ded117382/LICENSE"
       ]
     },
     {
@@ -151,6 +243,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-9B-Base/resolve/f3507de96f70f0056e2d441fe4cc6e9ded117382/README.md"
       ]
     },
     {
@@ -163,6 +258,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-9B-Base/resolve/f3507de96f70f0056e2d441fe4cc6e9ded117382/config.json"
       ]
     },
     {
@@ -175,6 +273,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-9B-Base/resolve/f3507de96f70f0056e2d441fe4cc6e9ded117382/merges.txt"
       ]
     },
     {
@@ -187,6 +288,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-9B-Base/resolve/f3507de96f70f0056e2d441fe4cc6e9ded117382/model.safetensors.index.json"
       ]
     },
     {
@@ -199,6 +303,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-9B-Base/resolve/f3507de96f70f0056e2d441fe4cc6e9ded117382/preprocessor_config.json"
       ]
     },
     {
@@ -211,6 +318,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-9B-Base/resolve/f3507de96f70f0056e2d441fe4cc6e9ded117382/tokenizer_config.json"
       ]
     },
     {
@@ -223,6 +333,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-9B-Base/resolve/f3507de96f70f0056e2d441fe4cc6e9ded117382/video_preprocessor_config.json"
       ]
     },
     {
@@ -259,6 +372,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/chat_template.jinja"
       ]
     },
     {
@@ -271,6 +387,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/config.json"
       ]
     },
     {
@@ -283,6 +402,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/crc32.txt"
       ]
     },
     {
@@ -295,6 +417,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/generation_config.json"
       ]
     },
     {
@@ -307,6 +432,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/merges.txt"
       ]
     },
     {
@@ -319,6 +447,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/model.safetensors.index.json"
       ]
     },
     {
@@ -331,6 +462,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/preprocessor_config.json"
       ]
     },
     {
@@ -343,6 +477,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/tokenizer_config.json"
       ]
     },
     {
@@ -355,6 +492,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/video_preprocessor_config.json"
       ]
     },
     {
@@ -364,9 +504,7 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/LICENSE",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
       ]
     },
@@ -377,9 +515,7 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/README-tokenizer.md",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
       ]
     },
@@ -390,10 +526,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/README.md"
       ]
     },
     {
@@ -403,10 +540,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/config.json",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/config.json"
       ]
     },
     {
@@ -416,10 +554,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/configuration.json",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/configuration.json"
       ]
     },
     {
@@ -429,9 +568,7 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/encoding_qwen4.py",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
       ]
     },
@@ -442,10 +579,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/generation_config.json",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/generation_config.json"
       ]
     },
     {
@@ -455,10 +593,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model.safetensors.index.json",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model.safetensors.index.json"
       ]
     },
     {
@@ -468,10 +607,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/preprocessor_config.json",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/preprocessor_config.json"
       ]
     },
     {
@@ -481,10 +621,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/processing_qwen4.py",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/processing_qwen4.py"
       ]
     },
     {
@@ -494,10 +635,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/processor_config.json",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/processor_config.json"
       ]
     },
     {
@@ -507,10 +649,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/qwen4_detector.py",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/qwen4_detector.py"
       ]
     },
     {
@@ -520,10 +663,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/tiktoken.model",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/tiktoken.model"
       ]
     },
     {
@@ -533,9 +677,7 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/tokenization_qwen4.py",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
       ]
     },
@@ -546,9 +688,7 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/tokenizer-compat/chat_template.jinja",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
       ]
     },
@@ -559,10 +699,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/tokenizer-compat/merges.txt",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/tokenizer-compat/merges.txt"
       ]
     },
     {
@@ -572,9 +713,7 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/tokenizer-compat/tokenizer_config.json",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
       ]
     },
@@ -585,10 +724,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/tokenizer_config.json",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/tokenizer_config.json"
       ]
     },
     {
@@ -598,10 +738,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/video_preprocessor_config.json",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/video_preprocessor_config.json"
       ]
     },
     {
@@ -614,6 +755,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-4B-Base/resolve/549b91612e277ac065b0aa5e112ec39ab27b6d33/model.safetensors-00001-of-00002.safetensors"
       ]
     },
     {
@@ -626,6 +770,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-4B-Base/resolve/549b91612e277ac065b0aa5e112ec39ab27b6d33/model.safetensors-00002-of-00002.safetensors"
       ]
     },
     {
@@ -638,6 +785,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-4B-Base/resolve/549b91612e277ac065b0aa5e112ec39ab27b6d33/tokenizer.json"
       ]
     },
     {
@@ -650,6 +800,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-4B-Base/resolve/549b91612e277ac065b0aa5e112ec39ab27b6d33/vocab.json"
       ]
     },
     {
@@ -662,6 +815,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-9B-Base/resolve/f3507de96f70f0056e2d441fe4cc6e9ded117382/model.safetensors-00001-of-00004.safetensors"
       ]
     },
     {
@@ -674,6 +830,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-9B-Base/resolve/f3507de96f70f0056e2d441fe4cc6e9ded117382/model.safetensors-00002-of-00004.safetensors"
       ]
     },
     {
@@ -686,6 +845,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-9B-Base/resolve/f3507de96f70f0056e2d441fe4cc6e9ded117382/model.safetensors-00003-of-00004.safetensors"
       ]
     },
     {
@@ -698,6 +860,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-9B-Base/resolve/f3507de96f70f0056e2d441fe4cc6e9ded117382/model.safetensors-00004-of-00004.safetensors"
       ]
     },
     {
@@ -710,6 +875,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-9B-Base/resolve/f3507de96f70f0056e2d441fe4cc6e9ded117382/tokenizer.json"
       ]
     },
     {
@@ -722,6 +890,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.5-9B-Base/resolve/f3507de96f70f0056e2d441fe4cc6e9ded117382/vocab.json"
       ]
     },
     {
@@ -734,6 +905,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/model-00001-of-00018.safetensors"
       ]
     },
     {
@@ -746,6 +920,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/model-00002-of-00018.safetensors"
       ]
     },
     {
@@ -758,6 +935,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/model-00003-of-00018.safetensors"
       ]
     },
     {
@@ -770,6 +950,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/model-00004-of-00018.safetensors"
       ]
     },
     {
@@ -782,6 +965,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/model-00005-of-00018.safetensors"
       ]
     },
     {
@@ -794,6 +980,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/model-00006-of-00018.safetensors"
       ]
     },
     {
@@ -806,6 +995,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/model-00007-of-00018.safetensors"
       ]
     },
     {
@@ -818,6 +1010,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/model-00008-of-00018.safetensors"
       ]
     },
     {
@@ -830,6 +1025,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/model-00009-of-00018.safetensors"
       ]
     },
     {
@@ -842,6 +1040,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/model-00010-of-00018.safetensors"
       ]
     },
     {
@@ -854,6 +1055,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/model-00011-of-00018.safetensors"
       ]
     },
     {
@@ -866,6 +1070,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/model-00012-of-00018.safetensors"
       ]
     },
     {
@@ -878,6 +1085,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/model-00013-of-00018.safetensors"
       ]
     },
     {
@@ -890,6 +1100,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/model-00014-of-00018.safetensors"
       ]
     },
     {
@@ -902,6 +1115,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/model-00015-of-00018.safetensors"
       ]
     },
     {
@@ -914,6 +1130,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/model-00016-of-00018.safetensors"
       ]
     },
     {
@@ -926,6 +1145,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/model-00017-of-00018.safetensors"
       ]
     },
     {
@@ -938,6 +1160,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/model-00018-of-00018.safetensors"
       ]
     },
     {
@@ -950,6 +1175,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/tokenizer.json"
       ]
     },
     {
@@ -962,6 +1190,9 @@
         "engine:transformers",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3.8-27B/resolve/6e218df9c23850fe143662112737b1fcb62ee880/vocab.json"
       ]
     },
     {
@@ -971,10 +1202,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00001-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00001-of-00033.safetensors"
       ]
     },
     {
@@ -984,10 +1216,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00002-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00002-of-00033.safetensors"
       ]
     },
     {
@@ -997,10 +1230,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00003-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00003-of-00033.safetensors"
       ]
     },
     {
@@ -1010,10 +1244,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00004-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00004-of-00033.safetensors"
       ]
     },
     {
@@ -1023,10 +1258,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00005-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00005-of-00033.safetensors"
       ]
     },
     {
@@ -1036,10 +1272,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00006-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00006-of-00033.safetensors"
       ]
     },
     {
@@ -1049,10 +1286,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00007-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00007-of-00033.safetensors"
       ]
     },
     {
@@ -1062,10 +1300,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00008-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00008-of-00033.safetensors"
       ]
     },
     {
@@ -1075,10 +1314,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00009-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00009-of-00033.safetensors"
       ]
     },
     {
@@ -1088,10 +1328,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00010-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00010-of-00033.safetensors"
       ]
     },
     {
@@ -1101,10 +1342,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00011-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00011-of-00033.safetensors"
       ]
     },
     {
@@ -1114,10 +1356,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00012-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00012-of-00033.safetensors"
       ]
     },
     {
@@ -1127,10 +1370,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00013-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00013-of-00033.safetensors"
       ]
     },
     {
@@ -1140,10 +1384,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00014-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00014-of-00033.safetensors"
       ]
     },
     {
@@ -1153,10 +1398,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00015-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00015-of-00033.safetensors"
       ]
     },
     {
@@ -1166,10 +1412,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00016-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00016-of-00033.safetensors"
       ]
     },
     {
@@ -1179,10 +1426,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00017-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00017-of-00033.safetensors"
       ]
     },
     {
@@ -1192,10 +1440,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00018-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00018-of-00033.safetensors"
       ]
     },
     {
@@ -1205,10 +1454,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00019-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00019-of-00033.safetensors"
       ]
     },
     {
@@ -1218,10 +1468,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00020-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00020-of-00033.safetensors"
       ]
     },
     {
@@ -1231,10 +1482,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00021-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00021-of-00033.safetensors"
       ]
     },
     {
@@ -1244,10 +1496,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00022-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00022-of-00033.safetensors"
       ]
     },
     {
@@ -1257,10 +1510,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00023-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00023-of-00033.safetensors"
       ]
     },
     {
@@ -1270,10 +1524,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00024-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00024-of-00033.safetensors"
       ]
     },
     {
@@ -1283,10 +1538,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00025-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00025-of-00033.safetensors"
       ]
     },
     {
@@ -1296,10 +1552,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00026-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00026-of-00033.safetensors"
       ]
     },
     {
@@ -1309,10 +1566,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00027-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00027-of-00033.safetensors"
       ]
     },
     {
@@ -1322,10 +1580,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00028-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00028-of-00033.safetensors"
       ]
     },
     {
@@ -1335,10 +1594,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00029-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00029-of-00033.safetensors"
       ]
     },
     {
@@ -1348,10 +1608,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00030-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00030-of-00033.safetensors"
       ]
     },
     {
@@ -1361,10 +1622,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00031-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00031-of-00033.safetensors"
       ]
     },
     {
@@ -1374,10 +1636,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00032-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00032-of-00033.safetensors"
       ]
     },
     {
@@ -1387,10 +1650,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/model-00033-of-00033.safetensors",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/model-00033-of-00033.safetensors"
       ]
     },
     {
@@ -1400,10 +1664,11 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/tokenizer-compat/tokenizer.json",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/tokenizer-compat/tokenizer.json"
       ]
     },
     {
@@ -1413,77 +1678,148 @@
       "source": 3,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/tokenizer-compat/vocab.json",
       "tags": [
-        "availability:archive",
         "engine:transformers",
-        "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B/resolve/be841953a262e728c8cee0ce171d052a070ad512/tokenizer-compat/vocab.json"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "vLLM / Transformers",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "Linux CUDA · plan 16 GiB aggregate memory",
-      "status": "candidate",
+      "engine": "Transformers 5.27.1",
+      "hardware": "Plan one 16 GiB BF16-capable NVIDIA GPU for short text, with additional headroom for vision and context.",
+      "status": "reviewed",
+      "note": "4B Base. Try raw text completion with AutoProcessor. Keep the local image and video preprocessing configs for the vision path.",
       "needs": [
         "serve-python",
         "workbench",
         "gpu-kernels",
         "host-tools"
       ],
-      "note": "Check Qwen3_5ForConditionalGeneration and the publisher’s recipe. The vLLM registry lists this architecture. Validate the exact format and context."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "cuda",
+          "memory": 16,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "setup": "Use studio-linux-x64 according to your system. Use a BF16-capable NVIDIA GPU on Linux x86-64 with a compatible CUDA 13.0 driver and the studio lock. Start with batch one and a short text prompt.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/qwen-original/Qwen3.5-4B-Base\" <<'PY'\nimport sys, torch\nfrom transformers import AutoProcessor, AutoModelForMultimodalLM\nroot = sys.argv[1]\ndevice = \"cuda:0\"\nprocessor = AutoProcessor.from_pretrained(root, local_files_only=True, trust_remote_code=False)\nmodel = AutoModelForMultimodalLM.from_pretrained(\n    root, local_files_only=True, trust_remote_code=False, use_kernels=False,\n    use_safetensors=True, dtype=torch.bfloat16, device_map={\"\": device}\n).eval()\ninputs = processor(text=\"The closest star to Earth is\", return_tensors=\"pt\")\ninputs = inputs.to(device)\nwith torch.inference_mode():\n    output = model.generate(**inputs, max_new_tokens=32, do_sample=False)\nprint(processor.decode(output[0, inputs[\"input_ids\"].shape[-1]:], skip_special_tokens=True))\nPY",
+      "references": [
+        "https://huggingface.co/Qwen/Qwen3.5-4B-Base/blob/1001bb4d826a52d1f399e183466143f4da7b741b/README.md",
+        "https://docs.nvidia.com/deploy/cuda-compatibility/minor-version-compatibility.html",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/qwen3_5/modeling_qwen3_5.py#L1816",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/qwen3_5/modeling_qwen3_5.py#L332"
+      ]
     },
     {
       "source": 1,
-      "engine": "vLLM / Transformers",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "Linux CUDA · plan 24 GiB aggregate memory",
-      "status": "candidate",
+      "engine": "Transformers 5.27.1",
+      "hardware": "Plan one 24 GiB BF16-capable NVIDIA GPU for short text, with additional headroom for vision and context.",
+      "status": "reviewed",
+      "note": "9B Base. Try a short plain completion with AutoProcessor before adding image inputs. Leave room beyond the 19.31 GB tensor files.",
       "needs": [
         "serve-python",
         "workbench",
         "gpu-kernels",
         "host-tools"
       ],
-      "note": "Check Qwen3_5ForConditionalGeneration and the publisher’s recipe. The vLLM registry lists this architecture. Validate the exact format and context."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "cuda",
+          "memory": 24,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "setup": "Use studio-linux-x64 according to your system. Use a BF16-capable NVIDIA GPU on Linux x86-64 with a compatible CUDA 13.0 driver and the studio lock. Start with batch one and a short text prompt.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/qwen-original/Qwen3.5-9B-Base\" <<'PY'\nimport sys, torch\nfrom transformers import AutoProcessor, AutoModelForMultimodalLM\nroot = sys.argv[1]\ndevice = \"cuda:0\"\nprocessor = AutoProcessor.from_pretrained(root, local_files_only=True, trust_remote_code=False)\nmodel = AutoModelForMultimodalLM.from_pretrained(\n    root, local_files_only=True, trust_remote_code=False, use_kernels=False,\n    use_safetensors=True, dtype=torch.bfloat16, device_map={\"\": device}\n).eval()\ninputs = processor(text=\"The closest star to Earth is\", return_tensors=\"pt\")\ninputs = inputs.to(device)\nwith torch.inference_mode():\n    output = model.generate(**inputs, max_new_tokens=32, do_sample=False)\nprint(processor.decode(output[0, inputs[\"input_ids\"].shape[-1]:], skip_special_tokens=True))\nPY",
+      "references": [
+        "https://huggingface.co/Qwen/Qwen3.5-9B-Base/blob/68c46c4b3498877f3ef123c856ecfde50c39f404/README.md",
+        "https://docs.nvidia.com/deploy/cuda-compatibility/minor-version-compatibility.html",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/qwen3_5/modeling_qwen3_5.py#L1816",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/qwen3_5/modeling_qwen3_5.py#L332"
+      ]
     },
     {
       "source": 2,
-      "engine": "vLLM / Transformers",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "Linux CUDA · plan 64 GiB aggregate memory",
-      "status": "candidate",
+      "engine": "Transformers 5.27.1",
+      "hardware": "Plan one 64 GiB BF16-capable NVIDIA GPU for short text, with additional headroom for vision and context.",
+      "status": "reviewed",
+      "note": "3.8 27B. Use the Qwen3.5 architecture, Qwen3VLProcessor and this folder’s own chat_template.jinja. Set enable_thinking=False for short chat.",
       "needs": [
         "serve-python",
         "workbench",
         "gpu-kernels",
         "host-tools"
       ],
-      "note": "Check Qwen3_5ForConditionalGeneration and the publisher’s recipe. The vLLM registry lists this architecture. Validate the exact format and context."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "cuda",
+          "memory": 64,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "setup": "Use studio-linux-x64 according to your system. Use a BF16-capable NVIDIA GPU on Linux x86-64 with a compatible CUDA 13.0 driver and the studio lock. Start with batch one and a short text prompt.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/qwen-original/Qwen3.8-27B\" <<'PY'\nimport sys, torch\nfrom transformers import AutoProcessor, AutoModelForMultimodalLM\nroot = sys.argv[1]\ndevice = \"cuda:0\"\nprocessor = AutoProcessor.from_pretrained(root, local_files_only=True, trust_remote_code=False)\nmodel = AutoModelForMultimodalLM.from_pretrained(\n    root, local_files_only=True, trust_remote_code=False, use_kernels=False,\n    use_safetensors=True, dtype=torch.bfloat16, device_map={\"\": device}\n).eval()\ninputs = processor.apply_chat_template(\n    [{\"role\": \"user\", \"content\": [{\"type\": \"text\", \"text\": \"Name a planet.\"}]}],\n    add_generation_prompt=True, tokenize=True, return_dict=True, return_tensors=\"pt\", enable_thinking=False\n)\ninputs = inputs.to(device)\nwith torch.inference_mode():\n    output = model.generate(**inputs, max_new_tokens=32, do_sample=False)\nprint(processor.decode(output[0, inputs[\"input_ids\"].shape[-1]:], skip_special_tokens=True))\nPY",
+      "references": [
+        "https://huggingface.co/Qwen/Qwen3.8-27B/blob/37561816e66b5b9153b1b64c10968c18c1e6f4a0/README.md",
+        "https://docs.nvidia.com/deploy/cuda-compatibility/minor-version-compatibility.html",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/qwen3_5/modeling_qwen3_5.py#L1816",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/qwen3_5/modeling_qwen3_5.py#L332"
+      ]
     },
     {
       "source": 3,
-      "engine": "vLLM / Transformers",
+      "engine": "Transformers 5.27.1 · PyTorch 2.14.0",
+      "hardware": "Linux x64 · 1 × B200 180 GB · short text",
+      "status": "reviewed",
+      "note": "The 113.68 GB original includes 33 weight shards at c93e56b. DwarfStar has a separate 66.25 GB GGUF conversion based on 849378c.",
+      "needs": [
+        "workbench",
+        "serve-python"
+      ],
       "systems": [
         "linux"
       ],
-      "hardware": "Linux CUDA · plan 128 GiB aggregate memory",
-      "status": "archive",
-      "needs": [
-        "serve-python",
-        "workbench",
-        "gpu-kernels",
-        "host-tools"
+      "profiles": [
+        {
+          "device": "b200",
+          "memory": 180,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
       ],
-      "note": "Check Qwen4MoeForConditionalGeneration and the publisher’s recipe. The published recipe may require a newer build or a custom backend. Save a compatible environment first. The DwarfStar copy has its own GGUF."
+      "setup": "Use studio-linux-x64 with tiktoken 0.14.0 and Accelerate 1.16.0. Inspect the local tokenizer and encoding_qwen4.py before allowing custom code. Use Qwen4MoeForConditionalGeneration with the original tiktoken.model. The included vLLM Qwen4 Exp loader targets another architecture.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/qwen-original/Qwen4-35B-A3B\" <<'PY'\nimport sys\nroot = sys.argv[1]\nfrom transformers import AutoTokenizer, Qwen4MoeForConditionalGeneration\np = root\ntok = AutoTokenizer.from_pretrained(p, local_files_only=True, trust_remote_code=True)\nm = Qwen4MoeForConditionalGeneration.from_pretrained(p, local_files_only=True, dtype='auto', device_map='auto').eval()\nx = tok.apply_chat_template([{'role':'user', 'content':'What is 2 + 2?'}], add_generation_prompt=True, tokenize=True, return_dict=True, return_tensors='pt').to(m.device)\nprint(tok.decode(m.generate(**x, max_new_tokens=32)[0, x.input_ids.shape[1]:]))\nPY",
+      "references": [
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md",
+        "https://recipes.vllm.ai/Qwen/Qwen4-35B-A3B.json?hardware=h200&variant=bf16&strategy=single_node_tp&features=none",
+        "https://github.com/huggingface/transformers/blob/7c10499824af65dad91c0f7e0122ab6282d5994c/src/transformers/models/auto/modeling_auto.py",
+        "https://github.com/huggingface/transformers/blob/7c10499824af65dad91c0f7e0122ab6282d5994c/src/transformers/models/qwen4_moe/modeling_qwen4_moe.py"
+      ]
     }
   ]
 }

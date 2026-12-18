@@ -1,4 +1,4 @@
-<p>Choose a model you can load on the computer you have. Each model entry lists a suggested runtime, memory guidance and its source. A documented pairing follows a published recipe. A suggested pairing still needs testing. A preservation copy may need software or hardware outside this plan.</p>
+<p>Each model setup gives a hardware estimate, a matching runtime and a local command. Begin with a short context. The original Qwen3 trial, OLMicro 275M and PP-DocLayoutV3 have Linux x64 CPU checks. Other setups are based on publisher instructions, package metadata and source review. Rehearse the exact configuration you plan to use.</p>
 <ul>
 <li><strong>CPU or ordinary laptop</strong> — start with <code>first</code> and <code>runners</code>. Use the matching llama.cpp build, a short context and no GPU layers. For Android, transfer a small compatible GGUF and a reviewed app from <code>phone</code>. The downloader itself runs on a computer.</li>
 <li><strong>Apple silicon</strong> — try llama.cpp with Metal, an MLX model with MLX-LM, or a DwarfStar build. Use a model that fits alongside macOS and the context cache in unified memory. The MLX wheels target macOS 15 or later on ARM64.</li>
@@ -8,20 +8,24 @@
 <p>The examples below use a Unix shell and one server at a time. Set <code>LIB</code> to the absolute path of your Library folder. Work on a local disk with enough space for extraction and caches. Only run software whose provenance you have reviewed. Keep servers bound to this computer.</p>
 <pre>export LIB="/path/to/Library"
 export HF_HUB_OFFLINE=1
-export TRANSFORMERS_OFFLINE=1</pre>
+export TRANSFORMERS_OFFLINE=1
+export HF_HUB_DISABLE_TELEMETRY=1
+export VLLM_NO_USAGE_STATS=1</pre>
 <details><summary>Python, vLLM, SGLang and MLX</summary>
-<p>Keep <code>workbench</code> and <code>serve-python</code>. Extract uv and standalone Python 3.12.16 for the target. Each file under <code>environments-1.1.0</code> pins a separate environment by local wheel path and SHA-256. Run the installation from inside Library. Replace the uv and Python paths with the actual extracted executables. Use a new environment directory for each list.</p>
+<p>Keep <code>workbench</code> and <code>serve-python</code>. Extract uv and standalone Python 3.12.16 for the target. Each file under <code>environments-1.2.0</code> pins a separate environment by local wheel path and SHA-256. Run the installation from inside Library. Replace the uv and Python paths with the actual extracted executables. Use a new environment directory for each list.</p>
 <pre>cd "$LIB"
 UV="/path/to/uv"
 PY="/path/to/python/bin/python3"
-ENV="$HOME/sovereign-vllm"
+ENV="$HOME/soverne-vllm"
 LOCK="vllm-linux-x64"
 "$UV" --offline --no-python-downloads venv --python "$PY" "$ENV"
-"$UV" --offline --no-python-downloads pip install --python "$ENV/bin/python" --no-index --only-binary :all: --require-hashes -r "environments-1.1.0/$LOCK.txt"</pre>
+"$UV" --offline --no-python-downloads pip install --python "$ENV/bin/python" --no-index --only-binary :all: --require-hashes -r "environments-1.2.0/$LOCK.txt"</pre>
 <p>On Windows x64 use PowerShell from Library, a Windows lock, <code>uv.exe</code> and the environment’s <code>Scripts\python.exe</code>. The Linux ARM64 wheels target servers with a compatible Linux userspace. Jetson and vendor-specific images can require different packages.</p>
 <ul>
 <li><code>vllm</code> and <code>sglang</code> — separate CUDA environments for Linux x64 or ARM64, targeting Ubuntu 24.04. For the following examples use the 0.6B Qwen3 folder. A working NVIDIA driver and compatible GPU are required.</li>
 <li><code>cpu</code> — CPU PyTorch and Transformers for Linux x64 or ARM64. Load a local folder using <code>local_files_only=True</code> with a compatible model class.</li>
+<li><code>olmicro-linux-x64</code> — a separate Python 3.12 CPU environment with PyTorch 2.11.0 and Transformers 5.15.1. Inspect the local OLMicro configuration and modeling source before allowing custom code. The example uses a base-model completion.</li>
+<li><code>paddle-linux-x64</code> — an independent CPU environment with PaddlePaddle 3.3.1, PaddleOCR and PaddleX 3.8.0. Use <code>page.png</code> and the native PP-DocLayoutV3 folder. The static example uses one OpenCV thread.</li>
 <li><code>mlx</code> — MLX-LM and MLX-VLM for Apple silicon. Use the local MLX folder with its tokenizer.</li>
 <li><code>studio</code> — Transformers, Diffusers, sentence-transformers and PEFT. Linux x64 and ARM64 use CUDA wheels. macOS ARM64 and Windows x64 have separate lists.</li>
 <li><code>speech</code> — Qwen TTS and a separate Transformers version for those four platforms. Preserve the model’s <code>speech_tokenizer</code> folder, audio libraries and SoX where required.</li>
@@ -31,7 +35,7 @@ LOCK="vllm-linux-x64"
 <pre>"$ENV/bin/python" -m sglang.launch_server --model-path "$LIB/qwen-native" --host 127.0.0.1 --port 8000 --context-length 2048</pre>
 <pre>"$ENV/bin/mlx_lm.generate" --model "$LIB/mlx-first" --prompt "What is 12 + 7?"</pre>
 <p>For the optional <code>gpu-kernels</code> collection, keep the CUDA 13.0 cache list with its exact server. vLLM uses FlashInfer 0.7.6.post1 and SGLang uses 0.7.4. From Library, select the corresponding base and cache lists together. Here is the Linux x64 example for vLLM.</p>
-<pre>"$UV" --offline --no-python-downloads pip install --python "$ENV/bin/python" --no-index --only-binary :all: --require-hashes -r environments-1.1.0/vllm-linux-x64.txt -r environments-1.1.0/vllmcache-linux-x64.txt</pre>
+<pre>"$UV" --offline --no-python-downloads pip install --python "$ENV/bin/python" --no-index --only-binary :all: --require-hashes -r environments-1.2.0/vllm-linux-x64.txt -r environments-1.2.0/vllmcache-linux-x64.txt</pre>
 <p>Use <code>sglang</code> and <code>sglangcache</code> for SGLang, or the <code>linux-arm64</code> suffix on compatible ARM servers. See the <a href="https://docs.flashinfer.ai/installation.html">FlashInfer installation notes</a>.</p>
 <p>Binary packages alone cannot guarantee a cold start. Triton, FlashInfer and other backends may compile or request additional kernels on first use. Prepare the exact GPU, compiler, headers and drivers while online. Exercise the request types you will need, then repeat with networking disabled. Keep a tested system image.</p>
 <p>Online manuals for <a href="https://docs.astral.sh/uv/pip/packages/">uv</a>, <a href="https://docs.vllm.ai/en/latest/getting_started/quickstart/">vLLM</a>, <a href="https://docs.sglang.io/docs/basic_usage/send_request">SGLang</a> and <a href="https://github.com/ml-explore/mlx-lm">MLX-LM</a>.</p>
@@ -43,9 +47,9 @@ LOCK="vllm-linux-x64"
 <li><code>flare-spark</code> — Inkling 2 Mini for one DGX Spark, ARM64 and GB10.</li>
 <li><code>flare-deepseek</code> — DeepSeek V4.1 Flash 1214 for a prepared three- or four-GPU RTX PRO 6000 Blackwell deployment in Ultra.</li>
 </ul>
-<p>Confirm the key fingerprint through a trusted channel before importing it. Review the publisher, license and execution prompt separately. A core can execute native code. Run only an approved core for your precise topology. For the single-card RTX example, from the directory containing the extracted Flare program, use</p>
+<p>Before disconnecting, initialize the namespace without <code>--offline</code> on the intended machine. Accept it only after reviewing the key, license and publisher. Preserve the trust store. Confirm the key fingerprint through a trusted channel before importing it. Review the publisher, license and execution prompt separately. A core can execute native code. Run only an approved core for your precise topology. For the single-card RTX example, from the directory containing the extracted Flare program, use</p>
 <pre>CORE="$LIB/flare-rtx"
-./flare run "$CORE/model.safetensors" --publisher-keys "$CORE/publisher.json" --gpus 0 --host 127.0.0.1 --port 8000</pre>
+./flare run "$CORE/model.safetensors" --offline --publisher-keys "$CORE/publisher.json" --gpus 0 --max-concurrency 1 --host 127.0.0.1 --port 8000</pre>
 <p>For multiple GPUs select the IDs matching an existing deployment. Find the <a href="https://github.com/NVIDIA/hyperflare-inference/blob/v0.7.5/QUICKSTART.md">Flare quickstart</a> and <a href="https://github.com/NVIDIA/hyperflare-inference/blob/v0.7.5/docs/signing.md">signing guide</a> in the corresponding source tree.</p>
 </details>
 <details><summary>DwarfStar and the matching GGUF files</summary>
@@ -55,9 +59,12 @@ LOCK="vllm-linux-x64"
 <p>Extra large adds the July 31 DeepSeek V4 Flash conversion for high-memory systems. Ultra adds V4.1 Flash 1214 and a separate vision file. Consult <code>docs/MODELS.md</code> in the <a href="https://github.com/antirez/ds4">DwarfStar source</a> for SSD streaming, context limits and multi-GPU options. A mechanical archive disk can be too slow for live streaming.</p>
 </details>
 <details><summary>OpenAI Harmony and tiktoken offline</summary>
-<p>For compatible gpt-oss runtimes, keep <code>encodings</code>. Some Harmony releases read the two named files directly. Python tiktoken can use a cache named by URL. Start with a new empty cache directory. The SHA-1 below only derives a filename. Sovereign verifies file contents with SHA-256.</p>
+<p>The vLLM environment here contains <code>oss-harmony 0.0.12</code> with embedded vocabularies. Use <code>unset TIKTOKEN_ENCODINGS_BASE</code> for this version and check the local import before serving gpt-oss.</p>
+<pre>unset TIKTOKEN_ENCODINGS_BASE
+"$ENV/bin/python" -c 'import openai_harmony as h; h.load_harmony_encoding(h.HarmonyEncodingName.HARMONY_GPT_OSS)'</pre>
+<p>For other compatible gpt-oss runtimes, keep <code>encodings</code>. Some Harmony releases read the two named files directly. Python tiktoken can use a cache named by URL. Start with a new empty cache directory. The SHA-1 below only derives a filename. Soverne verifies file contents with SHA-256.</p>
 <pre>export TIKTOKEN_ENCODINGS_BASE="$LIB/encodings"
-export TIKTOKEN_CACHE_DIR="$HOME/sovereign-tiktoken"
+export TIKTOKEN_CACHE_DIR="$HOME/soverne-tiktoken"
 python3 - &lt;&lt;'PY'
 import hashlib, os, pathlib, shutil
 source = pathlib.Path(os.environ["TIKTOKEN_ENCODINGS_BASE"])
@@ -70,6 +77,16 @@ for name in ("o200k_base.tiktoken", "cl100k_base.tiktoken"):
         shutil.copyfile(source / name, target)
 PY</pre>
 <p>Test with the network disabled. Check the installed version against the <a href="https://github.com/openai/harmony/issues/95">Harmony offline notes</a> and <a href="https://github.com/openai/tiktoken/blob/main/tiktoken/load.py">tiktoken cache code</a>.</p>
+</details>
+<details><summary>Amazon Ergo on a Linux GPU server</summary>
+<p>The archived MXFP4 weights need a specialized vLLM image, separate from the library. Prepare a compatible driver, Docker and NVIDIA Container Toolkit. The example assumes eight B300 GPUs with high-bandwidth links. Review the image and the publisher’s instructions before running any container. While online, preserve the exact image and tag it for the local command.</p>
+<pre>IMAGE=vllm/vllm-openai
+DIGEST=sha256:5f3a0baf0af7e4825beb75e4e61b58f61872b2ddb97f0e653dd5fdd82e9a1f70
+docker pull "$IMAGE@$DIGEST" &amp;&amp;
+docker tag "$IMAGE@$DIGEST" "$IMAGE:amazon-fmr-ergo" &amp;&amp;
+docker save -o ergo-image.tar "$IMAGE:amazon-fmr-ergo"</pre>
+<p>Keep the image archive and its checksum with your machine backup. Save the GPU-specific FlashInfer and DeepGEMM caches. On the offline host, verify that copy, load the image, then use the model’s local command with <code>--pull=never</code> and a read-only weights directory.</p>
+<pre>docker load -i ergo-image.tar</pre>
 </details>
 <details><summary>Preparing the host and keeping a working copy</summary>
 <p>Keep the boot media, native tools, firmware and keys you need to rebuild the host. The Ubuntu package set targets Ubuntu 24.04. Choose only the matching architecture and the architecture-independent packages. Review dependencies, kernel headers and package changes before installing. Keep a matching, signed GPU driver for your kernel and hardware.</p>

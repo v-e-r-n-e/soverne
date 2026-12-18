@@ -11,7 +11,18 @@
       "name": "mistralai/Mistral-Large-4-1T-A52B",
       "rights": "Publisher terms",
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/tree/6c0166e17ab8a3d504ff1553804abec9fb0993dc",
-      "version": "6c0166e17ab8a3d504ff1553804abec9fb0993dc"
+      "version": "6c0166e17ab8a3d504ff1553804abec9fb0993dc",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "d6689f1c1ec241e99d013e5b4a1e51be4b36fce1",
+          "v2": "dfbcaa388cb6f92e15c015f22b91cbbacf689c5dfc45022adfd6364ded7a2e07",
+          "name": "mistralai--Mistral-Large-4-1T-A52B@6c0166e17ab8",
+          "files": 69,
+          "bytes": 1060618653435,
+          "url": "https://openface.co/api/v1/torrents/dfbcaa388cb6f92e15c015f22b91cbbacf689c5dfc45022adfd6364ded7a2e07.torrent"
+        }
+      ]
     }
   ],
   "files": [
@@ -22,10 +33,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/LICENSE",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/LICENSE"
       ]
     },
     {
@@ -35,10 +47,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/README.md",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/README.md"
       ]
     },
     {
@@ -48,10 +61,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/chat_template.jinja",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/chat_template.jinja"
       ]
     },
     {
@@ -61,10 +75,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/config.json",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/config.json"
       ]
     },
     {
@@ -74,10 +89,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated.safetensors.index.json",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated.safetensors.index.json"
       ]
     },
     {
@@ -87,10 +103,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/generation_config.json",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/generation_config.json"
       ]
     },
     {
@@ -100,10 +117,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/images/coding_index.png",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/images/coding_index.png"
       ]
     },
     {
@@ -113,10 +131,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/images/intelligence_index.png",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/images/intelligence_index.png"
       ]
     },
     {
@@ -126,10 +145,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/params.json",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/params.json"
       ]
     },
     {
@@ -139,10 +159,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/processor_config.json",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/processor_config.json"
       ]
     },
     {
@@ -152,10 +173,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/tokenizer_config.json",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/tokenizer_config.json"
       ]
     },
     {
@@ -165,10 +187,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/assets/technical_report.pdf",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/assets/technical_report.pdf"
       ]
     },
     {
@@ -178,10 +201,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00001-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00001-of-00054.safetensors"
       ]
     },
     {
@@ -191,10 +215,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00002-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00002-of-00054.safetensors"
       ]
     },
     {
@@ -204,10 +229,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00003-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00003-of-00054.safetensors"
       ]
     },
     {
@@ -217,10 +243,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00004-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00004-of-00054.safetensors"
       ]
     },
     {
@@ -230,10 +257,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00005-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00005-of-00054.safetensors"
       ]
     },
     {
@@ -243,10 +271,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00006-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00006-of-00054.safetensors"
       ]
     },
     {
@@ -256,10 +285,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00007-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00007-of-00054.safetensors"
       ]
     },
     {
@@ -269,10 +299,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00008-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00008-of-00054.safetensors"
       ]
     },
     {
@@ -282,10 +313,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00009-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00009-of-00054.safetensors"
       ]
     },
     {
@@ -295,10 +327,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00010-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00010-of-00054.safetensors"
       ]
     },
     {
@@ -308,10 +341,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00011-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00011-of-00054.safetensors"
       ]
     },
     {
@@ -321,10 +355,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00012-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00012-of-00054.safetensors"
       ]
     },
     {
@@ -334,10 +369,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00013-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00013-of-00054.safetensors"
       ]
     },
     {
@@ -347,10 +383,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00014-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00014-of-00054.safetensors"
       ]
     },
     {
@@ -360,10 +397,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00015-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00015-of-00054.safetensors"
       ]
     },
     {
@@ -373,10 +411,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00016-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00016-of-00054.safetensors"
       ]
     },
     {
@@ -386,10 +425,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00017-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00017-of-00054.safetensors"
       ]
     },
     {
@@ -399,10 +439,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00018-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00018-of-00054.safetensors"
       ]
     },
     {
@@ -412,10 +453,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00019-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00019-of-00054.safetensors"
       ]
     },
     {
@@ -425,10 +467,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00020-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00020-of-00054.safetensors"
       ]
     },
     {
@@ -438,10 +481,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00021-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00021-of-00054.safetensors"
       ]
     },
     {
@@ -451,10 +495,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00022-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00022-of-00054.safetensors"
       ]
     },
     {
@@ -464,10 +509,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00023-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00023-of-00054.safetensors"
       ]
     },
     {
@@ -477,10 +523,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00024-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00024-of-00054.safetensors"
       ]
     },
     {
@@ -490,10 +537,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00025-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00025-of-00054.safetensors"
       ]
     },
     {
@@ -503,10 +551,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00026-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00026-of-00054.safetensors"
       ]
     },
     {
@@ -516,10 +565,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00027-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00027-of-00054.safetensors"
       ]
     },
     {
@@ -529,10 +579,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00028-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00028-of-00054.safetensors"
       ]
     },
     {
@@ -542,10 +593,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00029-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00029-of-00054.safetensors"
       ]
     },
     {
@@ -555,10 +607,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00030-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00030-of-00054.safetensors"
       ]
     },
     {
@@ -568,10 +621,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00031-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00031-of-00054.safetensors"
       ]
     },
     {
@@ -581,10 +635,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00032-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00032-of-00054.safetensors"
       ]
     },
     {
@@ -594,10 +649,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00033-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00033-of-00054.safetensors"
       ]
     },
     {
@@ -607,10 +663,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00034-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00034-of-00054.safetensors"
       ]
     },
     {
@@ -620,10 +677,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00035-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00035-of-00054.safetensors"
       ]
     },
     {
@@ -633,10 +691,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00036-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00036-of-00054.safetensors"
       ]
     },
     {
@@ -646,10 +705,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00037-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00037-of-00054.safetensors"
       ]
     },
     {
@@ -659,10 +719,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00038-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00038-of-00054.safetensors"
       ]
     },
     {
@@ -672,10 +733,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00039-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00039-of-00054.safetensors"
       ]
     },
     {
@@ -685,10 +747,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00040-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00040-of-00054.safetensors"
       ]
     },
     {
@@ -698,10 +761,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00041-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00041-of-00054.safetensors"
       ]
     },
     {
@@ -711,10 +775,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00042-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00042-of-00054.safetensors"
       ]
     },
     {
@@ -724,10 +789,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00043-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00043-of-00054.safetensors"
       ]
     },
     {
@@ -737,10 +803,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00044-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00044-of-00054.safetensors"
       ]
     },
     {
@@ -750,10 +817,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00045-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00045-of-00054.safetensors"
       ]
     },
     {
@@ -763,10 +831,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00046-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00046-of-00054.safetensors"
       ]
     },
     {
@@ -776,10 +845,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00047-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00047-of-00054.safetensors"
       ]
     },
     {
@@ -789,10 +859,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00048-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00048-of-00054.safetensors"
       ]
     },
     {
@@ -802,10 +873,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00049-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00049-of-00054.safetensors"
       ]
     },
     {
@@ -815,10 +887,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00050-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00050-of-00054.safetensors"
       ]
     },
     {
@@ -828,10 +901,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00051-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00051-of-00054.safetensors"
       ]
     },
     {
@@ -841,10 +915,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00052-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00052-of-00054.safetensors"
       ]
     },
     {
@@ -854,10 +929,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00053-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00053-of-00054.safetensors"
       ]
     },
     {
@@ -867,10 +943,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/consolidated-00054-of-00054.safetensors",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/consolidated-00054-of-00054.safetensors"
       ]
     },
     {
@@ -880,10 +957,11 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/tekken.json",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/tekken.json"
       ]
     },
     {
@@ -893,29 +971,48 @@
       "source": 0,
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/tokenizer.json",
       "tags": [
-        "availability:archive",
-        "engine:sglang",
         "engine:vllm",
         "hardware:cuda"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B/resolve/db42cfdc125c2419f6a67745b1bb7dcbb23b8b2b/tokenizer.json"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "vLLM / SGLang",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "Linux CUDA · plan 1280 GiB aggregate memory across server GPUs",
-      "status": "archive",
+      "engine": "vLLM 0.35.0 · FlashInfer 0.7.6.post1",
+      "hardware": "Linux x64 · 8 × B300 288 GB · one node",
+      "status": "reviewed",
+      "note": "Use the Mistral loader with the original FP8 shards, params.json, tekken.json and the consolidated weight index.",
       "needs": [
-        "serve-python",
         "workbench",
+        "serve-python",
         "gpu-kernels",
         "host-tools"
       ],
-      "note": "Check MistralLarge4ForConditionalGeneration and the publisher’s recipe. The published recipe may require a newer build or a custom backend. Save a compatible environment first."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "b300",
+          "memory": 288,
+          "count": 8,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "setup": "Install vllm-linux-x64 and vllmcache-linux-x64 together with a CUDA 13 driver and matching compiler. Warm the backend on your exact GPUs. Keep tokenizer mode, config format and load format set to mistral. The lock includes mistral-common 2.0.0rc1.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\nVLLM_ENGINE_READY_TIMEOUT_S=6000 \"$ENV/bin/vllm\" serve \"$LIB/mistral-large/Mistral-Large-4-1T-A52B\" --tokenizer-mode mistral --config-format mistral --load-format mistral --max-model-len 262144 --max-num-batched-tokens 8192 --max-num-seqs 128 --tensor-parallel-size 8 --host 127.0.0.1",
+      "references": [
+        "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/6c0166e17ab8a3d504ff1553804abec9fb0993dc/README.md",
+        "https://recipes.vllm.ai/mistralai/Mistral-Large-4-1T-A52B.json?hardware=b300&variant=fp8&strategy=single_node_tp&features=none",
+        "https://github.com/vllm-project/vllm/blob/4cc0dd4cb95e7cbe783e2532778520cfda95b914/vllm/model_executor/models/registry.py",
+        "https://github.com/vllm-project/vllm/blob/4cc0dd4cb95e7cbe783e2532778520cfda95b914/vllm/transformers_utils/configs/mistral.py#L31-L40"
+      ]
     }
   ]
 }

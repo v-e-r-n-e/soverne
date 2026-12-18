@@ -11,7 +11,18 @@
       "name": "Qwen/Qwen3-VL-8B-Instruct-GGUF",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF/tree/f982a07559d4a2f6c8744d840bf6fccab30eea96",
-      "version": "f982a07559d4a2f6c8744d840bf6fccab30eea96"
+      "version": "f982a07559d4a2f6c8744d840bf6fccab30eea96",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "6aa0cd70e20109de61353086be60551081e408aa",
+          "v2": "95d8248503e57acdc6eb8e452da56aff5d920b3cd7c1360e3fecc5056deab579",
+          "name": "Qwen--Qwen3-VL-8B-Instruct-GGUF@f982a07559d4",
+          "files": 7,
+          "bytes": 32036678418,
+          "url": "https://openface.co/api/v1/torrents/95d8248503e57acdc6eb8e452da56aff5d920b3cd7c1360e3fecc5056deab579.torrent"
+        }
+      ]
     }
   ],
   "files": [
@@ -24,6 +35,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-VL-8B-Instruct-GGUF/resolve/d01926b298a22e965c213b82cacc9cdf50dbbad7/README.md"
       ]
     },
     {
@@ -35,6 +49,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-VL-8B-Instruct-GGUF/resolve/d01926b298a22e965c213b82cacc9cdf50dbbad7/Qwen3VL-8B-Instruct-Q4_K_M.gguf"
       ]
     },
     {
@@ -46,24 +63,47 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-VL-8B-Instruct-GGUF/resolve/d01926b298a22e965c213b82cacc9cdf50dbbad7/mmproj-Qwen3VL-8B-Instruct-Q8_0.gguf"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "llama.cpp",
+      "engine": "llama.cpp b13435",
+      "hardware": "CPU · 12 GB RAM · Linux or Windows x64/ARM64, Apple silicon macOS",
+      "status": "reviewed",
+      "note": "The image projector is required for vision. Downsize large images if the input exhausts the context.",
+      "needs": [
+        "runners"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "Allow 12 GB system or unified memory",
-      "status": "candidate",
-      "needs": [
-        "runners"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 12,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        }
       ],
-      "note": "Pair the main GGUF with its matching mmproj for media input. Confirm multimodal support in this build."
+      "setup": "Extract runners/llama.cpp/llama-b13435-bin-ubuntu-x64.tar.gz under runners/llama.cpp/ for this example. On another target use its own archive, preserve all libraries, and adjust the executable path. Load Q4_K_M and the Q8_0 vision projector together. Send an image as a local data URL with a question to the chat API.",
+      "command": "(cd \"$LIB\" &&\n  ./runners/llama.cpp/llama-b13435/llama-server --offline --host 127.0.0.1 --port 8182 --cors-origins localhost -ngl 0 -np 1 -c 8192 -m \"vision/Qwen3-VL-8B-Instruct-GGUF/Qwen3VL-8B-Instruct-Q4_K_M.gguf\" --jinja --mmproj \"vision/Qwen3-VL-8B-Instruct-GGUF/mmproj-Qwen3VL-8B-Instruct-Q8_0.gguf\" --no-mmproj-offload)",
+      "references": [
+        "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF/blob/f982a07559d4a2f6c8744d840bf6fccab30eea96/README.md",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L101-L113",
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L181-L202"
+      ]
     }
   ]
 }

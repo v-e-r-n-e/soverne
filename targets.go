@@ -68,6 +68,18 @@ func (s Selection) plan(c *Catalog) Plan {
 	return p
 }
 
+func (m Serving) companions(wanted []string) []string {
+	out := append([]string(nil), m.Needs...)
+	for _, system := range wanted {
+		for _, id := range m.BySystem[system] {
+			if !slices.Contains(out, id) {
+				out = append(out, id)
+			}
+		}
+	}
+	return out
+}
+
 func (s Selection) servingNotes() string {
 	wanted := s.Systems
 	if len(wanted) == 0 {
@@ -77,18 +89,21 @@ func (s Selection) servingNotes() string {
 	for _, g := range s.Groups {
 		selected[g.ID] = true
 	}
-	preserved := 0
+	var other, extra []string
 	var gaps []string
 	for _, g := range s.Groups {
 		for _, model := range g.Serving {
 			if !slices.ContainsFunc(g.Files, func(f File) bool { return f.Source == model.Source }) {
 				continue
 			}
-			if model.Status == "archive" || !slices.ContainsFunc(model.Systems, func(os string) bool { return slices.Contains(wanted, os) }) {
-				preserved++
+			if !slices.ContainsFunc(model.Systems, func(os string) bool { return slices.Contains(wanted, os) }) {
+				other = append(other, g.Sources[model.Source].Name+" ("+strings.Join(model.Systems, "/")+")")
 				continue
 			}
-			for _, id := range model.Needs {
+			if model.Status == "external" {
+				extra = append(extra, g.Sources[model.Source].Name)
+			}
+			for _, id := range model.companions(wanted) {
 				if !selected[id] && !slices.Contains(gaps, id) {
 					gaps = append(gaps, id)
 				}
@@ -96,8 +111,11 @@ func (s Selection) servingNotes() string {
 		}
 	}
 	var out strings.Builder
-	if preserved > 0 {
-		fmt.Fprintf(&out, "  Models for preservation only on these systems: %d\n", preserved)
+	if len(other) > 0 {
+		fmt.Fprintf(&out, "  Other systems needed for %s. See 'soverne setup' for compatible machines.\n", quantity(len(other), "model"))
+	}
+	if len(extra) > 0 {
+		fmt.Fprintf(&out, "  Extra software to save before disconnecting: %s. See 'soverne setup'.\n", strings.Join(extra, ", "))
 	}
 	if len(gaps) > 0 {
 		slices.Sort(gaps)

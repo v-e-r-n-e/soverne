@@ -4,7 +4,7 @@
   "section": "models",
   "tier": 1,
   "trial": false,
-  "note": "Q4_K routed experts, BF16 vision and a disk-backed n-gram table.",
+  "note": "One GGUF with Q4_K routed experts, a BF16 vision encoder and an n-gram table that can stay on SSD.",
   "use": "Build the pinned ds4 source and point ds4-server at this exact main GGUF. Check docs/MODELS.md before choosing the context, streaming or multi-GPU settings.",
   "sources": [
     {
@@ -55,18 +55,57 @@
   "serving": [
     {
       "source": 0,
-      "engine": "DwarfStar",
-      "systems": [
-        "linux",
-        "macos"
-      ],
-      "hardware": "Apple silicon, CUDA or Strix Halo · plan 32–48 GB plus SSD",
-      "status": "documented",
+      "engine": "DwarfStar f9d70f7b2b",
+      "hardware": "Apple silicon, DGX Spark or Radeon Halo · 23.56 GiB plus context · fast SSD",
+      "status": "reviewed",
+      "note": "This 66.25 GB conversion uses the earlier Qwen4 revision 849378c. Only routed experts use Q4_K. Leave the n-gram table on the SSD. The 113.68 GB original is under Qwen · original weights.",
       "needs": [
         "dwarfstar",
         "compile"
       ],
-      "note": "Allow for 23.56 GiB of main weights and context buffers. Keep the 38.15 GiB n-gram table on SSD. Build ds4 for the target first."
+      "systems": [
+        "linux",
+        "macos"
+      ],
+      "profiles": [
+        {
+          "device": "metal",
+          "memory": 48,
+          "count": 1,
+          "systems": [
+            "macos"
+          ]
+        },
+        {
+          "device": "gb10",
+          "memory": 128,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        },
+        {
+          "device": "strix",
+          "memory": 128,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "bySystem": {
+        "linux": [
+          "host-tools"
+        ]
+      },
+      "setup": "Extract dwarfstar/ds4-f9d70f7b2b.tar.gz into a writable directory. Build and run in the extracted source tree so the kernels are available. On Apple silicon install Xcode Command Line Tools before disconnecting and run make. Use make cuda-spark with a matching NVIDIA driver, host C/C++ compiler, make, nvcc, CUDA runtime and cuBLAS on a DGX Spark. On supported Strix Halo use make strix-halo with ROCm development headers, hipcc, HIP, hipBLAS, hipBLASLt, rocBLAS, rocWMMA and hipCUB. Verify gfx1151, /dev/kfd access and the GPU-visible memory pool. For a compatible non-Spark NVIDIA machine use make cuda-generic. Keep the CUDA kit for NVIDIA. Supply the platform SDK and make separately where needed.",
+      "command": "./ds4-server --host 127.0.0.1 --port 8000 -m \"$LIB/ds4-qwen/Qwen4-35B-A3B-Q4_K-Routed-BF16.gguf\" --ctx 8192",
+      "references": [
+        "https://huggingface.co/antirez/qwen4-35b-a3b-gguf/blob/c62113c65a1619373b5da0e950ad2231e1f8192d/README.md",
+        "https://github.com/antirez/ds4/blob/f9d70f7b2b962523c4d93624d1ff1651153031df/docs/QWEN4_35B.md",
+        "https://github.com/antirez/ds4/blob/f9d70f7b2b962523c4d93624d1ff1651153031df/docs/CUDA_MULTI_GPU.md",
+        "https://huggingface.co/antirez/qwen4-35b-a3b-gguf/tree/c62113c65a1619373b5da0e950ad2231e1f8192d"
+      ]
     }
   ]
 }

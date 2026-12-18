@@ -11,7 +11,18 @@
       "name": "ggerganov/whisper.cpp",
       "rights": "mit",
       "url": "https://huggingface.co/ggerganov/whisper.cpp/tree/5359861c739e955e79d9a303bcbc70fb988958b1",
-      "version": "5359861c739e955e79d9a303bcbc70fb988958b1"
+      "version": "5359861c739e955e79d9a303bcbc70fb988958b1",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "e798ea5fc2559de6848b12e0b20fc152483f4b7e",
+          "v2": "00c9a96d91c806901d50574bb6f004ed8ad37c520d37af7280a1f154c0db63ac",
+          "name": "ggerganov--whisper.cpp@5359861c739e",
+          "files": 47,
+          "bytes": 31005921914,
+          "url": "https://openface.co/api/v1/torrents/00c9a96d91c806901d50574bb6f004ed8ad37c520d37af7280a1f154c0db63ac.torrent"
+        }
+      ]
     }
   ],
   "files": [
@@ -22,7 +33,8 @@
       "source": 0,
       "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/README.md",
       "tags": [
-        "engine:whisper.cpp"
+        "engine:whisper.cpp",
+        "hardware:cpu"
       ]
     },
     {
@@ -32,8 +44,10 @@
       "source": 0,
       "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-base.bin",
       "tags": [
-        "engine:whisper.cpp"
-      ]
+        "engine:whisper.cpp",
+        "hardware:cpu"
+      ],
+      "cid": "bafybeifyd7mcgkpg4pwa5emrkbqudvzdt5gpxbo6cxpd2zv2mdnygtv4vu"
     },
     {
       "path": "whisper/whisper.cpp/ggml-large-v3-turbo-q5_0.bin",
@@ -42,25 +56,55 @@
       "source": 0,
       "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-large-v3-turbo-q5_0.bin",
       "tags": [
-        "engine:whisper.cpp"
-      ]
+        "engine:whisper.cpp",
+        "hardware:cpu"
+      ],
+      "cid": "bafybeic7w2cmtrvzqdg6ubdvyuxbckwblwhodvsa7kgxbref3x2qpn62pq"
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "whisper.cpp",
+      "engine": "whisper.cpp b5907, or whisperfile 0.10.7",
+      "hardware": "CPU · 4 GB RAM · Linux or Windows x64/ARM64, Apple silicon macOS",
+      "status": "reviewed",
+      "note": "For Linux or Windows extract the matching speech-tools archive intact. On macOS the native CLI archive is absent. Make the verified whisperfile executable and pass it the same .bin and WAV paths.",
+      "needs": [
+        "portable"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "CPU · allow 4 GB RAM",
-      "status": "documented",
-      "needs": [
-        "portable"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 4,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        }
       ],
-      "note": "Use whisper-cli on Linux or Windows. The portable whisperfile is another option. Supply a local WAV."
+      "bySystem": {
+        "linux": [
+          "speech-tools"
+        ],
+        "windows": [
+          "speech-tools"
+        ]
+      },
+      "setup": "Extract speech-tools/whisper.cpp/whisper-bin-ubuntu-x64.tar.gz under speech-tools/whisper.cpp/ for the Linux x64 example. Choose the matching archive or standalone macOS command on other systems. Choose one model and supply a local 16 kHz mono PCM16 WAV. Use base for the small test or large-v3-turbo-q5_0 as a separate alternative.",
+      "command": "(cd \"$LIB\" &&\n  ./speech-tools/whisper.cpp/whisper-bin-ubuntu-x64/whisper-cli --no-gpu -t 2 -l auto -m \"whisper/whisper.cpp/ggml-base.bin\" -f audio.wav)",
+      "references": [
+        "https://huggingface.co/ggerganov/whisper.cpp/blob/5359861c739e955e79d9a303bcbc70fb988958b1/README.md",
+        "https://github.com/ggml-org/whisper.cpp/blob/5eaee0cc9024eb9e9a99469199920c8b7f5cb9ec/models/README.md#L48-L61",
+        "https://github.com/ggml-org/whisper.cpp/releases/tag/b5907",
+        "https://github.com/ggml-org/whisper.cpp/blob/5eaee0cc9024eb9e9a99469199920c8b7f5cb9ec/README.md#L83-L107"
+      ]
     }
   ]
 }

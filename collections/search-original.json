@@ -11,13 +11,49 @@
       "name": "Qwen/Qwen3-Embedding-8B",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/tree/1d8ad4ca9b3dd8059ad90a75d4983776a23d44af",
-      "version": "1d8ad4ca9b3dd8059ad90a75d4983776a23d44af"
+      "version": "1d8ad4ca9b3dd8059ad90a75d4983776a23d44af",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "bcc645c7b6132b076c4ab6f07acac0c55e86d68f",
+          "v2": "eb86ea8b3825e02ce6b40dc03a9cf1ebe3c2494d69be492934ceeb310739de4c",
+          "name": "Qwen--Qwen3-Embedding-8B@1d8ad4ca9b3d",
+          "files": 17,
+          "bytes": 15150575778,
+          "url": "https://openface.co/api/v1/torrents/eb86ea8b3825e02ce6b40dc03a9cf1ebe3c2494d69be492934ceeb310739de4c.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "Qwen__Qwen3-Embedding-8B",
+          "v1": "09c9d437d16ce679369f0a03983cc6fcbf93dea6",
+          "bytes": 15150574208,
+          "files": 16
+        }
+      ]
     },
     {
       "name": "Qwen/Qwen3-Reranker-8B",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B/tree/77d193c791ed757ca307ee72715aa132723da912",
-      "version": "77d193c791ed757ca307ee72715aa132723da912"
+      "version": "77d193c791ed757ca307ee72715aa132723da912",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "9a85f505c54cc496271ade65bbe7c61aa1a4f60c",
+          "v2": "e3439773bf56ba65530b960901889511fff7922acd185424244519c45000ef6c",
+          "name": "Qwen--Qwen3-Reranker-8B@77d193c791ed",
+          "files": 19,
+          "bytes": 16393071729,
+          "url": "https://openface.co/api/v1/torrents/e3439773bf56ba65530b960901889511fff7922acd185424244519c45000ef6c.torrent"
+        },
+        {
+          "provider": "pirateface",
+          "name": "Qwen__Qwen3-Reranker-8B",
+          "v1": "6ce060164fb00fcc5afb0d8db8121cfd84e3d354",
+          "bytes": 16393070159,
+          "files": 18
+        }
+      ]
     }
   ],
   "files": [
@@ -28,7 +64,11 @@
       "source": 0,
       "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/resolve/1d8ad4ca9b3dd8059ad90a75d4983776a23d44af/1_Pooling/config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Embedding-8B/resolve/fcd9221ff0c460fdd81bfd04f4bc5b014e58da5b/1_Pooling/config.json"
       ]
     },
     {
@@ -38,7 +78,11 @@
       "source": 0,
       "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/resolve/1d8ad4ca9b3dd8059ad90a75d4983776a23d44af/LICENSE",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Embedding-8B/resolve/fcd9221ff0c460fdd81bfd04f4bc5b014e58da5b/LICENSE"
       ]
     },
     {
@@ -48,7 +92,11 @@
       "source": 0,
       "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/resolve/1d8ad4ca9b3dd8059ad90a75d4983776a23d44af/README.md",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Embedding-8B/resolve/fcd9221ff0c460fdd81bfd04f4bc5b014e58da5b/README.md"
       ]
     },
     {
@@ -58,7 +106,11 @@
       "source": 0,
       "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/resolve/1d8ad4ca9b3dd8059ad90a75d4983776a23d44af/config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Embedding-8B/resolve/fcd9221ff0c460fdd81bfd04f4bc5b014e58da5b/config.json"
       ]
     },
     {
@@ -68,7 +120,11 @@
       "source": 0,
       "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/resolve/1d8ad4ca9b3dd8059ad90a75d4983776a23d44af/config_sentence_transformers.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Embedding-8B/resolve/fcd9221ff0c460fdd81bfd04f4bc5b014e58da5b/config_sentence_transformers.json"
       ]
     },
     {
@@ -78,7 +134,11 @@
       "source": 0,
       "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/resolve/1d8ad4ca9b3dd8059ad90a75d4983776a23d44af/generation_config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Embedding-8B/resolve/fcd9221ff0c460fdd81bfd04f4bc5b014e58da5b/generation_config.json"
       ]
     },
     {
@@ -88,7 +148,11 @@
       "source": 0,
       "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/resolve/1d8ad4ca9b3dd8059ad90a75d4983776a23d44af/merges.txt",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Embedding-8B/resolve/fcd9221ff0c460fdd81bfd04f4bc5b014e58da5b/merges.txt"
       ]
     },
     {
@@ -98,7 +162,11 @@
       "source": 0,
       "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/resolve/1d8ad4ca9b3dd8059ad90a75d4983776a23d44af/model.safetensors.index.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Embedding-8B/resolve/fcd9221ff0c460fdd81bfd04f4bc5b014e58da5b/model.safetensors.index.json"
       ]
     },
     {
@@ -108,7 +176,11 @@
       "source": 0,
       "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/resolve/1d8ad4ca9b3dd8059ad90a75d4983776a23d44af/modules.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Embedding-8B/resolve/fcd9221ff0c460fdd81bfd04f4bc5b014e58da5b/modules.json"
       ]
     },
     {
@@ -118,7 +190,11 @@
       "source": 0,
       "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/resolve/1d8ad4ca9b3dd8059ad90a75d4983776a23d44af/tokenizer_config.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Embedding-8B/resolve/fcd9221ff0c460fdd81bfd04f4bc5b014e58da5b/tokenizer_config.json"
       ]
     },
     {
@@ -128,7 +204,11 @@
       "source": 0,
       "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/resolve/1d8ad4ca9b3dd8059ad90a75d4983776a23d44af/vocab.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Embedding-8B/resolve/fcd9221ff0c460fdd81bfd04f4bc5b014e58da5b/vocab.json"
       ]
     },
     {
@@ -138,8 +218,13 @@
       "source": 1,
       "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B/resolve/77d193c791ed757ca307ee72715aa132723da912/1_LogitScore/config.json",
       "tags": [
-        "engine:transformers"
-      ]
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Reranker-8B/resolve/3afe6b8b4e0b5f83ae10d11dea79c0e48d18f9fc/1_LogitScore/config.json"
+      ],
+      "cid": "bafkreidt4mkwiucwjwfjrn7epphvvlha6klabaulkgjx3jkfk4pijwz76m"
     },
     {
       "path": "search-original/Qwen3-Reranker-8B/README.md",
@@ -148,7 +233,11 @@
       "source": 1,
       "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B/resolve/77d193c791ed757ca307ee72715aa132723da912/README.md",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Reranker-8B/resolve/3afe6b8b4e0b5f83ae10d11dea79c0e48d18f9fc/README.md"
       ]
     },
     {
@@ -158,8 +247,13 @@
       "source": 1,
       "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B/resolve/77d193c791ed757ca307ee72715aa132723da912/chat_template.jinja",
       "tags": [
-        "engine:transformers"
-      ]
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Reranker-8B/resolve/3afe6b8b4e0b5f83ae10d11dea79c0e48d18f9fc/chat_template.jinja"
+      ],
+      "cid": "bafkreidpnaqwesk6ywzz7wialqa3nkrkortjg6p6szydt4pczo7iourwtu"
     },
     {
       "path": "search-original/Qwen3-Reranker-8B/config.json",
@@ -168,8 +262,13 @@
       "source": 1,
       "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B/resolve/77d193c791ed757ca307ee72715aa132723da912/config.json",
       "tags": [
-        "engine:transformers"
-      ]
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Reranker-8B/resolve/3afe6b8b4e0b5f83ae10d11dea79c0e48d18f9fc/config.json"
+      ],
+      "cid": "bafkreihipjhvbrdvy4tw7rsc5k74tbvhzdnbzcrqutxdjnexsbelgmhsxy"
     },
     {
       "path": "search-original/Qwen3-Reranker-8B/config_sentence_transformers.json",
@@ -178,8 +277,13 @@
       "source": 1,
       "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B/resolve/77d193c791ed757ca307ee72715aa132723da912/config_sentence_transformers.json",
       "tags": [
-        "engine:transformers"
-      ]
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Reranker-8B/resolve/3afe6b8b4e0b5f83ae10d11dea79c0e48d18f9fc/config_sentence_transformers.json"
+      ],
+      "cid": "bafkreibddksjjxflvwrc247rkejakyfsu4vutznzhynqvazjmzhsgsgpfy"
     },
     {
       "path": "search-original/Qwen3-Reranker-8B/generation_config.json",
@@ -188,8 +292,13 @@
       "source": 1,
       "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B/resolve/77d193c791ed757ca307ee72715aa132723da912/generation_config.json",
       "tags": [
-        "engine:transformers"
-      ]
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Reranker-8B/resolve/3afe6b8b4e0b5f83ae10d11dea79c0e48d18f9fc/generation_config.json"
+      ],
+      "cid": "bafkreiebauonh5xhoajye4ki2c4kn2wzh6fmhegvvoaf7berthyk62qi3m"
     },
     {
       "path": "search-original/Qwen3-Reranker-8B/merges.txt",
@@ -198,8 +307,13 @@
       "source": 1,
       "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B/resolve/77d193c791ed757ca307ee72715aa132723da912/merges.txt",
       "tags": [
-        "engine:transformers"
-      ]
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Reranker-8B/resolve/3afe6b8b4e0b5f83ae10d11dea79c0e48d18f9fc/merges.txt"
+      ],
+      "cid": "bafybeigg3suepwe5cvkddkmq7gxvkatrr5yr32crwv6qahrlu3idtladvu"
     },
     {
       "path": "search-original/Qwen3-Reranker-8B/model.safetensors.index.json",
@@ -208,8 +322,13 @@
       "source": 1,
       "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B/resolve/77d193c791ed757ca307ee72715aa132723da912/model.safetensors.index.json",
       "tags": [
-        "engine:transformers"
-      ]
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Reranker-8B/resolve/3afe6b8b4e0b5f83ae10d11dea79c0e48d18f9fc/model.safetensors.index.json"
+      ],
+      "cid": "bafkreiekelt77vqac6lck3al47dtlfedlnxza7xmiqx542itahv7gueh3e"
     },
     {
       "path": "search-original/Qwen3-Reranker-8B/modules.json",
@@ -218,8 +337,13 @@
       "source": 1,
       "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B/resolve/77d193c791ed757ca307ee72715aa132723da912/modules.json",
       "tags": [
-        "engine:transformers"
-      ]
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Reranker-8B/resolve/3afe6b8b4e0b5f83ae10d11dea79c0e48d18f9fc/modules.json"
+      ],
+      "cid": "bafkreidpco3ljke6k55vsgzao66kiddhyjsudjtubkeasjt4wr2pscagve"
     },
     {
       "path": "search-original/Qwen3-Reranker-8B/sentence_bert_config.json",
@@ -228,8 +352,13 @@
       "source": 1,
       "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B/resolve/77d193c791ed757ca307ee72715aa132723da912/sentence_bert_config.json",
       "tags": [
-        "engine:transformers"
-      ]
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Reranker-8B/resolve/3afe6b8b4e0b5f83ae10d11dea79c0e48d18f9fc/sentence_bert_config.json"
+      ],
+      "cid": "bafkreibsgtv5ejguslf6rvk5l3eaup2aqri4jwzqaw5pwzh6dri4oy7ady"
     },
     {
       "path": "search-original/Qwen3-Reranker-8B/tokenizer_config.json",
@@ -238,8 +367,13 @@
       "source": 1,
       "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B/resolve/77d193c791ed757ca307ee72715aa132723da912/tokenizer_config.json",
       "tags": [
-        "engine:transformers"
-      ]
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Reranker-8B/resolve/3afe6b8b4e0b5f83ae10d11dea79c0e48d18f9fc/tokenizer_config.json"
+      ],
+      "cid": "bafkreibfgfj5a44m5nggndjo76kxofg5fpvawvw6o4vj7xgns3f7kf7gua"
     },
     {
       "path": "search-original/Qwen3-Reranker-8B/vocab.json",
@@ -248,8 +382,13 @@
       "source": 1,
       "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B/resolve/77d193c791ed757ca307ee72715aa132723da912/vocab.json",
       "tags": [
-        "engine:transformers"
-      ]
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Reranker-8B/resolve/3afe6b8b4e0b5f83ae10d11dea79c0e48d18f9fc/vocab.json"
+      ],
+      "cid": "bafybeibjlvfsy4e2b6gnpjjohhinsgiaiob7lyfouxmptgbx74kgmxycaa"
     },
     {
       "path": "search-original/Qwen3-Embedding-8B/model-00001-of-00004.safetensors",
@@ -258,7 +397,11 @@
       "source": 0,
       "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/resolve/1d8ad4ca9b3dd8059ad90a75d4983776a23d44af/model-00001-of-00004.safetensors",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Embedding-8B/resolve/fcd9221ff0c460fdd81bfd04f4bc5b014e58da5b/model-00001-of-00004.safetensors"
       ]
     },
     {
@@ -268,7 +411,11 @@
       "source": 0,
       "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/resolve/1d8ad4ca9b3dd8059ad90a75d4983776a23d44af/model-00002-of-00004.safetensors",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Embedding-8B/resolve/fcd9221ff0c460fdd81bfd04f4bc5b014e58da5b/model-00002-of-00004.safetensors"
       ]
     },
     {
@@ -278,7 +425,11 @@
       "source": 0,
       "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/resolve/1d8ad4ca9b3dd8059ad90a75d4983776a23d44af/model-00003-of-00004.safetensors",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Embedding-8B/resolve/fcd9221ff0c460fdd81bfd04f4bc5b014e58da5b/model-00003-of-00004.safetensors"
       ]
     },
     {
@@ -288,7 +439,11 @@
       "source": 0,
       "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/resolve/1d8ad4ca9b3dd8059ad90a75d4983776a23d44af/model-00004-of-00004.safetensors",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Embedding-8B/resolve/fcd9221ff0c460fdd81bfd04f4bc5b014e58da5b/model-00004-of-00004.safetensors"
       ]
     },
     {
@@ -298,7 +453,11 @@
       "source": 0,
       "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/resolve/1d8ad4ca9b3dd8059ad90a75d4983776a23d44af/tokenizer.json",
       "tags": [
-        "engine:transformers"
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Embedding-8B/resolve/fcd9221ff0c460fdd81bfd04f4bc5b014e58da5b/tokenizer.json"
       ]
     },
     {
@@ -308,8 +467,13 @@
       "source": 1,
       "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B/resolve/77d193c791ed757ca307ee72715aa132723da912/model-00001-of-00005.safetensors",
       "tags": [
-        "engine:transformers"
-      ]
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Reranker-8B/resolve/3afe6b8b4e0b5f83ae10d11dea79c0e48d18f9fc/model-00001-of-00005.safetensors"
+      ],
+      "cid": "bafybeia4ppasaqi2jngvayeig4zcv26sj5wylm45mvzdw4zoxv2g5wkh3a"
     },
     {
       "path": "search-original/Qwen3-Reranker-8B/model-00002-of-00005.safetensors",
@@ -318,8 +482,13 @@
       "source": 1,
       "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B/resolve/77d193c791ed757ca307ee72715aa132723da912/model-00002-of-00005.safetensors",
       "tags": [
-        "engine:transformers"
-      ]
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Reranker-8B/resolve/3afe6b8b4e0b5f83ae10d11dea79c0e48d18f9fc/model-00002-of-00005.safetensors"
+      ],
+      "cid": "bafybeib7fzkkvvzlg6zts23ub5ma6jgmx57x4zsixze4omat6vl55nis3q"
     },
     {
       "path": "search-original/Qwen3-Reranker-8B/model-00003-of-00005.safetensors",
@@ -328,8 +497,13 @@
       "source": 1,
       "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B/resolve/77d193c791ed757ca307ee72715aa132723da912/model-00003-of-00005.safetensors",
       "tags": [
-        "engine:transformers"
-      ]
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Reranker-8B/resolve/3afe6b8b4e0b5f83ae10d11dea79c0e48d18f9fc/model-00003-of-00005.safetensors"
+      ],
+      "cid": "bafybeibfpi3gxpu3dkbcjoiytuwmutbdpfekzkjmjfh52hywd25w5nphrm"
     },
     {
       "path": "search-original/Qwen3-Reranker-8B/model-00004-of-00005.safetensors",
@@ -338,8 +512,13 @@
       "source": 1,
       "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B/resolve/77d193c791ed757ca307ee72715aa132723da912/model-00004-of-00005.safetensors",
       "tags": [
-        "engine:transformers"
-      ]
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Reranker-8B/resolve/3afe6b8b4e0b5f83ae10d11dea79c0e48d18f9fc/model-00004-of-00005.safetensors"
+      ],
+      "cid": "bafybeiczczn3d2qmwvnztcty24y4xiyhc2qptugjskxlweqkcxysragqka"
     },
     {
       "path": "search-original/Qwen3-Reranker-8B/model-00005-of-00005.safetensors",
@@ -348,8 +527,13 @@
       "source": 1,
       "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B/resolve/77d193c791ed757ca307ee72715aa132723da912/model-00005-of-00005.safetensors",
       "tags": [
-        "engine:transformers"
-      ]
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Reranker-8B/resolve/3afe6b8b4e0b5f83ae10d11dea79c0e48d18f9fc/model-00005-of-00005.safetensors"
+      ],
+      "cid": "bafybeif2bkicg2l546jwxn4cfdadttot4h2x5wwfklj2r5n5neobp34noq"
     },
     {
       "path": "search-original/Qwen3-Reranker-8B/tokenizer.json",
@@ -358,42 +542,101 @@
       "source": 1,
       "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B/resolve/77d193c791ed757ca307ee72715aa132723da912/tokenizer.json",
       "tags": [
-        "engine:transformers"
-      ]
+        "engine:transformers",
+        "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/Qwen/Qwen3-Reranker-8B/resolve/3afe6b8b4e0b5f83ae10d11dea79c0e48d18f9fc/tokenizer.json"
+      ],
+      "cid": "bafybeidfnoi665x75ovn7qi63pr6zk3cstzh62tywbzbsbc3kfriv2hs7a"
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "Transformers",
+      "engine": "torch 2.14.0 · transformers 5.27.1 · sentence-transformers 6.3.0",
+      "hardware": "24 GB BF16 VRAM or 40–48 GB FP32 CPU RAM for short inputs.",
+      "status": "reviewed",
+      "note": "Load SentenceTransformer locally with four shards. Encode the query with prompt_name=query and passages separately without the query prompt. Use 4,096-dimensional normalized last-token vectors and cosine or dot-product scoring.",
+      "needs": [
+        "serve-python",
+        "workbench"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "CPU or GPU · allow 24 GB",
-      "status": "candidate",
-      "needs": [
-        "serve-python",
-        "workbench"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 48,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        },
+        {
+          "device": "cuda",
+          "memory": 24,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
       ],
-      "note": "Use the model card’s embedding pooling and normalization steps."
+      "setup": "Choose the studio-* environment for CPython 3.12. CPU on Linux x64 or ARM64, Windows x64 or Apple Silicon. CUDA option on Linux with a compatible R580+ driver and BF16-capable GPU. 32K advertised maximum per input. Start with short chunks. The modules.json file declares parameter-free 2_Normalize, so no additional weights folder is needed. The example defaults to CPU. Use device=\"cuda:0\" on supported Linux GPUs.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/search-original/Qwen3-Embedding-8B\" <<'PY'\nimport sys\nroot = sys.argv[1]\ndef precision(device):\n    import torch\n    return torch.float32 if device == \"cpu\" else torch.bfloat16\n\ndef embed(root, query, passage, device=\"cpu\"):\n    from sentence_transformers import SentenceTransformer\n    m = SentenceTransformer(root, device=device, local_files_only=True, model_kwargs={\"dtype\": precision(device)})\n    q = m.encode([query], prompt_name=\"query\", normalize_embeddings=True)\n    d = m.encode([passage], normalize_embeddings=True)\n    return float((q @ d.T)[0, 0])\n\nprint(embed(root, 'Where is Lima?', 'Lima is in Peru.'))\nPY",
+      "references": [
+        "https://huggingface.co/Qwen/Qwen3-Embedding-8B/blob/1d8ad4ca9b3dd8059ad90a75d4983776a23d44af/README.md",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/qwen3/modeling_qwen3.py",
+        "https://pypi.org/project/sentence-transformers/6.3.0/"
+      ]
     },
     {
       "source": 1,
-      "engine": "Transformers",
+      "engine": "torch 2.14.0 · transformers 5.27.1 · sentence-transformers 6.3.0",
+      "hardware": "24 GB BF16 VRAM or 40–48 GB FP32 CPU RAM for short pairs.",
+      "status": "reviewed",
+      "note": "Use the local CrossEncoder with (query, passage) pairs. The bundled template and LogitScore select the yes and no logits. Rank descending. Use sigmoid only when a bounded score is useful.",
+      "needs": [
+        "serve-python",
+        "workbench"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "CPU or GPU · allow 24 GB",
-      "status": "candidate",
-      "needs": [
-        "serve-python",
-        "workbench"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 48,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        },
+        {
+          "device": "cuda",
+          "memory": 24,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
       ],
-      "note": "Use the model card’s reranking prompt with the local tokenizer."
+      "setup": "Choose the studio-* environment for CPython 3.12. CPU on Linux x64 or ARM64, Windows x64 or Apple Silicon. CUDA option on Linux with a compatible R580+ driver and BF16-capable GPU. 32K advertised context shared by the pair and prompt. Start with batch size one. Returns relevance scores. A separate embedding index is needed for first-stage retrieval. The example defaults to CPU. Use device=\"cuda:0\" on supported Linux GPUs.",
+      "command": "export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 USE_HUB_KERNELS=NO VLLM_NO_USAGE_STATS=1\n\"$ENV/bin/python\" - \"$LIB/search-original/Qwen3-Reranker-8B\" <<'PY'\nimport sys\nroot = sys.argv[1]\ndef precision(device):\n    import torch\n    return torch.float32 if device == \"cpu\" else torch.bfloat16\n\ndef rerank(root, query, passages, device=\"cpu\"):\n    from sentence_transformers import CrossEncoder\n    m = CrossEncoder(root, device=device, local_files_only=True, model_kwargs={\"dtype\": precision(device)})\n    return m.predict([(query, passage) for passage in passages], batch_size=1)\n\nprint(rerank(root, 'Where is Lima?', ['Lima is in Peru.', 'Paris is in France.']))\nPY",
+      "references": [
+        "https://huggingface.co/Qwen/Qwen3-Reranker-8B/blob/77d193c791ed757ca307ee72715aa132723da912/README.md",
+        "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/qwen3/modeling_qwen3.py",
+        "https://pypi.org/project/sentence-transformers/6.3.0/"
+      ]
     }
   ]
 }

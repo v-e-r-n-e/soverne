@@ -5,12 +5,12 @@ body:
   - type: markdown
     attributes:
       value: |
-        Real offline results help readers choose the right software. This is a public issue. Remove personal paths, machine names, serial numbers, credentials and private data. Please report security concerns [privately](https://github.com/v-e-r-n-e/sovereign/security/advisories/new).
+        Real offline results help readers choose the right software. This is a public issue. Remove personal paths, machine names, serial numbers, credentials and private data. Please report security concerns [privately](https://github.com/v-e-r-n-e/soverne/security/advisories/new).
   - type: input
     id: version
     attributes:
       label: Downloader version and catalog edition
-      description: Run sovereign version to get both.
+      description: Run soverne version to get both.
     validations:
       required: true
   - type: input

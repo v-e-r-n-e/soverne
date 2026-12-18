@@ -4,8 +4,8 @@
   "section": "tools",
   "tier": 1,
   "trial": false,
-  "note": "Pinned Python 3.12 wheels, including PyTorch, CUDA libraries, MLX-LM, MLX-VLM, Diffusers, Qwen TTS and PEFT.",
-  "use": "Use Python and uv from the file tools collection. Each environment has a separate offline lock file. Linux x64 and ARM64 include vLLM and SGLang for NVIDIA. Apple silicon uses MLX. Windows x64 has a CPU environment.",
+  "note": "Python 3.12 wheels with matching versions of PyTorch, CUDA libraries, MLX, Diffusers, Qwen TTS, PEFT and PaddleOCR.",
+  "use": "Create a separate environment for each lock. Linux includes NVIDIA and CPU builds. Apple silicon has MLX. Windows x64 has a CPU environment. Linux x64 includes the Paddle and OLMicro environments used for offline checks.",
   "sources": [
     {
       "name": "Python Package Index",
@@ -16,7 +16,7 @@
     {
       "name": "PyTorch CPU wheels",
       "rights": "BSD-3-Clause and dependencies",
-      "version": "2.14.0",
+      "version": "2.14.0 and 2.11.0+cpu",
       "url": "https://pytorch.org/"
     }
   ],
@@ -45,6 +45,7 @@
       "locks": [
         "cpu-linux-arm64",
         "cpu-linux-x64",
+        "olmicro-linux-x64",
         "studio-linux-arm64",
         "studio-linux-x64",
         "studio-macos-arm64",
@@ -71,6 +72,7 @@
       "url": "https://files.pythonhosted.org/packages/71/43/1947f06babed6b3f1d7f38b0c767f52df66bfb2bc10b468c4a7de9eceff2/aiohappyeyeballs-2.7.1-py3-none-any.whl",
       "source": 0,
       "locks": [
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "vllm-linux-arm64",
@@ -97,6 +99,7 @@
       "url": "https://files.pythonhosted.org/packages/da/e4/aa172eb534b7f02f1f8ff1c3213347eaf3cf218db91a727c6863c22f1035/aiohttp-3.14.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
       "source": 0,
       "locks": [
+        "paddle-linux-x64",
         "sglang-linux-x64",
         "vllm-linux-x64"
       ]
@@ -109,6 +112,7 @@
       "url": "https://files.pythonhosted.org/packages/fb/76/641ae371508676492379f16e2fa48f4e2c11741bd63c48be4b12a6b09cba/aiosignal-1.4.0-py3-none-any.whl",
       "source": 0,
       "locks": [
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "vllm-linux-arm64",
@@ -138,6 +142,7 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -163,6 +168,8 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -202,6 +209,8 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -272,6 +281,7 @@
       "url": "https://files.pythonhosted.org/packages/64/b4/17d4b0b2a2dc85a6df63d1157e028ed19f90d4cd97c36717afef2bc2f395/attrs-26.1.0-py3-none-any.whl",
       "source": 0,
       "locks": [
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "vllm-linux-arm64",
@@ -424,6 +434,8 @@
       "source": 0,
       "locks": [
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -473,6 +485,7 @@
       "url": "https://files.pythonhosted.org/packages/b1/db/dceb9dd5b231e1da801793f8acc9f3c52a7e1afe40bb1aae37e02b0faad5/cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
       "source": 0,
       "locks": [
+        "paddle-linux-x64",
         "sglang-linux-x64",
         "speech-linux-x64",
         "studio-linux-x64",
@@ -512,6 +525,7 @@
       "url": "https://files.pythonhosted.org/packages/67/92/6db11254f4009dd980e17473a0ee4a4b54945df4d8346af4bef8999ab85a/charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
       "source": 0,
       "locks": [
+        "paddle-linux-x64",
         "sglang-linux-x64",
         "speech-linux-x64",
         "studio-linux-x64",
@@ -555,6 +569,8 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -658,6 +674,7 @@
       "url": "https://files.pythonhosted.org/packages/58/f5/f32332f6ed7c4938c234a69c8a67bb6392fc9923374a7ebc05a405f96d4b/cryptography-51.0.1-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
       "source": 0,
       "locks": [
+        "paddle-linux-x64",
         "sglang-linux-x64",
         "vllm-linux-x64"
       ]
@@ -1167,6 +1184,8 @@
       "url": "https://files.pythonhosted.org/packages/61/fe/ff61ca3deea39427f160258a1ab5219db9058893e3eca33f62c881d43614/filelock-4.6.2-py3-none-any.whl",
       "source": 0,
       "locks": [
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "speech-linux-arm64",
         "speech-linux-x64",
         "speech-macos-arm64",
@@ -1219,6 +1238,7 @@
       "url": "https://files.pythonhosted.org/packages/6a/bd/d91c5e39f490a49df14320f4e8c80161cfcce09f1e2cde1edd16a551abb3/frozenlist-1.8.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
       "source": 0,
       "locks": [
+        "paddle-linux-x64",
         "sglang-linux-x64",
         "vllm-linux-x64"
       ]
@@ -1246,6 +1266,8 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -1385,6 +1407,8 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -1435,6 +1459,8 @@
       "source": 0,
       "locks": [
         "cpu-linux-x64",
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-x64",
         "speech-linux-x64",
         "studio-linux-x64",
@@ -1476,6 +1502,8 @@
       "source": 0,
       "locks": [
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -1497,6 +1525,7 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "studio-linux-arm64",
@@ -1538,6 +1567,8 @@
       "source": 0,
       "locks": [
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -1559,6 +1590,7 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "studio-linux-arm64",
@@ -1591,6 +1623,7 @@
       "url": "https://files.pythonhosted.org/packages/fc/16/963096d224b80909432dc16561a615fd33d2d13beef3ce4c63fa25e40867/huggingface_hub-1.33.0-py3-none-any.whl",
       "source": 0,
       "locks": [
+        "olmicro-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64"
       ]
@@ -1606,6 +1639,7 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "paddle-linux-x64",
         "studio-linux-arm64",
         "studio-linux-x64",
         "studio-macos-arm64",
@@ -1669,6 +1703,8 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -1800,6 +1836,7 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -2227,6 +2264,7 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -2278,6 +2316,7 @@
       "source": 0,
       "locks": [
         "cpu-linux-x64",
+        "olmicro-linux-x64",
         "sglang-linux-x64",
         "speech-linux-x64",
         "studio-linux-x64",
@@ -2343,6 +2382,7 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -2491,6 +2531,7 @@
       "url": "https://files.pythonhosted.org/packages/bc/89/13e64797471146fa4060c0ece96a80eb0aedf81359a9b3eca18382f6046d/modelscope-1.40.3-py3-none-any.whl",
       "source": 0,
       "locks": [
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64"
       ]
@@ -2503,6 +2544,7 @@
       "url": "https://files.pythonhosted.org/packages/f1/c2/588a4368241f1fbcd8ae3fc16f02b8602de22a76ca00953e651ff1250f95/modelscope_hub-0.7.3-py3-none-any.whl",
       "source": 0,
       "locks": [
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64"
       ]
@@ -2517,6 +2559,7 @@
       "locks": [
         "cpu-linux-arm64",
         "cpu-linux-x64",
+        "olmicro-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -2623,6 +2666,7 @@
       "url": "https://files.pythonhosted.org/packages/33/56/f6f2a1996080f89ccd4390efc4ef9e51b4ddb3aa9b537684c42fb2f8bbb0/multidict-7.3.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
       "source": 0,
       "locks": [
+        "paddle-linux-x64",
         "sglang-linux-x64",
         "vllm-linux-x64"
       ]
@@ -2728,6 +2772,8 @@
       "locks": [
         "cpu-linux-arm64",
         "cpu-linux-x64",
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -2877,6 +2923,7 @@
       "url": "https://files.pythonhosted.org/packages/b6/23/2a1b231b8ff672b4c450dac27164a8b2ca7d9b7144f9c02d2396518352eb/numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
       "source": 0,
       "locks": [
+        "paddle-linux-x64",
         "sglang-linux-x64"
       ]
     },
@@ -2937,6 +2984,7 @@
       "source": 0,
       "locks": [
         "cpu-linux-x64",
+        "olmicro-linux-x64",
         "speech-linux-x64",
         "studio-linux-x64"
       ]
@@ -4194,6 +4242,8 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -4240,6 +4290,7 @@
       "url": "https://files.pythonhosted.org/packages/b3/23/bbcf4ce35c6d19c4b124a988bb7826ce524725468c714e2c25509809cecc/pandas-3.1.2-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
       "source": 0,
       "locks": [
+        "paddle-linux-x64",
         "sglang-linux-x64",
         "speech-linux-x64"
       ]
@@ -4387,6 +4438,7 @@
       "source": 0,
       "locks": [
         "cpu-linux-x64",
+        "paddle-linux-x64",
         "studio-linux-x64",
         "vllm-linux-x64"
       ]
@@ -4508,6 +4560,7 @@
       "url": "https://files.pythonhosted.org/packages/85/9f/83a07b6ec0e043c050cfdd35fb0cf1b7897b91d554d6eea293740309afe7/propcache-0.5.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
       "source": 0,
       "locks": [
+        "paddle-linux-x64",
         "sglang-linux-x64",
         "vllm-linux-x64"
       ]
@@ -4549,6 +4602,8 @@
       "source": 0,
       "locks": [
         "cpu-linux-x64",
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-x64",
         "speech-linux-x64",
         "studio-linux-x64",
@@ -4588,6 +4643,8 @@
       "source": 0,
       "locks": [
         "cpu-linux-x64",
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-x64",
         "speech-linux-x64",
         "studio-linux-x64",
@@ -4653,6 +4710,7 @@
       "url": "https://files.pythonhosted.org/packages/e0/a9/023730ba63db1e494a271cb018dcd361bd2c917ba7004c3e49d5daf795a2/py_cpuinfo-9.0.0-py3-none-any.whl",
       "source": 0,
       "locks": [
+        "paddle-linux-x64",
         "vllm-linux-arm64",
         "vllm-linux-x64"
       ]
@@ -4759,6 +4817,7 @@
       "source": 0,
       "locks": [
         "mlx-macos-arm64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -4806,6 +4865,8 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -4857,6 +4918,8 @@
       "source": 0,
       "locks": [
         "cpu-linux-x64",
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-x64",
         "speech-linux-x64",
         "studio-linux-x64",
@@ -4926,6 +4989,7 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -5007,6 +5071,7 @@
       "source": 0,
       "locks": [
         "mlx-macos-arm64",
+        "paddle-linux-x64",
         "speech-linux-arm64",
         "speech-linux-x64",
         "speech-macos-arm64",
@@ -5107,6 +5172,7 @@
       "source": 0,
       "locks": [
         "cpu-linux-x64",
+        "olmicro-linux-x64",
         "sglang-linux-x64",
         "speech-linux-x64",
         "studio-linux-x64",
@@ -5228,6 +5294,7 @@
       "source": 0,
       "locks": [
         "cpu-linux-x64",
+        "olmicro-linux-x64",
         "sglang-linux-x64",
         "speech-linux-x64",
         "studio-linux-x64",
@@ -5255,6 +5322,7 @@
       "source": 0,
       "locks": [
         "mlx-macos-arm64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -5280,6 +5348,7 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -5403,6 +5472,8 @@
       "source": 0,
       "locks": [
         "cpu-linux-x64",
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-x64",
         "speech-linux-x64",
         "studio-linux-x64",
@@ -5604,6 +5675,7 @@
       "source": 0,
       "locks": [
         "cpu-linux-x64",
+        "olmicro-linux-x64",
         "studio-linux-x64",
         "vllm-linux-x64"
       ]
@@ -5677,6 +5749,7 @@
       "locks": [
         "cpu-linux-arm64",
         "cpu-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -5821,6 +5894,7 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -5843,6 +5917,7 @@
       "url": "https://files.pythonhosted.org/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl",
       "source": 0,
       "locks": [
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "vllm-linux-arm64",
@@ -6077,6 +6152,7 @@
       "locks": [
         "cpu-linux-arm64",
         "cpu-linux-x64",
+        "olmicro-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -6259,6 +6335,7 @@
       "url": "https://files.pythonhosted.org/packages/2e/76/932be4b50ef6ccedf9d3c6639b056a967a86258c6d9200643f01269211ca/tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
       "source": 0,
       "locks": [
+        "olmicro-linux-x64",
         "speech-linux-x64"
       ]
     },
@@ -6735,6 +6812,8 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -6855,6 +6934,7 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "studio-linux-arm64",
@@ -6876,6 +6956,7 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -6901,6 +6982,8 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -6926,6 +7009,8 @@
         "cpu-linux-arm64",
         "cpu-linux-x64",
         "mlx-macos-arm64",
+        "olmicro-linux-x64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -6949,6 +7034,7 @@
       "source": 0,
       "locks": [
         "mlx-macos-arm64",
+        "paddle-linux-x64",
         "speech-linux-arm64",
         "speech-linux-x64",
         "speech-macos-arm64",
@@ -6964,6 +7050,7 @@
       "source": 0,
       "locks": [
         "mlx-macos-arm64",
+        "paddle-linux-x64",
         "sglang-linux-arm64",
         "sglang-linux-x64",
         "speech-linux-arm64",
@@ -7092,6 +7179,7 @@
       "url": "https://files.pythonhosted.org/packages/b8/5e/bdc1d849bea14c735c8a9f467c7b807e6618b63a7dba2e90bee43a122492/wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
       "source": 0,
       "locks": [
+        "paddle-linux-x64",
         "sglang-linux-x64"
       ]
     },
@@ -7225,6 +7313,7 @@
       "url": "https://files.pythonhosted.org/packages/bc/7b/ca212cbe170ac8b96e45317ecbcf9c3c3ecf0cdec98d5b088a9c4088929b/yarl-1.25.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
       "source": 0,
       "locks": [
+        "paddle-linux-x64",
         "sglang-linux-x64",
         "vllm-linux-x64"
       ]
@@ -7288,7 +7377,271 @@
       "locks": [
         "sglang-linux-x64"
       ]
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/e1/e3/c164c88b2e5ce7b24d667b9bd83589cf4f3520d97cad01534cd3c4f55fdb/setuptools-81.0.0-py3-none-any.whl",
+      "path": "serve-python/wheels/setuptools-81.0.0-py3-none-any.whl",
+      "name": "setuptools==81.0.0",
+      "sha256": "fdd925d5c5d9f62e4b74b30d6dd7828ce236fd6ed998a08d81de62ce5a6310d6",
+      "size": 1062021,
+      "locks": [
+        "olmicro-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://download-r2.pytorch.org/whl/cpu/torch-2.11.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl",
+      "path": "serve-python/wheels/torch-2.11.0+cpu-cp312-cp312-manylinux_2_28_x86_64.whl",
+      "name": "torch==2.11.0+cpu",
+      "sha256": "f82e2ae20c1545bb03997d1cc3143d94e14b800038669ee1aca45808a9acc338",
+      "size": 190312281,
+      "locks": [
+        "olmicro-linux-x64"
+      ],
+      "source": 1
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/41/c4/a12e1d9b387fb0c40a57116db82b457e8c771cb419163cda29204d74a595/transformers-5.15.1-py3-none-any.whl",
+      "path": "serve-python/wheels/transformers-5.15.1-py3-none-any.whl",
+      "name": "transformers==5.15.1",
+      "sha256": "b7cdf238ff583e3a58dbc7fa34da1aaf091ce063141f65a30538160bd5afe93f",
+      "size": 11749582,
+      "locks": [
+        "olmicro-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/c2/56/ce14f76c1892f335fbcd82568d347fd1652e1a4b0b76ac4a4cd90e1ae202/aistudio_sdk-0.3.9-py3-none-any.whl",
+      "path": "serve-python/wheels/aistudio_sdk-0.3.9-py3-none-any.whl",
+      "name": "aistudio-sdk==0.3.9",
+      "sha256": "41621d052ddb7a58643438a7ca541f58ef0ab94a2acdfff0a71db81bf68dc027",
+      "size": 67186,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/9e/fd/7ea9bf20b6fc76b9716d19cdc02ca6463497b995a0fb895a617548d1ddeb/bce_python_sdk-0.9.84-py3-none-any.whl",
+      "path": "serve-python/wheels/bce_python_sdk-0.9.84-py3-none-any.whl",
+      "name": "bce-python-sdk==0.9.84",
+      "sha256": "035f4def67ee4a4bd530c1a6737bdd5dc1d417281e23ce43e63036ca93b691f8",
+      "size": 453051,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/28/af/8cf3a99fe518abbc314f873cc5aeaa412b4817c927b643cbe3fcf8b30122/chardet-7.7.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "path": "serve-python/wheels/chardet-7.7.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "name": "chardet==7.7.0",
+      "sha256": "feb66c96264e3e6a9ff0c7318ce0028800b6c18ad07c8000d2404a108d1ef767",
+      "size": 1658969,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/d4/19/0b6647bf5e331521e55d2b63bfbdc210bd9cd605189273f03614a05f702d/colorlog-6.12.0-py3-none-any.whl",
+      "path": "serve-python/wheels/colorlog-6.12.0-py3-none-any.whl",
+      "name": "colorlog==6.12.0",
+      "sha256": "30d392604e9110045a2c2aeefc27d7a017abbab63f3a8aee594eac0801df784e",
+      "size": 12239,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/7f/84/e3572078595648bb20cf99f9d5ac7781ec4757ada611444e781b03b4a5ba/crc32c-2.9.post0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+      "path": "serve-python/wheels/crc32c-2.9.post0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+      "name": "crc32c==2.9.post0",
+      "sha256": "0a56531e7e965eb3382a8a89e9cf3f134059c53ba1d59788bf27d27ad16cc378",
+      "size": 80209,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/da/71/ae30dadffc90b9006d77af76b393cb9dfbfc9629f339fc1574a1c52e6806/future-1.0.0-py3-none-any.whl",
+      "path": "serve-python/wheels/future-1.0.0-py3-none-any.whl",
+      "name": "future==1.0.0",
+      "sha256": "929292d34f5872e70396626ef385ec22355a1fae8ad29e1a734c3e43f9fbc216",
+      "size": 491326,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/01/f9/575c8d760eae1fc99651b7cc5efd96ad5379ca4d6b53750b0fb4fe983f34/imagesize-2.0.1-py3-none-any.whl",
+      "path": "serve-python/wheels/imagesize-2.0.1-py3-none-any.whl",
+      "name": "imagesize==2.0.1",
+      "sha256": "ea0c9a0384df69ed86a943a15cde37d0360b82491b3910dc2215e202e62b5b02",
+      "size": 14794,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/b0/e0/8f5d065ebb2e5941d289c5f653f944318f9e418bc5167bc6a346ab5e0f6a/opencv_contrib_python-4.10.0.84-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "path": "serve-python/wheels/opencv_contrib_python-4.10.0.84-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "name": "opencv-contrib-python==4.10.0.84",
+      "sha256": "a261223db41f6e512d76deaf21c8fcfb4fbbcbc2de62ca7f74a05f2c9ee489ef",
+      "size": 68681489,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/bc/19/404708a7e54ad2798907210462fd950c3442ea51acc8790f3da48d2bee8b/opt_einsum-3.3.0-py3-none-any.whl",
+      "path": "serve-python/wheels/opt_einsum-3.3.0-py3-none-any.whl",
+      "name": "opt-einsum==3.3.0",
+      "sha256": "2455e59e3947d3c275477df7f5205b30635e266fe6dc300e3d9f9646bfcea147",
+      "size": 65486,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/72/73/3a8e166001abce9463426f6bff79d31398ad5a6a6f78eed3e471b0a76b9a/paddleocr-3.8.0-py3-none-any.whl",
+      "path": "serve-python/wheels/paddleocr-3.8.0-py3-none-any.whl",
+      "name": "paddleocr==3.8.0",
+      "sha256": "50d4411047876b10f082ab8e65c0401535fb9f85120b6b435587236421c58010",
+      "size": 147595,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/a0/03/f59f706902aad55a1f216c98fc55187945d6ccda6fdeccd226928bcc06c6/paddlepaddle-3.3.1-cp312-cp312-manylinux1_x86_64.whl",
+      "path": "serve-python/wheels/paddlepaddle-3.3.1-cp312-cp312-manylinux1_x86_64.whl",
+      "name": "paddlepaddle==3.3.1",
+      "sha256": "9016fc497213e1101261684321fbb31ef5960019ef39cb07ded27bc70e2a9858",
+      "size": 194839332,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/24/9b/8282f6d1258494bd1df5d09e68f5659d96234c87f2fdfea8382d721e2bd7/paddlex-3.8.0-py3-none-any.whl",
+      "path": "serve-python/wheels/paddlex-3.8.0-py3-none-any.whl",
+      "name": "paddlex==3.8.0",
+      "sha256": "5320c0fa6a60eb70a2e50478ebc173162e9fa8158777858a6d6a2d79ed03e350",
+      "size": 2602306,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/b8/d0/2d400c99b00d83b6aa7a1e595f1ad48fc62e888d5848e9ecbc70622cf067/prettytable-3.19.0-py3-none-any.whl",
+      "path": "serve-python/wheels/prettytable-3.19.0-py3-none-any.whl",
+      "name": "prettytable==3.19.0",
+      "sha256": "66d0eaf75f21198e92ce09e59a12c140be76c78b8a89252e7e87ac8994f96383",
+      "size": 37554,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/7a/06/6e3e241882bf7d6ab23d9c69ba4e85f1ec47397cbbeee948a16cf75e21ed/pyclipper-1.4.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "path": "serve-python/wheels/pyclipper-1.4.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "name": "pyclipper==1.4.0",
+      "sha256": "d1f807e2b4760a8e5c6d6b4e8c1d71ef52b7fe1946ff088f4fa41e16a881a5ca",
+      "size": 978235,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/d0/03/2573163d7d9f89d573791672c5f2b7bd46cf39300e8f3e88599d4b8e2a7b/pycryptodome-4.8.0-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "path": "serve-python/wheels/pycryptodome-4.8.0-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "name": "pycryptodome==4.8.0",
+      "sha256": "5e9e11bd78cd597c1b1c77097f5538c769de9fe3197619a83d089042359ba7d4",
+      "size": 3634551,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/c8/e5/2e668bc1bc6fe22f9006694b5571a2dd2c9b874d6a21d16ee839c8f7f6ea/pypdfium2-5.15.2-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "path": "serve-python/wheels/pypdfium2-5.15.2-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "name": "pypdfium2==5.15.2",
+      "sha256": "dc31aea5b0fb9fefc9b537a65f4113980b2c40798445736a7e6565bc85161e37",
+      "size": 4020833,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/c7/bb/c9e59576e929f3bc5cf3eb3ebed88544cdfb90418214b22602e488167081/python_bidi-0.6.12-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "path": "serve-python/wheels/python_bidi-0.6.12-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "name": "python-bidi==0.6.12",
+      "sha256": "37dc0384605729d1556cfe47aa84900ae67963f17d6a19c930449d1493a01f96",
+      "size": 296956,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/b9/2b/614b4752f2e127db5cc206abc23a8c19678e92b23c3db30fc86ab731d3bd/PyYAML-6.0.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "path": "serve-python/wheels/PyYAML-6.0.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "name": "pyyaml==6.0.2",
+      "sha256": "80bab7bfc629882493af4aa31a4cfa43a4c57c83813253626916b8c7ada83476",
+      "size": 767542,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/b8/0c/51f6841f1d84f404f92463fc2b1ba0da357ca1e3db6b7fbda26956c3b82a/ruamel_yaml-0.19.1-py3-none-any.whl",
+      "path": "serve-python/wheels/ruamel_yaml-0.19.1-py3-none-any.whl",
+      "name": "ruamel-yaml==0.19.1",
+      "sha256": "27592957fedf6e0b62f281e96effd28043345e0e66001f97683aa9a40c667c93",
+      "size": 118102,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/ad/87/6842e4c996914a47b6bfd3ef14a543e67e993f86a9ea5679c34efc9314ab/shapely-2.2.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+      "path": "serve-python/wheels/shapely-2.2.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+      "name": "shapely==2.2.0",
+      "sha256": "650a5f4d8a8e3c96982079d8c99b6ddbe6602bbd1e34c75c2b95dbc0d28ac997",
+      "size": 2300970,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/89/2b/7bd28bb72e20638fc18bef8eac5bf3eebd8c776293b58e8e74ecd9eb746c/ujson-6.1.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "path": "serve-python/wheels/ujson-6.1.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "name": "ujson==6.1.0",
+      "sha256": "bc8678ee265df15562b382d6a446bc0e5712f41b08e5ff59fd4ae9e28c7ed4e0",
+      "size": 53716,
+      "locks": [
+        "paddle-linux-x64"
+      ],
+      "source": 0
     }
   ],
-  "keywords": "inference server pip nvidia cuda pytorch torch flashinfer triton transformers peft vision documents speech MLX-LM MLX-VLM vllm sglang diffusers sentence-transformers accelerate offline wheelhouse"
+  "keywords": "inference server pip nvidia cuda pytorch torch flashinfer triton transformers peft vision documents speech MLX-LM MLX-VLM vllm sglang diffusers sentence-transformers accelerate offline wheelhouse paddleocr olmicro"
 }

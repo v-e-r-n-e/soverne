@@ -1,5 +1,3 @@
-//go:build !compact
-
 package main
 
 import (

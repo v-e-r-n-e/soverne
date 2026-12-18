@@ -11,7 +11,17 @@
       "name": "unsloth/Qwen3-Coder-Next-GGUF",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/unsloth/Qwen3-Coder-Next-GGUF/tree/ce09c67b53bc8739eef83fe67b2f5d293c270632",
-      "version": "ce09c67b53bc8739eef83fe67b2f5d293c270632"
+      "version": "ce09c67b53bc8739eef83fe67b2f5d293c270632",
+      "torrents": [
+        {
+          "provider": "pirateface",
+          "name": "Qwen3-Coder-Next-GGUF",
+          "v1": "d341c17af6e2e83f1fdd516e143e8d3aa29ba782",
+          "bytes": 1802394162031,
+          "files": 65,
+          "v2": "c791faed8e59e64b32ddb1a9951b16dcdf86a5ae6af958db9c1bba50e7b0be5c"
+        }
+      ]
     }
   ],
   "files": [
@@ -24,6 +34,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/unsloth/Qwen3-Coder-Next-GGUF/resolve/67d2c5254f6c94103105fd14acc490f265a16a78/README.md"
       ]
     },
     {
@@ -35,24 +48,47 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/unsloth/Qwen3-Coder-Next-GGUF/resolve/67d2c5254f6c94103105fd14acc490f265a16a78/Qwen3-Coder-Next-Q4_K_M.gguf"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "llama.cpp",
+      "engine": "llama.cpp b13435",
+      "hardware": "CPU · 64 GB RAM · Linux or Windows x64/ARM64, Apple silicon macOS",
+      "status": "reviewed",
+      "note": "The 48.53 GB file mixes Q4_K, Q5_K, Q6_K and MXFP4 with F32 tensors. Reserve memory for all experts and overhead.",
+      "needs": [
+        "runners"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "Allow 64 GB system or unified memory",
-      "status": "candidate",
-      "needs": [
-        "runners"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 64,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        }
       ],
-      "note": "Point llama-server at the GGUF and start with 2,048 tokens. Check the model card for its chat template."
+      "setup": "Extract runners/llama.cpp/llama-b13435-bin-ubuntu-x64.tar.gz under runners/llama.cpp/ for this example. On another target use its own archive, preserve all libraries, and adjust the executable path. Use the single Q4_K_M file with its embedded Qwen3-Next coding template. Start with a short prompt and one slot.",
+      "command": "(cd \"$LIB\" &&\n  ./runners/llama.cpp/llama-b13435/llama-server --offline --host 127.0.0.1 --port 8182 --cors-origins localhost -ngl 0 -np 1 -c 2048 -m \"coding-next/Qwen3-Coder-Next-GGUF/Qwen3-Coder-Next-Q4_K_M.gguf\" --jinja)",
+      "references": [
+        "https://huggingface.co/unsloth/Qwen3-Coder-Next-GGUF/blob/ce09c67b53bc8739eef83fe67b2f5d293c270632/README.md",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L101-L113",
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L181-L202"
+      ]
     }
   ]
 }

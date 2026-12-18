@@ -11,7 +11,18 @@
       "name": "ggml-org/gemma-4-E4B-it-GGUF",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/ggml-org/gemma-4-E4B-it-GGUF/tree/8903cb408c7df39cde2ed15fac397e6d7be92951",
-      "version": "8903cb408c7df39cde2ed15fac397e6d7be92951"
+      "version": "8903cb408c7df39cde2ed15fac397e6d7be92951",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "ef7acffd3668ab7176c5109cbcab943aeebc42e6",
+          "v2": "a08c2da550a23f7bbbeee9103cad7b51b5db4f83e4f1b83a5904e7eed7d7f440",
+          "name": "ggml-org--gemma-4-E4B-it-GGUF@8903cb408c7d",
+          "files": 12,
+          "bytes": 29557373420,
+          "url": "https://openface.co/api/v1/torrents/a08c2da550a23f7bbbeee9103cad7b51b5db4f83e4f1b83a5904e7eed7d7f440.torrent"
+        }
+      ]
     }
   ],
   "files": [
@@ -24,6 +35,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ggml-org/gemma-4-E4B-it-GGUF/resolve/cc00588bde729adf91343108cd2eb64d8fa80d68/README.md"
       ]
     },
     {
@@ -35,6 +49,9 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ggml-org/gemma-4-E4B-it-GGUF/resolve/cc00588bde729adf91343108cd2eb64d8fa80d68/gemma-4-E4B-it-Q4_0.gguf"
       ]
     },
     {
@@ -46,24 +63,47 @@
       "tags": [
         "engine:llama.cpp",
         "hardware:cpu"
+      ],
+      "mirrors": [
+        "https://modelscope.cn/models/ggml-org/gemma-4-E4B-it-GGUF/resolve/cc00588bde729adf91343108cd2eb64d8fa80d68/mmproj-gemma-4-E4B-it-Q8_0.gguf"
       ]
     }
   ],
   "serving": [
     {
       "source": 0,
-      "engine": "llama.cpp",
+      "engine": "llama.cpp b13435",
+      "hardware": "CPU · 12 GB RAM · Linux or Windows x64/ARM64, Apple silicon macOS",
+      "status": "reviewed",
+      "note": "The E4B projector has vision and audio encoders. Each projects to 2,560 dimensions. The optional assistant model is unnecessary.",
+      "needs": [
+        "runners"
+      ],
       "systems": [
         "linux",
         "macos",
         "windows"
       ],
-      "hardware": "Allow 12 GB system or unified memory",
-      "status": "candidate",
-      "needs": [
-        "runners"
+      "profiles": [
+        {
+          "device": "cpu",
+          "memory": 12,
+          "count": 1,
+          "systems": [
+            "linux",
+            "macos",
+            "windows"
+          ]
+        }
       ],
-      "note": "Pair the main GGUF with its matching mmproj for media input. Confirm multimodal support in this build."
+      "setup": "Extract runners/llama.cpp/llama-b13435-bin-ubuntu-x64.tar.gz under runners/llama.cpp/ for this example. On another target use its own archive, preserve all libraries, and adjust the executable path. Load both files. Attach one local image or a short audio clip with an instruction in chat.",
+      "command": "(cd \"$LIB\" &&\n  ./runners/llama.cpp/llama-b13435/llama-server --offline --host 127.0.0.1 --port 8182 --cors-origins localhost -ngl 0 -np 1 -c 8192 -m \"gemma/gemma-4-E4B-it-GGUF/gemma-4-E4B-it-Q4_0.gguf\" --jinja --mmproj \"gemma/gemma-4-E4B-it-GGUF/mmproj-gemma-4-E4B-it-Q8_0.gguf\" --no-mmproj-offload)",
+      "references": [
+        "https://huggingface.co/ggml-org/gemma-4-E4B-it-GGUF/blob/8903cb408c7df39cde2ed15fac397e6d7be92951/README.md",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L101-L113",
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+        "https://github.com/ggml-org/llama.cpp/blob/0c93da0d76cbbb62489684e048407cfeff73bd31/tools/server/README.md#L181-L202"
+      ]
     }
   ]
 }

@@ -1,5 +1,3 @@
-//go:build !compact
-
 package main
 
 import (
@@ -29,7 +27,7 @@ func TestSizes(t *testing.T) {
 	for k, v := range map[string]struct {
 		bytes int64
 		count int
-	}{"trial": {842693403, 17}, "large": {914549400216, 1977}, "extra-large": {7654335167051, 7559}, "ultra": {23487042670715, 10669}} {
+	}{"trial": {842693403, 17}, "large": {915033846541, 2001}, "extra-large": {7654819613376, 7583}, "ultra": {23487527117040, 10693}} {
 		s, e := c.selectGroups(k, nil)
 		check(t, e)
 		if s.Bytes != v.bytes || len(s.Files) != v.count {

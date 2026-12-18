@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
- <url><loc>https://sovereign.verne.sh/</loc></url>
- <url><loc>https://sovereign.verne.sh/guide/</loc></url>
- <url><loc>https://sovereign.verne.sh/sources/</loc></url>
- <url><loc>https://sovereign.verne.sh/downloads/</loc></url>
+ <url><loc>https://so.verne.sh/</loc></url>
+ <url><loc>https://so.verne.sh/guide/</loc></url>
+ <url><loc>https://so.verne.sh/sources/</loc></url>
+ <url><loc>https://so.verne.sh/downloads/</loc></url>
+ <url><loc>https://so.verne.sh/setups/</loc></url>
 </urlset>
 

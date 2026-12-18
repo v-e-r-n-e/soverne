@@ -15,22 +15,24 @@ def recovery(public, downloads, config, pages, pack, sha, fmt):
 
     add(
         "READ FIRST.txt",
-        """Sovereign recovery pack
+        """Soverne recovery pack
 
 1. Extract this entire ZIP. Keep the files together.
 2. Open START.html in a browser. This copy can browse the full catalog
    and save a plan with the network turned off. The other pages are
-   guide.html, sources.html and downloads.html.
-3. In release, verify the ZIP and extract the builder for your machine.
-   The matching program SHA-256 is in downloads.html and release.json.
+   guide.html, setups.html, sources.html and downloads.html.
+3. In release, choose the program for your computer. Verify its SHA-256
+   against downloads.html and release.json. Copy it to your drive as
+   soverne on macOS or Linux or soverne.exe on Windows. On macOS and
+   Linux, use chmod +x ./soverne after verification if needed.
    The source ZIP includes vendored Go code for offline rebuilds.
-4. Put your plan next to that program as sovereign-plan.json and point
+4. Put your plan next to that program as soverne-plan.json and point
    the program at the folder that contains Library. To verify a copy,
-   run sovereign verify --dir "/path/to/that/folder" using that plan.
-   Use ./sovereign on Linux and macOS or .\\sovereign.exe on Windows.
+   run soverne verify --dir "/path/to/that/folder" using that plan.
+   Use ./soverne on Linux and macOS or .\\soverne.exe on Windows.
 5. You still need the library files. Back them up separately from this
    recovery kit. Fetch contacts the upstream publishers. Verification,
-   backup and restore work with no network. Use the full build for papers.
+   backup and restore work with no network. You can search saved papers offline.
 """,
     )
 
@@ -52,13 +54,14 @@ def recovery(public, downloads, config, pages, pack, sha, fmt):
         "drive-8.webp",
         "drive-24.webp",
         "app.js",
+        "setups.js",
         "pack.js",
         "fonts/plex-OFL.txt",
         "fonts/saira-OFL.txt",
     ):
         add(name, public / name)
     for f in sorted(downloads.iterdir()):
-        if f.suffix != ".zip":
+        if not f.name.startswith("soverne-"):
             add("release/" + f.name, f)
     inline = (
         (downloads / "catalog.json")
@@ -73,13 +76,9 @@ def recovery(public, downloads, config, pages, pack, sha, fmt):
         if name == "downloads":
             html = re.sub(
                 "<!--kit-start-->.*?<!--kit-end-->",
-                '<div id="recovery" class="note">This recovery pack includes the program ZIPs and source in the release folder. Extract one into a separate folder and place your plan beside it.</div>',
+                '<div id="recovery" class="note">The release folder holds the downloader for each platform and the source. Copy the program to a separate folder and place your plan beside it.</div>',
                 html,
                 flags=re.DOTALL,
-            )
-            html = html.replace(
-                'The <a href="/#builder">picker</a> gives you one ZIP with your plan inside. For a manual setup, get a program and a plan below.',
-                'The <a href="/#builder">offline picker</a> saves a plan. Choose its companion program below.',
             )
         if name == "home":
             html = html.replace(
@@ -94,21 +93,19 @@ def recovery(public, downloads, config, pages, pack, sha, fmt):
             )
             html = (
                 html.replace("Save a recovery pack", "Browse the recovery pack")
-                .replace("Get downloader", "Save plan")
+                .replace("Review files", "Save plan")
                 .replace(
-                    "Try <span data-trial>843 MB</span> first",
+                    "See <span data-trial>843 MB</span> trial",
                     "Plan a <span data-trial>843 MB</span> trial",
                 )
-            )
-            html = html.replace(
-                "Download the ZIP for your computer and extract it onto your drive.",
-                "Save the plan and extract the correct builder ZIP from the release folder. Keep both together on the drive.",
+                .replace("Open publisher links directly or save the list for your download manager.",
+                         "Save a plan and put it next to the program from the release folder.")
             )
             html = html.replace(
                 "The picker builds your plan in your browser.",
                 "This offline picker builds a plan in your browser. A shared link opens the public website.",
             )
-            html = html.replace("<title>Sovereign —", "<title>Offline • Sovereign —")
+            html = html.replace("<title>Soverne —", "<title>Offline • Soverne —")
         html = re.sub(
             r'<link rel="(preload|canonical)"[^>]*>|<meta (property="og:|name="twitter:)[^>]*>',
             "",
@@ -119,6 +116,7 @@ def recovery(public, downloads, config, pages, pack, sha, fmt):
         for src, dest in [
             ("/sources/", "sources.html"),
             ("/guide/", "guide.html"),
+            ("/setups/", "setups.html"),
             ("/downloads/", "downloads.html"),
             ("/#", "START.html#"),
             ("/?size=", "START.html?size="),
@@ -134,7 +132,6 @@ def recovery(public, downloads, config, pages, pack, sha, fmt):
         "sha256": sha(bundle),
         "version": config["release"]["version"],
         "add": config["release"]["binaries"]
-        + config["release"]["compact"]
         + [config["release"]["source"]],
     }
     page = (

@@ -48,18 +48,57 @@
   "serving": [
     {
       "source": 0,
-      "engine": "DwarfStar",
-      "systems": [
-        "linux",
-        "macos"
-      ],
-      "hardware": "96–128 GB Mac or DGX Spark · compatible CUDA or Strix Halo",
-      "status": "documented",
+      "engine": "DwarfStar f9d70f7b2b",
+      "hardware": "64 GB Mac with SSD streaming · 96–128 GB resident · DGX Spark or 128 GB Strix Halo",
+      "status": "reviewed",
+      "note": "Keep the 0731 Q2 GGUF on a local SSD. Use --ssd-streaming on a 64 GB Mac. Resident weights take 80.76 GiB before context and runtime buffers.",
       "needs": [
         "dwarfstar",
         "compile"
       ],
-      "note": "Use the 0731 Q2 file. The main weights take about 81 GiB before overhead. Build ds4 for the target first."
+      "systems": [
+        "linux",
+        "macos"
+      ],
+      "profiles": [
+        {
+          "device": "metal",
+          "memory": 64,
+          "count": 1,
+          "systems": [
+            "macos"
+          ]
+        },
+        {
+          "device": "gb10",
+          "memory": 128,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        },
+        {
+          "device": "strix",
+          "memory": 128,
+          "count": 1,
+          "systems": [
+            "linux"
+          ]
+        }
+      ],
+      "bySystem": {
+        "linux": [
+          "host-tools"
+        ]
+      },
+      "setup": "Extract dwarfstar/ds4-f9d70f7b2b.tar.gz into a writable directory. Build and run in the extracted source tree so the kernels are available. On Apple silicon install Xcode Command Line Tools before disconnecting and run make. Use make cuda-spark with a matching NVIDIA driver, host C/C++ compiler, make, nvcc, CUDA runtime and cuBLAS on a DGX Spark. On supported Strix Halo use make strix-halo with ROCm development headers, hipcc, HIP, hipBLAS, hipBLASLt, rocBLAS, rocWMMA and hipCUB. Verify gfx1151, /dev/kfd access and the GPU-visible memory pool. Other compatible single or multiple NVIDIA GPUs use make cuda-generic. Size and configure the GPUs for the layer split. Keep the CUDA kit for NVIDIA. Supply the platform SDK and make separately where needed.",
+      "command": "# Apple silicon\n./ds4-server --host 127.0.0.1 --port 8000 -m \"$LIB/ds4-flash/DeepSeek-V4-Flash-IQ2XXS-w2Q2K-AProjQ8-SExpQ8-OutQ8-chat-v2-imatrix-0731.gguf\" --ctx 8192 --ssd-streaming\n\n# DGX Spark resident instead\n# ./ds4-server --host 127.0.0.1 --port 8000 --cuda -m \"$LIB/ds4-flash/DeepSeek-V4-Flash-IQ2XXS-w2Q2K-AProjQ8-SExpQ8-OutQ8-chat-v2-imatrix-0731.gguf\" --ctx 8192",
+      "references": [
+        "https://huggingface.co/antirez/deepseek-v4-gguf/blob/f71f23d552d664e523b422157b2befbf74040380/README.md",
+        "https://github.com/antirez/ds4/blob/f9d70f7b2b962523c4d93624d1ff1651153031df/docs/MODELS.md",
+        "https://github.com/antirez/ds4/blob/f9d70f7b2b962523c4d93624d1ff1651153031df/docs/CUDA_MULTI_GPU.md",
+        "https://huggingface.co/antirez/deepseek-v4-gguf/tree/f71f23d552d664e523b422157b2befbf74040380"
+      ]
     }
   ]
 }

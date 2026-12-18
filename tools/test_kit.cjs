@@ -42,11 +42,16 @@ async function test(b, origin) {
     return route.continue();
   });
   await p.context().setOffline(true);
-  for (const f of ['guide.html', 'sources.html', 'downloads.html', 'START.html']) {
+  for (const f of ['guide.html', 'sources.html', 'downloads.html', 'setups.html', 'START.html']) {
     await p.goto(base + f);
     await p.evaluate(() => document.fonts.ready);
     assert.ok((await p.locator('h1').innerText()).length > 3);
   }
+  const localSetup = 'setups.html#document-original-0';
+  await p.goto(base + localSetup);
+  assert.ok(await p.locator('#document-original-0').evaluate(e=>e.open));
+  assert.match(await p.locator('#document-original-0').textContent(),/PaddleOCR/);
+  await p.goto(base+'START.html');
   assert.equal(await p.locator('#planned').textContent(), '23.49 TB');
   await p.locator('input[value="1"]').check();
   assert.equal(await p.locator('#planned').textContent(), '915 GB');
@@ -64,10 +69,14 @@ async function test(b, origin) {
     await p.locator('input[name=target][value="' + id + '"]').uncheck();
   await p.locator('.cta [data-build]').click();
   await p.locator('#os').selectOption('darwin-arm64');
-  assert.match(await p.locator('#os-tip a').getAttribute('href'), /compact-darwin-arm64/);
-  await p.locator('#flavor').selectOption('binaries');
-  assert.match(await p.locator('#os-tip a').getAttribute('href'), /sovereign-darwin-arm64/);
+  assert.equal(await p.locator('#flavor').count(),0);
+  assert.match(await p.locator('#os-tip a').getAttribute('href'), /soverne-darwin-arm64/);
   await save('#download', 'mac.json');
+  await save('#save-links','mac-links.txt');
+  const raw = fs.readFileSync(dir+'/mac-links.txt','utf8').trimEnd().split('\n');
+  assert.ok(raw.length>0 && raw.every(u=>u.startsWith('https://')));
+  await save('[data-export="meta4"]','mac.meta4');
+  assert.ok(fs.readFileSync(dir+'/mac.meta4','utf8').includes('urn:ietf:params:xml:ns:metalink'));
   const mac = JSON.parse(fs.readFileSync(dir + '/mac.json'));
   assert.deepEqual(mac.systems, ['macos']);
   assert.ok(mac.groups.includes('mlx-first') && !mac.groups.includes('flare-rtx'));

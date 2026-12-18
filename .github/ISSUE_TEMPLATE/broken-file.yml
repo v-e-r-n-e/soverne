@@ -6,12 +6,12 @@ body:
     attributes:
       value: |
         Remove passwords, signed links, tokens, private folder names and personal information.
-        For a suspected security issue, please see [SECURITY.md](https://github.com/v-e-r-n-e/sovereign/blob/main/SECURITY.md).
+        For a suspected security issue, please see [SECURITY.md](https://github.com/v-e-r-n-e/soverne/blob/main/SECURITY.md).
   - type: input
     id: version
     attributes:
       label: Builder version and catalog edition
-      description: Run sovereign version, or tell us which plan or site page you used.
+      description: Run soverne version, or tell us which plan or site page you used.
     validations:
       required: true
   - type: input

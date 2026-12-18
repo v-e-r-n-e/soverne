@@ -1,5 +1,3 @@
-//go:build !compact
-
 package main
 
 import (
@@ -12,12 +10,13 @@ import (
 	"net/http"
 	"net/url"
 	"strconv"
+	"strings"
 	"time"
 )
 
 type httpClient = http.Client
 
-const buildDescription = "Full program • built-in HTTPS, backup, restore and paper search."
+const buildDescription = "Built-in HTTPS, checkpoints, verification, backup, restore and paper search."
 
 func makeClient() *http.Client {
 	tr := http.DefaultTransport.(*http.Transport).Clone()
@@ -50,18 +49,37 @@ func stream(ctx context.Context, client *http.Client, target string, f File, out
 	if err != nil {
 		return err
 	}
-	if req.URL.Scheme != "https" || req.URL.User != nil {
+	if !permittedURL(req.URL, f.noHub) {
 		return errors.New("only HTTPS publisher URLs are permitted")
 	}
-	req.Header.Set("User-Agent", "Sovereign/"+version+" (https://sovereign.verne.sh)")
+	if f.noHub {
+		// A per-request copy leaves concurrent transfers on the same transport independent.
+		restricted := *client
+		priorCheck := restricted.CheckRedirect
+		restricted.CheckRedirect = func(req *http.Request, via []*http.Request) error {
+			if !permittedURL(req.URL, true) || len(via) >= 10 {
+				return errors.New("redirect refused by --no-hf")
+			}
+			if priorCheck != nil {
+				return priorCheck(req, via)
+			}
+			return nil
+		}
+		client = &restricted
+	}
+	req.Header.Set("User-Agent", "Soverne/"+version+" (https://so.verne.sh)")
 	req.Header.Set("Accept-Encoding", "identity")
-	if position > 0 {
+	if rangedTransfer(req.URL, f.Size, position) {
 		req.Header.Set("Range", fmt.Sprintf("bytes=%d-", position))
 	}
 	resp, err := client.Do(req)
 	if err != nil {
 		var e *url.Error
 		if errors.As(err, &e) {
+			// net/http includes the complete signed Location in parse errors.
+			if strings.Contains(e.Err.Error(), "Location header") {
+				return errors.New("invalid HTTPS redirect")
+			}
 			return fmt.Errorf("transfer failed (%w)", e.Err)
 		}
 		return err

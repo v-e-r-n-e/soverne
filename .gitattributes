@@ -5,3 +5,4 @@
 *.woff2 binary
 # Keep the upstream OFL notices byte for byte in the offline pack.
 docs/*OFL.txt -text
+THIRD_PARTY_NOTICES.txt -text -whitespace

@@ -34,7 +34,10 @@
       "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/config.json",
       "size": 253,
       "sha256": "86beeb541b2bed9b2950f8795d4cc7936b8e31e9b627dedf43655993f89351d3",
-      "source": 0
+      "source": 0,
+      "mirrors": [
+        "https://modelscope.cn/models/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/6d8843f03e6617f2d3551eb3d7cc84fe478e0dfd/config.json"
+      ]
     },
     {
       "path": "flare-deepseek/deployments/gb202-tp3/rank-0/graphs.safetensors",
@@ -195,7 +198,10 @@
       "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/publisher.json",
       "size": 480,
       "sha256": "4ff839ee27c45bf97b479146e75ee226f152f65d24533a73b0b3af618c4838ad",
-      "source": 0
+      "source": 0,
+      "mirrors": [
+        "https://modelscope.cn/models/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/6d8843f03e6617f2d3551eb3d7cc84fe478e0dfd/publisher.json"
+      ]
     },
     {
       "path": "flare-deepseek/weights/shard-00/engram-0-scales.safetensors",
@@ -2159,16 +2165,35 @@
   "serving": [
     {
       "source": 0,
-      "engine": "Flare 0.7.5",
-      "systems": [
-        "linux"
-      ],
-      "hardware": "Linux x64 · 3 or 4 × RTX PRO 6000 Blackwell 96 GB",
-      "status": "documented",
+      "engine": "NVIDIA Hyperflare 0.7.5",
+      "hardware": "3 or 4 × RTX PRO 6000 Blackwell 96 GB · Linux x64 · PCIe peer access",
+      "status": "reviewed",
+      "note": "Select 3 or 4 GPUs on one host. Use fast NVMe with a 32 GiB cache and roughly 70–150 GiB host RAM, or plan at least 320 GiB RAM for resident Engram tables.",
       "needs": [
         "flare"
       ],
-      "note": "Use the signed core for this topology and its publisher.json. Verify trust on the target while online."
+      "systems": [
+        "linux"
+      ],
+      "profiles": [
+        {
+          "device": "rtxpro",
+          "memory": 96,
+          "count": 3,
+          "systems": [
+            "linux"
+          ],
+          "host": 150
+        }
+      ],
+      "setup": "Extract flare-linux-amd64.tgz or flare-linux-arm64.tgz for the host and put the extracted flare/flare on PATH. Use Linux with glibc 2.35+ and a supported NVIDIA driver. Before going offline, check the publisher fingerprint against an independent official source and review the license. Run the local command once without --offline and accept the namespace interactively only if you trust it. Preserve the public profile, trust store and complete folder. The native runtime needs no CUDA SDK, Python or container.",
+      "command": "CORE=\"$LIB/flare-deepseek\"\nflare run \"$CORE/model.safetensors\" --offline --publisher-keys \"$CORE/publisher.json\" --gpus 0,1,2 --embedding-table-storage disk --embedding-table-cache-size 32G --host 127.0.0.1 --port 8000",
+      "references": [
+        "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/blob/9248bf345088d0855741ce30da5bf848257ffff0/README.md",
+        "https://github.com/NVIDIA/hyperflare-inference/blob/395a4a2185b16318098862e7cdcdc34799d68de8/QUICKSTART.md",
+        "https://github.com/NVIDIA/hyperflare-inference/releases/tag/v0.7.5",
+        "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/tree/9248bf345088d0855741ce30da5bf848257ffff0"
+      ]
     }
   ]
 }

@@ -1,14 +1,14 @@
 <h1>Field guide</h1>
 <p class="lede">A drive is ready when you can turn off the network, ask a local model a question, and find the original source yourself. Start with a small test you can repeat.</p>
 <nav class="toc" aria-label="Guide contents">
-<a href="#choose">Choose a plan</a><a href="#trust">Verify the builder</a><a href="#download">Download</a><a href="#offline">Go offline</a><a href="#serving">Serve a model</a><a href="#papers">Read papers</a><a href="#adapt">Use the data</a><a href="#recover">Recovery</a>
+<a href="#choose">Choose a plan</a><a href="#manager">Direct downloads</a><a href="#trust">Verify Soverne</a><a href="#download">Download</a><a href="#offline">Go offline</a><a href="/setups/">Model setups</a><a href="#serving">Serve a model</a><a href="#papers">Read papers</a><a href="#adapt">Use the data</a><a href="#recover">Recovery</a>
 </nav>
 <div class="copy">
 <section id="choose">
 <h2>What to put on a drive</h2>
 <p>For one computer, keep a small model that runs today, its runtime, and references you can search directly. If you want to preserve future options, add original weights and the software needed to load them. A server checkpoint can occupy more space than the books you use every week.</p>
 <div class="note"><h3>Start with the 843 MB trial</h3>
-<p>Get a small Qwen model, llama.cpp, the Kiwix readers, a Python manual and 991 sample papers. These five collections are in every all-system preset. Use Full to read the papers. You can keep the files when you upgrade.</p><a class="primary" href="/#trial">Get the trial →</a></div>
+<p>Get a small Qwen model, llama.cpp, the Kiwix readers, a Python manual and 991 sample papers. These five collections are in every all-system preset. The optional downloader can search and export papers. You can keep the files when you upgrade.</p><a class="primary" href="/#trial">Review the trial →</a></div>
 <h3>Size and time</h3>
 <p>These are approximate minimum times for the selected bytes at a constant line rate. Connection quality, publisher limits, disk speed and verification can add hours or days. Check any data cap.</p>
 <div class="table-scroll" role="region" tabindex="0" aria-label="Estimated download times by plan"><table>
@@ -24,38 +24,63 @@
 </ul>
 <p>The drive can hold the collection even if the computer cannot run every model. If practical, copy only an active model and the indexes you use most to an SSD. Keep the library on the larger disk.</p>
 </section>
+<section id="manager">
+<h2>Download without running Soverne</h2>
+<p>Choose a size and the operating systems you want to keep software for. Select <a href="/#builder">Review files</a>. The page fetches its catalog from this site. It makes no requests to file hosts when you browse.</p>
+<ul>
+<li><strong>For one file</strong>, search by name or publisher. Expand File details to see its URL and SHA-256. Open the host link to request the file directly. If you want to use the example commands later, preserve its folder path under <code>Library</code>.</li>
+<li><strong>For a readable list</strong>, use Save links (.txt). Each line is a publisher URL. A flat link list does not preserve folders, and many models have files with the same name. The CSV under Plan, checksums and other sources includes every path and hash.</li>
+<li><strong>For the whole selection</strong>, choose Download in bulk and save the Metalink file. It includes relative paths, HTTPS sources and mirrors, sizes and SHA-256 hashes. A compatible manager can use these to recreate the directory tree and verify transfers.</li>
+</ul>
+<p>Inspect the list, its size and the terms before opening it in a download manager. Some applications start the transfer immediately. Make sure you have space for the full selection and temporary files. Never run downloaded software solely because it appears in a catalog.</p>
+<h3>Example with aria2</h3>
+<p>If you already use <a href="https://aria2.github.io/manual/en/html/aria2c.html">aria2</a>, save the trial as <code>soverne-trial.meta4</code>. From an empty destination folder on the intended drive, supply the full path to that file. This command starts a transfer immediately.</p>
+<pre>aria2c --no-conf=true --continue=true --check-integrity=true --auto-file-renaming=false --follow-torrent=false --follow-metalink=false --max-concurrent-downloads=2 --metalink-file="/path/to/soverne-trial.meta4"</pre>
+<p>The <a href="https://www.rfc-editor.org/rfc/rfc5854.html">Metalink</a> lists use HTTPS only. They contain no magnet links. Keep the manager’s partial files to resume with the same list. Check errors and file hashes before relying on the result. The web picker and a third-party manager do not create a Soverne offline guide or package lists. Save the <a href="/downloads/#recovery">recovery pack</a> if you want local instructions.</p>
+</section>
 <section id="trust">
-<h2>Verify the program first</h2>
-<p>Sovereign is a portable command-line program. The public site offers unsigned builds. Read the <a href="/downloads/">source or hash list</a> before trusting a new executable. Compare the extracted file’s SHA-256 with the program hash for your exact system.</p>
+<h2>Check the optional downloader</h2>
+<p>The <a href="/downloads/#program">standalone downloader</a> adds verified backups, an offline catalog, environment files and local paper search. The executable is unsigned. Review the <a href="https://github.com/v-e-r-n-e/soverne">source</a> and compare its digest with <a href="https://github.com/v-e-r-n-e/soverne/blob/main/docs/SHA256SUMS.txt">the recorded checksums</a> for your platform and version. Check the program itself, including when you extract it from a custom ZIP.</p>
 <h3>Windows PowerShell</h3>
-<pre>Get-FileHash .\sovereign.exe -Algorithm SHA256</pre>
+<pre>Get-FileHash .\soverne.exe -Algorithm SHA256</pre>
 <h3>macOS</h3>
-<pre>shasum -a 256 ./sovereign</pre>
+<pre>shasum -a 256 ./soverne</pre>
 <h3>Linux</h3>
-<pre>sha256sum ./sovereign</pre>
-<p>Matching a hash confirms the bytes agree with this release. The hash and program share a publishing channel. For a stronger check, review the source independently and rebuild with a trusted compiler. Do not disable system protections. If your computer blocks the program, use a reviewed source build or an approved computer. See <a href="https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac">Apple’s guidance</a> and <a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash">Microsoft’s hash instructions</a>.</p>
+<pre>sha256sum ./soverne</pre>
+<p>A matching hash establishes that the program matches those published bytes. It does not establish that the code is safe. For a stronger check, review the source independently and rebuild with a trusted compiler. Do not disable system protections. If your computer blocks the program, use a reviewed source build or an approved computer. See <a href="https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac">Apple’s guidance</a> and <a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash">Microsoft’s hash instructions</a>.</p>
 </section>
 <section id="download">
-<h2>Download to the right place</h2>
+<h2>Using the Soverne downloader</h2>
 <ol>
-<li>Pick a size or <a href="/#collections">select individual collections</a>. Choose which operating systems need software and review the serving notes. Shared files count once. The hardware filter only changes the list you see. Review the source terms. When you get the ZIP, choose the computer doing the download separately. Phones can save plans to transfer to a computer.</li>
-<li>Extract the ZIP into a short, writable folder on the destination drive. Keep the program and <code>sovereign-plan.json</code> together. Choose a filesystem that supports files larger than 4 GiB. Avoid FAT32. No formatting is part of this process.</li>
-<li>Open a terminal in the extracted folder. On Windows, use PowerShell and replace <code>./sovereign</code> with <code>.\sovereign.exe</code> throughout. On macOS or Linux, if your verified program lost its executable permission during extraction, restore it with <code>chmod u+x ./sovereign</code>.</li>
-<li>Preview the totals. Check that the displayed folder really is on the intended drive. If a disk is missing, mount it first. Run the transfer and type <code>DOWNLOAD</code> when ready.</li>
+<li>For a custom plan, choose <strong>Review files → Download in bulk → Optional Soverne downloader</strong>. Select the computer doing the downloading. The library can include software for other systems. Extract the program and <code>soverne-plan.json</code> together. For a preset alone, you can get the <a href="/downloads/#program">executable</a> directly.</li>
+<li>Check the program above. Open a terminal in its folder. Use <code>.\soverne.exe</code> in Windows PowerShell. On macOS or Linux, allow execution of the verified file with <code>chmod u+x ./soverne</code> if needed, then run <code>./soverne</code>.</li>
+<li>With no plan beside it, the program offers four presets. Choose an existing folder on your drive or accept the program folder. Avoid FAT32 because it cannot handle large files. Check the destination and remaining space. Type <code>DOWNLOAD</code> to begin or press Enter at confirmation to cancel.</li>
 </ol>
-<pre>./sovereign plan
-./sovereign fetch</pre>
-<p>The program creates a folder called <code>Library</code> beside itself. If you keep the program elsewhere, pass the same existing destination folder to every command. For example, on a Mac with an archive volume mounted at <code>/Volumes/Archive</code> you can run the following.</p>
-<pre>./sovereign plan --dir "/Volumes/Archive"
-./sovereign fetch --dir "/Volumes/Archive" --jobs 2
-./sovereign verify --dir "/Volumes/Archive"</pre>
-<p>Choose Compact for the smallest download. It uses the operating system’s curl for transfers. Full can download without curl and includes the offline paper reader. Either can resume the same plan. Both support an optional second drive.</p>
+<p>For command-line use, put the plan beside the program or add <code>--profile trial</code> to each command. The following pair previews the plan first, then asks for confirmation.</p>
+<pre>./soverne plan
+./soverne fetch</pre>
+<p>The commands above use a folder called <code>Library</code> beside the program. If you keep the program elsewhere, pass the same existing destination folder to every command. For example, on a Mac with an archive volume mounted at <code>/Volumes/Archive</code> you can run the following.</p>
+<pre>./soverne plan --dir "/Volumes/Archive"
+./soverne fetch --dir "/Volumes/Archive" --jobs 2
+./soverne verify --dir "/Volumes/Archive"</pre>
+<h3>Where the files come from</h3>
+<p>Search the embedded catalog or check a local setup without downloading any library data. The sources command lists the selected publishers and available alternatives. For a plan with just one collection, substitute its ID for <code>first</code>.</p>
+<pre>./soverne catalog qwen
+./soverne setup Qwen4
+./soverne sources --only first
+./soverne sources --only first --no-hf
+./soverne plan --only first --no-hf</pre>
+<p>By default the program tries the catalog URL, then its approved HTTPS mirrors. Use <code>fetch --prefer-mirrors</code> to change the order. <code>fetch --no-hf</code> skips recognized Hugging Face hosts and redirects to them. Some files have no other listed HTTPS source. Address those gaps separately.</p>
+<p>For <a href="/sources/#alternate">torrents and IPFS</a>, use your own client to get permitted files into a separate directory. The sources command only prints magnet links. The import command finds local matches, checks SHA-256 and asks for confirmation. It leaves unrelated files and the source directory alone.</p>
+<pre>./soverne sources --only first --magnets
+./soverne import --only first --from "/path/to/completed" --dir "/media/main"
+./soverne verify --only first --dir "/media/main"</pre>
 <h3>Pause or upgrade</h3>
 <p>Press Ctrl+C and wait for the program to finish before ejecting a drive. Run the same command to resume. Keep <code>.part</code> and <code>.part.sov</code> files together. On large files the downloader records a checkpoint every 64 MiB and on an orderly pause. It flushes data before recording the offset. At restart it rechecks saved prefixes, discards uncommitted tails and asks for the remaining bytes where supported. A server that ignores byte ranges may send the file again.</p>
-<p>To expand a trial, use the same version and destination. Save the new plan as <code>expanded.json</code> beside the program and run <code>./sovereign fetch --plan expanded.json</code>. Use the same <code>--plan</code> option when verifying. Or choose a standard profile with <code>--profile large</code>, <code>--profile extra-large</code> or <code>--profile ultra</code>.</p>
+<p>To expand a trial, use the same version and destination. Save the new plan as <code>expanded.json</code> beside the program and run <code>./soverne fetch --plan expanded.json</code>. Use the same <code>--plan</code> option when verifying. Or choose a standard profile with <code>--profile large</code>, <code>--profile extra-large</code> or <code>--profile ultra</code>.</p>
 <h3>Verify what arrived</h3>
-<pre>./sovereign status
-./sovereign verify</pre>
+<pre>./soverne status
+./soverne verify</pre>
 <p>Status estimates progress from file sizes. Fetch reads back new files before publishing them and keeps a local record of successful checks using path, size, hash and modification time. A fresh verification ignores that record and reads the files from disk. Expect a full read of a multi-terabyte library to take a long time. The printed START page and CSV describe the selection even if a transfer is incomplete.</p>
 </section>
 <section id="offline">
@@ -63,7 +88,7 @@
 <p>While still connected, install any required drivers and save missing packages. Extract runtime archives onto a native system disk so symbolic links work. Then turn off Wi-Fi and unplug Ethernet. Try a fresh user profile that has no cached models.</p>
 <h3>01　Ask a small model</h3>
 <p>In <code>Library/runners/llama.cpp</code>, extract the matching CPU or Apple silicon archive. Open a terminal in the extracted folder containing <code>llama-server</code>. Replace the example path with the full location of the model on your disk.</p>
-<pre>./llama-server --host 127.0.0.1 --port 8182 --cors-origins localhost -ngl 0 -c 2048 -m "/path/to/Library/first/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q8_0.gguf"</pre>
+<pre>./llama-server --offline --host 127.0.0.1 --port 8182 --cors-origins localhost -ngl 0 -c 2048 -m "/path/to/Library/first/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q8_0.gguf"</pre>
 <p>On Windows use <code>.\llama-server.exe</code> and your own Windows path. Keep the terminal open, visit <code>http://127.0.0.1:8182/</code> in the same computer’s browser, and try <code>Calculate 12 + 7. /no_think</code>. Expect 19. Stop with Ctrl+C. Keep tools and network exposure disabled. This local model has no automatic access to your papers or books.</p>
 <h3>02　Look up a manual</h3>
 <p>Open <code>Library/paperback/devdocs_en_python_2026-10.zim</code> in Kiwix. On Windows or Linux you can also extract the matching kiwix-tools archive from <code>Library/readers/kiwix</code> and run the command below in its folder. On Windows the executable is <code>.\kiwix-serve.exe</code>.</p>
@@ -79,13 +104,13 @@
 </section>
 <section id="papers">
 <h2>Find a paper without unpacking the archive</h2>
-<p>Use the Full program from <a href="/downloads/">Downloads</a> or the recovery pack. The same <code>Library</code> folder works with both programs.</p>
-<p>Back in the folder containing Sovereign, search the trial sample. A search for <strong>multiprojective space</strong> should find <code>0707.3139</code>. The text command checks its recorded hash and writes a plain text file to <code>Library/Exports</code>.</p>
-<pre>./sovereign papers "multiprojective space"
-./sovereign text 0707.3139</pre>
+<p>The <a href="/downloads/">optional Soverne program</a> reads the local paper files directly.</p>
+<p>Back in the folder containing Soverne, search the trial sample. A search for <strong>multiprojective space</strong> should find <code>0707.3139</code>. The text command checks its recorded hash and writes a plain text file to <code>Library/Exports</code>.</p>
+<pre>./soverne papers "multiprojective space"
+./soverne text 0707.3139</pre>
 <p>With the full index, search titles or include abstracts. All search words must occur. The PDF command looks for the newest version held locally and checks the row digest before writing the file.</p>
-<pre>./sovereign papers --abstract --limit 5 "solar cells"
-./sovereign pdf 0705.1101</pre>
+<pre>./soverne papers --abstract --limit 5 "solar cells"
+./soverne pdf 0705.1101</pre>
 <p>Large includes the 1.64 GB index. Extra large adds about 70 GB of TeX. Ultra adds about 8.65 TB of PDFs with diagrams and page layout. The index covers more papers than the PDF and text collections. Use an ID without a version suffix. Some files need a lot of memory.</p>
 <p>Treat source documents as untrusted. Leave TeX as text unless you have reviewed it. A preprint may be unreviewed, obsolete, corrected or withdrawn. Check <a href="/sources/#papers">coverage and licensing</a> for the version you rely on.</p>
 </section>
@@ -106,15 +131,15 @@ python -m pip install --no-index --find-links=wheels -r requirements.txt</pre>
 <h2 id="backup">Make a second copy you can restore</h2>
 <p>Use existing folders on separate drives. Point each command at the folder <em>containing</em> Library. The example paths are placeholders. Check both mounted drives and the selected plan before confirming.</p>
 <h3>Copy during the download</h3>
-<pre>./sovereign fetch --dir "/media/primary" --backup "/media/second"</pre>
+<pre>./soverne fetch --dir "/media/primary" --backup "/media/second"</pre>
 <p>Each checked file can be copied while the next download runs. The second drive has its own checkpoints. If a copy fails, look for the error, reconnect the disk and run the backup command. A successful primary transfer alone leaves you with one copy.</p>
 <h3>Back up later and rehearse a restore</h3>
-<pre>./sovereign backup --dir "/media/primary" --to "/media/second"
-./sovereign verify --dir "/media/second"
-./sovereign restore --from "/media/second" --dir "/media/restored"
-./sovereign verify --dir "/media/restored"</pre>
+<pre>./soverne backup --dir "/media/primary" --to "/media/second"
+./soverne verify --dir "/media/second"
+./soverne restore --from "/media/second" --dir "/media/restored"
+./soverne verify --dir "/media/restored"</pre>
 <p>Backup and restore work offline. They check destination files against the catalog, preserve unrelated files and stop on conflicts. They cover the plan’s files and recreate its guide, plan, checksums, package lists and CSV. Back up your own notes, exports, installers and working environments separately. Use <code>--plan</code> with the matching <code>Library/plan-….json</code> if the original plan is missing.</p>
-<p>Keep a <a href="/downloads/#recovery">recovery pack</a> with the archive. It includes a local copy of the picker, the catalog, both builds for all six computers and their source. Extract the ZIP, switch the network off and open <code>START.html</code> to test it. The pack is separate from the library files.</p>
+<p>Keep a <a href="/downloads/#recovery">recovery pack</a> with the archive. It includes a local copy of the picker, the catalog, the downloader for all six platforms and its source. Extract the ZIP, switch the network off and open <code>START.html</code> to test it. The pack is separate from the library files.</p>
 <p>With two 24 TB drives, a useful arrangement is one working library and one independently verified, disconnected copy. That gives you a 24 TB library with a separate recovery copy. A two-drive RAID 1 mirror also provides about 24 TB before formatting and keeps working after a single disk fails, but deletions reach both copies. Conventional four-drive RAID 10 is a different layout. See <a href="https://www.seagate.com/manuals/network-storage/business-storage-nas-os/raid-modes/">Seagate’s RAID guide</a>.</p>
 <ul>
 <li>Save your program, plan, checksum list and a readable guide with each copy. Copy important personal documents, working software and any encryption recovery information through your own secure backup process.</li>

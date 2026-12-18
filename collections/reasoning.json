@@ -11,7 +11,18 @@
       "name": "nvidia/OpenMathReasoning",
       "rights": "cc-by-4.0",
       "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning/tree/d3d08664755704f422af97d43a7ff0ded4bd95df",
-      "version": "d3d08664755704f422af97d43a7ff0ded4bd95df"
+      "version": "d3d08664755704f422af97d43a7ff0ded4bd95df",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "0829c6c5406edddb75fe6b83c24b28516bdf1364",
+          "v2": "61692dce1993ac2082b383808dc8792f9ccc1dc8e67271ef25cebc86baddaa35",
+          "name": "nvidia--OpenMathReasoning@d3d086647557",
+          "files": 234,
+          "bytes": 49525388931,
+          "url": "https://openface.co/api/v1/torrents/61692dce1993ac2082b383808dc8792f9ccc1dc8e67271ef25cebc86baddaa35.torrent"
+        }
+      ]
     },
     {
       "name": "nvidia/OpenCodeReasoning-2",
@@ -23,7 +34,18 @@
       "name": "open-r1/OpenR1-Math-220k",
       "rights": "apache-2.0",
       "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/tree/e4e141ec9dea9f8326f4d347be56105859b2bd68",
-      "version": "e4e141ec9dea9f8326f4d347be56105859b2bd68"
+      "version": "e4e141ec9dea9f8326f4d347be56105859b2bd68",
+      "torrents": [
+        {
+          "provider": "openface",
+          "v1": "959a494e2eb95909431ee33fde3d05bb38218aa3",
+          "v2": "407f3224efd8cb4839e4ac71f51dfa5d20c95b0a6e5ac84ed5a0b9d4cbdf2afe",
+          "name": "open-r1--OpenR1-Math-220k@e4e141ec9dea",
+          "files": 63,
+          "bytes": 12649350862,
+          "url": "https://openface.co/api/v1/torrents/407f3224efd8cb4839e4ac71f51dfa5d20c95b0a6e5ac84ed5a0b9d4cbdf2afe.torrent"
+        }
+      ]
     }
   ],
   "files": [
