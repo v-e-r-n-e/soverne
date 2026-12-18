@@ -200,7 +200,8 @@
   $('groups').replaceChildren(...results.slice(0,visible).map(makeRow));
   document.querySelector('.no-results').hidden=!!results.length;
   $('more').hidden=results.length<=visible;
-  $('more').textContent='Show '+Math.min(12,Math.max(0,results.length-visible))+' more collections';
+  const remaining=Math.min(12,Math.max(0,results.length-visible));
+  $('more').textContent='Show '+remaining+(remaining===1?' more collection':' more collections');
   updateToggle();
  }
  function updateToggle(){
@@ -313,7 +314,7 @@
      const text=normalized([f.path,f.name||'',...f.tags,...lockNames(f)].join(' '));
      return q.every(t=>text.includes(t));
     });
-    $('file-count').textContent=number(found.length)+' of '+number(files.length)+' files · '+bytes(found.reduce((n,f)=>n+f.size,0));
+    $('file-count').textContent=number(found.length)+' of '+number(files.length)+(files.length===1?' file · ':' files · ')+bytes(found.reduce((n,f)=>n+f.size,0));
     $('file-rows').replaceChildren();
     for(const f of found.slice(0,limit)){
      const item=el('div','file-row'),top=el('div','file-top');

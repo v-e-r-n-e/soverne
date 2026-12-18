@@ -6,49 +6,49 @@
       "id": "darwin-arm64",
       "label": "macOS · Apple silicon",
       "url": "/releases/1.1.0/sovereign-darwin-arm64.zip",
-      "sha256": "91445bbbed36ef520569caa8be277d821ab8e1072888cd6f0d0e8778148eb40c",
-      "size": 5265398,
-      "digest": "8e0ca8c019e75549d66cea66cbd0c3fffc9d201e2fabb65e512e1ccb3e72d5c2"
+      "sha256": "6503c2d87b28cbf6bc553b6cf07ddbcdec2982d1e5ffb865ff88fe4c73df24b6",
+      "size": 5266788,
+      "digest": "f886f2ea45f0c5ccd45a4c44effc5a3f401cb98a73526b688a8afbc12b028b06"
     },
     {
       "id": "darwin-amd64",
       "label": "macOS · Intel",
       "url": "/releases/1.1.0/sovereign-darwin-amd64.zip",
-      "sha256": "da207e85bc2400577b635c0c317253828bb0481772621b348adac5e9722eece7",
-      "size": 5697843,
-      "digest": "894389e623a9d0e887b21d0f141aa4ffa041010b9e6c0845a8e44256fb8595a0"
+      "sha256": "84e085452d12ab8453ac4b589f6e7df7298ac112eba8413a7c71d17d67c7f04a",
+      "size": 5699032,
+      "digest": "919cff64c1b9005e9ec6a94d583cb626921c364b8158fe7c3b1b82be86dd8c7c"
     },
     {
       "id": "windows-amd64",
       "label": "Windows · x64",
       "url": "/releases/1.1.0/sovereign-windows-amd64.zip",
-      "sha256": "a69b3ce86f5d677fe38f3c498a4a3430cc44a9a0edcda6f5014f77891325973d",
-      "size": 5737877,
-      "digest": "ea5665c7dad9dc997017484a558a7e56a1beb1669d14350545ec0ae23e4ceb69"
+      "sha256": "98279186cc69069652cb092ec3e69691989fd9e5102cea72a4ff43735080a608",
+      "size": 5739050,
+      "digest": "4716f6059e70351255e7e395e62984b61aea72e196e8c15ea3b2b689c48bbd02"
     },
     {
       "id": "windows-arm64",
       "label": "Windows · ARM64",
       "url": "/releases/1.1.0/sovereign-windows-arm64.zip",
-      "sha256": "cee92d7a54350abbbe7a75ade88d3edcece2de3993f7e55225838642e583bc30",
-      "size": 5149468,
-      "digest": "12e1477a373dd03d6e7a69365bb924c9eecf1999c7bf9816c418b598a1280c9c"
+      "sha256": "4d6c46c282993cf695d0325f35a1dffa1b0f811f342d31e3ac7b43761b007d89",
+      "size": 5150587,
+      "digest": "16b8c29a22f0bc905a923b949b93ee51150b1a4f328ec8011c4faabbcc97b811"
     },
     {
       "id": "linux-amd64",
       "label": "Linux · x64",
       "url": "/releases/1.1.0/sovereign-linux-amd64.zip",
-      "sha256": "da505ddcf3eeefa7256a3c2b0a4440904393d7e6f16481d1a2539f8d78460e9c",
-      "size": 5607713,
-      "digest": "1bf4432135a0a459fe0751ef477141967b07936acc27dfd2bcc4ffe803eb411c"
+      "sha256": "feb2677ed625027579136e2988933d6777071735a6bebc8fb713adf076dd6791",
+      "size": 5608597,
+      "digest": "8dc29bb046fefc3b56d21da73299a266183c396a4b27b91907d9907a6b3744a7"
     },
     {
       "id": "linux-arm64",
       "label": "Linux · ARM64",
       "url": "/releases/1.1.0/sovereign-linux-arm64.zip",
-      "sha256": "340e7b90d83e929b1297e8bf9ae34d70da34acbec8113a5529238c9bb19c953b",
-      "size": 5082352,
-      "digest": "0ce80d6d4ace60cd27bbbfec5d4ed0cdf1938fc4fab2d2220ffa5dd741d8feba"
+      "sha256": "9b69599a9f9824222c356cd88394ddc44097280f2d7d8cdd1ad7e760805a345c",
+      "size": 5084542,
+      "digest": "77351f492bd1f35f6104f92e1e83b8e79c3c8cc27242a91bad595b4dbf4c208e"
     }
   ],
   "compact": [
@@ -56,54 +56,54 @@
       "id": "darwin-arm64",
       "label": "macOS · Apple silicon",
       "url": "/releases/1.1.0/sovereign-compact-darwin-arm64.zip",
-      "sha256": "24ea876f9dc63c63cbf17ecabba1d57f4ad2cd8129b79a5f06e28a341f8e3dec",
-      "size": 2108904,
-      "digest": "06dbaf65db1a995893b83ca065364d8b1329273ea8b35eff6d89e68b2a77c10f"
+      "sha256": "87fc39369c6492d1087067b4d06747c516ef9ae1e0cbe5f1118354d6bb6eb5f7",
+      "size": 2110783,
+      "digest": "c74091649bfdf3a12a8182758cb9f7778dcc358b4d1dccbfb2f6de259966d04d"
     },
     {
       "id": "darwin-amd64",
       "label": "macOS · Intel",
       "url": "/releases/1.1.0/sovereign-compact-darwin-amd64.zip",
-      "sha256": "55197aa194d5cb61f56e5eb530a86d2d5774aa6d92425c5b5b87196c45b78adf",
-      "size": 2223091,
-      "digest": "8b0a36277194239b9550fe04c84c32b9dcd80db2e456c818b1395f786a56ae83"
+      "sha256": "386cc7eb0f1276572259e653e845ec09de409ee67609074b4058bb76ef89c71a",
+      "size": 2224838,
+      "digest": "fc4af3143e09b4e48c38dae15e7c02653475c1e4b97f24d3e56e6aaf96f5a2e8"
     },
     {
       "id": "windows-amd64",
       "label": "Windows · x64",
       "url": "/releases/1.1.0/sovereign-compact-windows-amd64.zip",
-      "sha256": "2e36a4b42f5b1ddd17ecb35e1c5960f1d98e0ee1fcacd793c250925608bfb94d",
-      "size": 2302474,
-      "digest": "b67ee4c7377c64cdd216b1a779e57653c4d2480c71013650cdca2fe6a88407e4"
+      "sha256": "ba46327cf8ce5c9c04ecd49d4d5f9bec2debb69fa023f6be8b6e4d817f15bff3",
+      "size": 2304050,
+      "digest": "76e92fe76ff7fccc3d0ecbfe03c3179b0ff638e6072d4bd0f5923d30adcfda31"
     },
     {
       "id": "windows-arm64",
       "label": "Windows · ARM64",
       "url": "/releases/1.1.0/sovereign-compact-windows-arm64.zip",
-      "sha256": "34ed92ee3d6a19abda4399ea058305a94d80539a4673e7035387f82b6cf70adc",
-      "size": 2131786,
-      "digest": "2f1b889b19e4b0de70700d49cde1f689854e17205e96ef7817128b85239f0b22"
+      "sha256": "16294512eab227f663b23a29cfe25201f24d8b8e17514d1b115b329294c7a879",
+      "size": 2133119,
+      "digest": "7e58b48034e730034752c4e3e58327d5ca14fd1a30a6b5ce36162ba3cd360f63"
     },
     {
       "id": "linux-amd64",
       "label": "Linux · x64",
       "url": "/releases/1.1.0/sovereign-compact-linux-amd64.zip",
-      "sha256": "3ca4e7cec76ad429e61b0c4a7e98b415feedc23eabddf909a9eda83a3d89ffec",
-      "size": 2230339,
-      "digest": "b730e82efb862de1302f06415c441ded51f03fc1cd58c546a2120170d7155289"
+      "sha256": "3d88326194264c25da56af6ccd0b781f4b9aaadc1875d94626ef50d1561326fc",
+      "size": 2231885,
+      "digest": "34e6a03e4a98c8d921862cee6ca71626fa98274bc5a5c4029376d2328b8a4d0c"
     },
     {
       "id": "linux-arm64",
       "label": "Linux · ARM64",
       "url": "/releases/1.1.0/sovereign-compact-linux-arm64.zip",
-      "sha256": "8db2397100febb544069ac80a0c4a69106d63f4d13f2e0ed62d9adf53811ad35",
-      "size": 2079755,
-      "digest": "4e342d56afc1bd886266ff1c733c32056ada988eef98a4c61717830dec368fb4"
+      "sha256": "6de01d6e992de1469b98e3c49b5c75292a0d11f6830275899f76c9a376d13b0d",
+      "size": 2080138,
+      "digest": "389b20eeeb30e35b82470f4157543e67fa1f2a600cc9e1be6e8c891495493624"
     }
   ],
   "source": {
     "url": "/releases/1.1.0/sovereign-source-1.1.0.zip",
-    "sha256": "c48b7cce770174f4eca045aae8ccf6cb1609be2125c37522734d11313f905329",
-    "size": 4710172
+    "sha256": "0b4905f3515c96d0ee9bbfa7eb5ed9e05126fc59cc87e56f0056283349c4bf4b",
+    "size": 4710443
   }
 }

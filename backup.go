@@ -215,7 +215,7 @@ func beginBackup(ctx context.Context, c *Catalog, src *os.Root, dst string, sel 
 				}
 			}
 			if failures != 0 || job.copied.Load() != int64(len(sel.Files)) {
-				return fmt.Errorf("incomplete second copy. Verified %d of %d files", job.copied.Load(), len(sel.Files))
+				return fmt.Errorf("incomplete second copy. Verified %d of %s", job.copied.Load(), quantity(len(sel.Files), "file"))
 			}
 			return nil
 		}()
@@ -227,13 +227,13 @@ func (b *backupJob) finish() error {
 	close(b.jobs)
 	err := <-b.done
 	if err == nil {
-		fmt.Printf("Copy complete. %d files checked at the destination.\n", b.copied.Load())
+		fmt.Printf("Copy complete. %s checked at the destination.\n", quantity(b.copied.Load(), "file"))
 	}
 	return err
 }
 
 func localCommand(ctx context.Context, c *Catalog, sel Selection, src, dst, action string, input *bufio.Reader, yes bool) error {
-	fmt.Printf("\nOffline %s • %d selected files • %s\n", action, len(sel.Files), human(sel.Bytes))
+	fmt.Printf("\nOffline %s • %s • %s\n", action, quantity(len(sel.Files), "selected file"), human(sel.Bytes))
 	checkDrives, err := watchFolders(src, dst)
 	if err != nil {
 		return err

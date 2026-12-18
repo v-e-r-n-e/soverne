@@ -30,7 +30,7 @@ pre{user-select:all}input{width:100%;min-width:0}button{cursor:pointer;color:var
 <body>
 <header><span>Sovereign</span><span class="mono">Offline / {{.Edition}}</span></header>
 <h1>Your offline library</h1>
-<p><strong>{{.Used}} &nbsp;·&nbsp; {{.Count}} files selected</strong></p>
+<p><strong>{{.Used}} &nbsp;·&nbsp; {{.Count}} selected</strong></p>
 <p>This page works without an internet connection. It lists your plan, including files still in progress. Keep it in the Library folder. Run <code>verify</code> to confirm what’s on disk.</p>
 <p><a href="#shelf">Browse collections</a> &nbsp; · &nbsp; <a href="{{.Plan}}" download>Saved plan</a> &nbsp; · &nbsp; <a href="{{.Table}}" download>File list (CSV)</a> &nbsp; · &nbsp; <a href="{{.SumFile}}" download>SHA-256 list</a></p>
 <h2>First steps</h2>
@@ -92,6 +92,7 @@ LIMIT 3;</pre>
 'use strict';
 const groups={{.Groups}}, systems={{.Systems}};
 const $=id=>document.getElementById(id);
+const quantity=(n,label)=>n.toLocaleString('en')+' '+label+(n===1?'':'s');
 const sections={models:'Local AI',tools:'Software',reference:'Reference',papers:'Papers',learning:'Training and tests',weights:'Original weights'};
 const el=(tag,txt,cl)=>{const e=document.createElement(tag);if(txt)e.textContent=txt;if(cl)e.className=cl;return e};
 const bytes=n=>{let i=0;while(n>=1000&&i<4){n/=1000;i++}return n.toLocaleString('en',{maximumFractionDigits:2})+' '+['B','kB','MB','GB','TB'][i]};
@@ -108,7 +109,7 @@ function display(){
   if(!files.length)return;
   n++;count+=files.length;
   const d=el('details'),s=el('summary',g.title);
-  s.append(el('span',bytes(g.bytes)+' · '+files.length+' files','tag'));
+  s.append(el('span',bytes(g.bytes)+' · '+quantity(files.length,'file'),'tag'));
   d.append(s,el('p',g.note),el('p',g.use));
   for(const m of g.serving||[]){
    if(!g.files.some(f=>f.source===m.source))continue;
@@ -131,7 +132,7 @@ function display(){
   more.onclick=load;d.ontoggle=()=>{if(d.open&&!show)load()};
   $('records').append(d)
  });
- $('num').textContent=n?n+' collections · '+count.toLocaleString('en')+' files':'No matches. Try another term.'
+ $('num').textContent=n?quantity(n,'collection')+' · '+quantity(count,'file'):'No matches. Try another term.'
 }
 $('filter').oninput=$('sections').onchange=display;display();
 </script>

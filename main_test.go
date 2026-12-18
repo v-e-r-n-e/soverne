@@ -96,6 +96,25 @@ func TestGuideAndChecksums(t *testing.T) {
 		}
 	}
 }
+func TestSingleFileGuide(t *testing.T) {
+	if quantity(1, "collection") != "1 collection" || quantity(int64(2), "file") != "2 files" {
+		t.Fatal("unexpected plan labels")
+	}
+	c := catalogFixture(t)
+	s, err := c.selectGroups("", []string{"paperback"})
+	check(t, err)
+	r, err := archiveRoot(t.TempDir(), true)
+	check(t, err)
+	defer r.Close()
+	name, err := writeGuide(c, r, s)
+	check(t, err)
+	page, err := r.ReadFile(name)
+	check(t, err)
+	if !bytes.Contains(page, []byte("1 file selected")) {
+		t.Fatal("unexpected single-file guide")
+	}
+}
+
 func TestExistingFileAndTraversal(t *testing.T) {
 	dir := t.TempDir()
 	r, e := archiveRoot(dir, true)

@@ -218,12 +218,12 @@ func verifyLocal(ctx context.Context, dir string, sel Selection) error {
 			total += f.Size
 		}
 		if time.Since(last) > 5*time.Second || i == len(sel.Files)-1 {
-			fmt.Printf("  Verified %s  •  %d / %d files checked\n", human(total), i+1, len(sel.Files))
+			fmt.Printf("  Verified %s  •  %d of %s checked\n", human(total), i+1, quantity(len(sel.Files), "file"))
 			last = time.Now()
 		}
 	}
 	if bad > 0 {
-		return fmt.Errorf("%d files missing or damaged. Move damaged files aside and rerun fetch", bad)
+		return fmt.Errorf("%s missing or damaged. Move damaged files aside and rerun fetch", quantity(bad, "file"))
 	}
 	fmt.Println("Every selected file matches the catalog.")
 	return nil

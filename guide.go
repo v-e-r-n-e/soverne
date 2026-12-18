@@ -132,7 +132,7 @@ func writeGuide(c *Catalog, r *os.Root, s Selection) (string, error) {
 	}
 	view := strings.NewReplacer(
 		"{{.Edition}}", html.EscapeString(c.Edition),
-		"{{.Count}}", strconv.Itoa(len(s.Files)),
+		"{{.Count}}", quantity(len(s.Files), "file"),
 		"{{.Used}}", html.EscapeString(human(s.Bytes)),
 		"{{.Table}}", table, "{{.SumFile}}", sumFile, "{{.Plan}}", planFile,
 		"{{.Systems}}", string(systems), "{{.Groups}}", string(groups), "{{.Serving}}", serving, "{{.Environments}}", env,

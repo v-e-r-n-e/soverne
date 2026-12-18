@@ -199,6 +199,13 @@ func (c *Catalog) readPlan(path string) (Selection, error) {
 	}
 	return s.forSystems(p.Systems)
 }
+func quantity[T int | int64](n T, singular string) string {
+	if n != 1 {
+		singular += "s"
+	}
+	return fmt.Sprintf("%d %s", n, singular)
+}
+
 func human(n int64) string {
 	for _, unit := range []struct {
 		scale int64
@@ -405,7 +412,7 @@ func run(ctx context.Context, args []string, input *bufio.Reader) error {
 			fmt.Printf("  %12s  %s\n", human(summary[k]), k)
 		}
 	}
-	fmt.Printf("\n  %d collections   %d files   %s (%d bytes)\n  Destination   %s\n", len(sel.Groups), len(sel.Files), human(sel.Bytes), sel.Bytes, filepath.Join(dir, "Library"))
+	fmt.Printf("\n  %s   %s   %s (%s)\n  Destination   %s\n", quantity(len(sel.Groups), "collection"), quantity(len(sel.Files), "file"), human(sel.Bytes), quantity(sel.Bytes, "byte"), filepath.Join(dir, "Library"))
 	if cmd == "verify" {
 		return verifyLocal(ctx, dir, sel)
 	}
