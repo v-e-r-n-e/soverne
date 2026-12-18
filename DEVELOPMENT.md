@@ -26,7 +26,7 @@ Place options before paper search terms or IDs, for example `./sovereign text --
 
 ## Build and preview the website
 
-The following commands use a POSIX shell. Start in the repository root and choose a fresh output directory outside it. The first build compiles six programs and packages the vendored builder source. Later template and CSS changes need only a web rebuild.
+The following commands use a POSIX shell. Start in the repository root and choose a fresh output directory outside it. The first build compiles both builds for six platforms and packages the vendored builder source. Later template and CSS changes need only a web rebuild.
 
 ```sh
 work="$(mktemp -d)"
@@ -54,25 +54,25 @@ python3 -B tools/check.py --build "$work" --web-only --browser
 
 The automated checks exercise the presets, category filters, search, empty selections, mobile and desktop layouts, shared plans, ZIP customization, JSON, CSV, checksum exports and the extracted recovery kit. They use the staged files. They never request a full model, run a downloaded binary or deploy a site.
 
-## Reproduce release 1.0.0
+## Reproduce release 1.1.0
 
-Use Linux x86-64, Go 1.27.5, Python 3.12 and an empty build directory. The `--compare` flag checks all six program hashes and every entry in [the published checksums](docs/SHA256SUMS.txt). Run this against unmodified release sources. An intentional program change should produce different bytes.
+Use Linux x86-64, Go 1.27.5, Python 3.12 and an empty build directory. The `--compare` flag checks all twelve program hashes and every entry in [the published checksums](docs/SHA256SUMS.txt). Run this against unmodified release sources. An intentional program change should produce different bytes.
 
 ```sh
 out="$(mktemp -d)"
 python3 -B tools/check.py --build "$out" --compare
 ```
 
-The release script builds from a fresh staged copy using vendored modules, `CGO_ENABLED=0`, `-buildvcs=false`, `-trimpath`, stripped symbols and an empty build ID. It fixes ZIP timestamps and modes. Release 1.0.0 uses the original [builder README](docs/BUILDER.md) and archive layout so earlier downloads can be reproduced. New versions package the project license alongside the third-party notices. The exact ZIP digest can also depend on the compression library. The digest of the extracted executable is recorded separately in [release.json](docs/release.json).
+The release script builds from a fresh staged copy using vendored modules, `CGO_ENABLED=0`, `-buildvcs=false`, `-trimpath`, stripped symbols and an empty build ID. It fixes ZIP timestamps and modes. The archive includes the [builder README](docs/BUILDER.md), the MIT license and dependency notices. The [1.0.0 source](https://github.com/v-e-r-n-e/sovereign/tree/1c2471ae8b2a3beae59dc1ceb4fb25d5175fe1cc) preserves the original archive layout. The exact ZIP digest can also depend on the compression library. The digest of the extracted executable is recorded separately in [release.json](docs/release.json).
 
-With an existing module cache, set `GOPROXY=off` to test an offline build. A copy of the [builder source release](https://sovereign.verne.sh/releases/1.0.0/sovereign-source-1.0.0.zip) includes vendored dependencies and the embedded catalog for rebuilding the CLI offline without a module cache.
+With an existing module cache, set `GOPROXY=off` to test an offline build. A copy of the [builder source release](https://sovereign.verne.sh/releases/1.1.0/sovereign-source-1.1.0.zip) includes vendored dependencies and the embedded catalog for rebuilding the CLI offline without a module cache.
 
 ## How a collection becomes a plan
 
 1. Each JSON file in `collections/` describes a group. The group ID is the filename stem. `tools/catalog.py` validates the schema, destinations, HTTPS sources, file sizes, SHA-256 values and preset budgets. It assigns a deterministic order and derives every total. The `--review` path also reads proposed manifests without changing the released edition.
 2. A release uses the compact UTF-8 JSON catalog and a small search index. Run `python3 -B tools/catalog.py "$out/pins"` to inspect both. The Go program embeds the checked-in `catalog.json.gz` so different compression libraries do not change its bytes. The plan identifies the SHA-256 of the uncompressed catalog.
 3. `tools/release.py` produces the platform archives, standard plans, catalog, checksums and static pages. `web/app.js` reads the compact index. The browser verifies the chosen ZIP before adding a plan using `web/pack.js`.
-4. `tools/recovery.py` prepares an offline picker with local fonts and the complete file list. The browser adds all six release ZIPs and source on request. The resulting kit still needs a separate copy of the selected library files.
+4. `tools/recovery.py` prepares an offline picker with local fonts and the complete file list. The browser adds all twelve program ZIPs and source on request. The resulting kit still needs a separate copy of the selected library files.
 
 ### Preparing a new edition
 
@@ -80,7 +80,7 @@ Use a new checkout. Review a proposal against its primary source and current ter
 
 ### Refreshing publisher records
 
-The reviewed manifests are sufficient for a normal build. For large metadata refreshes, [publishers.py](tools/publishers.py) preserves the selection rules that produced this edition. It accepts metadata in a separate working directory and writes to a **new** directory for comparison. A later snapshot may have different files and licenses. Never silently substitute a new edition for a missing URL.
+The reviewed manifests are sufficient for a normal build. For large metadata refreshes, [publishers.py](tools/publishers.py) records the original 1.0.0 importer. The checked-in manifests are authoritative, including subsequent additions and tier changes. See the [current software inventory and refresh notes](docs/SOFTWARE.md). The original importer accepts metadata in a separate working directory and writes to a **new** directory for comparison. A later snapshot may have different files and licenses. Never silently substitute a new edition for a missing URL.
 
 | Relative input | Contents |
 | --- | --- |

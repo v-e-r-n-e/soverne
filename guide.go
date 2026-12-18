@@ -4,15 +4,21 @@ import (
 	"bytes"
 	_ "embed"
 	"encoding/csv"
+	"encoding/json"
 	"fmt"
-	"html/template"
+	"html"
 	"io"
 	"os"
+	"sort"
 	"strconv"
+	"strings"
 )
 
 //go:embed guide.html
 var guide string
+
+//go:embed serving.html
+var serving string
 
 func saveUnique(r *os.Root, path string, b []byte) error {
 	st, err := inspect(r, path)
@@ -49,13 +55,18 @@ func saveUnique(r *os.Root, path string, b []byte) error {
 	return f.Close()
 }
 func writeGuide(c *Catalog, r *os.Root, s Selection) (string, error) {
-	var csvBuf, sums, html bytes.Buffer
+	var csvBuf, sums bytes.Buffer
+	locks := map[string][]string{}
 	csvFile := csv.NewWriter(&csvBuf)
-	csvFile.Write([]string{"path", "bytes", "sha256", "url", "source", "revision", "rights"})
+	csvFile.Write([]string{"path", "bytes", "sha256", "url", "source", "revision", "rights", "tags", "environments"})
 	for _, g := range s.Groups {
 		for _, f := range g.Files {
 			sc := g.Sources[f.Source]
-			csvFile.Write([]string{f.Path, strconv.FormatInt(f.Size, 10), f.SHA, f.URL, sc.URL, sc.Version, sc.Rights})
+			csvFile.Write([]string{f.Path, strconv.FormatInt(f.Size, 10), f.SHA, f.URL, sc.URL, sc.Version, sc.Rights, strings.Join(f.Tags, " "), strings.Join(f.Locks, " ")})
+			for _, id := range f.Locks {
+				// Use paths to distinguish CPU and accelerator variants of the same version.
+				locks[id] = append(locks[id], "./"+f.Path+" --hash=sha256:"+f.SHA+"  # "+f.Name)
+			}
 			fmt.Fprintf(&sums, "%s  %s\n", f.SHA, f.Path)
 		}
 	}
@@ -63,7 +74,11 @@ func writeGuide(c *Catalog, r *os.Root, s Selection) (string, error) {
 	if err := csvFile.Error(); err != nil {
 		return "", err
 	}
-	key := hexsum(append([]byte(c.Hash+version), sums.Bytes()...))[:12]
+	plan, err := json.MarshalIndent(s.plan(c), "", "  ")
+	if err != nil {
+		return "", err
+	}
+	key := hexsum(append([]byte(version), plan...))[:12]
 	sumFile := "SHA256-" + key + ".txt"
 	table := "files-" + key + ".csv"
 	if err := saveUnique(r, sumFile, sums.Bytes()); err != nil {
@@ -72,26 +87,64 @@ func writeGuide(c *Catalog, r *os.Root, s Selection) (string, error) {
 	if err := saveUnique(r, table, csvBuf.Bytes()); err != nil {
 		return "", err
 	}
-	tmpl, err := template.New("guide").Parse(guide)
+	planFile := "plan-" + key + ".json"
+	if err = saveUnique(r, planFile, append(plan, '\n')); err != nil {
+		return "", err
+	}
+	var ids []string
+	for id := range locks {
+		ids = append(ids, id)
+	}
+	sort.Strings(ids)
+	var links strings.Builder
+	for _, id := range ids {
+		rows := locks[id]
+		sort.Strings(rows)
+		path := "environments-" + version + "/" + id + ".txt"
+		if err := safeDirs(r, path, true); err != nil {
+			return "", err
+		}
+		if err := saveUnique(r, path, []byte(strings.Join(rows, "\n")+"\n")); err != nil {
+			return "", err
+		}
+		fmt.Fprintf(&links, "<li><a href=\"%s\">%s</a> · %d wheels</li>", html.EscapeString(path), html.EscapeString(id), len(rows))
+	}
+	if len(ids) > 0 {
+		links.WriteString("</ul>")
+	}
+	// JSON's default HTML escaping protects the inline script from closing tags.
+	// All other variable values go into text or quoted attributes as escaped text.
+	groups, err := json.Marshal(s.Groups)
 	if err != nil {
 		return "", err
 	}
-	err = tmpl.Execute(&html, struct {
-		Edition, Table, SumFile, Used string
-		Count                         int
-		Groups                        []Group
-	}{c.Edition, table, sumFile, human(s.Bytes), len(s.Files), s.Groups})
+	env := ""
+	if len(ids) > 0 {
+		env = "<p>Requirements for your systems</p><ul>" + links.String()
+	}
+	targets := s.Systems
+	if len(targets) == 0 {
+		targets = targetNames
+	}
+	systems, err := json.Marshal(targets)
 	if err != nil {
 		return "", err
 	}
+	view := strings.NewReplacer(
+		"{{.Edition}}", html.EscapeString(c.Edition),
+		"{{.Count}}", strconv.Itoa(len(s.Files)),
+		"{{.Used}}", html.EscapeString(human(s.Bytes)),
+		"{{.Table}}", table, "{{.SumFile}}", sumFile, "{{.Plan}}", planFile,
+		"{{.Systems}}", string(systems), "{{.Groups}}", string(groups), "{{.Serving}}", serving, "{{.Environments}}", env,
+	).Replace(guide)
 	name := "START.html"
 	if st, e := inspect(r, name); e != nil {
 		return "", e
 	} else if st != nil {
-		if e := saveUnique(r, name, html.Bytes()); e == nil {
+		if e := saveUnique(r, name, []byte(view)); e == nil {
 			return name, nil
 		}
 		name = "START-" + key + ".html"
 	}
-	return name, saveUnique(r, name, html.Bytes())
+	return name, saveUnique(r, name, []byte(view))
 }

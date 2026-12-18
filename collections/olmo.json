@@ -65,140 +65,200 @@
       "sha256": "d9f4fad78dd34fac1faee26233a339784b2210fcdd2c22551a43628e5446a952",
       "size": 12222,
       "source": 0,
-      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/README.md"
+      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/README.md",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-1025-7B/config.json",
       "sha256": "277d7ea5c6159d4c2d6986a8a23757d1ef06acaa7abc2c40e0513446f7db0f85",
       "size": 1620,
       "source": 0,
-      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/config.json"
+      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/config.json",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-1025-7B/generation_config.json",
       "sha256": "52e8c2bef1d50a9aa99ce1da2a586ec40f524c1eded9c9ece289f3146b909ded",
       "size": 69,
       "source": 0,
-      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/generation_config.json"
+      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/generation_config.json",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-1025-7B/merges.txt",
       "sha256": "b6fe424e334903f7fb84d3a106d9730455f4744b9fe3c21ee136d97a00e72502",
       "size": 916646,
       "source": 0,
-      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/merges.txt"
+      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/merges.txt",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-1025-7B/model.safetensors.index.json",
       "sha256": "47a8266860f2a5f95c021fb4d7d3a469a95ee8b445742becbb6b19632cfc6e95",
       "size": 29630,
       "source": 0,
-      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/model.safetensors.index.json"
+      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/model.safetensors.index.json",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-1025-7B/olmo-base.png",
       "sha256": "b055ed6bda17ff57a4889f3f003893cee8c08bdee0dc3c8d4979c8989bb1f84d",
       "size": 103368,
       "source": 0,
-      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/olmo-base.png"
+      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/olmo-base.png",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-1025-7B/olmo3-logo",
       "sha256": "3547a0cb5218aa7af81bbb99d07b577e67745d74bb4fc654fd3fd586afc14b3d",
       "size": 119,
       "source": 0,
-      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/olmo3-logo"
+      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/olmo3-logo",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-1025-7B/special_tokens_map.json",
       "sha256": "4cb2b52960bababa8ec27153831e405ef7811e3fad1226106e09c28e715cfb21",
       "size": 207,
       "source": 0,
-      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/special_tokens_map.json"
+      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/special_tokens_map.json",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-1025-7B/tokenizer_config.json",
       "sha256": "ffa5b2cfee6e73d5dc0a7d3b7e02eb6ed60a491dd782f2bd8ad2b4659b2aafc6",
       "size": 4308,
       "source": 0,
-      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/tokenizer_config.json"
+      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/tokenizer_config.json",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-1025-7B/vocab.json",
       "sha256": "9e14712c91b37c7aab74b1306baa46ac342d620637a4b44523cdc3aec7d24195",
       "size": 1611056,
       "source": 0,
-      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/vocab.json"
+      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/vocab.json",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-7B-Instruct/README.md",
       "sha256": "9c7c873ea9bd506db7800e61a0535302106bdc393d72b0d2341197330d25a7fe",
       "size": 12466,
       "source": 1,
-      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/README.md"
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/README.md",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-7B-Instruct/chat_template.jinja",
       "sha256": "f5186d42d99c8a0445d37fd8a6c7ccf07fe3e24a29ce622d8bd245da9507b12b",
       "size": 2613,
       "source": 1,
-      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/chat_template.jinja"
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/chat_template.jinja",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-7B-Instruct/config.json",
       "sha256": "6282ae812f9e494bd212e9a3233d68dc4d5f1e2569642423d2b79a3e80373ef8",
       "size": 1625,
       "source": 1,
-      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/config.json"
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/config.json",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-7B-Instruct/generation_config.json",
       "sha256": "745e78c16cc40cbb08827f7b7c9d5a888f7cb908236d4ca0443ff47f43a9d5af",
       "size": 204,
       "source": 1,
-      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/generation_config.json"
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/generation_config.json",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-7B-Instruct/merges.txt",
       "sha256": "b6fe424e334903f7fb84d3a106d9730455f4744b9fe3c21ee136d97a00e72502",
       "size": 916646,
       "source": 1,
-      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/merges.txt"
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/merges.txt",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-7B-Instruct/model.safetensors.index.json",
       "sha256": "47a8266860f2a5f95c021fb4d7d3a469a95ee8b445742becbb6b19632cfc6e95",
       "size": 29630,
       "source": 1,
-      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/model.safetensors.index.json"
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/model.safetensors.index.json",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-7B-Instruct/olmo-instruct.png",
       "sha256": "9ae64ca9d1e2a551eb275120ec9d4dd8a3276eb10035ff118e566750d80b0435",
       "size": 105001,
       "source": 1,
-      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/olmo-instruct.png"
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/olmo-instruct.png",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-7B-Instruct/special_tokens_map.json",
       "sha256": "78afb564e81264029b25f9caf24bda2521d5bdaeff5cd3fdbc01d3da2e8ce2f2",
       "size": 581,
       "source": 1,
-      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/special_tokens_map.json"
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/special_tokens_map.json",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-7B-Instruct/tokenizer_config.json",
       "sha256": "f7a2753a4ff30657e452c8fef02b9a99a3b900ceb4c65a1e3fbea6a3bfab07a6",
       "size": 4318,
       "source": 1,
-      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/tokenizer_config.json"
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/tokenizer_config.json",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-7B-Instruct/vocab.json",
       "sha256": "d8eb44d0d51f5e39c9b14825ca8bd10a2500f99c438ca81d4462f0263acd3b53",
       "size": 1611055,
       "source": 1,
-      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/vocab.json"
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/vocab.json",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Dolci-Instruct-DPO/data/train-00000-of-00004.parquet",
@@ -359,56 +419,114 @@
       "sha256": "0490d6668e613a29b23367e3a7aa9cc6aced3d162694445bb969ed7622b3c4e2",
       "size": 4969984976,
       "source": 0,
-      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/model-00001-of-00003.safetensors"
+      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/model-00001-of-00003.safetensors",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-1025-7B/model-00002-of-00003.safetensors",
       "sha256": "e127ea479fb6e208fe9d48d23b11212b5722f4873f6eef9c009b7a855866c641",
       "size": 4981161496,
       "source": 0,
-      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/model-00002-of-00003.safetensors"
+      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/model-00002-of-00003.safetensors",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-1025-7B/model-00003-of-00003.safetensors",
       "sha256": "f3ddff10052ffe5de5c6b4cad45c422c0d898acc6beb21b1b8531244adfb3c70",
       "size": 4644917240,
       "source": 0,
-      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/model-00003-of-00003.safetensors"
+      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/model-00003-of-00003.safetensors",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-1025-7B/tokenizer.json",
       "sha256": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca",
       "size": 7137177,
       "source": 0,
-      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/tokenizer.json"
+      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B/resolve/a81bae42db3975be1671e27b9c9a56da1a9f980f/tokenizer.json",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-7B-Instruct/model-00001-of-00003.safetensors",
       "sha256": "e7bd4c8ba52177a815aee5929cb458a116a65799688d3e51402500a1cb77023c",
       "size": 4969984976,
       "source": 1,
-      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/model-00001-of-00003.safetensors"
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/model-00001-of-00003.safetensors",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-7B-Instruct/model-00002-of-00003.safetensors",
       "sha256": "ea92aa0499a2ca02400e5d87324009e172bdbfb9809f2ac501485d8224382328",
       "size": 4981161496,
       "source": 1,
-      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/model-00002-of-00003.safetensors"
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/model-00002-of-00003.safetensors",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-7B-Instruct/model-00003-of-00003.safetensors",
       "sha256": "d50f95e4f2ec5fc4fbce6217cbf54fd1d700928b05e5550c8ee08bf4ba948925",
       "size": 4644917240,
       "source": 1,
-      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/model-00003-of-00003.safetensors"
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/model-00003-of-00003.safetensors",
+      "tags": [
+        "engine:transformers"
+      ]
     },
     {
       "path": "olmo/Olmo-3-7B-Instruct/tokenizer.json",
       "sha256": "7738a25c46a6043a0e2e605138851baa450269ce9d800af6ca9bf6192e45510c",
       "size": 7137175,
       "source": 1,
-      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/tokenizer.json"
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/tokenizer.json",
+      "tags": [
+        "engine:transformers"
+      ]
+    }
+  ],
+  "serving": [
+    {
+      "source": 0,
+      "engine": "Transformers",
+      "systems": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "hardware": "Allow 24 GB plus context",
+      "status": "candidate",
+      "needs": [
+        "serve-python",
+        "workbench"
+      ],
+      "note": "Keep each training stage separate. A base model does not imply chat support. Verify the architecture and local tokenizer first."
+    },
+    {
+      "source": 1,
+      "engine": "Transformers",
+      "systems": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "hardware": "Allow 24 GB plus context",
+      "status": "candidate",
+      "needs": [
+        "serve-python",
+        "workbench"
+      ],
+      "note": "Keep each training stage separate. A base model does not imply chat support. Verify the architecture and local tokenizer first."
     }
   ]
 }

@@ -8,8 +8,9 @@ An ordinary missing link or publisher outage can go in the [broken download form
 
 ## Trust boundaries
 
-- Download plans select IDs from one embedded catalog. They cannot supply commands, arbitrary URLs or destination paths.
+- Download plans select IDs and optional OS targets from one embedded catalog. They cannot supply commands, arbitrary URLs or destination paths.
 - Release binaries are unsigned. Inspect the source or rebuild with a trusted toolchain. A digest served beside a file is useful for integrity checks and depends on the same host for authenticity.
+- Compact invokes the platform curl binary at a system path, without a shell or user curl configuration. Full uses Go’s HTTP client. Both enforce HTTPS for the initial request and redirects, cap transfers at catalog sizes and validate hashes before publishing new files.
 - Use a private directory you control. The resume log trusts local paths, lengths, hashes and modification times. Run `sovereign verify` for a full read.
 - Each publisher controls its files, redirects and terms. A matching digest establishes the file version. Review third-party runtimes, models, archives, scripts and documents before use.
 - Review the release process before running a fork. Never give an unreviewed change access to publishing credentials.

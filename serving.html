@@ -1,0 +1,78 @@
+<p>Choose a model you can load on the computer you have. Each model entry lists a suggested runtime, memory guidance and its source. A documented pairing follows a published recipe. A suggested pairing still needs testing. A preservation copy may need software or hardware outside this plan.</p>
+<ul>
+<li><strong>CPU or ordinary laptop</strong> — start with <code>first</code> and <code>runners</code>. Use the matching llama.cpp build, a short context and no GPU layers. For Android, transfer a small compatible GGUF and a reviewed app from <code>phone</code>. The downloader itself runs on a computer.</li>
+<li><strong>Apple silicon</strong> — try llama.cpp with Metal, an MLX model with MLX-LM, or a DwarfStar build. Use a model that fits alongside macOS and the context cache in unified memory. The MLX wheels target macOS 15 or later on ARM64.</li>
+<li><strong>NVIDIA on Linux</strong> — start with <code>qwen-native</code> and the vLLM or SGLang environment. Large mixtures of experts can require a cluster even if only a fraction of the model runs per token. Flare uses prepared, hardware-specific cores.</li>
+<li><strong>AMD and other GPUs</strong> — look for a matching Vulkan or ROCm build. The Linux Python server environments here target NVIDIA. Save compatible drivers, an SDK if needed and a working machine image before going offline.</li>
+</ul>
+<p>The examples below use a Unix shell and one server at a time. Set <code>LIB</code> to the absolute path of your Library folder. Work on a local disk with enough space for extraction and caches. Only run software whose provenance you have reviewed. Keep servers bound to this computer.</p>
+<pre>export LIB="/path/to/Library"
+export HF_HUB_OFFLINE=1
+export TRANSFORMERS_OFFLINE=1</pre>
+<details><summary>Python, vLLM, SGLang and MLX</summary>
+<p>Keep <code>workbench</code> and <code>serve-python</code>. Extract uv and standalone Python 3.12.16 for the target. Each file under <code>environments-1.1.0</code> pins a separate environment by local wheel path and SHA-256. Run the installation from inside Library. Replace the uv and Python paths with the actual extracted executables. Use a new environment directory for each list.</p>
+<pre>cd "$LIB"
+UV="/path/to/uv"
+PY="/path/to/python/bin/python3"
+ENV="$HOME/sovereign-vllm"
+LOCK="vllm-linux-x64"
+"$UV" --offline --no-python-downloads venv --python "$PY" "$ENV"
+"$UV" --offline --no-python-downloads pip install --python "$ENV/bin/python" --no-index --only-binary :all: --require-hashes -r "environments-1.1.0/$LOCK.txt"</pre>
+<p>On Windows x64 use PowerShell from Library, a Windows lock, <code>uv.exe</code> and the environment’s <code>Scripts\python.exe</code>. The Linux ARM64 wheels target servers with a compatible Linux userspace. Jetson and vendor-specific images can require different packages.</p>
+<ul>
+<li><code>vllm</code> and <code>sglang</code> — separate CUDA environments for Linux x64 or ARM64, targeting Ubuntu 24.04. For the following examples use the 0.6B Qwen3 folder. A working NVIDIA driver and compatible GPU are required.</li>
+<li><code>cpu</code> — CPU PyTorch and Transformers for Linux x64 or ARM64. Load a local folder using <code>local_files_only=True</code> with a compatible model class.</li>
+<li><code>mlx</code> — MLX-LM and MLX-VLM for Apple silicon. Use the local MLX folder with its tokenizer.</li>
+<li><code>studio</code> — Transformers, Diffusers, sentence-transformers and PEFT. Linux x64 and ARM64 use CUDA wheels. macOS ARM64 and Windows x64 have separate lists.</li>
+<li><code>speech</code> — Qwen TTS and a separate Transformers version for those four platforms. Preserve the model’s <code>speech_tokenizer</code> folder, audio libraries and SoX where required.</li>
+</ul>
+<p>In the corresponding environment, try just one of the following commands. Substitute the path to that environment for <code>$ENV</code>.</p>
+<pre>"$ENV/bin/vllm" serve "$LIB/qwen-native" --host 127.0.0.1 --port 8000 --max-model-len 2048</pre>
+<pre>"$ENV/bin/python" -m sglang.launch_server --model-path "$LIB/qwen-native" --host 127.0.0.1 --port 8000 --context-length 2048</pre>
+<pre>"$ENV/bin/mlx_lm.generate" --model "$LIB/mlx-first" --prompt "What is 12 + 7?"</pre>
+<p>For the optional <code>gpu-kernels</code> collection, keep the CUDA 13.0 cache list with its exact server. vLLM uses FlashInfer 0.7.6.post1 and SGLang uses 0.7.4. From Library, select the corresponding base and cache lists together. Here is the Linux x64 example for vLLM.</p>
+<pre>"$UV" --offline --no-python-downloads pip install --python "$ENV/bin/python" --no-index --only-binary :all: --require-hashes -r environments-1.1.0/vllm-linux-x64.txt -r environments-1.1.0/vllmcache-linux-x64.txt</pre>
+<p>Use <code>sglang</code> and <code>sglangcache</code> for SGLang, or the <code>linux-arm64</code> suffix on compatible ARM servers. See the <a href="https://docs.flashinfer.ai/installation.html">FlashInfer installation notes</a>.</p>
+<p>Binary packages alone cannot guarantee a cold start. Triton, FlashInfer and other backends may compile or request additional kernels on first use. Prepare the exact GPU, compiler, headers and drivers while online. Exercise the request types you will need, then repeat with networking disabled. Keep a tested system image.</p>
+<p>Online manuals for <a href="https://docs.astral.sh/uv/pip/packages/">uv</a>, <a href="https://docs.vllm.ai/en/latest/getting_started/quickstart/">vLLM</a>, <a href="https://docs.sglang.io/docs/basic_usage/send_request">SGLang</a> and <a href="https://github.com/ml-explore/mlx-lm">MLX-LM</a>.</p>
+</details>
+<details><summary>Flare and NVIDIA Blackwell</summary>
+<p>Use the correct executable from <code>flare</code> for your OS and CPU. The prepared examples in this library target Linux. They need a compatible NVIDIA driver. Preserve each complete core folder, including the publisher profile, deployment graphs, kernels and rank files.</p>
+<ul>
+<li><code>flare-rtx</code> — Inkling 2 Mini for one RTX PRO 6000 Blackwell 96 GB, GB202.</li>
+<li><code>flare-spark</code> — Inkling 2 Mini for one DGX Spark, ARM64 and GB10.</li>
+<li><code>flare-deepseek</code> — DeepSeek V4.1 Flash 1214 for a prepared three- or four-GPU RTX PRO 6000 Blackwell deployment in Ultra.</li>
+</ul>
+<p>Confirm the key fingerprint through a trusted channel before importing it. Review the publisher, license and execution prompt separately. A core can execute native code. Run only an approved core for your precise topology. For the single-card RTX example, from the directory containing the extracted Flare program, use</p>
+<pre>CORE="$LIB/flare-rtx"
+./flare run "$CORE/model.safetensors" --publisher-keys "$CORE/publisher.json" --gpus 0 --host 127.0.0.1 --port 8000</pre>
+<p>For multiple GPUs select the IDs matching an existing deployment. Find the <a href="https://github.com/NVIDIA/hyperflare-inference/blob/v0.7.5/QUICKSTART.md">Flare quickstart</a> and <a href="https://github.com/NVIDIA/hyperflare-inference/blob/v0.7.5/docs/signing.md">signing guide</a> in the corresponding source tree.</p>
+</details>
+<details><summary>DwarfStar and the matching GGUF files</summary>
+<p>Extract <code>dwarfstar</code> and build the included <code>ds4</code> source. On Apple silicon prepare Xcode Command Line Tools, then run <code>make</code>. Linux NVIDIA builds use <code>make cuda-generic</code> or <code>make cuda-spark</code> on DGX Spark with the required CUDA toolkit and host compiler. A supported Strix Halo system needs ROCm for <code>make strix-halo</code>. Check backend support for each checkpoint.</p>
+<p>From the build directory, start with the Qwen4 conversion in Large. Its n-gram table benefits from a local SSD. Allow roughly 32–48 GB of memory plus SSD space. Read the included Qwen4 notes before increasing the context.</p>
+<pre>./ds4-server --host 127.0.0.1 --port 8000 --ctx 8192 -m "$LIB/ds4-qwen/Qwen4-35B-A3B-Q4_K-Routed-BF16.gguf"</pre>
+<p>Extra large adds the July 31 DeepSeek V4 Flash conversion for high-memory systems. Ultra adds V4.1 Flash 1214 and a separate vision file. Consult <code>docs/MODELS.md</code> in the <a href="https://github.com/antirez/ds4">DwarfStar source</a> for SSD streaming, context limits and multi-GPU options. A mechanical archive disk can be too slow for live streaming.</p>
+</details>
+<details><summary>OpenAI Harmony and tiktoken offline</summary>
+<p>For compatible gpt-oss runtimes, keep <code>encodings</code>. Some Harmony releases read the two named files directly. Python tiktoken can use a cache named by URL. Start with a new empty cache directory. The SHA-1 below only derives a filename. Sovereign verifies file contents with SHA-256.</p>
+<pre>export TIKTOKEN_ENCODINGS_BASE="$LIB/encodings"
+export TIKTOKEN_CACHE_DIR="$HOME/sovereign-tiktoken"
+python3 - &lt;&lt;'PY'
+import hashlib, os, pathlib, shutil
+source = pathlib.Path(os.environ["TIKTOKEN_ENCODINGS_BASE"])
+cache = pathlib.Path(os.environ["TIKTOKEN_CACHE_DIR"])
+cache.mkdir(exist_ok=True)
+for name in ("o200k_base.tiktoken", "cl100k_base.tiktoken"):
+    url = "https://openaipublic.blob.core.windows.net/encodings/" + name
+    target = cache / hashlib.sha1(url.encode()).hexdigest()
+    if not target.exists():
+        shutil.copyfile(source / name, target)
+PY</pre>
+<p>Test with the network disabled. Check the installed version against the <a href="https://github.com/openai/harmony/issues/95">Harmony offline notes</a> and <a href="https://github.com/openai/tiktoken/blob/main/tiktoken/load.py">tiktoken cache code</a>.</p>
+</details>
+<details><summary>Preparing the host and keeping a working copy</summary>
+<p>Keep the boot media, native tools, firmware and keys you need to rebuild the host. The Ubuntu package set targets Ubuntu 24.04. Choose only the matching architecture and the architecture-independent packages. Review dependencies, kernel headers and package changes before installing. Keep a matching, signed GPU driver for your kernel and hardware.</p>
+<p>The CUDA components include a compiler, headers and selected libraries. They are separate archives for specific systems. Follow NVIDIA’s installation instructions or preserve your own known-working toolkit. The Linux driver archives cover a particular release. A Windows driver, Visual C++ runtime, Apple SDK, vendor firmware, ROCm stack or a different kernel may need separate preparation.</p>
+<p>Source snapshots can require additional submodules, build dependencies and SDKs. Keep licenses and record the working commands, model filename, prompt template, driver version and a sample answer. Verify a clean, disconnected restart before you rely on the disk.</p>
+</details>

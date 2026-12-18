@@ -1,0 +1,77 @@
+{
+  "id": "flare",
+  "title": "Flare · NVIDIA Hyperflare",
+  "section": "tools",
+  "tier": 1,
+  "trial": false,
+  "note": "Native Linux and Windows servers for prepared, signed Blackwell model packages.",
+  "use": "Use a core built for your exact GPU and topology. Confirm its publisher key online before disconnecting. Read the branch README and run a local path.",
+  "sources": [
+    {
+      "name": "NVIDIA Hyperflare",
+      "rights": "Apache-2.0 and bundled component terms",
+      "version": "v0.7.5",
+      "url": "https://github.com/NVIDIA/hyperflare-inference/releases/tag/v0.7.5"
+    }
+  ],
+  "files": [
+    {
+      "path": "flare/flare-linux-amd64.tgz",
+      "source": 0,
+      "size": 17521488,
+      "url": "https://github.com/NVIDIA/hyperflare-inference/releases/download/v0.7.5/flare-linux-amd64.tgz",
+      "sha256": "2e654edc4751bef6605c6f6e6f66cb0235df6f01433dd939973664356ddce4e9",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "flare/flare-linux-arm64.tgz",
+      "source": 0,
+      "size": 16244750,
+      "url": "https://github.com/NVIDIA/hyperflare-inference/releases/download/v0.7.5/flare-linux-arm64.tgz",
+      "sha256": "df482934aeebe77a795a42ae2caf40e4ade1f230e40a6066fb25e5a9b11ade4d",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "flare/flare-windows-amd64.zip",
+      "source": 0,
+      "size": 54637876,
+      "url": "https://github.com/NVIDIA/hyperflare-inference/releases/download/v0.7.5/flare-windows-amd64.zip",
+      "sha256": "b92e7a05697108fab16cf1c8614f28912edee49492b9cf6ffca80132b0eeb133",
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "flare/flare-windows-arm64.zip",
+      "source": 0,
+      "size": 51679549,
+      "url": "https://github.com/NVIDIA/hyperflare-inference/releases/download/v0.7.5/flare-windows-arm64.zip",
+      "sha256": "ac0fb3e6a0db24151e168d48d154b018155059dd34745929f61d1b97f8e240c5",
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    }
+  ],
+  "tags": [
+    "engine:flare",
+    "hardware:cuda",
+    "hardware:blackwell"
+  ],
+  "keywords": "SM103 SM120 SM121 DGX Spark RTX GB10 GB202 GB300 Helios"
+}

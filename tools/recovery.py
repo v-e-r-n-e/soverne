@@ -30,7 +30,7 @@ def recovery(public, downloads, config, pages, pack, sha, fmt):
    Use ./sovereign on Linux and macOS or .\\sovereign.exe on Windows.
 5. You still need the library files. Back them up separately from this
    recovery kit. Fetch contacts the upstream publishers. Verification,
-   local searches and exports work with no network.
+   backup and restore work with no network. Use the full build for papers.
 """,
     )
 
@@ -40,7 +40,11 @@ def recovery(public, downloads, config, pages, pack, sha, fmt):
         encoded = base64.b64encode(path.read_bytes()).decode()
         return "url(data:font/woff2;base64," + encoded + ")"
 
-    css = re.sub(r"url\(/fonts/([a-zA-Z0-9.-]+\.woff2)\)", font, (public / "style.css").read_text())
+    css = re.sub(
+        r"url\(/fonts/([a-zA-Z0-9.-]+\.woff2)\)",
+        font,
+        (public / "style.css").read_text(),
+    )
     add("style.css", css)
     for name in (
         "mark.svg",
@@ -57,7 +61,10 @@ def recovery(public, downloads, config, pages, pack, sha, fmt):
         if f.suffix != ".zip":
             add("release/" + f.name, f)
     inline = (
-        (downloads / "catalog.json").read_text().replace("<", "\\u003c").replace(">", "\\u003e")
+        (downloads / "catalog.json")
+        .read_text()
+        .replace("<", "\\u003c")
+        .replace(">", "\\u003e")
     )
     base_url = "/releases/" + config["release"]["version"] + "/"
     for name, html in pages.items():
@@ -68,7 +75,7 @@ def recovery(public, downloads, config, pages, pack, sha, fmt):
                 "<!--kit-start-->.*?<!--kit-end-->",
                 '<div id="recovery" class="note">This recovery pack includes the program ZIPs and source in the release folder. Extract one into a separate folder and place your plan beside it.</div>',
                 html,
-                flags=re.S,
+                flags=re.DOTALL,
             )
             html = html.replace(
                 'The <a href="/#builder">picker</a> gives you one ZIP with your plan inside. For a manual setup, get a program and a plan below.',
@@ -81,18 +88,20 @@ def recovery(public, downloads, config, pages, pack, sha, fmt):
             )
             html = html.replace(
                 "</body>",
-                '<script type="application/json" id="offline-data">' + inline + "</script></body>",
+                '<script type="application/json" id="offline-data">'
+                + inline
+                + "</script></body>",
             )
             html = (
                 html.replace("Save a recovery pack", "Browse the recovery pack")
-                .replace("Get the builder", "Save plan")
+                .replace("Get downloader", "Save plan")
                 .replace(
                     "Try <span data-trial>843 MB</span> first",
                     "Plan a <span data-trial>843 MB</span> trial",
                 )
             )
             html = html.replace(
-                "Download the small builder ZIP for your computer, then extract it onto your drive.",
+                "Download the ZIP for your computer and extract it onto your drive.",
                 "Save the plan and extract the correct builder ZIP from the release folder. Keep both together on the drive.",
             )
             html = html.replace(
@@ -120,16 +129,21 @@ def recovery(public, downloads, config, pages, pack, sha, fmt):
         assert "%%" not in html
         add("START.html" if name == "home" else name + ".html", html)
     pack(bundle, files)
-    kit = dict(
-        url="/recovery/core.zip",
-        sha256=sha(bundle),
-        version=config["release"]["version"],
-        add=config["release"]["binaries"] + [config["release"]["source"]],
-    )
+    kit = {
+        "url": "/recovery/core.zip",
+        "sha256": sha(bundle),
+        "version": config["release"]["version"],
+        "add": config["release"]["binaries"]
+        + config["release"]["compact"]
+        + [config["release"]["source"]],
+    }
     page = (
         pages["downloads"]
         .replace("%%KITCONFIG%%", json.dumps(kit, separators=(",", ":")))
-        .replace("%%KITBYTES%%", fmt(bundle.stat().st_size + sum(f["size"] for f in kit["add"])))
+        .replace(
+            "%%KITBYTES%%",
+            fmt(bundle.stat().st_size + sum(f["size"] for f in kit["add"])),
+        )
     )
     assert "%%" not in page
     (public / "downloads/index.html").write_text(page)

@@ -20,21 +20,50 @@
       "sha256": "eaa053acbec96a4ade3b84d89a1124826b869b5b8e4b0661e2ae0691e8cb9e4c",
       "size": 238,
       "source": 0,
-      "url": "https://huggingface.co/ggml-org/granite-docling-258M-GGUF/resolve/684c1800c5fbd614e29b4d1a82177e6c122af1f3/README.md"
+      "url": "https://huggingface.co/ggml-org/granite-docling-258M-GGUF/resolve/684c1800c5fbd614e29b4d1a82177e6c122af1f3/README.md",
+      "tags": [
+        "engine:llama.cpp",
+        "hardware:cpu"
+      ]
     },
     {
       "path": "ocr/granite-docling-258M-GGUF/granite-docling-258M-Q8_0.gguf",
       "sha256": "b687245c212b59da938e411e2d4485596cbaeed1ae52706582ac38ed6a970f76",
       "size": 177918144,
       "source": 0,
-      "url": "https://huggingface.co/ggml-org/granite-docling-258M-GGUF/resolve/684c1800c5fbd614e29b4d1a82177e6c122af1f3/granite-docling-258M-Q8_0.gguf"
+      "url": "https://huggingface.co/ggml-org/granite-docling-258M-GGUF/resolve/684c1800c5fbd614e29b4d1a82177e6c122af1f3/granite-docling-258M-Q8_0.gguf",
+      "tags": [
+        "engine:llama.cpp",
+        "hardware:cpu"
+      ]
     },
     {
       "path": "ocr/granite-docling-258M-GGUF/mmproj-granite-docling-258M-Q8_0.gguf",
       "sha256": "3d440e65a91e640dc0a53897ad7897700c39324802aaff2072232b6f21d0cadb",
       "size": 103769792,
       "source": 0,
-      "url": "https://huggingface.co/ggml-org/granite-docling-258M-GGUF/resolve/684c1800c5fbd614e29b4d1a82177e6c122af1f3/mmproj-granite-docling-258M-Q8_0.gguf"
+      "url": "https://huggingface.co/ggml-org/granite-docling-258M-GGUF/resolve/684c1800c5fbd614e29b4d1a82177e6c122af1f3/mmproj-granite-docling-258M-Q8_0.gguf",
+      "tags": [
+        "engine:llama.cpp",
+        "hardware:cpu"
+      ]
+    }
+  ],
+  "serving": [
+    {
+      "source": 0,
+      "engine": "llama.cpp",
+      "systems": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "hardware": "Allow 4 GB system or unified memory",
+      "status": "candidate",
+      "needs": [
+        "runners"
+      ],
+      "note": "Pair the main GGUF with its matching mmproj for media input. Confirm multimodal support in this build."
     }
   ]
 }

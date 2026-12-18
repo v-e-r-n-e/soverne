@@ -1,59 +1,109 @@
 {
-  "version": "1.0.0",
-  "catalog": "fb677db4dabdd6544b5265155a9453c805c3bb224a83711d6b931805ceed31f0",
+  "version": "1.1.0",
+  "catalog": "e6d100cd04f707a3fa227bf6de65434f726a08b2b6c39c38a91ed2664d3caeb5",
   "binaries": [
     {
       "id": "darwin-arm64",
       "label": "macOS · Apple silicon",
-      "url": "/releases/1.0.0/sovereign-darwin-arm64.zip",
-      "sha256": "8407a67062ce2989c3db45230dc90f424e781d73a0339bd4edcda15ae3b3e47d",
-      "size": 6388268,
-      "digest": "bc49b173396be18262a8ef91a5b8b8632b9609dabdd1cd375acfec3459bba36d"
+      "url": "/releases/1.1.0/sovereign-darwin-arm64.zip",
+      "sha256": "91445bbbed36ef520569caa8be277d821ab8e1072888cd6f0d0e8778148eb40c",
+      "size": 5265398,
+      "digest": "8e0ca8c019e75549d66cea66cbd0c3fffc9d201e2fabb65e512e1ccb3e72d5c2"
     },
     {
       "id": "darwin-amd64",
       "label": "macOS · Intel",
-      "url": "/releases/1.0.0/sovereign-darwin-amd64.zip",
-      "sha256": "1d05e3c290c584f2b5377229dfda5ef688580efb01f768f78989c42d3d9b7290",
-      "size": 6921025,
-      "digest": "23490b5d06a723af2ce2b47c4af4b689920d87ebbb64978f3052657235c76a8a"
+      "url": "/releases/1.1.0/sovereign-darwin-amd64.zip",
+      "sha256": "da207e85bc2400577b635c0c317253828bb0481772621b348adac5e9722eece7",
+      "size": 5697843,
+      "digest": "894389e623a9d0e887b21d0f141aa4ffa041010b9e6c0845a8e44256fb8595a0"
     },
     {
       "id": "windows-amd64",
       "label": "Windows · x64",
-      "url": "/releases/1.0.0/sovereign-windows-amd64.zip",
-      "sha256": "abb4295fc07fcd14411cb097e186fbdcda0d993b274278d1c58dea7245ab5c8d",
-      "size": 6973109,
-      "digest": "311364214f45c6ac86c33cc69beeda41f1795da564e9523678e18f87e8943a08"
+      "url": "/releases/1.1.0/sovereign-windows-amd64.zip",
+      "sha256": "a69b3ce86f5d677fe38f3c498a4a3430cc44a9a0edcda6f5014f77891325973d",
+      "size": 5737877,
+      "digest": "ea5665c7dad9dc997017484a558a7e56a1beb1669d14350545ec0ae23e4ceb69"
     },
     {
       "id": "windows-arm64",
       "label": "Windows · ARM64",
-      "url": "/releases/1.0.0/sovereign-windows-arm64.zip",
-      "sha256": "f32ddb9c58505516cad844d6cf9c0c8b1e4b2e77949c937943ac8ab951fe3e18",
-      "size": 6233995,
-      "digest": "d1b0a093c29bed1f5ff287d5d6742e7ce4ff2ba89f808eb6eb99e980562637de"
+      "url": "/releases/1.1.0/sovereign-windows-arm64.zip",
+      "sha256": "cee92d7a54350abbbe7a75ade88d3edcece2de3993f7e55225838642e583bc30",
+      "size": 5149468,
+      "digest": "12e1477a373dd03d6e7a69365bb924c9eecf1999c7bf9816c418b598a1280c9c"
     },
     {
       "id": "linux-amd64",
       "label": "Linux · x64",
-      "url": "/releases/1.0.0/sovereign-linux-amd64.zip",
-      "sha256": "885958227f01ae5fc0c950071063818467be812c40e2db2b0c4f95f432d69563",
-      "size": 6807197,
-      "digest": "3b1382e7c5d20e61ec098605afa902d1a8892e4a113d66c1a1a2dd6375156e40"
+      "url": "/releases/1.1.0/sovereign-linux-amd64.zip",
+      "sha256": "da505ddcf3eeefa7256a3c2b0a4440904393d7e6f16481d1a2539f8d78460e9c",
+      "size": 5607713,
+      "digest": "1bf4432135a0a459fe0751ef477141967b07936acc27dfd2bcc4ffe803eb411c"
     },
     {
       "id": "linux-arm64",
       "label": "Linux · ARM64",
-      "url": "/releases/1.0.0/sovereign-linux-arm64.zip",
-      "sha256": "ae6485cd3a81d68a4c4d76bff834f8d399a4f6ca6e068af83cca04cd2c1d3ca5",
-      "size": 6156331,
-      "digest": "e385bbd7db01057a5cd2ba650a4ab936b3f7ddf906fff869116216be9174fb1b"
+      "url": "/releases/1.1.0/sovereign-linux-arm64.zip",
+      "sha256": "340e7b90d83e929b1297e8bf9ae34d70da34acbec8113a5529238c9bb19c953b",
+      "size": 5082352,
+      "digest": "0ce80d6d4ace60cd27bbbfec5d4ed0cdf1938fc4fab2d2220ffa5dd741d8feba"
+    }
+  ],
+  "compact": [
+    {
+      "id": "darwin-arm64",
+      "label": "macOS · Apple silicon",
+      "url": "/releases/1.1.0/sovereign-compact-darwin-arm64.zip",
+      "sha256": "24ea876f9dc63c63cbf17ecabba1d57f4ad2cd8129b79a5f06e28a341f8e3dec",
+      "size": 2108904,
+      "digest": "06dbaf65db1a995893b83ca065364d8b1329273ea8b35eff6d89e68b2a77c10f"
+    },
+    {
+      "id": "darwin-amd64",
+      "label": "macOS · Intel",
+      "url": "/releases/1.1.0/sovereign-compact-darwin-amd64.zip",
+      "sha256": "55197aa194d5cb61f56e5eb530a86d2d5774aa6d92425c5b5b87196c45b78adf",
+      "size": 2223091,
+      "digest": "8b0a36277194239b9550fe04c84c32b9dcd80db2e456c818b1395f786a56ae83"
+    },
+    {
+      "id": "windows-amd64",
+      "label": "Windows · x64",
+      "url": "/releases/1.1.0/sovereign-compact-windows-amd64.zip",
+      "sha256": "2e36a4b42f5b1ddd17ecb35e1c5960f1d98e0ee1fcacd793c250925608bfb94d",
+      "size": 2302474,
+      "digest": "b67ee4c7377c64cdd216b1a779e57653c4d2480c71013650cdca2fe6a88407e4"
+    },
+    {
+      "id": "windows-arm64",
+      "label": "Windows · ARM64",
+      "url": "/releases/1.1.0/sovereign-compact-windows-arm64.zip",
+      "sha256": "34ed92ee3d6a19abda4399ea058305a94d80539a4673e7035387f82b6cf70adc",
+      "size": 2131786,
+      "digest": "2f1b889b19e4b0de70700d49cde1f689854e17205e96ef7817128b85239f0b22"
+    },
+    {
+      "id": "linux-amd64",
+      "label": "Linux · x64",
+      "url": "/releases/1.1.0/sovereign-compact-linux-amd64.zip",
+      "sha256": "3ca4e7cec76ad429e61b0c4a7e98b415feedc23eabddf909a9eda83a3d89ffec",
+      "size": 2230339,
+      "digest": "b730e82efb862de1302f06415c441ded51f03fc1cd58c546a2120170d7155289"
+    },
+    {
+      "id": "linux-arm64",
+      "label": "Linux · ARM64",
+      "url": "/releases/1.1.0/sovereign-compact-linux-arm64.zip",
+      "sha256": "8db2397100febb544069ac80a0c4a69106d63f4d13f2e0ed62d9adf53811ad35",
+      "size": 2079755,
+      "digest": "4e342d56afc1bd886266ff1c733c32056ada988eef98a4c61717830dec368fb4"
     }
   ],
   "source": {
-    "url": "/releases/1.0.0/sovereign-source-1.0.0.zip",
-    "sha256": "e6476bf66a8771f30e44224bb9ded5c13047696af53104191a50b8ff52aeb7aa",
-    "size": 4505950
+    "url": "/releases/1.1.0/sovereign-source-1.1.0.zip",
+    "sha256": "c48b7cce770174f4eca045aae8ccf6cb1609be2125c37522734d11313f905329",
+    "size": 4710172
   }
 }

@@ -32,8 +32,14 @@ pre{user-select:all}input{width:100%;min-width:0}button{cursor:pointer;color:var
 <h1>Your offline library</h1>
 <p><strong>{{.Used}} &nbsp;·&nbsp; {{.Count}} files selected</strong></p>
 <p>This page works without an internet connection. It lists your plan, including files still in progress. Keep it in the Library folder. Run <code>verify</code> to confirm what’s on disk.</p>
-<p><a href="#shelf">Browse collections</a> &nbsp; · &nbsp; <a href="{{.Table}}" download>File list (CSV)</a> &nbsp; · &nbsp; <a href="{{.SumFile}}" download>SHA-256 list</a></p>
+<p><a href="#shelf">Browse collections</a> &nbsp; · &nbsp; <a href="{{.Plan}}" download>Saved plan</a> &nbsp; · &nbsp; <a href="{{.Table}}" download>File list (CSV)</a> &nbsp; · &nbsp; <a href="{{.SumFile}}" download>SHA-256 list</a></p>
 <h2>First steps</h2>
+<details><summary>Back up or restore this selection</summary>
+<p>Keep the matching program with this drive. From the directory containing Library, check the saved plan and use an existing, separate drive folder. These commands never contact a publisher.</p>
+<pre>./sovereign status --plan "Library/{{.Plan}}"
+./sovereign backup --plan "Library/{{.Plan}}" --to "/backup"
+./sovereign restore --plan "/backup/Library/{{.Plan}}" --from "/backup" --dir "/recovered"</pre>
+<p>Rerun the same command after an interruption. Copies include selected files, plan, checksums and guides. Back up personal files, the executable and any installed environments separately. A second folder on this disk cannot protect against a failed drive.</p></details>
 <p>Start in the folder containing the Sovereign program and plan. On macOS and Linux the command is <code>./sovereign</code>. On Windows use <code>.\sovereign.exe</code> in PowerShell. If you chose a separate location, add <code>--dir "your folder"</code> after the command name.</p>
 <details open><summary>Check a download or resume it</summary>
 <p>The verification command rereads all selected files. On large disks this can take days. Leave your drive attached and prevent sleep.</p>
@@ -42,6 +48,7 @@ pre{user-select:all}input{width:100%;min-width:0}button{cursor:pointer;color:var
 <pre>./sovereign fetch</pre>
 <p>Sovereign checks file integrity. Before running any downloaded software, check its publisher and any available signatures. Never enable remote model code by default. Install and test necessary drivers, libraries and packages while you have a connection.</p>
 </details>
+<details id="serving"><summary>Choose a server and prepare its software</summary>{{.Environments}}{{.Serving}}</details>
 <details data-for="runners first"><summary>Ask a local model</summary>
 <p>Extract the matching llama.cpp archive from <code>Library/runners/llama.cpp</code> to a folder on your computer. Use a native disk that supports symbolic links. Leave the libraries beside the programs. Choose the CPU version first. Open a terminal in the extracted folder containing llama-server.</p>
 <p>Replace the quoted path with the absolute location of the GGUF file. Use <code>.\llama-server.exe</code> on Windows.</p>
@@ -55,7 +62,7 @@ pre{user-select:all}input{width:100%;min-width:0}button{cursor:pointer;color:var
 <p>Visit <a href="http://127.0.0.1:8181/">127.0.0.1:8181</a> locally. Keep both local servers bound to this computer. Press Ctrl+C to stop.</p>
 </details>
 <details data-for="paper-sample paper-index paper-pdf paper-text"><summary>Find papers and export individual files</summary>
-<p>Search local titles or add <code>--abstract</code> to include abstracts. The reader uses the full index if present and otherwise searches the sample. Use an arXiv ID without a version. The following text example is in the sample.</p>
+<p>Use the full Sovereign program in the recovery pack for these commands. Search local titles or add <code>--abstract</code> to include abstracts. The reader uses the full index if present and otherwise searches the sample. Use an arXiv ID without a version. The following text example is in the sample.</p>
 <pre>./sovereign papers "multiprojective space"
 ./sovereign papers --abstract --limit 5 "solar cells"
 ./sovereign text 0707.3139</pre>
@@ -83,7 +90,7 @@ LIMIT 3;</pre>
 <p>Sources and rights are listed in the CSV. Publisher links in that file need a connection. The collections retain their own terms. This catalog grants no additional rights.</p>
 <script>
 'use strict';
-const groups={{.Groups}};
+const groups={{.Groups}}, systems={{.Systems}};
 const $=id=>document.getElementById(id);
 const sections={models:'Local AI',tools:'Software',reference:'Reference',papers:'Papers',learning:'Training and tests',weights:'Original weights'};
 const el=(tag,txt,cl)=>{const e=document.createElement(tag);if(txt)e.textContent=txt;if(cl)e.className=cl;return e};
@@ -97,12 +104,18 @@ function display(){
  groups.forEach(g=>{
   if($('sections').value&&$('sections').value!==g.section)return;
   const matches=[g.id,g.title,g.note].join(' ').toLowerCase().includes(q);
-  const files=matches?g.files:g.files.filter(f=>(f.path+' '+(f.name||'')).toLowerCase().includes(q));
+  const files=matches?g.files:g.files.filter(f=>(f.path+' '+(f.name||'')+' '+(f.tags||[]).join(' ')+' '+(f.locks||[]).join(' ')).toLowerCase().includes(q));
   if(!files.length)return;
   n++;count+=files.length;
   const d=el('details'),s=el('summary',g.title);
   s.append(el('span',bytes(g.bytes)+' · '+files.length+' files','tag'));
   d.append(s,el('p',g.note),el('p',g.use));
+  for(const m of g.serving||[]){
+   if(!g.files.some(f=>f.source===m.source))continue;
+   const unsupported=!m.systems.some(os=>systems.includes(os));
+   const missing=m.needs.filter(id=>!groups.some(x=>x.id===id));
+   d.append(el('p',g.sources[m.source].name+' · '+m.engine+' · '+m.hardware+' · '+(m.status==='archive'||unsupported?'Preservation only for this plan':m.status==='trial'&&systems.includes('linux')?'Linux x64 CPU trial':'Unverified on your machine')+'. '+m.note+(missing.length&&!unsupported?' Missing from this plan — '+missing.join(', ')+'.':'')));
+  }
   let show=0;
   const more=el('button','Show more files');
   function load(){
@@ -110,7 +123,7 @@ function display(){
     for(const f of files.slice(show,show+60)){
       const record=el('div','','file'),a=el('a',f.path);
       a.href=f.path.split('/').map(encodeURIComponent).join('/');a.setAttribute('download','');
-      record.append(a,el('small',bytes(f.size)+' · '+g.sources[f.source].rights),el('br'),el('code',f.sha256));
+      record.append(a,el('small',bytes(f.size)+' · '+g.sources[f.source].rights),el('br'),el('small',f.tags.join(' · ')),el('br'),el('code',f.sha256));
       d.append(record);show++
     }
     if(show<files.length)d.append(more)
@@ -124,4 +137,3 @@ $('filter').oninput=$('sections').onchange=display;display();
 </script>
 </body>
 </html>
-

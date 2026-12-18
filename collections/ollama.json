@@ -1,0 +1,186 @@
+{
+  "id": "ollama",
+  "title": "Ollama",
+  "section": "tools",
+  "tier": 1,
+  "trial": false,
+  "note": "Command-line and server archives for macOS, Windows and Linux, with optional Linux and Windows backends.",
+  "use": "Extract the main package first. Use a Modelfile with FROM and a local GGUF path. A remote model name can trigger a network pull.",
+  "sources": [
+    {
+      "name": "Ollama",
+      "rights": "MIT and bundled component terms",
+      "version": "v0.40.23",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23"
+    }
+  ],
+  "files": [
+    {
+      "path": "ollama/ollama-darwin.tgz",
+      "source": 0,
+      "size": 194371600,
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.23/ollama-darwin.tgz",
+      "sha256": "db9a87f4340ab65a2231d728f15a44cb63532c6882994dc3bdb16469e53093ed",
+      "tags": [
+        "hardware:metal"
+      ],
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "universal"
+      ]
+    },
+    {
+      "path": "ollama/ollama-linux-amd64-mlx.tar.zst",
+      "source": 0,
+      "size": 1122404095,
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.23/ollama-linux-amd64-mlx.tar.zst",
+      "sha256": "3cb673738f542fcae5195f14a39b41b6f1e59b5c91b68dc51560171e65c4ce88",
+      "tags": [
+        "hardware:cuda"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "ollama/ollama-linux-amd64-rocm.tar.zst",
+      "source": 0,
+      "size": 1082239936,
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.23/ollama-linux-amd64-rocm.tar.zst",
+      "sha256": "dec862334f63c3f9fd9b72b836927a7f18958440a2dbe99ac49d599d0ce2ee7e",
+      "tags": [
+        "hardware:rocm"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "ollama/ollama-linux-amd64.tar.zst",
+      "source": 0,
+      "size": 1761554062,
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.23/ollama-linux-amd64.tar.zst",
+      "sha256": "fbf188459b018a528cfac8b6b0c084bf090999a4d68e7508d74cc714b30b5963",
+      "tags": [
+        "hardware:cpu",
+        "hardware:cuda"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "ollama/ollama-linux-arm64-jetpack6.tar.zst",
+      "source": 0,
+      "size": 293343468,
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.23/ollama-linux-arm64-jetpack6.tar.zst",
+      "sha256": "2a007324958b7bb8acc27c4a8f851c11d59cd4e17ac6339cad93c5126ac8f3e0",
+      "tags": [
+        "hardware:cuda"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "ollama/ollama-linux-arm64.tar.zst",
+      "source": 0,
+      "size": 1825956403,
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.23/ollama-linux-arm64.tar.zst",
+      "sha256": "8e390d3bc05f75e48eedc23f26d169de84f820c121c05e63f33ce34e296502a9",
+      "tags": [
+        "hardware:cpu",
+        "hardware:cuda"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "ollama/ollama-windows-amd64-mlx.zip",
+      "source": 0,
+      "size": 927087590,
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.23/ollama-windows-amd64-mlx.zip",
+      "sha256": "1df4f5dfbeb765be746ad793327645aed1f82e4319187c5f6978ccbabf90e327",
+      "tags": [
+        "hardware:cuda"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "ollama/ollama-windows-amd64-rocm.zip",
+      "source": 0,
+      "size": 325031527,
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.23/ollama-windows-amd64-rocm.zip",
+      "sha256": "a989baadcb06ce26efa64e4bf3bcde18ea9c4c73148521db851d894ba4b51e0e",
+      "tags": [
+        "hardware:rocm"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "ollama/ollama-windows-amd64.zip",
+      "source": 0,
+      "size": 1819531063,
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.23/ollama-windows-amd64.zip",
+      "sha256": "c43626a8ce01eb4c7b87cc2feca472871ce4acf040c8a3ddccde176e02af8358",
+      "tags": [
+        "hardware:cpu",
+        "hardware:cuda"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "ollama/ollama-windows-arm64.zip",
+      "source": 0,
+      "size": 475326605,
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.23/ollama-windows-arm64.zip",
+      "sha256": "274c63f91e61f598dd20fd5f406e2e7ffccc02359315f4148b95fa736f57effd",
+      "tags": [
+        "hardware:cpu",
+        "hardware:cuda"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    }
+  ],
+  "tags": [
+    "engine:ollama"
+  ]
+}

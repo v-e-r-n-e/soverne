@@ -1,3 +1,5 @@
+//go:build !compact
+
 package main
 
 import (
@@ -27,7 +29,7 @@ func TestSizes(t *testing.T) {
 	for k, v := range map[string]struct {
 		bytes int64
 		count int
-	}{"trial": {842693403, 17}, "large": {910073493566, 387}, "extra-large": {7513154076004, 5938}, "ultra": {22302594701045, 8736}} {
+	}{"trial": {842693403, 17}, "large": {914549400216, 1977}, "extra-large": {7654335167051, 7559}, "ultra": {23487042670715, 10669}} {
 		s, e := c.selectGroups(k, nil)
 		check(t, e)
 		if s.Bytes != v.bytes || len(s.Files) != v.count {
@@ -40,14 +42,14 @@ func TestPlanIsOnlyAnAllowList(t *testing.T) {
 	name := filepath.Join(t.TempDir(), "plan")
 	put := func(s string) { check(t, os.WriteFile(name, []byte(s), 0600)) }
 	for _, arr := range [][]string{nil, {"first", "first"}, {"../../bad"}, {"missing"}, {""}} {
-		b, e := json.Marshal(Plan{1, c.Hash, arr})
+		b, e := json.Marshal(Plan{1, c.Hash, arr, nil})
 		check(t, e)
 		put(string(b))
 		if _, e = c.readPlan(name); e == nil {
 			t.Errorf("accepted %q", arr)
 		}
 	}
-	b, e := json.Marshal(Plan{1, c.Hash, []string{"first", "readers"}})
+	b, e := json.Marshal(Plan{1, c.Hash, []string{"first", "readers"}, nil})
 	check(t, e)
 	for _, bad := range []string{string(b) + "true", strings.Replace(string(b), c.Hash, "fake", 1), strings.Replace(string(b), "{", `{"url":"https://example.org/",`, 1)} {
 		put(bad)

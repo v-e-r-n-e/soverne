@@ -1,0 +1,44 @@
+{
+  "id": "dwarfstar",
+  "title": "DwarfStar · ds4",
+  "section": "tools",
+  "tier": 1,
+  "trial": false,
+  "note": "The exact source tree and build instructions for Metal, NVIDIA CUDA and AMD Strix Halo.",
+  "use": "Build with make on a Mac, make cuda-generic or make cuda-spark on NVIDIA, or make strix-halo on a compatible ROCm system. Keep the source tree. Select a DwarfStar GGUF and use its local path.",
+  "sources": [
+    {
+      "name": "antirez/ds4",
+      "rights": "MIT and included terms",
+      "version": "f9d70f7b2b962523c4d93624d1ff1651153031df",
+      "url": "https://github.com/antirez/ds4/tree/f9d70f7b2b962523c4d93624d1ff1651153031df"
+    }
+  ],
+  "files": [
+    {
+      "path": "dwarfstar/ds4-f9d70f7b2b.tar.gz",
+      "source": 0,
+      "url": "https://codeload.github.com/antirez/ds4/tar.gz/f9d70f7b2b962523c4d93624d1ff1651153031df",
+      "size": 16546694,
+      "sha256": "3fd6caa435f70901b891b5b25504b93600fb51150ccaec13676319e081b7f545",
+      "tags": [
+        "engine:ds4"
+      ]
+    }
+  ],
+  "tags": [
+    "engine:dwarfstar",
+    "hardware:metal",
+    "hardware:cuda",
+    "hardware:rocm"
+  ],
+  "systems": [
+    "linux",
+    "macos"
+  ],
+  "arches": [
+    "x64",
+    "arm64"
+  ],
+  "keywords": "antirez ds4 server SSD Qwen4 DeepSeek"
+}

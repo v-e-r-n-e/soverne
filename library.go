@@ -80,8 +80,12 @@ func safeDirs(r *os.Root, p string, create bool) error {
 	}
 	return nil
 }
+func allocated(n, unit int64) int64 {
+	return (n + unit - 1) / unit * unit
+}
+
 func preflight(dir string, sel Selection) (int64, int64, error) {
-	free, err := freeBytes(dir)
+	free, unit, err := spaceInfo(dir)
 	if err != nil {
 		return 0, 0, err
 	}
@@ -92,15 +96,18 @@ func preflight(dir string, sel Selection) (int64, int64, error) {
 			}
 		}
 	}
+	var need int64
+	for _, f := range sel.Files {
+		need += allocated(f.Size, unit)
+	}
 	r, err := archiveRoot(dir, false)
 	if errors.Is(err, fs.ErrNotExist) {
-		return sel.Bytes, free, nil
+		return need, free, nil
 	}
 	if err != nil {
 		return 0, 0, err
 	}
 	defer r.Close()
-	need := sel.Bytes
 	seen := map[string]bool{}
 	for _, f := range sel.Files {
 		parent := filepath.Dir(f.Path)
@@ -118,7 +125,7 @@ func preflight(dir string, sel Selection) (int64, int64, error) {
 			if st.Size() != f.Size {
 				return 0, 0, fmt.Errorf("%s has a different size. Move it aside first", f.Path)
 			}
-			need -= st.Size()
+			need -= allocated(st.Size(), unit)
 			continue
 		}
 		st, err = inspect(r, f.Path+".part")
@@ -129,7 +136,7 @@ func preflight(dir string, sel Selection) (int64, int64, error) {
 			if st.Size() > f.Size {
 				return 0, 0, fmt.Errorf("oversized partial file for %s. Move it aside first", f.Path)
 			}
-			need -= st.Size()
+			need -= allocated(st.Size(), unit)
 		}
 	}
 	return need, free, nil
@@ -227,7 +234,15 @@ type stamp struct {
 	Hash     string `json:"sha256"`
 	Size     int64  `json:"size"`
 	Modified int64  `json:"mtime"`
+	Checksum string `json:"record,omitempty"`
 }
+
+func (s stamp) checksum() string {
+	s.Checksum = ""
+	line, _ := json.Marshal(s)
+	return hexsum(line)
+}
+
 type journal struct {
 	mu      sync.Mutex
 	records map[string]stamp
@@ -254,16 +269,37 @@ func openJournal(r *os.Root) (*journal, error) {
 		return nil, err
 	}
 	j := &journal{records: make(map[string]stamp), out: f}
-	scanner := bufio.NewScanner(f)
-	for scanner.Scan() {
+	// A torn record must neither count as verified nor swallow the next append.
+	// Old records without a checksum are safe to miss and recheck on disk.
+	reader := bufio.NewReader(f)
+	for {
+		line, err := reader.ReadSlice('\n')
+		if err == bufio.ErrBufferFull {
+			// Drain an oversized line without allocating an unbounded buffer.
+			for err == bufio.ErrBufferFull {
+				line, err = reader.ReadSlice('\n')
+			}
+			if err == nil {
+				continue
+			}
+		}
+		if err == io.EOF {
+			if len(line) > 0 {
+				if _, err := f.WriteString("\n"); err != nil {
+					f.Close()
+					return nil, err
+				}
+			}
+			break
+		}
+		if err != nil {
+			f.Close()
+			return nil, err
+		}
 		var s stamp
-		if json.Unmarshal(scanner.Bytes(), &s) == nil {
+		if json.Unmarshal(line, &s) == nil && s.Checksum == s.checksum() {
 			j.records[s.Path] = s
 		}
-	}
-	if err = scanner.Err(); err != nil {
-		f.Close()
-		return nil, err
 	}
 	return j, nil
 }
@@ -278,7 +314,8 @@ func (j *journal) mark(r *os.Root, f File, cached bool) error {
 	if info == nil || info.Size() != f.Size {
 		return fmt.Errorf("file changed after transfer")
 	}
-	entry := stamp{f.Path, f.SHA, f.Size, info.ModTime().UnixNano()}
+	entry := stamp{Path: f.Path, Hash: f.SHA, Size: f.Size, Modified: info.ModTime().UnixNano()}
+	entry.Checksum = entry.checksum()
 	j.mu.Lock()
 	defer j.mu.Unlock()
 	if err = json.NewEncoder(j.out).Encode(entry); err != nil {
@@ -313,7 +350,7 @@ func (p *progress) report(ctx context.Context, sel Selection) {
 		}
 	}
 }
-func fetch(ctx context.Context, c *Catalog, dir string, sel Selection, workers int) error {
+func fetch(ctx context.Context, c *Catalog, dir string, sel Selection, workers int, backup string) error {
 	r, err := archiveRoot(dir, true)
 	if err != nil {
 		return err
@@ -344,6 +381,13 @@ func fetch(ctx context.Context, c *Catalog, dir string, sel Selection, workers i
 		return err
 	}
 	fmt.Printf("\nOffline guide   %s\n\n", filepath.Join(dir, "Library", where))
+	var extra *backupJob
+	if backup != "" {
+		extra, err = beginBackup(ctx, c, r, backup, sel)
+		if err != nil {
+			return err
+		}
+	}
 	p := new(progress)
 	workerCtx, stop := context.WithCancel(ctx)
 	defer stop()
@@ -375,6 +419,9 @@ func fetch(ctx context.Context, c *Catalog, dir string, sel Selection, workers i
 					}
 					continue
 				}
+				if extra != nil {
+					extra.jobs <- f
+				}
 				if cached {
 					p.skipped.Add(1)
 				}
@@ -396,12 +443,19 @@ send:
 	}
 	close(q)
 	wg.Wait()
+	var copyError error
+	if extra != nil {
+		copyError = extra.finish()
+	}
 	fmt.Printf("\n%d of %d ready. %d reused from the verification log. %s received.\n", p.completed.Load(), len(sel.Files), p.skipped.Load(), human(p.network.Load()))
 	if ctx.Err() != nil {
 		return errors.New("paused. Run the same command again to resume")
 	}
 	if p.failed.Load() > 0 || p.completed.Load() != int64(len(sel.Files)) {
-		return fmt.Errorf("%d failures. Check the messages above and rerun fetch to resume", p.failed.Load())
+		return errors.Join(fmt.Errorf("%d failures. Check the messages above and rerun fetch to resume", p.failed.Load()), copyError)
+	}
+	if copyError != nil {
+		return fmt.Errorf("primary library is complete. Rerun backup --to with the same folder to continue the second copy: %w", copyError)
 	}
 	fmt.Printf("Ready. Open Library/%s and run verify to reread the files from disk.\n", where)
 	return nil

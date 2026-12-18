@@ -1,6 +1,8 @@
 # Build outputs and downloaded libraries
 /sovereign
 /sovereign.exe
+/sovereign-compact
+/sovereign-compact.exe
 /sovereign-plan.json
 /Library/
 /vendor/
@@ -12,6 +14,8 @@
 /browser-test-*/
 /recovery-test-*/
 *.part
+*.part.sov
+*.part.rejected-*
 *.zip
 # Local configuration and editor files
 .env

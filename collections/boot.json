@@ -26,14 +26,26 @@
       "sha256": "971a58f2dc7468bbefda667074d18703f7437e92ac375e5f2047d2fbed1c41a0",
       "size": 3964551168,
       "source": 1,
-      "url": "https://cdimage.debian.org/debian-cd/13.8.0/amd64/iso-dvd/debian-13.8.0-amd64-DVD-1.iso"
+      "url": "https://cdimage.debian.org/debian-cd/13.8.0/amd64/iso-dvd/debian-13.8.0-amd64-DVD-1.iso",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
     },
     {
       "path": "boot/debian-live-13.8.0-amd64-xfce.iso",
       "sha256": "99e40aa5a1602454f28042a1199852e90c283182f29ba3736cb4f3f0fe174dae",
       "size": 3847454720,
       "source": 0,
-      "url": "https://cdimage.debian.org/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-xfce.iso"
+      "url": "https://cdimage.debian.org/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-xfce.iso",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
     }
   ]
 }

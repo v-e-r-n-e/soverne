@@ -319,5 +319,8 @@
       "source": 1,
       "url": "https://lb.download.kiwix.org/zim/zimit/www.mankier.com_en_all_2026-10.zim"
     }
+  ],
+  "tags": [
+    "engine:kiwix"
   ]
 }

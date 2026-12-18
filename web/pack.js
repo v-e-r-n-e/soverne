@@ -31,7 +31,7 @@ window.SovereignPack=(()=>{
    if(pos+cdSize!==end||current>64||current<1||head.getUint32(pos,true)!==0x02014b50)throw new Error("Invalid ZIP directory");
    const data=[bytes.subarray(0,pos)],directory=[bytes.subarray(pos,end)];
    let offset=pos,length=cdSize;
-   if(files.length<1||files.length>8)throw new Error('Unexpected number of additions');
+   if(files.length<1||files.length>16)throw new Error('Unexpected number of additions');
    for(const file of files){
     if(!/^(sovereign-plan\.json|release\/sovereign-[a-z0-9.-]+\.zip)$/.test(file.name))throw new Error('Invalid file name');
     const name=encode(file.name),payload=file.bytes,crc=crc32(payload);
@@ -39,7 +39,7 @@ window.SovereignPack=(()=>{
    const local=new Uint8Array(30+name.length),central=new Uint8Array(46+name.length);
    const h=new DataView(local.buffer),c=new DataView(central.buffer);
    h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);
-   h.setUint16(12,((2026-1980)<<9)|(12<<5)|17,true);
+   h.setUint16(12,((2026-1980)<<9)|(12<<5)|18,true);
    h.setUint32(14,crc,true);h.setUint32(18,payload.length,true);h.setUint32(22,payload.length,true);h.setUint16(26,name.length,true);
    local.set(name,30);
    c.setUint32(0,0x02014b50,true);c.setUint16(4,0x0314,true);
@@ -67,4 +67,3 @@ window.SovereignPack=(()=>{
  }
  return Object.freeze({fetchChecked,build,appendFiles,digest,save});
 })();
-

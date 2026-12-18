@@ -412,5 +412,8 @@
       "source": 0,
       "url": "https://lb.download.kiwix.org/zim/stack_exchange/travel.stackexchange.com_en_all_2026-10.zim"
     }
+  ],
+  "tags": [
+    "engine:kiwix"
   ]
 }

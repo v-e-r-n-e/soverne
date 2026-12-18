@@ -20,28 +20,61 @@
       "sha256": "68884946cd5043f191733b0acf7714dc6a1aeb055ee911ec4c487515178b69a2",
       "size": 6945,
       "source": 0,
-      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/README.md"
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/README.md",
+      "tags": [
+        "engine:llama.cpp",
+        "hardware:cpu"
+      ]
     },
     {
       "path": "qwen27/Qwen3.8-27B-GGUF/config.json",
       "sha256": "45d9009888b40b71af58ac82f7151393c113b4eabb870ca3c3bbd237667d18cc",
       "size": 3760,
       "source": 0,
-      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/config.json"
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/config.json",
+      "tags": [
+        "engine:llama.cpp",
+        "hardware:cpu"
+      ]
     },
     {
       "path": "qwen27/Qwen3.8-27B-GGUF/Qwen3.8-27B-UD-Q4_K_M.gguf",
       "sha256": "1bce504dfecd84153666928a41d8a66706f0158d3a317bc5196b72819d7dc529",
       "size": 16564259744,
       "source": 0,
-      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/Qwen3.8-27B-UD-Q4_K_M.gguf"
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/Qwen3.8-27B-UD-Q4_K_M.gguf",
+      "tags": [
+        "engine:llama.cpp",
+        "hardware:cpu"
+      ]
     },
     {
       "path": "qwen27/Qwen3.8-27B-GGUF/mmproj-F16.gguf",
       "sha256": "cbb841a9ee0636b2ec172f5bb8df2ea8dfeb01e90fe7c6126581d662a0b4e43e",
       "size": 927607488,
       "source": 0,
-      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/mmproj-F16.gguf"
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/mmproj-F16.gguf",
+      "tags": [
+        "engine:llama.cpp",
+        "hardware:cpu"
+      ]
+    }
+  ],
+  "serving": [
+    {
+      "source": 0,
+      "engine": "llama.cpp",
+      "systems": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "hardware": "Allow 32 GB system or unified memory",
+      "status": "candidate",
+      "needs": [
+        "runners"
+      ],
+      "note": "Point llama-server at the GGUF and start with 2,048 tokens. Check the model card for its chat template."
     }
   ]
 }

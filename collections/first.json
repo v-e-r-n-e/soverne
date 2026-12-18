@@ -20,28 +20,61 @@
       "sha256": "5de36594c10839788a8c589443a8ef9d8b8d17c65a1b5807206ae037fc36c6bd",
       "size": 11544,
       "source": 0,
-      "url": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/resolve/23749fefcc72300e3a2ad315e1317431b06b590a/LICENSE"
+      "url": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/resolve/23749fefcc72300e3a2ad315e1317431b06b590a/LICENSE",
+      "tags": [
+        "engine:llama.cpp",
+        "hardware:cpu"
+      ]
     },
     {
       "path": "first/Qwen3-0.6B-GGUF/README.md",
       "sha256": "44adabae2153c3a7bb741b86fbffd48736bc95118831935fdfc4d3cc1854f2f5",
       "size": 6236,
       "source": 0,
-      "url": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/resolve/23749fefcc72300e3a2ad315e1317431b06b590a/README.md"
+      "url": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/resolve/23749fefcc72300e3a2ad315e1317431b06b590a/README.md",
+      "tags": [
+        "engine:llama.cpp",
+        "hardware:cpu"
+      ]
     },
     {
       "path": "first/Qwen3-0.6B-GGUF/params",
       "sha256": "52610851456960402dc4ce4966dbea0eb83bb1d72c3eeeaefaafe09b4690ad9c",
       "size": 270,
       "source": 0,
-      "url": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/resolve/23749fefcc72300e3a2ad315e1317431b06b590a/params"
+      "url": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/resolve/23749fefcc72300e3a2ad315e1317431b06b590a/params",
+      "tags": [
+        "engine:llama.cpp",
+        "hardware:cpu"
+      ]
     },
     {
       "path": "first/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q8_0.gguf",
       "sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
       "size": 639446688,
       "source": 0,
-      "url": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/resolve/23749fefcc72300e3a2ad315e1317431b06b590a/Qwen3-0.6B-Q8_0.gguf"
+      "url": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/resolve/23749fefcc72300e3a2ad315e1317431b06b590a/Qwen3-0.6B-Q8_0.gguf",
+      "tags": [
+        "engine:llama.cpp",
+        "hardware:cpu"
+      ]
+    }
+  ],
+  "serving": [
+    {
+      "source": 0,
+      "engine": "llama.cpp",
+      "systems": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "hardware": "Allow 4 GB system or unified memory",
+      "status": "trial",
+      "needs": [
+        "runners"
+      ],
+      "note": "Q8_0 with 2,048 tokens and GPU layers disabled was tried on Linux x64. Other targets are untested."
     }
   ]
 }

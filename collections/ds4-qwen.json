@@ -1,0 +1,72 @@
+{
+  "id": "ds4-qwen",
+  "title": "Qwen4 · 35B A3B for DwarfStar",
+  "section": "models",
+  "tier": 1,
+  "trial": false,
+  "note": "Q4_K routed experts, BF16 vision and a disk-backed n-gram table.",
+  "use": "Build the pinned ds4 source and point ds4-server at this exact main GGUF. Check docs/MODELS.md before choosing the context, streaming or multi-GPU settings.",
+  "sources": [
+    {
+      "name": "antirez/qwen4-35b-a3b-gguf",
+      "rights": "apache-2.0",
+      "version": "c62113c65a1619373b5da0e950ad2231e1f8192d",
+      "url": "https://huggingface.co/antirez/qwen4-35b-a3b-gguf/tree/c62113c65a1619373b5da0e950ad2231e1f8192d"
+    }
+  ],
+  "files": [
+    {
+      "path": "ds4-qwen/LICENSE",
+      "url": "https://huggingface.co/antirez/qwen4-35b-a3b-gguf/resolve/c62113c65a1619373b5da0e950ad2231e1f8192d/LICENSE",
+      "size": 11544,
+      "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+      "source": 0
+    },
+    {
+      "path": "ds4-qwen/Qwen4-35B-A3B-Q4_K-Routed-BF16.gguf",
+      "url": "https://huggingface.co/antirez/qwen4-35b-a3b-gguf/resolve/c62113c65a1619373b5da0e950ad2231e1f8192d/Qwen4-35B-A3B-Q4_K-Routed-BF16.gguf",
+      "size": 66253568128,
+      "sha256": "9f4ec1d7a5d00d838ff14ba914076367dd5fa9e58bcb502d0b958de1673ba956",
+      "source": 0
+    },
+    {
+      "path": "ds4-qwen/README.md",
+      "url": "https://huggingface.co/antirez/qwen4-35b-a3b-gguf/resolve/c62113c65a1619373b5da0e950ad2231e1f8192d/README.md",
+      "size": 2448,
+      "sha256": "87128c1bbd3401f9080d22ed631f4c82b071a1e3371827eaae5f2c1f5f3be111",
+      "source": 0
+    }
+  ],
+  "tags": [
+    "engine:dwarfstar",
+    "hardware:metal",
+    "hardware:cuda",
+    "hardware:rocm"
+  ],
+  "systems": [
+    "linux",
+    "macos"
+  ],
+  "arches": [
+    "arm64",
+    "x64"
+  ],
+  "keywords": "ds4 antirez GGUF",
+  "serving": [
+    {
+      "source": 0,
+      "engine": "DwarfStar",
+      "systems": [
+        "linux",
+        "macos"
+      ],
+      "hardware": "Apple silicon, CUDA or Strix Halo · plan 32–48 GB plus SSD",
+      "status": "documented",
+      "needs": [
+        "dwarfstar",
+        "compile"
+      ],
+      "note": "Allow for 23.56 GiB of main weights and context buffers. Keep the 38.15 GiB n-gram table on SSD. Build ds4 for the target first."
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "id": "desktop",
+  "title": "Desktop and distributed inference",
+  "section": "tools",
+  "tier": 2,
+  "trial": false,
+  "note": "Additional packages for Jan, Lemonade and exo. Some backends require preparation on the target machine.",
+  "use": "Use a local model folder and prepare optional engine downloads, permissions and network settings in advance. An installer alone cannot guarantee an offline first launch.",
+  "sources": [
+    {
+      "name": "Lemonade",
+      "rights": "Apache-2.0 and bundled component terms",
+      "version": "v2026.51.5",
+      "url": "https://github.com/lemonade-sdk/lemonade/releases/tag/v2026.51.5"
+    },
+    {
+      "name": "Jan",
+      "rights": "Jan upstream license and bundled component terms",
+      "version": "v0.8.8",
+      "url": "https://github.com/janhq/jan/releases/tag/v0.8.8"
+    },
+    {
+      "name": "exo",
+      "rights": "Apache-2.0 and bundled component terms",
+      "version": "v1.0.71",
+      "url": "https://github.com/exo-explore/exo/releases/tag/v1.0.71"
+    }
+  ],
+  "files": [
+    {
+      "path": "desktop/lemonade-embeddable-2026.51.5-macos-arm64.tar.gz",
+      "source": 0,
+      "size": 12009440,
+      "url": "https://github.com/lemonade-sdk/lemonade/releases/download/v2026.51.5/lemonade-embeddable-2026.51.5-macos-arm64.tar.gz",
+      "sha256": "b4154c1c59279524b090e62abf42d0e24f71ebc1c8c6c1368369daf2e02826ec",
+      "tags": [
+        "engine:lemonade"
+      ],
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "desktop/lemonade-embeddable-2026.51.5-ubuntu-arm64.tar.gz",
+      "source": 0,
+      "size": 8779366,
+      "url": "https://github.com/lemonade-sdk/lemonade/releases/download/v2026.51.5/lemonade-embeddable-2026.51.5-ubuntu-arm64.tar.gz",
+      "sha256": "33138464c784c8ed48a7903d7ccafe82fbeac59614e56e6adf63c0fc150b8e92",
+      "tags": [
+        "engine:lemonade"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "desktop/lemonade-embeddable-2026.51.5-ubuntu-x64.tar.gz",
+      "source": 0,
+      "size": 9718361,
+      "url": "https://github.com/lemonade-sdk/lemonade/releases/download/v2026.51.5/lemonade-embeddable-2026.51.5-ubuntu-x64.tar.gz",
+      "sha256": "aacdf5e1cc4e4ec963013eedc5525fdf762cf9f06ed5ee983c5831ecd8c50898",
+      "tags": [
+        "engine:lemonade"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "desktop/lemonade-embeddable-2026.51.5-windows-x64.zip",
+      "source": 0,
+      "size": 10584958,
+      "url": "https://github.com/lemonade-sdk/lemonade/releases/download/v2026.51.5/lemonade-embeddable-2026.51.5-windows-x64.zip",
+      "sha256": "b5ed4b324870479b33ea0c0aeb0c1c8c96ed3f056c2ae32b2e88f60c33b2c889",
+      "tags": [
+        "engine:lemonade"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "desktop/Jan_0.8.8_amd64.AppImage",
+      "source": 1,
+      "size": 712755704,
+      "url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_amd64.AppImage",
+      "sha256": "ef98314c0230e3066235fd195ff1ffdf652b85b264bbd9ddf337f99d077c9159",
+      "tags": [
+        "engine:jan"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "desktop/Jan_0.8.8_arm64-setup.exe",
+      "source": 1,
+      "size": 335580368,
+      "url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_arm64-setup.exe",
+      "sha256": "4df9072f7bc93907c2ae04448120a897a54c0e349cf482adbaecd2f98694c392",
+      "tags": [
+        "engine:jan"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "desktop/Jan_0.8.8_universal.dmg",
+      "source": 1,
+      "size": 115908917,
+      "url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_universal.dmg",
+      "sha256": "7467b2c06ab1d2e0812b36ca73aebcbe8377c2d89207edaba266a2a0e39f404b",
+      "tags": [
+        "engine:jan"
+      ],
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "universal"
+      ]
+    },
+    {
+      "path": "desktop/Jan_0.8.8_x64-setup.exe",
+      "source": 1,
+      "size": 571697752,
+      "url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_x64-setup.exe",
+      "sha256": "08aca371733b76200e44e95d677cdd15e96609f86f919de57b97a5358ca21e9b",
+      "tags": [
+        "engine:jan"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "desktop/EXO-1.0.71.dmg",
+      "source": 2,
+      "size": 412972413,
+      "url": "https://github.com/exo-explore/exo/releases/download/v1.0.71/EXO-1.0.71.dmg",
+      "sha256": "bc81a23ec647a995c5f8237857e749bc3de7ba8ec40f2aab39886c1a04beaac7",
+      "tags": [
+        "engine:exo",
+        "hardware:metal"
+      ],
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    }
+  ]
+}

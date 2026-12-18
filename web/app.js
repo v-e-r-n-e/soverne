@@ -32,8 +32,84 @@
  }
  function total(gs){return gs.reduce((n,g)=>n+g.bytes,0)}
  function count(gs){return gs.reduce((n,g)=>n+g.count,0)}
- const trial=groups.filter(g=>g.trial);
- const trialSize=bytes(total(trial));
+ const platforms={linux:'Linux',macos:'macOS',windows:'Windows',android:'Android'};
+ const targets=Object.keys(platforms);
+ let systems=targets.slice(),trial=[], index=new Map(),currentOS='';
+ const normalized=s=>s.normalize('NFKD').toLowerCase().replace(/[‐‑‒–—]/g,'-');
+ const matchesOS=(f,wanted=systems)=>f.tags.includes('os:all')||wanted.some(os=>f.tags.includes('os:'+os));
+ const lockNames=(f,wanted=systems)=>(f.locks||[]).filter(name=>wanted.includes(name.split('-')[1]));
+ const annotated=g=>(g.serving||[]).filter(m=>g.shown.has(m.source));
+ function targetSystems(wanted){
+  systems=targets.filter(os=>wanted.includes(os));
+  all('input[name=target]').forEach(i=>i.checked=systems.includes(i.value));
+  for(const g of groups){
+   const active=g.variants.filter(v=>!v.systems.length||v.systems.some(os=>systems.includes(os)));
+   g.bytes=total(active);g.count=count(active);
+   g.tags=[...new Set(active.flatMap(v=>v.tags))].filter(t=>!t.startsWith('os:')||t==='os:all'||systems.includes(t.slice(3))).sort();
+   g.shown=new Set(active.flatMap(v=>v.sources));
+   index.set(g.id,normalized([g.title,g.note,g.use,g.id,g.section,...g.sources.filter((s,i)=>g.shown.has(i)).map(s=>s.name),g.keywords||'',...g.tags,...annotated(g).flatMap(m=>[m.engine,m.hardware,m.status])].join(' ')));
+  }
+  trial=groups.filter(g=>g.trial&&g.count);
+  all('[data-trial]').forEach(node=>node.textContent=bytes(total(trial)));
+  $('target-info').textContent=systems.length===1&&systems[0]==='android'?
+    'Use a computer to download. For mobile reading and chat, keep Kiwix for Android and a GGUF app. The trial alone contains data only.':
+    'Shared files count once. Check the serving notes for hardware requirements.';
+  const shortcut=$('target-shortcut');
+  const allSystems=systems.length===targets.length;
+  shortcut.hidden=!currentOS&&allSystems;
+  shortcut.textContent=allSystems?'Only '+(platforms[currentOS]||'this system'):'All systems';
+  shortcut.onclick=()=>{targetSystems(allSystems?[currentOS]:targets);visible=12;render();summary()};
+ }
+ function compatibility(gs){
+  const ids=new Set(gs.map(g=>g.id)),missing=new Set(),offlineOnly=[],incomplete=[];
+  let models=0;
+  for(const g of gs)for(const m of annotated(g)){
+   models++;
+   const label=g.sources[m.source].name;
+   const matches=systems.some(os=>m.systems.includes(os)&&m.needs.every(id=>map.get(id).variants.some(v=>!v.systems.length||v.systems.includes(os))));
+   if(m.status==='archive'||!matches){
+    offlineOnly.push(label+' · '+(m.status==='archive'?'Needs a separate environment':'Serving path requires '+m.systems.map(k=>platforms[k]).join(' or ')));
+    continue;
+   }
+   const gap=m.needs.filter(id=>!ids.has(id));
+   if(gap.length){
+    incomplete.push(label+' · Add '+gap.map(id=>map.get(id).title).join(' and '));
+    for(const id of gap)missing.add(id);
+   }
+  }
+  const warnings=[];
+  if(incomplete.length)warnings.push(incomplete.length+' missing software');
+  if(offlineOnly.length)warnings.push(offlineOnly.length+' for preservation');
+  return {models,missing,offlineOnly,incomplete,warnings};
+ }
+ function updateCompatibility(gs){
+  const audit=compatibility(gs);
+  $('compatibility').hidden=!audit.models;
+  $('compat-summary').textContent=['Serving notes for '+number(audit.models)+(audit.models===1?' model':' models'),...audit.warnings].join(' · ');
+  $('compat-message').textContent='These are suggested paths for the selected systems. Memory, architecture, drivers and libraries still matter. Preservation copies need other software or hardware to run.';
+  const tools=[...audit.missing].map(id=>map.get(id));
+  $('add-tools').hidden=!tools.length;
+  $('add-tools').textContent='Add missing software · '+bytes(total(tools));
+  $('add-tools').onclick=()=>{
+   for(const tool of tools)selected.add(tool.id);
+   render();summary();
+   $('compat-summary').focus({preventScroll:true});
+  };
+  $('compat-list').replaceChildren(...[...audit.incomplete,...audit.offlineOnly].map(item=>el('li','',item)));
+ }
+ function addServing(panel,m,g){
+  const labels={archive:'Preservation copy',documented:'Documented pairing',trial:'Linux x64 CPU trial',candidate:'Suggested pairing'};
+  const row=el('div','serving-note');
+  const matches=m.systems.some(os=>systems.includes(os));
+  row.append(el('strong','',m.engine+' · '+(matches?labels[m.status]:'Preservation on selected systems')),el('p','',m.hardware),el('p','',m.note));
+  const need=el('span','',m.systems.map(os=>platforms[os]).join(' / ')+' · '+m.needs.map(id=>map.get(id).title).join(' + '));
+  row.append(need);
+  if(!offline){
+   const params=new URLSearchParams({template:'hardware.yml',version:release.version+' ('+edition+')',collection:g.id+' · '+g.sources[m.source].name});
+   row.append(external('Share a hardware result','https://github.com/v-e-r-n-e/sovereign/issues/new?'+params));
+  }
+  panel.append(row);
+ }
  const el=(tag,cl='',value='')=>{const node=document.createElement(tag);if(cl)node.className=cl;if(value)node.textContent=value;return node};
  const icon=id=>{const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('class','ic');svg.setAttribute('aria-hidden','true');const ref=document.createElementNS(svg.namespaceURI,'use');ref.setAttribute('href','#'+id);svg.append(ref);return svg};
  const button=(text,cl='',onclick=null)=>{const b=el('button',cl,text);b.type='button';if(onclick)b.onclick=onclick;return b};
@@ -41,9 +117,9 @@
  const selected=new Set();
  let tier=3,category='',visible=12,results=[],expanded=new Set(),shareTimeout;
  let activePlan=null,currentFiles=null,dialogGeneration=0;
- const planned=()=>groups.filter(g=>selected.has(g.id));
- const changed=()=>groups.some(g=>(g.tier<=tier)!==selected.has(g.id));
- const planText=arr=>JSON.stringify({format:1,catalog:sha256,groups:arr.map(g=>g.id)},null,2)+'\n';
+ const planned=()=>groups.filter(g=>g.count&&selected.has(g.id));
+ const changed=()=>systems.length!==targets.length||groups.some(g=>(g.tier<=tier)!==selected.has(g.id));
+ const planText=(arr,wanted)=>JSON.stringify({format:1,catalog:sha256,groups:arr.map(g=>g.id),...(wanted.length===targets.length?{}:{systems:wanted})},null,2)+'\n';
  function tip(text){
   clearTimeout(shareTimeout);
   $('toast').hidden=false;$('toast').textContent=text;
@@ -64,12 +140,12 @@
   $('changed').hidden=!changed();
   $('preset-name').textContent=names[tier];
   $('preset-explain').textContent=changed()
-   ?number(gs.length)+' of '+number(groups.length)+' collections selected for this drive.'
+   ?number(gs.length)+' of '+number(groups.filter(g=>g.count).length)+' collections selected for this drive.'
    :briefs[tier];
   all('[data-cap]').forEach(n=>n.textContent=sizes[tier]+' TB');
   $('sum').textContent=bytes(amount);
   $('sum2').textContent=rest<0?'Over by '+bytes(-rest):bytes(rest)+' free';
-  $('budget-note').hidden=rest>=capacity*.03&&amount>0;
+  $('budget-note').hidden=rest>=capacity*.02&&amount>0;
   $('budget-note').textContent=amount===0?'Choose at least one collection, or reset this drive size.':rest<0?'Over capacity by '+bytes(-rest)+'. Remove collections or choose a larger drive.':'Leave room for formatting, updates and local indexes. This selection nearly fills the drive.';
   all('[data-build]').forEach(b=>b.disabled=!amount);
   $('usage').style.width=Math.min(100,amount/capacity*100)+'%';
@@ -83,7 +159,7 @@
    btn.title=number(n)+(n===1?' collection selected':' collections selected');
   });
   $('filter-menu').firstElementChild.textContent=categories.find(([key])=>key===category)?.[1]||'All collections';
-  duration();refreshBottom();
+  updateCompatibility(gs);duration();refreshBottom();
  }
  function applyTier(newTier,custom){
   filterMenu(false);
@@ -92,7 +168,7 @@
   $('drive').src=(offline?'':'/')+'drive-'+sizes[tier]+'.webp';
   selected.clear();
   for(const g of groups)if(custom?custom.has(g.id):g.tier<=tier)selected.add(g.id);
-  category='';$('query').value='';$('selected-only').checked=false;expanded.clear();visible=12;
+  category='';$('hardware').value='';$('query').value='';$('selected-only').checked=false;expanded.clear();visible=12;
   render();summary();
  }
  function filterMenu(open){
@@ -103,7 +179,7 @@
    $('filter-menu').focus({preventScroll:true});
   }
   filterMenu(false);
-  category=k;$('query').value='';$('selected-only').checked=false;visible=12;
+  category=k;$('hardware').value='';$('query').value='';$('selected-only').checked=false;visible=12;
   render();summary();
  }
  function initFilters(){
@@ -114,11 +190,11 @@
    filters.append(btn);
   }
  }
- const normalized=s=>s.normalize('NFKD').toLowerCase().replace(/[‐‑‒–—]/g,'-');
- const index=new Map(groups.map(g=>[g.id,normalized([g.title,g.note,g.use,g.id,g.section,...g.sources.map(s=>s.name),g.keywords||''].join(' '))]));
  function render(){
+  document.querySelector('.hardware-line').hidden=['reference','papers'].includes(category);
+  const hardware=$('hardware').value;
   const terms=normalized($('query').value.trim()).split(/\s+/).filter(Boolean);
-  results=groups.filter(g=>(!category||g.section===category)&&(!$('selected-only').checked||selected.has(g.id))&&terms.every(w=>index.get(g.id).includes(w)));
+  results=groups.filter(g=>g.count&&(!hardware||g.tags.includes('hardware:'+hardware))&&(!category||g.section===category)&&(!$('selected-only').checked||selected.has(g.id))&&terms.every(w=>index.get(g.id).includes(w)));
   const note=categories.find(k=>k[0]===category)?.[2]||'';
   $('scope-note').hidden=!note;$('scope-note').textContent=note;
   $('groups').replaceChildren(...results.slice(0,visible).map(makeRow));
@@ -130,7 +206,7 @@
  function updateToggle(){
   const active=results.filter(g=>selected.has(g.id)).length;
   $('count').textContent=active+' of '+results.length+' selected';
-  $('toggle-visible').textContent=active===results.length?'Clear all '+results.length:'Select all '+results.length;
+  $('toggle-visible').textContent=results.length===1?(active?'Deselect':'Select'):(active===results.length?'Clear all '+results.length:'Select all '+results.length);
   $('toggle-visible').hidden=!results.length;
  }
  function makeRow(g){
@@ -149,10 +225,15 @@
    show.setAttribute('aria-expanded',String(on));
    if(on&&!panel.children.length){
     panel.append(el('p','',g.use));
-    for(const s of g.sources){
+    for(const [i,s] of g.sources.entries()){
+     if(!g.shown.has(i))continue;
      const line=el('div','source-line');line.append(external(s.name,s.url),el('span','',s.rights));
      panel.append(line);
+     for(const m of annotated(g))if(m.source===i)addServing(panel,m,g);
     }
+    const tags=el('details','group-tags');
+    tags.append(el('summary','',g.tags.length+' tags'),el('p','asset-tags',g.tags.join(' · ')));
+    panel.append(tags);
     const controls=el('div','actions');
     controls.append(button('View '+number(g.count)+(g.count===1?' file':' files'),'outline',()=>browseFiles(g)),el('code','',g.id));
     panel.append(controls);
@@ -169,17 +250,19 @@
  }
  function refreshBottom(){
   const here=$('collections').getBoundingClientRect();
-  $('bottom').hidden=document.querySelector('.cta').getBoundingClientRect().bottom>0||here.bottom<90||!!document.querySelector('dialog[open]');
+  const main=document.querySelector('.cta [data-build]').getBoundingClientRect();
+  $('bottom').hidden=main.bottom>=main.height/2||here.bottom<90||!!document.querySelector('dialog[open]');
  }
  async function share(){
   const u=new URL(offline?'https://sovereign.verne.sh/':location.origin+'/');
   const part=new URLSearchParams({size:names[tier].replace(' ','-')});
   if(changed()){
    const out=groups.filter(g=>!selected.has(g.id));
-   const inc=planned();
+   const inc=groups.filter(g=>selected.has(g.id));
    if(out.length<inc.length)part.set('omit',out.map(g=>g.id).join(','));
    else part.set('pick',inc.map(g=>g.id).join(','));
    part.set('edition',edition);
+   if(systems.length!==targets.length)part.set('systems',systems.join(','));
   }
   u.hash=part.toString().replaceAll('%2C',',');
   try{await navigator.clipboard.writeText(u.href);tip('Plan link copied')}catch{window.prompt('Copy your plan link',u.href)}
@@ -188,13 +271,18 @@
   const q=new URLSearchParams(location.hash.slice(1));
   const size=q.get('size')||new URLSearchParams(location.search).get('size')||'';
   const t=names.indexOf(size.replace('-',' '));
-  let wanted;
-  if(q.has('pick')||q.has('omit')){
-   const set=new Set((q.get('pick')??q.get('omit')).split(',').filter(Boolean));
-   if(q.get('edition')!==edition||Array.from(set).some(x=>!map.has(x))){
+  let wanted,platformsWanted=targets;
+  if(q.has('pick')||q.has('omit')||q.has('systems')){
+   const set=new Set((q.get('pick')??q.get('omit')??'').split(',').filter(Boolean));
+   const os=q.has('systems')?q.get('systems').split(','):targets;
+   if(q.get('edition')!==edition||Array.from(set).some(x=>!map.has(x))||os.some(x=>!targets.includes(x))||os.length!==new Set(os).size||q.has('pick')&&q.has('omit')){
     tip('This shared plan uses a different catalog. Showing the standard preset.')
-   }else wanted=q.has('pick')?set:new Set(groups.filter(g=>!set.has(g.id)).map(g=>g.id));
+   }else{
+    if(q.has('pick')||q.has('omit'))wanted=q.has('pick')?set:new Set(groups.filter(g=>!set.has(g.id)).map(g=>g.id));
+    platformsWanted=os;
+   }
   }
+  targetSystems(platformsWanted);
   applyTier(t>0?t:3,wanted);
  }
  let full=null;
@@ -217,11 +305,14 @@
   try{
    const data=await details();
    if(currentFiles!==g.id)return;
-   const files=data.get(g.id).files;
+   const files=data.get(g.id).files.filter(f=>matchesOS(f));
    let limit=40;
    function renderFiles(){
-    const q=normalized($('file-search').value);
-    const found=files.filter(f=>normalized(f.path+' '+(f.name||'')).includes(q));
+    const q=normalized($('file-search').value).trim().split(/\s+/).filter(Boolean);
+    const found=files.filter(f=>{
+     const text=normalized([f.path,f.name||'',...f.tags,...lockNames(f)].join(' '));
+     return q.every(t=>text.includes(t));
+    });
     $('file-count').textContent=number(found.length)+' of '+number(files.length)+' files · '+bytes(found.reduce((n,f)=>n+f.size,0));
     $('file-rows').replaceChildren();
     for(const f of found.slice(0,limit)){
@@ -244,7 +335,7 @@
       report.className='report';
       actions.append(report);
      }
-     item.append(top,hash,actions);$('file-rows').append(item);
+     item.append(top,el('p','asset-tags',[...f.tags,...lockNames(f)].join(' · ')),hash,actions);$('file-rows').append(item);
     }
     $('next-files').hidden=found.length<=limit;
    }
@@ -261,12 +352,14 @@ function initPlatform(){
   $('os').add(new Option('Choose a computer…',''));
   for(const b of release.binaries)$('os').add(new Option(b.label,b.id));
   $('os').value=suggested;
+  currentOS=/Android/i.test(ua)?'android':suggested.split('-')[0].replace('darwin','macos');
  }
- const buildInfo=()=>release.binaries.find(b=>b.id===$('os').value);
+ const buildInfo=()=>release[$('flavor').value].find(b=>b.id===$('os').value);
  function updateOS(){
   const b=buildInfo();
   $('post').hidden=true;$('action-result').textContent='';
   $('download').disabled=!b;
+  $('flavor-tip').textContent=$('flavor').value==='compact'?'Both builds resume, verify, back up and restore. Compact uses the system copy of curl. Full adds paper search and export.':'Includes its own HTTPS client and offline paper reader. Same checkpoint and backup tools.';
   $('download').querySelector('span').textContent=b?'Download ZIP · '+bytes(b.size):'Download ZIP';
   $('release-hash').textContent=b?'SHA-256 of the program inside the ZIP\n'+b.digest:'';
   $('os-tip').textContent=!b?'Use a desktop or laptop to run the builder. You can save a plan on mobile.':b.id==='darwin-amd64'?'For Intel Macs. The included llama.cpp Mac runtime is Apple silicon only. Test an Intel-compatible runtime separately.':b.id==='darwin-arm64'?'For Macs with an Apple chip. Check About This Mac. The program is unsigned and macOS may block it.':b.id.startsWith('windows')?'For Windows. Check System type in Settings → System → About. Windows may flag unsigned programs.':'For a 64-bit Linux system. Check your architecture with uname -m.';
@@ -288,11 +381,20 @@ function initPlatform(){
   const gs=isTrial?trial:planned();
   if(!gs.length)return;
   const id=isTrial?'trial':changed()?'custom':names[tier].replace(' ','-');
-  activePlan={groups:gs,id};
+  activePlan={groups:gs,id,systems:systems.slice()};
+  $('flavor').value=isTrial?'binaries':'compact';
+  const audit=compatibility(gs);
+  $('bundle-targets').textContent='For '+systems.map(k=>platforms[k]).join(', ');
+  $('bundle-warning').hidden=!audit.warnings.length;
+  const cautions=[];
+  if(audit.incomplete.length)cautions.push(audit.incomplete.length+' model'+(audit.incomplete.length===1?' needs':'s need')+' more software.');
+  if(audit.offlineOnly.length)cautions.push(audit.offlineOnly.length+' model'+(audit.offlineOnly.length===1?' is':'s are')+' for preservation only.');
+  $('bundle-warning').textContent=cautions.join(' ');
   $('bundle-mode').textContent=isTrial?'Small trial':sizes[tier]+' TB drive'+(changed()?' (custom)':'');
-  $('bundle-title').textContent=isTrial?'Try the library':'Get the builder';
+  $('bundle-title').textContent=isTrial?'Try the library':'Get downloader';
   const over=total(gs)>sizes[tier]*1e12;
-  $('bundle-info').textContent=isTrial?'Test a small Qwen model, a Kiwix manual and paper search. The ZIP contains the builder and plan. Confirm the separate trial transfer on your computer.':over?'This selection exceeds the drive size. Reduce it or use a larger drive. The ZIP contains only the builder and your plan.':'The ZIP contains the program and your plan. The builder downloads the files directly from their source hosts after you check the destination and confirm.';
+  $('bundle-info').textContent=isTrial?'Try Qwen, a Python manual and sample papers. The ZIP holds your downloader and plan.':over?'This selection exceeds the drive size. Reduce it or use a larger drive. The ZIP contains only the builder and your plan.':'The ZIP holds your downloader and plan. File transfers start after you confirm on your computer.';
+  if(isTrial&&systems.length===1&&systems[0]==='android')$('bundle-info').textContent='Data only. Use a desktop computer to download. For Android readers and GGUF apps choose a custom plan.';
   if(offline){
    $('bundle-title').textContent='Save this plan';
    $('bundle-info').textContent='Extract the matching program ZIP from the release folder. Put sovereign-plan.json next to the program. New library files still require access to their publishers.';
@@ -305,42 +407,43 @@ function initPlatform(){
  async function downloadZip(){
   const plan=activePlan,b=buildInfo();
   if(offline&&plan){
-   pack.save('sovereign-plan.json',planText(plan.groups),'application/json');
+   pack.save('sovereign-plan.json',planText(plan.groups,plan.systems),'application/json');
    $('action-result').textContent='Save the plan next to the extracted program.';return;
   }
   if(!b||!plan)return;
   const token=++dialogGeneration;
-  $('download').disabled=true;$('os').disabled=true;
+  $('download').disabled=true;$('os').disabled=true;$('flavor').disabled=true;
   $('action-result').textContent='Downloading and checking the builder…';
   try{
    const base=await pack.fetchChecked(b.url,b.sha256);
    if(token!==dialogGeneration)return;
-   const result=pack.build(base,planText(plan.groups));
-   pack.save('sovereign-'+plan.id+'-'+b.id+'.zip',result);
+   const result=pack.build(base,planText(plan.groups,plan.systems));
+   pack.save('sovereign-'+plan.id+'-'+($('flavor').value==='compact'?'compact-':'')+b.id+'.zip',result);
    $('action-result').textContent='Builder checksum verified. Check your downloads for the ZIP.';
    $('post').hidden=false;
    $('download').querySelector('span').textContent='Download again';
    $('post').scrollIntoView({block:'nearest'});
   }catch(err){$('action-result').textContent=err.message}
-  finally{if(token===dialogGeneration){$('download').disabled=false;$('os').disabled=false}}
+  finally{if(token===dialogGeneration){$('download').disabled=false;$('os').disabled=false;$('flavor').disabled=false}}
  }
  async function exportPlan(type){
   const plan=activePlan;if(!plan)return;
   if(type==='plan'){
-   pack.save('sovereign-plan.json',planText(plan.groups),'application/json');
+   pack.save('sovereign-plan.json',planText(plan.groups,plan.systems),'application/json');
    return;
   }
   $('action-result').textContent='Checking the file list…';
   try{
    const data=await details();
    if(plan!==activePlan)return;
-   const csv=type==='csv',out=csv?['path,bytes,sha256,url,source,revision,rights\r\n']:[];
+   const csv=type==='csv',out=csv?['path,bytes,sha256,url,source,revision,rights,tags,environments\r\n']:[];
    const quote=v=>'"'+String(v).replaceAll('"','""')+'"';
    for(const group of plan.groups){
     const g=data.get(group.id);
     for(const f of g.files){
+     if(!matchesOS(f,plan.systems))continue;
      const src=g.sources[f.source];
-     out.push(csv?[f.path,f.size,f.sha256,f.url,src.url,src.version,src.rights].map(quote).join(',')+'\r\n':f.sha256+'  '+f.path+'\n');
+     out.push(csv?[f.path,f.size,f.sha256,f.url,src.url,src.version,src.rights,f.tags.join(' '),lockNames(f,plan.systems).join(' ')].map(quote).join(',')+'\r\n':f.sha256+'  '+f.path+'\n');
     }
    }
    pack.save('sovereign-'+plan.id+(csv?'.csv':'.sha256'),out.join(''),csv?'text/csv;charset=utf-8':'text/plain');
@@ -348,7 +451,12 @@ function initPlatform(){
   }catch(e){$('action-result').textContent=e.message}
  }
 
- all('[data-trial]').forEach(node=>node.textContent=trialSize);
+ all('input[name=target]').forEach(input=>input.onchange=()=>{
+  const wanted=all('input[name=target]:checked').map(i=>i.value);
+  if(!wanted.length){input.checked=true;tip('Keep at least one operating system.');return}
+  targetSystems(wanted);visible=12;render();summary();
+ });
+ $('hardware').onchange=()=>{visible=12;render()};
  all('input[name=capacity]').forEach(i=>i.onchange=()=>applyTier(Number(i.value)));
  $('filter-menu').onclick=()=>filterMenu($('filter-menu').getAttribute('aria-expanded')!=='true');
  $('filters').addEventListener('keydown',event=>{
@@ -357,33 +465,37 @@ function initPlatform(){
    $('filter-menu').focus();
   }
  });
- $('reset').onclick=()=>applyTier(tier);
+ $('reset').onclick=()=>{targetSystems(targets);applyTier(tier)};
  $('query').oninput=()=>{visible=12;render()};
  $('more').onclick=()=>{visible+=12;render()};
  $('selected-only').onchange=()=>{visible=12;render()};
  $('clear-search').onclick=()=>filterBy('');
  $('toggle-visible').onclick=()=>{
   const clear=results.every(g=>selected.has(g.id));
-  results.forEach(g=>clear?selected.delete(g.id):selected.add(g.id));
+  if(clear&&!category&&!$('hardware').value&&!$('query').value.trim())selected.clear();
+  else results.forEach(g=>clear?selected.delete(g.id):selected.add(g.id));
   render();summary();
  };
  $('speed').oninput=duration;
  $('share').onclick=share;
  all('[data-build]').forEach(b=>b.onclick=()=>showBundle(false));
  $('trial').onclick=()=>showBundle(true);
- $('os').onchange=updateOS;
+ $('os').onchange=$('flavor').onchange=updateOS;
  $('download').onclick=downloadZip;
  all('[data-export]').forEach(b=>b.onclick=()=>exportPlan(b.dataset.export));
  all('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.close).close());
  for(const d of all('dialog')){
   d.addEventListener('click',ev=>{if(ev.target===d){const b=d.getBoundingClientRect();if(ev.clientY<b.top||ev.clientX<b.left||ev.clientY>b.bottom||ev.clientX>b.right)d.close()}});
   d.addEventListener('close',()=>{
-   dialogGeneration++;activePlan=null;currentFiles=null;$('os').disabled=false;refreshBottom();
+   dialogGeneration++;activePlan=null;currentFiles=null;$('os').disabled=false;$('flavor').disabled=false;refreshBottom();
   });
  }
  window.addEventListener('scroll',refreshBottom,{passive:true});
  window.addEventListener('resize',refreshBottom);
- window.addEventListener('hashchange',()=>{if(location.hash.startsWith('#size='))loadHash()});
+ window.addEventListener('hashchange',()=>{if(location.hash.startsWith('#size=')){
+   for(const dialog of all('dialog[open]'))dialog.close();
+   loadHash();
+  }});
  if(offline){
   all('[data-build]').forEach(button=>button.lastChild.textContent='Save plan');
  }
@@ -391,4 +503,3 @@ function initPlatform(){
  if(location.hash==='#trial')showBundle(true);
  if(location.hash==='#builder')showBundle(false);
 })();
-

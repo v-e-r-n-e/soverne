@@ -365,5 +365,9 @@
       "source": 0,
       "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/paper_text/train-00049-of-00050.parquet"
     }
+  ],
+  "tags": [
+    "engine:sovereign",
+    "engine:duckdb"
   ]
 }

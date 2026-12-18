@@ -13217,5 +13217,9 @@
       "source": 0,
       "url": "https://huggingface.co/datasets/secemp9/arxiv-complete/resolve/cee894837962fede5612cccf2a4c7cacf49b4c3a/pdf/train-01885-of-01886.parquet"
     }
+  ],
+  "tags": [
+    "engine:sovereign",
+    "engine:duckdb"
   ]
 }

@@ -1,0 +1,71 @@
+{
+  "id": "ubuntu",
+  "title": "Ubuntu Server and WSL",
+  "section": "tools",
+  "tier": 1,
+  "trial": false,
+  "note": "Ubuntu 24.04.5 LTS server media for x64 and ARM64, plus the Windows x64 WSL image.",
+  "use": "Use a separate boot device. The ARM64 server image is for supported servers. A Mac, DGX Spark or embedded board can require vendor-specific recovery media.",
+  "sources": [
+    {
+      "name": "ubuntu-24.04.5-live-server-amd64.iso",
+      "rights": "Ubuntu component licenses",
+      "version": "24.04.5",
+      "url": "https://releases.ubuntu.com/24.04/SHA256SUMS"
+    },
+    {
+      "name": "ubuntu-24.04.5-live-server-arm64.iso",
+      "rights": "Ubuntu component licenses",
+      "version": "24.04.5",
+      "url": "https://cdimage.ubuntu.com/releases/24.04/release/SHA256SUMS"
+    },
+    {
+      "name": "ubuntu-24.04.5-wsl-amd64.wsl",
+      "rights": "Ubuntu component licenses",
+      "version": "24.04.5",
+      "url": "https://releases.ubuntu.com/24.04/SHA256SUMS"
+    }
+  ],
+  "files": [
+    {
+      "path": "ubuntu/ubuntu-24.04.5-live-server-amd64.iso",
+      "source": 0,
+      "url": "https://releases.ubuntu.com/24.04/ubuntu-24.04.5-live-server-amd64.iso",
+      "size": 4080486400,
+      "sha256": "97f3d7ffb032c3eb3b23d2c8be9cc76e60c2c1f2c0146ba5ba9fe01cafae0fd8",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "ubuntu/ubuntu-24.04.5-live-server-arm64.iso",
+      "source": 1,
+      "url": "https://cdimage.ubuntu.com/releases/24.04/release/ubuntu-24.04.5-live-server-arm64.iso",
+      "size": 3825512448,
+      "sha256": "f12484464c7d4d73e2167e0a7dbda1e669f8fae9bcf778dc0944937034b320cb",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "ubuntu/ubuntu-24.04.5-wsl-amd64.wsl",
+      "source": 2,
+      "url": "https://releases.ubuntu.com/24.04/ubuntu-24.04.5-wsl-amd64.wsl",
+      "size": 388975696,
+      "sha256": "bb415d824822c4b878125729af451a5d18fb13d1cf5cbed9a7393ad64ac6039e",
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    }
+  ],
+  "keywords": "Linux installer OS operating system Microsoft Windows subsystem"
+}

@@ -20,14 +20,39 @@
       "sha256": "1254040b59e3933e2f5199c817b69cc359197233a2f72bbc5b7082746c3f02b1",
       "size": 9711,
       "source": 0,
-      "url": "https://huggingface.co/unsloth/Qwen3-Coder-Next-GGUF/resolve/ce09c67b53bc8739eef83fe67b2f5d293c270632/README.md"
+      "url": "https://huggingface.co/unsloth/Qwen3-Coder-Next-GGUF/resolve/ce09c67b53bc8739eef83fe67b2f5d293c270632/README.md",
+      "tags": [
+        "engine:llama.cpp",
+        "hardware:cpu"
+      ]
     },
     {
       "path": "coding-next/Qwen3-Coder-Next-GGUF/Qwen3-Coder-Next-Q4_K_M.gguf",
       "sha256": "9e6032d2f3b50a60f17ce8bf5a1d85c71af9b53b89c7978020ae7c660f29b090",
       "size": 48528320544,
       "source": 0,
-      "url": "https://huggingface.co/unsloth/Qwen3-Coder-Next-GGUF/resolve/ce09c67b53bc8739eef83fe67b2f5d293c270632/Qwen3-Coder-Next-Q4_K_M.gguf"
+      "url": "https://huggingface.co/unsloth/Qwen3-Coder-Next-GGUF/resolve/ce09c67b53bc8739eef83fe67b2f5d293c270632/Qwen3-Coder-Next-Q4_K_M.gguf",
+      "tags": [
+        "engine:llama.cpp",
+        "hardware:cpu"
+      ]
+    }
+  ],
+  "serving": [
+    {
+      "source": 0,
+      "engine": "llama.cpp",
+      "systems": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "hardware": "Allow 64 GB system or unified memory",
+      "status": "candidate",
+      "needs": [
+        "runners"
+      ],
+      "note": "Point llama-server at the GGUF and start with 2,048 tokens. Check the model card for its chat template."
     }
   ]
 }

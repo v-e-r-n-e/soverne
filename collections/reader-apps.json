@@ -20,21 +20,42 @@
       "sha256": "56ad5b3a86010c2c74db63a717d087cfbdcdbe71a0d7fca0655f90ef1d80593f",
       "size": 157265310,
       "source": 0,
-      "url": "https://download.kiwix.org/release/kiwix-desktop/kiwix-desktop_windows_x64_2.5.1.zip"
+      "url": "https://download.kiwix.org/release/kiwix-desktop/kiwix-desktop_windows_x64_2.5.1.zip",
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
     },
     {
       "path": "reader-apps/kiwix/kiwix-desktop_x86_64_2.5.1.appimage",
       "sha256": "0319feaf1e920a9244d06f95e8710ce1632f7ac03a8499858cb8f56896051f99",
       "size": 168125632,
       "source": 0,
-      "url": "https://download.kiwix.org/release/kiwix-desktop/kiwix-desktop_x86_64_2.5.1.appimage"
+      "url": "https://download.kiwix.org/release/kiwix-desktop/kiwix-desktop_x86_64_2.5.1.appimage",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
     },
     {
       "path": "reader-apps/kiwix/org.kiwix.kiwixmobile.standalone-4.0.1.apk",
       "sha256": "1492b07b7982608f3a702c88fa6b963e2a0293291ebd73c0ad6cee564fb0f200",
       "size": 98735146,
       "source": 0,
-      "url": "https://download.kiwix.org/release/kiwix-android/org.kiwix.kiwixmobile.standalone-4.0.1.apk"
+      "url": "https://download.kiwix.org/release/kiwix-android/org.kiwix.kiwixmobile.standalone-4.0.1.apk",
+      "systems": [
+        "android"
+      ],
+      "arches": [
+        "any"
+      ]
     }
+  ],
+  "tags": [
+    "engine:kiwix"
   ]
 }

@@ -20,14 +20,39 @@
       "sha256": "d45f4d3b0f15cbb6c77be0f35c4970f51aa7e33112d4b4aad467970b5fdaa6ba",
       "size": 473,
       "source": 0,
-      "url": "https://huggingface.co/ggml-org/gpt-oss-120b-GGUF/resolve/f59990363fbbb67f01bce03e5e7bf0929e3e320b/README.md"
+      "url": "https://huggingface.co/ggml-org/gpt-oss-120b-GGUF/resolve/f59990363fbbb67f01bce03e5e7bf0929e3e320b/README.md",
+      "tags": [
+        "engine:llama.cpp",
+        "hardware:cpu"
+      ]
     },
     {
       "path": "oss120/gpt-oss-120b-GGUF/gpt-oss-120b-MXFP4.gguf",
       "sha256": "582bd40f6886200101f4c4ed9f25f3fe80cc14c86e9e2b37746cd8904a0c622d",
       "size": 63387346208,
       "source": 0,
-      "url": "https://huggingface.co/ggml-org/gpt-oss-120b-GGUF/resolve/f59990363fbbb67f01bce03e5e7bf0929e3e320b/gpt-oss-120b-MXFP4.gguf"
+      "url": "https://huggingface.co/ggml-org/gpt-oss-120b-GGUF/resolve/f59990363fbbb67f01bce03e5e7bf0929e3e320b/gpt-oss-120b-MXFP4.gguf",
+      "tags": [
+        "engine:llama.cpp",
+        "hardware:cpu"
+      ]
+    }
+  ],
+  "serving": [
+    {
+      "source": 0,
+      "engine": "llama.cpp",
+      "systems": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "hardware": "Allow 96 GB system or unified memory",
+      "status": "candidate",
+      "needs": [
+        "runners"
+      ],
+      "note": "Point llama-server at the GGUF and start with 2,048 tokens. Check the model card for its chat template."
     }
   ]
 }

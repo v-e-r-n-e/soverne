@@ -1,0 +1,65 @@
+{
+  "id": "ds4-flash",
+  "title": "DeepSeek V4 Flash · DwarfStar",
+  "section": "models",
+  "tier": 2,
+  "trial": false,
+  "note": "The 0731 two-bit GGUF for 96–128 GB systems.",
+  "use": "Build the pinned ds4 source and point ds4-server at this exact main GGUF. Check docs/MODELS.md before choosing the context, streaming or multi-GPU settings.",
+  "sources": [
+    {
+      "name": "antirez/deepseek-v4-gguf",
+      "rights": "mit",
+      "version": "f71f23d552d664e523b422157b2befbf74040380",
+      "url": "https://huggingface.co/antirez/deepseek-v4-gguf/tree/f71f23d552d664e523b422157b2befbf74040380"
+    }
+  ],
+  "files": [
+    {
+      "path": "ds4-flash/DeepSeek-V4-Flash-IQ2XXS-w2Q2K-AProjQ8-SExpQ8-OutQ8-chat-v2-imatrix-0731.gguf",
+      "url": "https://huggingface.co/antirez/deepseek-v4-gguf/resolve/f71f23d552d664e523b422157b2befbf74040380/DeepSeek-V4-Flash-IQ2XXS-w2Q2K-AProjQ8-SExpQ8-OutQ8-chat-v2-imatrix-0731.gguf",
+      "size": 86720111488,
+      "sha256": "ca22ae2f838e14077c22bc1c1417b71b45b5e5a3687bd96c2ac6e17fdb6261c0",
+      "source": 0
+    },
+    {
+      "path": "ds4-flash/README.md",
+      "url": "https://huggingface.co/antirez/deepseek-v4-gguf/resolve/f71f23d552d664e523b422157b2befbf74040380/README.md",
+      "size": 3528,
+      "sha256": "28bb4b5e24b33f1bb4e2b045ddda5b8677e877039fcbc1908561f66eb0fd0a5f",
+      "source": 0
+    }
+  ],
+  "tags": [
+    "engine:dwarfstar",
+    "hardware:metal",
+    "hardware:cuda",
+    "hardware:rocm"
+  ],
+  "systems": [
+    "linux",
+    "macos"
+  ],
+  "arches": [
+    "arm64",
+    "x64"
+  ],
+  "keywords": "ds4 antirez GGUF",
+  "serving": [
+    {
+      "source": 0,
+      "engine": "DwarfStar",
+      "systems": [
+        "linux",
+        "macos"
+      ],
+      "hardware": "96–128 GB Mac or DGX Spark · compatible CUDA or Strix Halo",
+      "status": "documented",
+      "needs": [
+        "dwarfstar",
+        "compile"
+      ],
+      "note": "Use the 0731 Q2 file. The main weights take about 81 GiB before overhead. Build ds4 for the target first."
+    }
+  ]
+}

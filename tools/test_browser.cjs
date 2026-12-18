@@ -37,8 +37,8 @@ module.exports = async function smoke(browser, origin, out) {
   await p.goto(origin + '/');
   await p.evaluate(() => document.fonts.ready);
   const config = JSON.parse(await p.locator('#config').textContent());
-  function verifyBundle(name, platform, chosen) {
-    const target = config.release.binaries.find((b) => b.id === platform);
+  function verifyBundle(name, platform, chosen, flavor = 'compact', systems) {
+    const target = config.release[flavor].find((b) => b.id === platform);
     const zip = path.join(dir, name);
     const extract = (entry) =>
       execFileSync('unzip', ['-p', zip, entry], { maxBuffer: 32 * 1024 * 1024 });
@@ -48,17 +48,30 @@ module.exports = async function smoke(browser, origin, out) {
     const exe = extract(platform.startsWith('windows') ? 'sovereign.exe' : 'sovereign');
     assert.equal(createHash('sha256').update(exe).digest('hex'), target.digest);
     const inside = JSON.parse(extract('sovereign-plan.json'));
-    assert.deepEqual(inside, { format: 1, catalog: config.sha256, groups: chosen });
+    assert.deepEqual(inside, {
+      format: 1,
+      catalog: config.sha256,
+      groups: chosen,
+      ...(systems ? { systems } : {}),
+    });
   }
-  assert.equal(await p.locator('#planned').textContent(), '22.30 TB');
-  assert.equal(await p.locator('#duration').textContent(), '4d 3h');
+  async function showBottomBar() {
+    // A short search can leave the main button visible in a tall viewport.
+    await p
+      .locator('#collections')
+      .evaluate((el) => el.scrollIntoView({ block: 'start', behavior: 'instant' }));
+    await p.locator('#bottom').waitFor({ state: 'visible' });
+  }
+  assert.ok(await p.locator('#bottom').isHidden());
+  assert.equal(await p.locator('#planned').textContent(), '23.49 TB');
+  assert.equal(await p.locator('#duration').textContent(), '4d 8h');
   assert.equal(await p.locator('#filters button').count(), 7);
-  assert.equal(await p.locator('#filters [data-key=weights] span').textContent(), '9.67 TB');
-  assert.equal(await p.locator('#space-left').textContent(), '1.70 TB free on this drive');
+  assert.equal(await p.locator('#filters [data-key=weights] span').textContent(), '9.69 TB');
+  assert.equal(await p.locator('#space-left').textContent(), '513 GB free on this drive');
   await p.locator('input[value="1"]').check();
-  assert.equal(await p.locator('#planned').textContent(), '910 GB');
+  assert.equal(await p.locator('#planned').textContent(), '915 GB');
   await p.locator('input[value="2"]').check();
-  assert.equal(await p.locator('#planned').textContent(), '7.51 TB');
+  assert.equal(await p.locator('#planned').textContent(), '7.65 TB');
   await p.locator('input[value="3"]').check();
   await p.locator('.tweak').click();
   await p.locator('#query').fill('Wiktionary');
@@ -82,7 +95,7 @@ module.exports = async function smoke(browser, origin, out) {
     issueUrl.searchParams.get('collection'),
     await p.locator('.file-top strong').textContent(),
   );
-  assert.match(issueUrl.searchParams.get('version'), /^1[.]0[.]0 [(]2026[.]12[)]$/);
+  assert.match(issueUrl.searchParams.get('version'), /^1[.]1[.]0 [(]2026[.]12[.]1[)]$/);
   assert.equal(await p.locator('#contribute a').count(), 2);
   await shot('files');
   await p.locator('#files .close').click();
@@ -92,9 +105,10 @@ module.exports = async function smoke(browser, origin, out) {
   await p.locator('#clear-search').click();
   await p.locator('#filters [data-key="weights"]').click();
   await p.locator('#toggle-visible').click();
-  assert.equal(await p.locator('#planned').textContent(), '12.63 TB');
+  assert.equal(await p.locator('#planned').textContent(), '13.80 TB');
   await p.locator('#speed').fill('1000');
   assert.ok((await p.locator('#duration').textContent()).includes('1d'));
+  await showBottomBar();
   await p.locator('#share').click();
   const shared = await p.evaluate(() => navigator.clipboard.readText());
   assert.match(shared, /#size=ultra&omit=/);
@@ -109,9 +123,10 @@ module.exports = async function smoke(browser, origin, out) {
   await p.locator('#toggle-visible').click();
   assert.equal(await p.locator('#planned').textContent(), '0 B');
   assert.ok(await p.locator('.cta [data-build]').isDisabled());
-  await p.locator('#query').fill('pocket manual');
+  await p.locator('#query').fill('Python pocket manual');
   await p.locator('#toggle-visible').click();
   assert.equal(await p.locator('#planned').textContent(), '4.78 MB');
+  await showBottomBar();
   await p.locator('#bottom [data-build]').click();
   await p.locator('#os').selectOption('linux-amd64');
   await p.locator('.extras summary').click();
@@ -127,7 +142,7 @@ module.exports = async function smoke(browser, origin, out) {
     unexpected = true;
   };
   p.on('download', watchDownload);
-  const linuxURL = new URL(config.release.binaries.find((b) => b.id === 'linux-amd64').url, origin)
+  const linuxURL = new URL(config.release.compact.find((b) => b.id === 'linux-amd64').url, origin)
     .href;
   await p.route(linuxURL, (route) => route.fulfill({ body: 'deliberately incorrect fixture' }), {
     times: 1,
@@ -154,18 +169,26 @@ module.exports = async function smoke(browser, origin, out) {
     await p.locator('#os').selectOption(binary.id);
     const name = binary.id === 'linux-amd64' ? 'trial.zip' : 'trial-' + binary.id + '.zip';
     await save('#download', name);
+    verifyBundle(name, binary.id, trialIds, 'binaries');
+  }
+  assert.equal(config.release.compact.length, 6);
+  await p.locator('#flavor').selectOption('compact');
+  for (const binary of config.release.compact) {
+    await p.locator('#os').selectOption(binary.id);
+    const name = 'compact-' + binary.id + '.zip';
+    await save('#download', name);
     verifyBundle(name, binary.id, trialIds);
   }
   await p.locator('#post').waitFor();
   await p.locator('#bundle .close').click();
   await p.goto(origin + '/?size=extra-large');
-  assert.equal(await p.locator('#planned').textContent(), '7.51 TB');
+  assert.equal(await p.locator('#planned').textContent(), '7.65 TB');
   await p.goto(origin + '/#trial');
   assert.equal(await p.locator('#bundle-total').textContent(), '843 MB');
   await p.locator('#bundle .close').click();
   await p.goto(origin + '/');
   await p.locator('.cta [data-build]').click();
-  assert.equal(await p.locator('#bundle-files').textContent(), '8,736');
+  assert.equal(await p.locator('#bundle-files').textContent(), '10,669');
   await p.locator('#os').selectOption('darwin-arm64');
   await save('#download', 'ultra-mac.zip');
   verifyBundle(
@@ -173,10 +196,103 @@ module.exports = async function smoke(browser, origin, out) {
     'darwin-arm64',
     config.groups.map((g) => g.id),
   );
-  console.log('Six platform ZIPs, program digests, embedded plans and checksum rejection passed');
+  console.log(
+    'Twelve platform ZIPs, program digests, embedded plans and checksum rejection passed',
+  );
   await p.locator('#bundle .close').click();
   console.log(
     'Plans, all three presets, search, hashes, multi-select, clipboard, share link and ZIPs passed',
+  );
+  // Compute using the actual files independently from the picker’s OS subtotals.
+  const catalog = await p.evaluate(async (url) => await (await fetch(url)).json(), config.manifest);
+  const targets = ['linux', 'macos', 'windows', 'android'];
+  const files = catalog.groups.flatMap((g) => g.files);
+  const targetFiles = (os) =>
+    files.filter((f) => f.tags.includes('os:all') || os.some((k) => f.tags.includes('os:' + k)));
+  const system = (id) => p.locator('input[name=target][value="' + id + '"]');
+  for (let mask = 1; mask < 16; mask++) {
+    const os = targets.filter((_, i) => mask & (1 << i));
+    for (const name of os) await system(name).check();
+    for (const name of targets.filter((name) => !os.includes(name))) await system(name).uncheck();
+    const selected = targetFiles(os);
+    const size = selected.reduce((n, f) => n + f.size, 0);
+    assert.equal(await p.innerText('#planned'), (size / 1e12).toFixed(2) + ' TB');
+    await p.locator('.cta [data-build]').click();
+    assert.equal(await p.innerText('#bundle-files'), selected.length.toLocaleString('en-US'));
+    await p.locator('#bundle .close').click();
+  }
+  await p.locator('input[value="1"]').check();
+  for (const id of ['windows', 'android', 'macos']) await system(id).uncheck();
+  await system('linux').click();
+  assert.ok(await system('linux').isChecked());
+  assert.equal(await p.innerText('[data-trial]'), '757 MB');
+  await p.locator('#hardware').selectOption('blackwell');
+  assert.ok((await p.locator('.row').count()) >= 3);
+  await p.locator('#query').fill('engine:flare gb10 inkling');
+  assert.equal(await p.locator('.row').count(), 1);
+  await p.locator('.expand').first().click();
+  assert.match(await p.innerText('.serving-note'), /DGX Spark GB10/);
+  const hardwareReport = new URL(await p.locator('.serving-note a').getAttribute('href'));
+  assert.equal(
+    hardwareReport.origin + hardwareReport.pathname,
+    'https://github.com/v-e-r-n-e/sovereign/issues/new',
+  );
+  assert.deepEqual([...hardwareReport.searchParams.keys()], ['template', 'version', 'collection']);
+  assert.equal(hardwareReport.searchParams.get('template'), 'hardware.yml');
+  assert.match(hardwareReport.searchParams.get('collection'), /^flare-spark/);
+  await shot('serving');
+  await p.locator('#hardware').selectOption('');
+  await p.locator('#query').fill('serve-python engine:vllm');
+  assert.equal(await p.locator('.row').count(), 1);
+  await p.locator('.check input').uncheck();
+  await p.locator('#compat-summary').click();
+  assert.match(await p.innerText('#compat-summary'), /missing software/);
+  await p.locator('#add-tools').click();
+  assert.ok(await p.locator('.check input').isChecked());
+  await p.locator('#compat-summary').click();
+  await p.locator('.expand').click();
+  await p.locator('.actions button').click();
+  await p.locator('.file-row').first().waitFor();
+  await p.locator('#file-search').fill('vllm-linux-x64 kind:wheel');
+  assert.ok((await p.locator('.file-row').count()) >= 20);
+  await p.locator('#file-search').fill('mlx-macos-arm64');
+  assert.equal(await p.locator('.file-row').count(), 0);
+  await p.locator('#files .close').click();
+  await showBottomBar();
+  await p.locator('#share').click();
+  const linuxLink = await p.evaluate(() => navigator.clipboard.readText());
+  assert.match(linuxLink, /systems=linux/);
+  await p.goto(linuxLink);
+  await p.waitForFunction(
+    () => document.querySelectorAll('input[name=target]:checked').length === 1,
+  );
+  const large = catalog.groups.filter((g) => g.tier === 1);
+  const linuxFiles = large
+    .flatMap((g) => g.files)
+    .filter((f) => f.tags.some((t) => ['os:all', 'os:linux'].includes(t)));
+  const linuxIds = [...new Set(linuxFiles.map((f) => f.path.split('/')[0]))];
+  await p.locator('.cta [data-build]').click();
+  assert.equal(await p.innerText('#bundle-files'), linuxFiles.length.toLocaleString('en-US'));
+  await p.locator('#os').selectOption('windows-amd64');
+  await save('#download', 'linux-via-windows.zip');
+  verifyBundle('linux-via-windows.zip', 'windows-amd64', linuxIds, 'compact', ['linux']);
+  if (!(await p.locator('.extras').evaluate((node) => node.open)))
+    await p.locator('.extras summary').click();
+  await save('[data-export=plan]', 'linux-plan.json');
+  await save('[data-export=csv]', 'linux.csv');
+  await save('[data-export=sha]', 'linux.sha256');
+  const hashes = fs.readFileSync(path.join(dir, 'linux.sha256'), 'utf8');
+  assert.equal(hashes, linuxFiles.map((f) => f.sha256 + '  ' + f.path + '\n').join(''));
+  const csv = fs.readFileSync(path.join(dir, 'linux.csv'), 'utf8');
+  assert.match(csv, /rights,tags,environments/);
+  assert.ok(!csv.includes('mlx-macos-arm64'));
+  assert.ok(csv.includes('vllm-linux-x64'));
+  assert.equal(csv.trim().split('\n').length, linuxFiles.length + 1);
+  await p.locator('#bundle .close').click();
+  await p.locator('#reset').click();
+  assert.equal(await p.locator('input[name=target]:checked').count(), 4);
+  console.log(
+    'All 15 OS combinations, hardware, companion selection, tags, shared plans and file exports passed',
   );
   for (const path1 of ['/', '/guide/', '/sources/', '/downloads/']) {
     await p.goto(origin + path1);

@@ -21,7 +21,7 @@ def run(*args, cwd=ROOT):
 
 
 def verify_release(output):
-    """Confirm all shipped archives, metadata and executable digests, including 1.0.0."""
+    """Confirm all shipped archives, metadata and executable digests, for both builds."""
     recorded = json.loads((ROOT / "docs/release.json").read_bytes())
     release = output / "release/public/releases" / recorded["version"]
     sums = (ROOT / "docs/SHA256SUMS.txt").read_text(encoding="utf-8")
@@ -34,32 +34,45 @@ def verify_release(output):
             or hashlib.sha256((release / name).read_bytes()).hexdigest() != digest
         ):
             raise ValueError(f"release checksum mismatch for {name}")
-    for binary in recorded["binaries"]:
+    if json.loads((release / "release.json").read_bytes()) != recorded:
+        raise ValueError("stale release.json")
+    for binary in recorded["binaries"] + recorded["compact"]:
         key = binary["id"]
+        build = ("compact-" if binary in recorded["compact"] else "") + key
         file = "sovereign.exe" if key.startswith("windows") else "sovereign"
         if (
-            hashlib.sha256((output / "bin" / key / file).read_bytes()).hexdigest()
+            hashlib.sha256((output / "bin" / build / file).read_bytes()).hexdigest()
             != binary["digest"]
         ):
             raise ValueError(f"executable checksum mismatch for {key}")
-    print("Verified all published archives, executable digests, plans and release metadata.")
+    print(
+        "Verified all published archives, executable digests, plans and release metadata."
+    )
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "--build", type=Path, help="build all six targets and the website outside the checkout"
+        "--build",
+        type=Path,
+        help="build all six targets and the website outside the checkout",
     )
     parser.add_argument(
         "--web-only", action="store_true", help="reuse an existing --build directory"
     )
     parser.add_argument(
-        "--browser", action="store_true", help="run browser and offline tests on the local site"
+        "--browser",
+        action="store_true",
+        help="run browser and offline tests on the local site",
     )
     parser.add_argument(
-        "--compare", action="store_true", help="require exact agreement with the published release"
+        "--compare",
+        action="store_true",
+        help="require exact agreement with the published release",
     )
-    parser.add_argument("--race", action="store_true", help="use Go's race detector (requires cgo)")
+    parser.add_argument(
+        "--race", action="store_true", help="use Go's race detector (requires cgo)"
+    )
     args = parser.parse_args()
     if (args.browser or args.web_only or args.compare) and not args.build:
         parser.error("--browser, --web-only and --compare need --build DIRECTORY")
@@ -82,8 +95,16 @@ def main():
     if not args.web_only:
         run("go", "mod", "download")
         run("go", "mod", "verify")
-        run("go", "vet", "./...")
-        run("go", "test", "-count=1", *(["-race"] if args.race else []), "./...")
+        for tags in ([], ["-tags", "compact"]):
+            run("go", "vet", *tags, "./...")
+            run(
+                "go",
+                "test",
+                "-count=1",
+                *tags,
+                *(["-race"] if args.race else []),
+                "./...",
+            )
     if not args.build:
         return
     import release

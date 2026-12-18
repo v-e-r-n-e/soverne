@@ -1,0 +1,539 @@
+{
+  "id": "gpu-kernels",
+  "title": "FlashInfer GPU kernels",
+  "section": "tools",
+  "tier": 1,
+  "trial": false,
+  "note": "Precompiled CUDA 13.0 kernels for the included Linux vLLM and SGLang environments.",
+  "use": "Install the matching cache list alongside its base environment from Library. Each cache includes both the native JIT packages and the precompiled cubin archive. Unsupported GPUs or shapes can still need compilation.",
+  "sources": [
+    {
+      "name": "FlashInfer for vLLM",
+      "rights": "Apache-2.0 and bundled components",
+      "version": "v0.7.6.post1",
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.6.post1"
+    },
+    {
+      "name": "FlashInfer for SGLang",
+      "rights": "Apache-2.0 and bundled components",
+      "version": "v0.7.4",
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.4"
+    }
+  ],
+  "files": [
+    {
+      "path": "gpu-kernels/wheels/flashinfer_cubin-0.7.6.post1-py3-none-any.whl",
+      "source": 0,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.6.post1/flashinfer_cubin-0.7.6.post1-py3-none-any.whl",
+      "sha256": "7ff64fe6c98280d915f84e2b25b5f9320d51e7b1eccb14002bd9a2173413e72d",
+      "size": 1778975827,
+      "name": "flashinfer-cubin==0.7.6.post1",
+      "locks": [
+        "vllmcache-linux-arm64",
+        "vllmcache-linux-x64"
+      ],
+      "tags": [
+        "engine:vllm"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache-0.7.6.post1+cu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "source": 0,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.6.post1/flashinfer_jit_cache-0.7.6.post1%2Bcu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "sha256": "65553e591b4583611846c46f190c8b97213e8f58eccc9b8f53690c287d110d77",
+      "size": 4541,
+      "name": "flashinfer-jit-cache==0.7.6.post1+cu130",
+      "locks": [
+        "vllmcache-linux-arm64"
+      ],
+      "tags": [
+        "engine:vllm"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache-0.7.6.post1+cu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "source": 0,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.6.post1/flashinfer_jit_cache-0.7.6.post1%2Bcu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "sha256": "85b8e689e0fb087bd36459b1ed293a7298b584b20620b01dac7b86188f7809fb",
+      "size": 4525,
+      "name": "flashinfer-jit-cache==0.7.6.post1+cu130",
+      "locks": [
+        "vllmcache-linux-x64"
+      ],
+      "tags": [
+        "engine:vllm"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm100a-0.7.6.post1+cu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "source": 0,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.6.post1/flashinfer_jit_cache_sm100a-0.7.6.post1%2Bcu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "sha256": "dc9d974585b0f5be2c9597a400544bcbc846f65c2fdc76c7b60065be946fc2e4",
+      "size": 327994117,
+      "name": "flashinfer-jit-cache-sm100a==0.7.6.post1+cu130",
+      "locks": [
+        "vllmcache-linux-arm64"
+      ],
+      "tags": [
+        "engine:vllm",
+        "hardware:sm100a"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm100a-0.7.6.post1+cu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "source": 0,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.6.post1/flashinfer_jit_cache_sm100a-0.7.6.post1%2Bcu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "sha256": "93981b284040e79153ab92bd2921fe2a5be8767cb49923da258b3ae2167fa368",
+      "size": 341727243,
+      "name": "flashinfer-jit-cache-sm100a==0.7.6.post1+cu130",
+      "locks": [
+        "vllmcache-linux-x64"
+      ],
+      "tags": [
+        "engine:vllm",
+        "hardware:sm100a"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm103a-0.7.6.post1+cu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "source": 0,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.6.post1/flashinfer_jit_cache_sm103a-0.7.6.post1%2Bcu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "sha256": "4bf9a9ac8fb2aa927ddc020f95ded44796b77ecdde7aaf1b79445830502ae5bd",
+      "size": 332663802,
+      "name": "flashinfer-jit-cache-sm103a==0.7.6.post1+cu130",
+      "locks": [
+        "vllmcache-linux-arm64"
+      ],
+      "tags": [
+        "engine:vllm",
+        "hardware:sm103a"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm103a-0.7.6.post1+cu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "source": 0,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.6.post1/flashinfer_jit_cache_sm103a-0.7.6.post1%2Bcu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "sha256": "232d2daafd71e4cd232291e878377732c4e75d7056d2fcb1fe0e39fb23839c87",
+      "size": 346575695,
+      "name": "flashinfer-jit-cache-sm103a==0.7.6.post1+cu130",
+      "locks": [
+        "vllmcache-linux-x64"
+      ],
+      "tags": [
+        "engine:vllm",
+        "hardware:sm103a"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm110a-0.7.6.post1+cu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "source": 0,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.6.post1/flashinfer_jit_cache_sm110a-0.7.6.post1%2Bcu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "sha256": "519b59ba5c2f6865ccbe0d0768af3b7e68fdd58b27284985a00761686519d02b",
+      "size": 218505382,
+      "name": "flashinfer-jit-cache-sm110a==0.7.6.post1+cu130",
+      "locks": [
+        "vllmcache-linux-arm64"
+      ],
+      "tags": [
+        "engine:vllm",
+        "hardware:sm110a"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm120f-0.7.6.post1+cu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "source": 0,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.6.post1/flashinfer_jit_cache_sm120f-0.7.6.post1%2Bcu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "sha256": "c95a1bed9fe21e65bfed6e9e8e9524369ff854d0bb93e2c306900a4542291429",
+      "size": 241393291,
+      "name": "flashinfer-jit-cache-sm120f==0.7.6.post1+cu130",
+      "locks": [
+        "vllmcache-linux-arm64"
+      ],
+      "tags": [
+        "engine:vllm",
+        "hardware:sm120f"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm120f-0.7.6.post1+cu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "source": 0,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.6.post1/flashinfer_jit_cache_sm120f-0.7.6.post1%2Bcu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "sha256": "652f8fd8f08ac0b746af5d208b5327aff1f4d3a7c3dee7ef01bf745051bd8710",
+      "size": 249345550,
+      "name": "flashinfer-jit-cache-sm120f==0.7.6.post1+cu130",
+      "locks": [
+        "vllmcache-linux-x64"
+      ],
+      "tags": [
+        "engine:vllm",
+        "hardware:sm120f"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm121a-0.7.6.post1+cu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "source": 0,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.6.post1/flashinfer_jit_cache_sm121a-0.7.6.post1%2Bcu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "sha256": "8030e9616d40c2de3f94c7c42f8011e534a765fa3453377fddcb97806dccfdab",
+      "size": 235998967,
+      "name": "flashinfer-jit-cache-sm121a==0.7.6.post1+cu130",
+      "locks": [
+        "vllmcache-linux-arm64"
+      ],
+      "tags": [
+        "engine:vllm",
+        "hardware:sm121a"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm80-0.7.6.post1+cu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "source": 0,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.6.post1/flashinfer_jit_cache_sm80-0.7.6.post1%2Bcu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "sha256": "5a108a3cd4b769b53bc3b44a2dbd3d38856b76ef6fa96cc8e00075235e9ef99b",
+      "size": 156900391,
+      "name": "flashinfer-jit-cache-sm80==0.7.6.post1+cu130",
+      "locks": [
+        "vllmcache-linux-arm64"
+      ],
+      "tags": [
+        "engine:vllm",
+        "hardware:sm80"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm80-0.7.6.post1+cu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "source": 0,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.6.post1/flashinfer_jit_cache_sm80-0.7.6.post1%2Bcu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "sha256": "d9f909a7226fcb56353c97e224e6845e1c26ade9009225962b1aa11cc1ea39cd",
+      "size": 161956088,
+      "name": "flashinfer-jit-cache-sm80==0.7.6.post1+cu130",
+      "locks": [
+        "vllmcache-linux-x64"
+      ],
+      "tags": [
+        "engine:vllm",
+        "hardware:sm80"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm89-0.7.6.post1+cu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "source": 0,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.6.post1/flashinfer_jit_cache_sm89-0.7.6.post1%2Bcu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "sha256": "61ad8a6593a519bad8e8c0011f2f9d16058e2733dfe0e73efcd77fb9f6fbef77",
+      "size": 155684242,
+      "name": "flashinfer-jit-cache-sm89==0.7.6.post1+cu130",
+      "locks": [
+        "vllmcache-linux-arm64"
+      ],
+      "tags": [
+        "engine:vllm",
+        "hardware:sm89"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm89-0.7.6.post1+cu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "source": 0,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.6.post1/flashinfer_jit_cache_sm89-0.7.6.post1%2Bcu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "sha256": "cbfb3e0314f317312cbfaa10d3deea756f3e8953558bbb2ab50fc17dd7904add",
+      "size": 160759043,
+      "name": "flashinfer-jit-cache-sm89==0.7.6.post1+cu130",
+      "locks": [
+        "vllmcache-linux-x64"
+      ],
+      "tags": [
+        "engine:vllm",
+        "hardware:sm89"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm90a-0.7.6.post1+cu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "source": 0,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.6.post1/flashinfer_jit_cache_sm90a-0.7.6.post1%2Bcu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "sha256": "9557d8552188b23399e9e94c03bdb017a0ae6c0ada005960d40e0287e60ca67e",
+      "size": 335051162,
+      "name": "flashinfer-jit-cache-sm90a==0.7.6.post1+cu130",
+      "locks": [
+        "vllmcache-linux-arm64"
+      ],
+      "tags": [
+        "engine:vllm",
+        "hardware:sm90a"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm90a-0.7.6.post1+cu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "source": 0,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.6.post1/flashinfer_jit_cache_sm90a-0.7.6.post1%2Bcu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "sha256": "37e1ab6b0db53e4863c40a8b06f13434aba3bbb645c2b02b93230fc80fe5b4c0",
+      "size": 345323403,
+      "name": "flashinfer-jit-cache-sm90a==0.7.6.post1+cu130",
+      "locks": [
+        "vllmcache-linux-x64"
+      ],
+      "tags": [
+        "engine:vllm",
+        "hardware:sm90a"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_cubin-0.7.4-py3-none-any.whl",
+      "source": 1,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.4/flashinfer_cubin-0.7.4-py3-none-any.whl",
+      "sha256": "8af62986f52e8cd29d1eaef7ecc63c441c1c214bd33175019a8f548a128bc2e2",
+      "size": 1764913316,
+      "name": "flashinfer-cubin==0.7.4",
+      "locks": [
+        "sglangcache-linux-arm64",
+        "sglangcache-linux-x64"
+      ],
+      "tags": [
+        "engine:sglang"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache-0.7.4+cu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "source": 1,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.4/flashinfer_jit_cache-0.7.4%2Bcu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "sha256": "3965e79b8f7438fd07661352605e8b5657a36044556b8c7db641edf088dfcd10",
+      "size": 4436,
+      "name": "flashinfer-jit-cache==0.7.4+cu130",
+      "locks": [
+        "sglangcache-linux-arm64"
+      ],
+      "tags": [
+        "engine:sglang"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache-0.7.4+cu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "source": 1,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.4/flashinfer_jit_cache-0.7.4%2Bcu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "sha256": "1256c38c50de1fb8d74fddbd5a31c8b7cc3a6be1d93a1d2e2b048a3fb8734671",
+      "size": 4418,
+      "name": "flashinfer-jit-cache==0.7.4+cu130",
+      "locks": [
+        "sglangcache-linux-x64"
+      ],
+      "tags": [
+        "engine:sglang"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm100a-0.7.4+cu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "source": 1,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.4/flashinfer_jit_cache_sm100a-0.7.4%2Bcu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "sha256": "ec9c39073d815d4f395f3cdd99d1ec7d5a5f3bc2960d974bd1e896894dffbe95",
+      "size": 326088824,
+      "name": "flashinfer-jit-cache-sm100a==0.7.4+cu130",
+      "locks": [
+        "sglangcache-linux-arm64"
+      ],
+      "tags": [
+        "engine:sglang",
+        "hardware:sm100a"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm100a-0.7.4+cu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "source": 1,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.4/flashinfer_jit_cache_sm100a-0.7.4%2Bcu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "sha256": "357f746a48c9038497ea46a70c019699e5a2d0228ce3bc0364ca889b2d9f9fd1",
+      "size": 339666267,
+      "name": "flashinfer-jit-cache-sm100a==0.7.4+cu130",
+      "locks": [
+        "sglangcache-linux-x64"
+      ],
+      "tags": [
+        "engine:sglang",
+        "hardware:sm100a"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm103a-0.7.4+cu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "source": 1,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.4/flashinfer_jit_cache_sm103a-0.7.4%2Bcu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "sha256": "a2d94b29c41c4956162be9786b29cdd7e8d234d686025cf0863ba91eb978b781",
+      "size": 330555258,
+      "name": "flashinfer-jit-cache-sm103a==0.7.4+cu130",
+      "locks": [
+        "sglangcache-linux-arm64"
+      ],
+      "tags": [
+        "engine:sglang",
+        "hardware:sm103a"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm103a-0.7.4+cu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "source": 1,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.4/flashinfer_jit_cache_sm103a-0.7.4%2Bcu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "sha256": "2ea25d8ab62a0f935d0408bf1f2d307c56cacd7a6ac58e7190eb6b6fb0aabd78",
+      "size": 344306450,
+      "name": "flashinfer-jit-cache-sm103a==0.7.4+cu130",
+      "locks": [
+        "sglangcache-linux-x64"
+      ],
+      "tags": [
+        "engine:sglang",
+        "hardware:sm103a"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm110a-0.7.4+cu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "source": 1,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.4/flashinfer_jit_cache_sm110a-0.7.4%2Bcu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "sha256": "1680286ba945a76aec5a9a36cf20d5e36c176b49ce5fd5766044539c225d6c66",
+      "size": 217790525,
+      "name": "flashinfer-jit-cache-sm110a==0.7.4+cu130",
+      "locks": [
+        "sglangcache-linux-arm64"
+      ],
+      "tags": [
+        "engine:sglang",
+        "hardware:sm110a"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm120f-0.7.4+cu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "source": 1,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.4/flashinfer_jit_cache_sm120f-0.7.4%2Bcu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "sha256": "49f84b2a513da1505d50a0a04eea84ff21c73a373360dabd317a07cf42ef976f",
+      "size": 240327842,
+      "name": "flashinfer-jit-cache-sm120f==0.7.4+cu130",
+      "locks": [
+        "sglangcache-linux-arm64"
+      ],
+      "tags": [
+        "engine:sglang",
+        "hardware:sm120f"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm120f-0.7.4+cu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "source": 1,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.4/flashinfer_jit_cache_sm120f-0.7.4%2Bcu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "sha256": "e9e1325bd3f94911c174a6c904ae7a4812efeb39f57c6d546098bc5113da04bc",
+      "size": 248162930,
+      "name": "flashinfer-jit-cache-sm120f==0.7.4+cu130",
+      "locks": [
+        "sglangcache-linux-x64"
+      ],
+      "tags": [
+        "engine:sglang",
+        "hardware:sm120f"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm121a-0.7.4+cu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "source": 1,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.4/flashinfer_jit_cache_sm121a-0.7.4%2Bcu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "sha256": "166d7f1792c81f52683b137083bc510ed7ee5c653eea9e3b8434d62b3ed623d8",
+      "size": 234906379,
+      "name": "flashinfer-jit-cache-sm121a==0.7.4+cu130",
+      "locks": [
+        "sglangcache-linux-arm64"
+      ],
+      "tags": [
+        "engine:sglang",
+        "hardware:sm121a"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm80-0.7.4+cu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "source": 1,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.4/flashinfer_jit_cache_sm80-0.7.4%2Bcu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "sha256": "c9745e01e3313c9ad886d252c8ac10db9cb23213638e6095aeac6f84fdba5b37",
+      "size": 156460010,
+      "name": "flashinfer-jit-cache-sm80==0.7.4+cu130",
+      "locks": [
+        "sglangcache-linux-arm64"
+      ],
+      "tags": [
+        "engine:sglang",
+        "hardware:sm80"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm80-0.7.4+cu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "source": 1,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.4/flashinfer_jit_cache_sm80-0.7.4%2Bcu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "sha256": "8f4cb3f1cb0353f8d22e39a4c453e44e1f3ac2b254e2061892c9744f10b30d54",
+      "size": 161457555,
+      "name": "flashinfer-jit-cache-sm80==0.7.4+cu130",
+      "locks": [
+        "sglangcache-linux-x64"
+      ],
+      "tags": [
+        "engine:sglang",
+        "hardware:sm80"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm89-0.7.4+cu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "source": 1,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.4/flashinfer_jit_cache_sm89-0.7.4%2Bcu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "sha256": "734c0ec881bc427dccbfefd3460504d1eb2de72ff5cbdb02ba73cba13d21f28a",
+      "size": 155287931,
+      "name": "flashinfer-jit-cache-sm89==0.7.4+cu130",
+      "locks": [
+        "sglangcache-linux-arm64"
+      ],
+      "tags": [
+        "engine:sglang",
+        "hardware:sm89"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm89-0.7.4+cu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "source": 1,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.4/flashinfer_jit_cache_sm89-0.7.4%2Bcu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "sha256": "ecaa682ca4359b2f0f84697cb8056f5a1516b540087bebaddcab07ba7baca050",
+      "size": 160304984,
+      "name": "flashinfer-jit-cache-sm89==0.7.4+cu130",
+      "locks": [
+        "sglangcache-linux-x64"
+      ],
+      "tags": [
+        "engine:sglang",
+        "hardware:sm89"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm90a-0.7.4+cu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "source": 1,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.4/flashinfer_jit_cache_sm90a-0.7.4%2Bcu130-cp39-abi3-manylinux_2_28_aarch64.whl",
+      "sha256": "ccc2f7871cce25a8e2cb11b81195fcf230193dee4fa67f4125c641fc32ff0f13",
+      "size": 334436583,
+      "name": "flashinfer-jit-cache-sm90a==0.7.4+cu130",
+      "locks": [
+        "sglangcache-linux-arm64"
+      ],
+      "tags": [
+        "engine:sglang",
+        "hardware:sm90a"
+      ]
+    },
+    {
+      "path": "gpu-kernels/wheels/flashinfer_jit_cache_sm90a-0.7.4+cu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "source": 1,
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.4/flashinfer_jit_cache_sm90a-0.7.4%2Bcu130-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "sha256": "2947da0e5096d18876b53d54d58193cd2d840c31f744428f4813c9344ffddbd2",
+      "size": 344550450,
+      "name": "flashinfer-jit-cache-sm90a==0.7.4+cu130",
+      "locks": [
+        "sglangcache-linux-x64"
+      ],
+      "tags": [
+        "engine:sglang",
+        "hardware:sm90a"
+      ]
+    }
+  ],
+  "tags": [
+    "engine:flashinfer",
+    "hardware:cuda"
+  ],
+  "systems": [
+    "linux"
+  ],
+  "keywords": "GPU CUDA JIT cache offline inference attention cubin NVIDIA vLLM SGLang"
+}

@@ -13,8 +13,10 @@ import unicodedata
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
+import assets
+
 ROOT = Path(__file__).resolve().parents[1]
-EDITION = "2026.12"
+EDITION = "2026.12.1"
 SECTIONS = ("tools", "models", "reference", "papers", "learning", "weights")
 FIRST = (
     "first",
@@ -40,9 +42,32 @@ HOSTS = {
     "github.com",
     "huggingface.co",
     "lb.download.kiwix.org",
+    "files.pythonhosted.org",
+    "download-r2.pytorch.org",
+    "developer.download.nvidia.com",
+    "releases.ubuntu.com",
+    "snapshot.ubuntu.com",
+    "cdimage.ubuntu.com",
+    "openaipublic.blob.core.windows.net",
 }
-SOURCE_HOSTS = HOSTS | {"www.debian.org", "get.kiwix.org"}
-GROUP_KEYS = {"id", "title", "section", "tier", "trial", "note", "use", "sources", "files"}
+SOURCE_HOSTS = HOSTS | {
+    "www.debian.org",
+    "get.kiwix.org",
+    "pypi.org",
+    "pytorch.org",
+    "docs.nvidia.com",
+}
+GROUP_KEYS = {
+    "id",
+    "title",
+    "section",
+    "tier",
+    "trial",
+    "note",
+    "use",
+    "sources",
+    "files",
+}
 SOURCE_KEYS = {"name", "rights", "url", "version"}
 FILE_KEYS = {"path", "sha256", "size", "source", "url"}
 PLANS = (("large", 1), ("extra-large", 8), ("ultra", 24))
@@ -63,7 +88,8 @@ def unique_object(pairs):
 
 def compact(data):
     return (
-        json.dumps(data, sort_keys=True, ensure_ascii=False, separators=(",", ":")) + "\n"
+        json.dumps(data, sort_keys=True, ensure_ascii=False, separators=(",", ":"))
+        + "\n"
     ).encode()
 
 
@@ -83,11 +109,18 @@ def fields(obj, required, optional=()):
 
 
 def text(value, name, allow_blank=False):
-    require(isinstance(value, str) and (allow_blank or value.strip()), f"missing or invalid {name}")
-    # Persian titles use the zero-width non-joiner. Never allow it in a path or URL.
-    allowed = {"\u200c"} if name in {"name", "keywords", "title", "note", "use"} else set()
     require(
-        not any(unicodedata.category(c) in ("Cc", "Cf") and c not in allowed for c in value),
+        isinstance(value, str) and (allow_blank or value.strip()),
+        f"missing or invalid {name}",
+    )
+    # Persian titles use the zero-width non-joiner. Never allow it in a path or URL.
+    allowed = (
+        {"\u200c"} if name in {"name", "keywords", "title", "note", "use"} else set()
+    )
+    require(
+        not any(
+            unicodedata.category(c) in ("Cc", "Cf") and c not in allowed for c in value
+        ),
         f"control character in {name}",
     )
 
@@ -122,11 +155,14 @@ def validate_path(path, group_id, used, directories):
     )
     for part in path.split("/"):
         require(
-            part and not re.search(r'[:<>|*?"#\\]', part) and part.rstrip(" .") == part,
+            part
+            and not re.search(r"(?i)\.part(?:\.sov|\.rejected-[a-f0-9]{12})?$", part)
+            and not re.search(r'[:<>|*?"#\\]', part)
+            and part.rstrip(" .") == part,
             f"invalid path component {part!r}",
         )
         require(
-            not re.match(r"^(con|prn|aux|nul|com\d|lpt\d)(\.|$)", part, re.I),
+            not re.match(r"^(con|prn|aux|nul|com\d|lpt\d)(\.|$)", part, re.IGNORECASE),
             f"reserved Windows name {part!r}",
         )
     key = unicodedata.normalize("NFC", path.casefold())
@@ -140,13 +176,17 @@ def validate_path(path, group_id, used, directories):
 
 
 def validate(group, group_id, paths, directories, urls):
-    fields(group, GROUP_KEYS, {"keywords"})
+    fields(group, GROUP_KEYS, {"keywords", "tags", "systems", "arches", "serving"})
+    assets.validate_hints(group)
     require(
         group["id"] == group_id and re.fullmatch("[a-z][a-z0-9-]{1,49}", group_id),
         "id must be a lowercase slug matching the filename",
     )
     require(group["section"] in SECTIONS, f"section must be one of {SECTIONS}")
-    require(type(group["tier"]) is int and group["tier"] in (1, 2, 3), "tier must be 1, 2 or 3")
+    require(
+        type(group["tier"]) is int and group["tier"] in (1, 2, 3),
+        "tier must be 1, 2 or 3",
+    )
     require(
         type(group["trial"]) is bool and (not group["trial"] or group["tier"] == 1),
         "trial must be a boolean and trial collections must be in large",
@@ -162,15 +202,62 @@ def validate(group, group_id, paths, directories, urls):
             text(source[k], k, allow_blank=k == "version")
         address(source["url"], SOURCE_HOSTS)
 
+    if "serving" in group:
+        require(
+            isinstance(group["serving"], list) and group["serving"],
+            "invalid serving notes",
+        )
+        serving_sources = set()
+        for row in group["serving"]:
+            fields(
+                row,
+                {"source", "engine", "hardware", "status", "note", "needs", "systems"},
+            )
+            assets.check_list(row["systems"], assets.SYSTEMS, "model target")
+            j = row["source"]
+            require(
+                type(j) is int and 0 <= j < len(sources) and j not in serving_sources,
+                "invalid model source",
+            )
+            serving_sources.add(j)
+            for key in ("engine", "hardware", "note"):
+                text(row[key], key)
+            require(
+                row["status"] in ("trial", "documented", "candidate", "archive"),
+                "unknown launch status",
+            )
+            names = row["needs"]
+            require(
+                isinstance(names, list)
+                and names
+                and all(
+                    isinstance(n, str) and re.fullmatch("[a-z][a-z0-9-]{1,49}", n)
+                    for n in names
+                ),
+                "invalid companion tools",
+            )
+            require(len(names) == len(set(names)), "repeated companion tool")
+        if group["section"] in ("weights", "models"):
+            require(
+                len(serving_sources) == len(sources),
+                "expected one launch note per model source",
+            )
+    elif group["section"] in ("weights", "models"):
+        raise ValueError("model sources need launch or preservation notes")
     files = group["files"]
     require(isinstance(files, list) and files, "files must be a nonempty array")
     for i, f in enumerate(files):
         try:
-            fields(f, FILE_KEYS, {"mirrors", "name"})
+            fields(
+                f, FILE_KEYS, {"mirrors", "name", "tags", "systems", "arches", "locks"}
+            )
             if "name" in f:
                 text(f["name"], "name")
             validate_path(f["path"], group_id, paths, directories)
-            require(type(f["size"]) is int and 0 <= f["size"] < 10**12, "invalid byte length")
+            require(
+                type(f["size"]) is int and 0 <= f["size"] < 10**12,
+                "invalid byte length",
+            )
             require(
                 f["size"]
                 or (
@@ -180,7 +267,8 @@ def validate(group, group_id, paths, directories, urls):
                 "unexplained zero-length file",
             )
             require(
-                isinstance(f["sha256"], str) and re.fullmatch("[0-9a-f]{64}", f["sha256"]),
+                isinstance(f["sha256"], str)
+                and re.fullmatch("[0-9a-f]{64}", f["sha256"]),
                 "expected a lowercase SHA-256 digest",
             )
             j = f["source"]
@@ -209,14 +297,19 @@ def compile_catalog(folder, proposals=None):
         require(proposals.is_dir(), f"missing proposals directory {proposals}")
         for path in proposals.glob("*.json"):
             manifests[path.name] = path
-    groups, keywords = [], {}
+    groups, keywords, variants = [], {}, {}
     paths, directories, urls = set(), set(), set()
     for name in sorted(manifests):
         path = manifests[name]
         try:
-            require(path.is_file() and not path.is_symlink(), "expected a regular manifest")
-            group = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique_object)
+            require(
+                path.is_file() and not path.is_symlink(), "expected a regular manifest"
+            )
+            group = json.loads(
+                path.read_text(encoding="utf-8"), object_pairs_hook=unique_object
+            )
             validate(group, path.stem, paths, directories, urls)
+            variants[group["id"]] = assets.enrich(group)
         except ValueError as error:
             raise ValueError(f"{path.name} — {error}") from error
         group["bytes"] = sum(f["size"] for f in group["files"])
@@ -226,28 +319,42 @@ def compile_catalog(folder, proposals=None):
         groups.append(group)
     require(groups, f"no collection manifests in {folder}")
     groups.sort(key=order)
+    by_id = {group["id"]: group for group in groups}
+    for group in groups:
+        for model in group.get("serving", []):
+            for tool in model["needs"]:
+                require(
+                    tool in by_id
+                    and by_id[tool]["section"] == "tools"
+                    and by_id[tool]["tier"] <= group["tier"],
+                    f"{group['id']} needs {tool} in the same or a smaller size",
+                )
     trial = [g for g in groups if g["trial"]]
     require(
-        trial and sum(g["bytes"] for g in trial) < 10**9, "trial must be nonempty and under 1 GB"
+        trial and sum(g["bytes"] for g in trial) < 10**9,
+        "trial must be nonempty and under 1 GB",
     )
     for tier, (name, tb) in enumerate(PLANS, 1):
         chosen = [g for g in groups if g["tier"] <= tier]
         used = sum(g["bytes"] for g in chosen)
         require(0 < used <= tb * 10**12, f"{name} exceeds its capacity or is empty")
-    catalog = compact(dict(edition=EDITION, groups=groups))
+    catalog = compact({"edition": EDITION, "groups": groups})
     index = []
     for group in groups:
         entry = {k: v for k, v in group.items() if k != "files"}
         entry["keywords"] = keywords[group["id"]]
+        entry["variants"] = variants[group["id"]]
         index.append(entry)
     digest = hashlib.sha256(catalog).hexdigest()
-    return catalog, compact(dict(edition=EDITION, groups=index, sha256=digest))
+    return catalog, compact({"edition": EDITION, "groups": index, "sha256": digest})
 
 
 def report(index):
     data = json.loads(index)
     for tier, (name, _) in enumerate((("trial", 0), *PLANS)):
-        chosen = [g for g in data["groups"] if (g["tier"] <= tier if tier else g["trial"])]
+        chosen = [
+            g for g in data["groups"] if (g["tier"] <= tier if tier else g["trial"])
+        ]
         n = sum(g["count"] for g in chosen)
         size = sum(g["bytes"] for g in chosen)
         print(f"{name:12} {len(chosen):3} collections  {n:5} files  {size:16,} bytes")
@@ -262,7 +369,9 @@ def review(folder, proposals):
     report(after)
 
     def amount(groups, tier):
-        return sum(g["bytes"] for g in groups if (g["tier"] <= tier if tier else g["trial"]))
+        return sum(
+            g["bytes"] for g in groups if (g["tier"] <= tier if tier else g["trial"])
+        )
 
     for tier, (label, _) in enumerate((("trial", 0), *PLANS)):
         change = amount(proposed, tier) - amount(current, tier)
@@ -274,14 +383,23 @@ def review(folder, proposals):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "output", type=Path, nargs="?", help="directory for generated catalog and index files"
+        "output",
+        type=Path,
+        nargs="?",
+        help="directory for generated catalog and index files",
     )
     parser.add_argument("--collections", type=Path, default=ROOT / "collections")
     mode = parser.add_mutually_exclusive_group()
-    mode.add_argument("--check", action="store_true", help="compare with the embedded catalog")
-    mode.add_argument("--update", action="store_true", help="update the catalog embedded by Go")
     mode.add_argument(
-        "--review", action="store_true", help="check proposed changes without touching the release"
+        "--check", action="store_true", help="compare with the embedded catalog"
+    )
+    mode.add_argument(
+        "--update", action="store_true", help="update the catalog embedded by Go"
+    )
+    mode.add_argument(
+        "--review",
+        action="store_true",
+        help="check proposed changes without touching the release",
     )
     args = parser.parse_args()
     if args.review:

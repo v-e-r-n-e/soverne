@@ -1,0 +1,331 @@
+{
+  "id": "vision-tools",
+  "title": "Image and ONNX runtimes",
+  "section": "tools",
+  "tier": 1,
+  "trial": false,
+  "note": "stable-diffusion.cpp for supported diffusion models and ONNX Runtime for local ONNX graphs.",
+  "use": "The image runtime may require a separate VAE or text encoder. ONNX Runtime needs an exported graph. Check the packaged release notes before relying on an exact model.",
+  "sources": [
+    {
+      "name": "stable-diffusion.cpp",
+      "rights": "MIT and bundled component terms",
+      "version": "master-1257-9496c7b",
+      "url": "https://github.com/leejet/stable-diffusion.cpp/releases/tag/master-1257-9496c7b"
+    },
+    {
+      "name": "ONNX Runtime",
+      "rights": "MIT and bundled component terms",
+      "version": "v1.32.0",
+      "url": "https://github.com/microsoft/onnxruntime/releases/tag/v1.32.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "vision-tools/cudart-sd-bin-win-cu12-x64.zip",
+      "source": 0,
+      "size": 563452046,
+      "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1257-9496c7b/cudart-sd-bin-win-cu12-x64.zip",
+      "sha256": "fe20366827d357c00797eebb58244dddab7fd9a348d70090c3871004c320f38d",
+      "tags": [
+        "engine:stable-diffusion.cpp",
+        "hardware:cuda"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "vision-tools/sd-master-9496c7b-bin-Darwin-macOS-26.7.3-arm64.zip",
+      "source": 0,
+      "size": 48689355,
+      "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1257-9496c7b/sd-master-9496c7b-bin-Darwin-macOS-26.7.3-arm64.zip",
+      "sha256": "be02749c19bd19c6d04940f693a2ec16ce8afc6f842fc307d7c598764fd256fc",
+      "tags": [
+        "engine:stable-diffusion.cpp",
+        "hardware:cpu"
+      ],
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "vision-tools/sd-master-9496c7b-bin-Linux-Ubuntu-24.04-x86_64-rocm-10.1.0.zip",
+      "source": 0,
+      "size": 339868953,
+      "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1257-9496c7b/sd-master-9496c7b-bin-Linux-Ubuntu-24.04-x86_64-rocm-10.1.0.zip",
+      "sha256": "4831bb74351f997a53f9f17c05f8091e22ea249d93461d936c648c7a4fe0455c",
+      "tags": [
+        "engine:stable-diffusion.cpp",
+        "hardware:rocm"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "vision-tools/sd-master-9496c7b-bin-Linux-Ubuntu-24.04-x86_64-vulkan.zip",
+      "source": 0,
+      "size": 46035795,
+      "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1257-9496c7b/sd-master-9496c7b-bin-Linux-Ubuntu-24.04-x86_64-vulkan.zip",
+      "sha256": "7530cc427e7e65862d0681a57bdaa75b56bb89ed7ad11ac8eb53495ddea42f59",
+      "tags": [
+        "engine:stable-diffusion.cpp",
+        "hardware:vulkan"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "vision-tools/sd-master-9496c7b-bin-Linux-Ubuntu-24.04-x86_64.zip",
+      "source": 0,
+      "size": 35424344,
+      "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1257-9496c7b/sd-master-9496c7b-bin-Linux-Ubuntu-24.04-x86_64.zip",
+      "sha256": "d9ed5fb891226cceaad2bdcd28e9010fa211b2fced246bc283d4a3053dc4ca67",
+      "tags": [
+        "engine:stable-diffusion.cpp",
+        "hardware:cpu"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "vision-tools/sd-master-9496c7b-bin-win-cpu-x64.zip",
+      "source": 0,
+      "size": 20688572,
+      "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1257-9496c7b/sd-master-9496c7b-bin-win-cpu-x64.zip",
+      "sha256": "292fa93e581235eae5ec506794f45e4537480259bea5e2e6e8317827a7e1f9e0",
+      "tags": [
+        "engine:stable-diffusion.cpp",
+        "hardware:cpu"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "vision-tools/sd-master-9496c7b-bin-win-cuda12-x64.zip",
+      "source": 0,
+      "size": 443941565,
+      "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1257-9496c7b/sd-master-9496c7b-bin-win-cuda12-x64.zip",
+      "sha256": "5485716e4a4189011aa25c5b42eb9ff7c9793da511be2305a66292a1935b31cc",
+      "tags": [
+        "engine:stable-diffusion.cpp",
+        "hardware:cuda"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "vision-tools/sd-master-9496c7b-bin-win-rocm-10.1.0-x64.zip",
+      "source": 0,
+      "size": 295695196,
+      "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1257-9496c7b/sd-master-9496c7b-bin-win-rocm-10.1.0-x64.zip",
+      "sha256": "4323ccf3ceeee6206100fb32216a46601b0d2e2cf86808c49e4c78b833e0b030",
+      "tags": [
+        "engine:stable-diffusion.cpp",
+        "hardware:rocm"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "vision-tools/sd-master-9496c7b-bin-win-vulkan-x64.zip",
+      "source": 0,
+      "size": 32715141,
+      "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1257-9496c7b/sd-master-9496c7b-bin-win-vulkan-x64.zip",
+      "sha256": "11626a67420f4b0d2683363d158d31d1cb5a5e5da4e59f8ae0f4cfadb3046ac8",
+      "tags": [
+        "engine:stable-diffusion.cpp",
+        "hardware:vulkan"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "vision-tools/onnxruntime-linux-aarch64-1.32.0.tgz",
+      "source": 1,
+      "size": 11167120,
+      "url": "https://github.com/microsoft/onnxruntime/releases/download/v1.32.0/onnxruntime-linux-aarch64-1.32.0.tgz",
+      "sha256": "81a46251dd90da4122f4b9ceb4433f836fbc79ee1eddffca7c09033af81a1939",
+      "tags": [
+        "engine:onnxruntime",
+        "hardware:cpu"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "vision-tools/onnxruntime-linux-x64-1.32.0.tgz",
+      "source": 1,
+      "size": 13425244,
+      "url": "https://github.com/microsoft/onnxruntime/releases/download/v1.32.0/onnxruntime-linux-x64-1.32.0.tgz",
+      "sha256": "bb169b7e374731730d2ae406fb39de7be4b315f413a9132efe896261c31bb503",
+      "tags": [
+        "engine:onnxruntime",
+        "hardware:cpu"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "vision-tools/onnxruntime-linux-x64-gpu_cuda12-1.32.0.tgz",
+      "source": 1,
+      "size": 464621578,
+      "url": "https://github.com/microsoft/onnxruntime/releases/download/v1.32.0/onnxruntime-linux-x64-gpu_cuda12-1.32.0.tgz",
+      "sha256": "78d4893569fb3a9ed61cb860a89241133c33e09b08d25043a1b6e72bd918099b",
+      "tags": [
+        "engine:onnxruntime",
+        "hardware:cuda"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "vision-tools/onnxruntime-linux-x64-gpu_cuda13-1.32.0.tgz",
+      "source": 1,
+      "size": 245630872,
+      "url": "https://github.com/microsoft/onnxruntime/releases/download/v1.32.0/onnxruntime-linux-x64-gpu_cuda13-1.32.0.tgz",
+      "sha256": "f7f4bdaa2db5edd0652e9c205f2cba18317f74af3bf2fdeefa34b5af160f10f0",
+      "tags": [
+        "engine:onnxruntime",
+        "hardware:cuda"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "vision-tools/onnxruntime-osx-arm64-1.32.0.tgz",
+      "source": 1,
+      "size": 38721388,
+      "url": "https://github.com/microsoft/onnxruntime/releases/download/v1.32.0/onnxruntime-osx-arm64-1.32.0.tgz",
+      "sha256": "8ddca23f532b9d4fbb279ba9b08dab6c0ac94fdc9aec2eb44a1db7049216c043",
+      "tags": [
+        "engine:onnxruntime",
+        "hardware:cpu"
+      ],
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "vision-tools/onnxruntime-win-arm64-1.32.0.zip",
+      "source": 1,
+      "size": 97544700,
+      "url": "https://github.com/microsoft/onnxruntime/releases/download/v1.32.0/onnxruntime-win-arm64-1.32.0.zip",
+      "sha256": "5eacf4eb3bee0cc99e280ddef563c90c561de61b1e08809fe648922326e3ce50",
+      "tags": [
+        "engine:onnxruntime",
+        "hardware:cpu"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "vision-tools/onnxruntime-win-x64-1.32.0.zip",
+      "source": 1,
+      "size": 96945131,
+      "url": "https://github.com/microsoft/onnxruntime/releases/download/v1.32.0/onnxruntime-win-x64-1.32.0.zip",
+      "sha256": "aaa1d04fcf86bd31e84b90bc0cbde80e632bd0720dcc5d8ba05c4fe45c09d127",
+      "tags": [
+        "engine:onnxruntime",
+        "hardware:cpu"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "vision-tools/onnxruntime-win-x64-gpu_cuda12-1.32.0.zip",
+      "source": 1,
+      "size": 463230136,
+      "url": "https://github.com/microsoft/onnxruntime/releases/download/v1.32.0/onnxruntime-win-x64-gpu_cuda12-1.32.0.zip",
+      "sha256": "11b2ee6bc3c25b559503ec52eca14515d6e38dc4c532cc3017644b0f01d83a39",
+      "tags": [
+        "engine:onnxruntime",
+        "hardware:cuda"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "vision-tools/onnxruntime-win-x64-gpu_cuda13-1.32.0.zip",
+      "source": 1,
+      "size": 321768973,
+      "url": "https://github.com/microsoft/onnxruntime/releases/download/v1.32.0/onnxruntime-win-x64-gpu_cuda13-1.32.0.zip",
+      "sha256": "caa79b622b24861cfd8f0ad91d3e17eedad7dfc1bb9b23f6bdff70fa5a0f2351",
+      "tags": [
+        "engine:onnxruntime",
+        "hardware:cuda"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    }
+  ]
+}

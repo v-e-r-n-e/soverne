@@ -61,14 +61,14 @@
 </fieldset>
 <div class="allocation">
 <div class="plan-head">
-<div role="status"><strong id="planned">22.30 TB</strong> <span class="soft">of <span data-cap>24 TB</span></span><span id="changed" hidden>Custom</span></div>
+<div role="status"><strong id="planned">%%TOTAL%%</strong> <span class="soft">of <span data-cap>24 TB</span></span><span id="changed" hidden>Custom</span></div>
 <a class="tweak" href="#collections">Customize</a>
 </div>
 <div class="space-track" aria-hidden="true"><div id="usage"></div></div>
 <p class="notice" id="budget-note" role="status" hidden></p>
 </div>
 <div class="cta">
-<button class="primary" data-build><svg class="ic"><use href="#down"/></svg>Get the builder</button>
+<button class="primary" data-build><svg class="ic"><use href="#down"/></svg>Get downloader</button>
 <button id="trial" class="text">Try <span data-trial>843 MB</span> first</button>
 </div>
 </div>
@@ -77,6 +77,24 @@
 <section class="catalog" id="collections" aria-labelledby="coll-title">
 <div class="section-title"><div><h2 id="coll-title">Collections</h2>
 <p id="preset-explain"></p></div><button id="reset" class="quiet"><svg class="ic"><use href="#reset-icon"/></svg>Reset to <span id="preset-name">ultra</span></button></div>
+<fieldset class="systems" id="targets">
+<legend>Keep software for</legend>
+<div class="system-options">
+<label><input type="checkbox" name="target" value="linux" checked>Linux</label>
+<label><input type="checkbox" name="target" value="macos" checked>macOS</label>
+<label><input type="checkbox" name="target" value="windows" checked>Windows</label>
+<label><input type="checkbox" name="target" value="android" checked>Android</label>
+</div>
+<div class="target-footer"><p id="target-info" class="soft"></p><button id="target-shortcut" class="text" type="button" hidden></button></div>
+</fieldset>
+<details id="compatibility" class="compatibility" hidden>
+<summary id="compat-summary"></summary>
+<div class="compat-content">
+<p id="compat-message"></p><button class="outline" id="add-tools" hidden></button>
+<ul id="compat-list"></ul>
+<p>Open a collection for its hardware, runtime and source notes. <a href="/guide/#serving">Serving guide</a></p>
+</div>
+</details>
 <div class="browse">
 <aside>
 <button id="filter-menu" aria-expanded="false" aria-controls="filters"><span>All collections</span><svg class="ic" aria-hidden="true"><use href="#chev"/></svg></button>
@@ -88,8 +106,11 @@
 <small>Minimum at sustained speed. Allow extra time for disk writes, retries and verification.</small></div>
 </aside>
 <div class="list">
-<div class="search-line"><label class="search"><svg class="ic"><use href="#glass"/></svg><input type="search" id="query" placeholder="Search collections" aria-label="Search collections" autocomplete="off"></label>
+<div class="search-line"><label class="search"><svg class="ic"><use href="#glass"/></svg><input type="search" id="query" placeholder="Search collections or tags" aria-label="Search collections or tags" autocomplete="off"></label>
 <label class="switch"><input type="checkbox" id="selected-only"><span>Selected only</span></label></div>
+<div class="hardware-line"><label for="hardware">Hardware</label><select id="hardware">
+<option value="">All hardware</option><option value="cpu">CPU</option><option value="cuda">NVIDIA CUDA</option><option value="blackwell">NVIDIA Blackwell</option><option value="metal">Apple silicon</option><option value="rocm">AMD ROCm</option><option value="vulkan">Vulkan</option></select>
+<span>Filter the list only</span></div>
 <div id="scope-note" hidden></div>
 <div class="list-top"><button class="text" id="toggle-visible"></button><span id="count" role="status"></span></div>
 <div id="groups"></div>
@@ -102,7 +123,7 @@
 <section class="start" id="start">
 <h2>Using the library</h2>
 <div class="steps">
-<article><span>01</span><h3>Get the program</h3><p>Select a size or start with the trial. Download the small builder ZIP for your computer, then extract it onto your drive.</p></article>
+<article><span>01</span><h3>Get the downloader</h3><p>Select a size or start with the trial. Download the ZIP for your computer and extract it onto your drive.</p></article>
 <article><span>02</span><h3>Download your files</h3><p>Confirm the destination and size. The builder downloads from the source hosts and checks each file. Run it again to resume.</p></article>
 <article><span>03</span><h3>Test it offline</h3><p>Disconnect, then open <code>Library/START.html</code>. Try a model, find an article or export a paper.</p></article>
 </div>
@@ -112,35 +133,45 @@
 <section class="questions" id="faq">
 <h2>Before you start</h2>
 <details><summary>What can I run on a laptop?</summary><p>Start with the trial. A small Qwen model runs on a CPU with llama.cpp. Kiwix and the paper reader work without a GPU. Larger models need enough memory for both the weights and the working context. Treat the biggest original checkpoints as preservation copies unless you have suitable hardware.</p></details>
-<details><summary>Why is ultra smaller than 24 TB?</summary><p>A 24 TB drive holds about 21.83 TiB before formatting. Ultra leaves around 1.70 decimal TB for the filesystem, local indexes, updates and personal files. The builder checks the free space on your actual drive. If it already holds other files, remove collections to fit.</p></details>
+<details><summary>Why is ultra smaller than 24 TB?</summary><p>A 24 TB drive holds about 21.83 TiB before formatting. The all-system preset leaves about %%FREE%% before formatting for the filesystem, indexes and updates. The builder checks the free space on your actual drive. If it already holds other files, remove collections to fit.</p></details>
 <details><summary>Do I need to train anything?</summary><p>No. The small models are ready for inference with a compatible runtime. For facts, search the library and give the model a short excerpt. The training sets are optional for evaluation, research and small adaptations. The builder does not automatically connect models to your files.</p></details>
+<details><summary>How do I back it up?</summary><p>Point <code>fetch --backup</code> at a second drive or run <code>backup --to</code> later. The downloader copies complete library files and checks them against the catalog. <a href="/guide/#backup">Restore a copy</a> with the same program and plan, even without internet access.</p></details>
 <details><summary>What if a publisher takes a file down?</summary><p>Files already on your disk remain available locally. The builder can only fetch accessible editions. If one disappears, it reports the missing file and keeps completed transfers. Keep a separate backup and follow the applicable license and local law.</p></details>
-<details><summary>Where do the downloads come from?</summary><p>Verne hosts the builder and its catalog. After you confirm the plan on your computer, the builder downloads directly from Hugging Face, Kiwix, GitHub, Debian and their mirrors. The <a href="https://huggingface.co/datasets/secemp9/arxiv-complete">arXiv snapshot</a> is a community archive hosted on Hugging Face. Open a collection to inspect its sources, file URLs and checksums.</p></details>
-<details><summary>Where do my selections go?</summary><p>The picker builds your plan in your browser. If you copy a share link, it contains collection IDs. The software makes direct requests to the upstream hosts when you confirm a download. The <a href="/sources/">sources and method</a> explain what is verified.</p></details>
+<details><summary>Where do the downloads come from?</summary><p>Verne hosts the builder and its catalog. After you confirm the plan on your computer, the builder downloads directly from Hugging Face, Kiwix, GitHub, Debian, Ubuntu, PyPI, PyTorch, NVIDIA, OpenAI and their mirrors. The <a href="https://huggingface.co/datasets/secemp9/arxiv-complete">arXiv snapshot</a> is a community archive hosted on Hugging Face. Open a collection to inspect its sources, file URLs and checksums.</p></details>
+<details><summary>Where do my selections go?</summary><p>The picker builds your plan in your browser. If you copy a share link, it contains the selected OSes and collection IDs for custom plans. The software makes direct requests to the upstream hosts when you confirm a download. The <a href="/sources/">sources and method</a> explain what is verified.</p></details>
 </section>
 </div>
 </main>
-<footer class="wrap"><a href="https://verne.sh/" class="brand"><img src="/mark.svg" alt="" width="25" height="25">Verne</a><span>Edition 2026.12</span><a href="/guide/">Field guide</a><a href="/sources/">Sources</a><a href="/downloads/">All downloads</a><a href="https://github.com/v-e-r-n-e/sovereign">GitHub</a></footer>
+<footer class="wrap"><a href="https://verne.sh/" class="brand"><img src="/mark.svg" alt="" width="25" height="25">Verne</a><span>Edition %%EDITION%%</span><a href="/guide/">Field guide</a><a href="/sources/">Sources</a><a href="/downloads/">All downloads</a><a href="https://github.com/v-e-r-n-e/sovereign">GitHub</a></footer>
 <div class="bottom" id="bottom" hidden><div class="wrap">
 <div><strong id="sum"></strong><span class="soft" id="sum2"></span></div>
 <div class="bottom-tools"><button id="share" class="quiet" aria-label="Copy a link to this selection"><svg class="ic"><use href="#link"/></svg><span>Share plan</span></button>
-<button class="primary" data-build><svg class="ic"><use href="#down"/></svg>Get the builder</button></div>
+<button class="primary" data-build><svg class="ic"><use href="#down"/></svg>Get downloader</button></div>
 </div></div>
 <dialog id="bundle" aria-labelledby="bundle-title">
 <div class="dialog-body">
 <div class="modal-top"><span id="bundle-mode" class="eyebrow"></span><button data-close="bundle" class="close" aria-label="Close"><svg class="ic"><use href="#cross"/></svg></button></div>
-<h2 id="bundle-title">Get the builder</h2>
+<h2 id="bundle-title">Get downloader</h2>
 <p id="bundle-info"></p>
 <div id="bundle-size"><div><span>Library download</span><strong id="bundle-total"></strong></div><div><span>Collections</span><strong id="bundle-count"></strong></div><div><span>Files</span><strong id="bundle-files"></strong></div></div>
+<p class="tip" id="bundle-targets"></p>
+<p class="tip" id="bundle-warning" hidden></p>
 <label class="os" for="os">Computer doing the download</label>
-<select id="os"></select>
-<p id="os-tip" class="tip"></p>
+<select id="os" aria-describedby="os-tip"></select>
+<label class="os" for="flavor">Downloader</label>
+<select id="flavor" aria-describedby="flavor-tip">
+<option value="compact">Compact · uses system curl</option>
+<option value="binaries">Full · includes paper search</option>
+</select>
 <button id="download" class="primary"><svg class="ic"><use href="#down"/></svg><span>Download ZIP</span></button>
 <p id="action-result" role="status" class="tip"></p>
+<p class="tip" id="flavor-tip"></p>
+<p id="os-tip" class="tip"></p>
 <div id="post" hidden>
 <h3>Open your ZIP</h3>
 <ol><li>Extract everything into one folder on the drive. Keep the plan and program together.</li>
-<li id="launch"></li><li>Check the destination and type <code>DOWNLOAD</code> to begin. Resume later with the same command.</li></ol>
+<li id="launch"></li><li>Check the destination and type <code>DOWNLOAD</code> to begin. Press Ctrl+C to pause and repeat the command to resume.</li></ol>
+<p class="tip">To make a second copy as you download, use <code>fetch --backup</code> with a separate drive. <a href="/guide/#backup">Backup and restore commands</a></p>
 </div>
 <details class="extras"><summary>Plan, source and checksums</summary>
 <div class="exports"><button data-export="plan">Plan JSON</button><button data-export="csv">File list CSV</button><button data-export="sha">SHA-256 list</button><a href="/downloads/">Source and builds</a><a href="/downloads/#recovery">All-platform recovery pack</a></div>
@@ -151,7 +182,7 @@
 <dialog id="files" aria-labelledby="file-title">
 <div class="dialog-body"><div class="modal-top"><span class="eyebrow">Files and checksums</span><button class="close" data-close="files" aria-label="Close"><svg class="ic"><use href="#cross"/></svg></button></div>
 <h2 id="file-title">Files</h2>
-<label class="search"><svg class="ic"><use href="#glass"/></svg><input id="file-search" type="search" placeholder="Filter file names" aria-label="Filter file names"></label>
+<label class="search"><svg class="ic"><use href="#glass"/></svg><input id="file-search" type="search" placeholder="Filter names, tags or environments" aria-label="Filter names, tags or environments"></label>
 <p id="file-count" class="soft" role="status"></p>
 <div id="file-rows"></div><button id="next-files" class="outline" hidden>Show more files</button></div>
 </dialog>
@@ -159,4 +190,3 @@
 <script id="config" type="application/json">%%CONFIG%%</script>
 </body>
 </html>
-

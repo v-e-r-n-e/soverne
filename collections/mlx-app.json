@@ -1,0 +1,50 @@
+{
+  "id": "mlx-app",
+  "title": "oMLX",
+  "section": "tools",
+  "tier": 1,
+  "trial": false,
+  "note": "Mac app packages for serving MLX models on Apple silicon.",
+  "use": "Choose the matching macOS release. Point oMLX to a local MLX folder and keep its tokenizer and configuration together.",
+  "sources": [
+    {
+      "name": "oMLX",
+      "rights": "Apache-2.0 and bundled component terms",
+      "version": "v0.8.6rc2",
+      "url": "https://github.com/jundot/omlx/releases/tag/v0.8.6rc2"
+    }
+  ],
+  "files": [
+    {
+      "path": "mlx-app/oMLX-0.8.6rc2-macos15-sequoia.dmg",
+      "source": 0,
+      "size": 391001587,
+      "url": "https://github.com/jundot/omlx/releases/download/v0.8.6rc2/oMLX-0.8.6rc2-macos15-sequoia.dmg",
+      "sha256": "5c660ec8073025456b0c402a86b559639e2c846095ccb6ea3a852f3df6d2e511",
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "mlx-app/oMLX-0.8.6rc2-macos26-27.dmg",
+      "source": 0,
+      "size": 403997700,
+      "url": "https://github.com/jundot/omlx/releases/download/v0.8.6rc2/oMLX-0.8.6rc2-macos26-27.dmg",
+      "sha256": "97231668564766e58f6114a78208d1d03e46189361bf8ed0618fc03a6125c432",
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    }
+  ],
+  "tags": [
+    "engine:omlx",
+    "engine:mlx",
+    "hardware:metal"
+  ]
+}

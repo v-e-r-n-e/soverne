@@ -27,7 +27,7 @@ import (
 //go:embed catalog.json.gz
 var packed []byte
 
-const version = "1.0.0"
+const version = "1.1.0"
 
 type Source struct {
 	Name    string `json:"name"`
@@ -43,18 +43,30 @@ type File struct {
 	Mirrors []string `json:"mirrors,omitempty"`
 	Source  int      `json:"source"`
 	Name    string   `json:"name,omitempty"`
+	Tags    []string `json:"tags"`
+	Locks   []string `json:"locks,omitempty"`
+}
+type Serving struct {
+	Systems  []string `json:"systems"`
+	Source   int      `json:"source"`
+	Engine   string   `json:"engine"`
+	Hardware string   `json:"hardware"`
+	Status   string   `json:"status"`
+	Note     string   `json:"note"`
+	Needs    []string `json:"needs"`
 }
 type Group struct {
-	ID      string   `json:"id"`
-	Title   string   `json:"title"`
-	Note    string   `json:"note"`
-	Use     string   `json:"use"`
-	Tier    int      `json:"tier"`
-	Section string   `json:"section"`
-	Bytes   int64    `json:"bytes"`
-	Trial   bool     `json:"trial"`
-	Files   []File   `json:"files"`
-	Sources []Source `json:"sources"`
+	Serving []Serving `json:"serving,omitempty"`
+	ID      string    `json:"id"`
+	Title   string    `json:"title"`
+	Note    string    `json:"note"`
+	Use     string    `json:"use"`
+	Tier    int       `json:"tier"`
+	Section string    `json:"section"`
+	Bytes   int64     `json:"bytes"`
+	Trial   bool      `json:"trial"`
+	Files   []File    `json:"files"`
+	Sources []Source  `json:"sources"`
 }
 type Catalog struct {
 	Edition string  `json:"edition"`
@@ -65,6 +77,7 @@ type Plan struct {
 	Format  int      `json:"format"`
 	Catalog string   `json:"catalog"`
 	Groups  []string `json:"groups"`
+	Systems []string `json:"systems,omitempty"`
 }
 
 func hexsum(b []byte) string { return fmt.Sprintf("%x", sha256.Sum256(b)) }
@@ -111,9 +124,10 @@ func loadCatalog() (*Catalog, error) {
 }
 
 type Selection struct {
-	Groups []Group
-	Files  []File
-	Bytes  int64
+	Systems []string
+	Groups  []Group
+	Files   []File
+	Bytes   int64
 }
 
 func (c *Catalog) selectGroups(profile string, ids []string) (Selection, error) {
@@ -153,15 +167,37 @@ func (c *Catalog) readPlan(path string) (Selection, error) {
 	if x, err := f.Stat(); err != nil || !x.Mode().IsRegular() || x.Size() > 1<<17 {
 		return Selection{}, errors.New("plan must be a small JSON file")
 	}
-	d := json.NewDecoder(f)
-	d.DisallowUnknownFields()
-	if err = d.Decode(&p); err != nil {
-		return Selection{}, err
+	// Reject ambiguous duplicate keys, case variants and a null systems list.
+	// Omitting systems is how an all-platform plan requests the entire catalog.
+	d := json.NewDecoder(io.LimitReader(f, (1<<17)+1))
+	token, e := d.Token()
+	if e != nil || token != json.Delim('{') {
+		return Selection{}, errors.New("expected a plan object")
 	}
-	if d.Decode(&struct{}{}) != io.EOF || p.Format != 1 || p.Catalog != c.Hash {
+	fields := map[string]any{"format": &p.Format, "catalog": &p.Catalog, "groups": &p.Groups, "systems": &p.Systems}
+	for d.More() {
+		k, e := d.Token()
+		key, ok := k.(string)
+		if e != nil || !ok || fields[key] == nil {
+			return Selection{}, errors.New("unknown or repeated plan field")
+		}
+		if err := d.Decode(fields[key]); err != nil {
+			return Selection{}, err
+		}
+		if key == "systems" && len(p.Systems) == 0 {
+			return Selection{}, errors.New("select at least one target operating system")
+		}
+		delete(fields, key)
+	}
+	token, e = d.Token()
+	if e != nil || token != json.Delim('}') || d.Decode(&struct{}{}) != io.EOF || p.Format != 1 || p.Catalog != c.Hash {
 		return Selection{}, errors.New("plan and catalog differ. Use the builder and plan from the same ZIP")
 	}
-	return c.selectGroups("", p.Groups)
+	s, err := c.selectGroups("", p.Groups)
+	if err != nil {
+		return s, err
+	}
+	return s.forSystems(p.Systems)
 }
 func human(n int64) string {
 	for _, unit := range []struct {
@@ -179,11 +215,14 @@ func help() {
   sovereign                      Preview the plan next to the program and confirm
   sovereign plan                 Show sizes and free space without changes
   sovereign fetch                Resume or start, with confirmation
+  sovereign status               Show saved progress without using the network
   sovereign verify               Read and SHA-256 check every selected file offline
+  sovereign backup --to PATH     Copy the selection to another folder offline
+  sovereign restore --from PATH  Recover a selection from a backup offline
   sovereign list                 Show available collection IDs and sizes
-  sovereign papers "solar cells" Find titles in the local index or sample
-  sovereign text 0707.3139       Extract one paper to the Exports folder
-  sovereign pdf 0707.3139        Extract the latest locally held PDF
+  sovereign papers "solar cells" Find titles in the local index or sample (Full)
+  sovereign text 0707.3139       Extract one paper to the Exports folder (Full)
+  sovereign pdf 0707.3139        Extract the latest locally held PDF (Full)
   sovereign version              Print program and catalog versions
 
 Options follow the command and come before any search words
@@ -192,8 +231,11 @@ Options follow the command and come before any search words
   --profile NAME    trial, large, extra-large or ultra
   --only IDS        Comma-separated collection IDs instead of a plan
   --plan FILE       Explicit plan path instead of sovereign-plan.json
+  --os SYSTEMS      Target files for linux,macos,windows,android (all by default).
+                    Use with --profile or --only. A plan saves its target systems.
+  --backup PATH     Check both drives with plan. Write a second copy during fetch.
   --jobs N          Simultaneous transfers, 1 to 6. Default 2.
-  --yes             Skip the typed prompt for fetch
+  --yes             Skip the transfer confirmation
   --abstract        Search abstracts as well as titles for papers
   --limit N         Results to show, 1 to 200. Default 20.
 
@@ -201,6 +243,7 @@ Keep the program, plan and Library folder together. Stop with Ctrl+C.
 Rerun the same command to resume. Verify after copying to a second drive.
 No downloaded software is installed or executed.
 `)
+	fmt.Println(buildDescription)
 }
 
 func main() {
@@ -230,7 +273,7 @@ func run(ctx context.Context, args []string, input *bufio.Reader) error {
 	case "-h", "--help", "help":
 		help()
 		return nil
-	case "version", "list", "fetch", "plan", "verify", "papers", "text", "pdf":
+	case "version", "list", "fetch", "plan", "verify", "status", "backup", "restore", "papers", "text", "pdf":
 	default:
 		return fmt.Errorf("unknown command %q. Run sovereign help", cmd)
 	}
@@ -240,6 +283,7 @@ func run(ctx context.Context, args []string, input *bufio.Reader) error {
 	}
 	if cmd == "version" {
 		fmt.Printf("Sovereign %s • edition %s • %s/%s\nCatalog SHA-256 %s\n", version, c.Edition, runtime.GOOS, runtime.GOARCH, c.Hash)
+		fmt.Println(buildDescription)
 		return nil
 	}
 	if cmd == "list" {
@@ -258,6 +302,10 @@ func run(ctx context.Context, args []string, input *bufio.Reader) error {
 	plan := flags.String("plan", "", "path to plan")
 	profile := flags.String("profile", "", "selection preset")
 	only := flags.String("only", "", "collection IDs")
+	systems := flags.String("os", "", "target operating systems")
+	to := flags.String("to", "", "backup destination")
+	from := flags.String("from", "", "backup to restore")
+	backup := flags.String("backup", "", "second copy during fetch")
 	jobs := flags.Int("jobs", 2, "concurrent transfers")
 	yes := flags.Bool("yes", false, "accept transfers")
 	abstract := flags.Bool("abstract", false, "search abstracts")
@@ -271,6 +319,12 @@ func run(ctx context.Context, args []string, input *bufio.Reader) error {
 	}
 	if *jobs < 1 || *jobs > 6 || *limit < 1 || *limit > 200 {
 		return errors.New("use 1–6 jobs and 1–200 search results")
+	}
+	if *backup != "" && cmd != "fetch" && cmd != "plan" || *to != "" && cmd != "backup" || *from != "" && cmd != "restore" {
+		return errors.New("use --backup with plan or fetch, --to with backup and --from with restore")
+	}
+	if *systems != "" && *only == "" && *profile == "" {
+		return errors.New("use --os only with a profile or --only. Saved plans already contain their targets")
 	}
 	if *dest == "" {
 		return errors.New("choose an existing destination folder")
@@ -313,7 +367,26 @@ func run(ctx context.Context, args []string, input *bufio.Reader) error {
 	if err != nil {
 		return err
 	}
+	if *systems != "" {
+		sel, err = sel.forSystems(strings.Split(*systems, ","))
+		if err != nil {
+			return err
+		}
+	}
 	fmt.Printf("\nSOVEREIGN   /   %s\n\n", c.Edition)
+	if len(sel.Systems) > 0 {
+		fmt.Println("  Saved for", strings.Join(sel.Systems, ", "))
+	}
+	if cmd == "restore" || cmd == "backup" {
+		src, dst := dir, *to
+		if cmd == "restore" {
+			src, dst = *from, dir
+		}
+		return localCommand(ctx, c, sel, src, dst, cmd, input, *yes)
+	}
+	if cmd == "status" {
+		return status(ctx, dir, sel)
+	}
 	if len(sel.Groups) <= 10 || cmd == "plan" {
 		for _, g := range sel.Groups {
 			fmt.Printf("  %12s  %s\n", human(g.Bytes), g.Title)
@@ -336,13 +409,25 @@ func run(ctx context.Context, args []string, input *bufio.Reader) error {
 	if cmd == "verify" {
 		return verifyLocal(ctx, dir, sel)
 	}
+	if notes := sel.servingNotes(); notes != "" {
+		fmt.Print(notes)
+	}
+	checkDrives, err := watchFolders(dir, *backup)
+	if err != nil {
+		return err
+	}
 	needed, free, err := preflight(dir, sel)
 	if err != nil {
 		return err
 	}
-	fmt.Printf("  Remaining     %s minimum\n  Free space    %s\n\n", human(needed), human(free))
+	fmt.Printf("  Disk needed   %s estimated\n  Free space    %s\n\n", human(needed), human(free))
 	if free < needed+reserve {
-		return fmt.Errorf("leave at least %s free after transfer. Choose fewer collections or a different drive", human(reserve))
+		return fmt.Errorf("need %s more free space including a %s reserve. Choose fewer collections or a different drive", human(needed+reserve-free), human(reserve))
+	}
+	if *backup != "" {
+		if err := copyPreflight(dir, *backup, sel, needed); err != nil {
+			return err
+		}
 	}
 	if cmd == "plan" {
 		fmt.Println("No files written. Use fetch to begin.")
@@ -357,5 +442,8 @@ func run(ctx context.Context, args []string, input *bufio.Reader) error {
 			return nil
 		}
 	}
-	return fetch(ctx, c, dir, sel, *jobs)
+	if err := checkDrives(); err != nil {
+		return err
+	}
+	return fetch(ctx, c, dir, sel, *jobs, *backup)
 }

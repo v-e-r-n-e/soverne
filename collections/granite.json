@@ -20,21 +20,50 @@
       "sha256": "19af5b91b9f470fc368120fe3c0b35de699ddb860859e0019260fe5f5c8d903b",
       "size": 1861,
       "source": 0,
-      "url": "https://huggingface.co/ibm-granite/granite-4.0-micro-GGUF/resolve/55cded3dcb8ab9f0fdd5373f4e960ffb7fda1c61/README.md"
+      "url": "https://huggingface.co/ibm-granite/granite-4.0-micro-GGUF/resolve/55cded3dcb8ab9f0fdd5373f4e960ffb7fda1c61/README.md",
+      "tags": [
+        "engine:llama.cpp",
+        "hardware:cpu"
+      ]
     },
     {
       "path": "granite/granite-4.0-micro-GGUF/granite-4.0-micro-Q4_K_M.sig",
       "sha256": "64c992952feb60a47f3a47107d470c9fd43f9fc8fbd0b6455c0e935e4d00d2d6",
       "size": 5685,
       "source": 0,
-      "url": "https://huggingface.co/ibm-granite/granite-4.0-micro-GGUF/resolve/55cded3dcb8ab9f0fdd5373f4e960ffb7fda1c61/granite-4.0-micro-Q4_K_M.sig"
+      "url": "https://huggingface.co/ibm-granite/granite-4.0-micro-GGUF/resolve/55cded3dcb8ab9f0fdd5373f4e960ffb7fda1c61/granite-4.0-micro-Q4_K_M.sig",
+      "tags": [
+        "engine:llama.cpp",
+        "hardware:cpu"
+      ]
     },
     {
       "path": "granite/granite-4.0-micro-GGUF/granite-4.0-micro-Q4_K_M.gguf",
       "sha256": "97c417dcc0534b0737c74016fb2af083cb17c3b51eaac621192d23961b7024eb",
       "size": 2099502528,
       "source": 0,
-      "url": "https://huggingface.co/ibm-granite/granite-4.0-micro-GGUF/resolve/55cded3dcb8ab9f0fdd5373f4e960ffb7fda1c61/granite-4.0-micro-Q4_K_M.gguf"
+      "url": "https://huggingface.co/ibm-granite/granite-4.0-micro-GGUF/resolve/55cded3dcb8ab9f0fdd5373f4e960ffb7fda1c61/granite-4.0-micro-Q4_K_M.gguf",
+      "tags": [
+        "engine:llama.cpp",
+        "hardware:cpu"
+      ]
+    }
+  ],
+  "serving": [
+    {
+      "source": 0,
+      "engine": "llama.cpp",
+      "systems": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "hardware": "Allow 8 GB system or unified memory",
+      "status": "candidate",
+      "needs": [
+        "runners"
+      ],
+      "note": "Point llama-server at the GGUF and start with 2,048 tokens. Check the model card for its chat template."
     }
   ]
 }

@@ -1,0 +1,56 @@
+{
+  "id": "phone",
+  "title": "PocketPal AI and ChatterUI",
+  "section": "tools",
+  "tier": 1,
+  "trial": false,
+  "note": "Android packages for compatible small GGUF chat models.",
+  "use": "Check the publisher signatures and device support before installation. Copy a small GGUF to local phone storage and import it manually.",
+  "sources": [
+    {
+      "name": "PocketPal AI",
+      "rights": "MIT and bundled component terms",
+      "version": "v1.25.1",
+      "url": "https://github.com/a-ghorbani/pocketpal-ai/releases/tag/v1.25.1"
+    },
+    {
+      "name": "ChatterUI",
+      "rights": "AGPL-3.0 and bundled component terms",
+      "version": "v0.10.0",
+      "url": "https://github.com/Vali-98/ChatterUI/releases/tag/v0.10.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "phone/app-prod-release.apk",
+      "source": 0,
+      "size": 304898776,
+      "url": "https://github.com/a-ghorbani/pocketpal-ai/releases/download/v1.25.1/app-prod-release.apk",
+      "sha256": "265315304782b39950fae2acbb6d2fe0545a976da0d08bb7c763319d0e09bd3e",
+      "systems": [
+        "android"
+      ],
+      "arches": [
+        "any"
+      ]
+    },
+    {
+      "path": "phone/ChatterUI_v0.10.1.apk",
+      "source": 1,
+      "size": 66035707,
+      "url": "https://github.com/Vali-98/ChatterUI/releases/download/v0.10.0/ChatterUI_v0.10.1.apk",
+      "sha256": "ec051d90bc9f82587a726b525976494bacef50bc8a7dd0e3789b859373121753",
+      "systems": [
+        "android"
+      ],
+      "arches": [
+        "any"
+      ]
+    }
+  ],
+  "tags": [
+    "engine:pocketpal",
+    "engine:chatterui",
+    "hardware:cpu"
+  ]
+}

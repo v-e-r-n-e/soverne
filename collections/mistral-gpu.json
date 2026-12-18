@@ -1,0 +1,153 @@
+{
+  "id": "mistral-gpu",
+  "title": "mistral.rs · NVIDIA builds",
+  "section": "tools",
+  "tier": 2,
+  "trial": false,
+  "note": "Native GPU binaries for different CUDA architectures, from Ampere to Blackwell.",
+  "use": "Read the compute capability in the filename and use only the matching target. Keep the CPU build as a fallback.",
+  "sources": [
+    {
+      "name": "mistral.rs",
+      "rights": "MIT and bundled component terms",
+      "version": "v0.9.5",
+      "url": "https://github.com/EricLBuehler/mistral.rs/releases/tag/v0.9.5"
+    }
+  ],
+  "files": [
+    {
+      "path": "mistral-gpu/mistralrs-cuda129-sm121-aarch64-unknown-linux-gnu.tar.gz",
+      "source": 0,
+      "size": 1176294182,
+      "url": "https://github.com/EricLBuehler/mistral.rs/releases/download/v0.9.5/mistralrs-cuda129-sm121-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "e340ef815d68834e35137641385dbf0a02e65b08fc3011e21f96050f683e18a6",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "mistral-gpu/mistralrs-cuda130-sm100-aarch64-unknown-linux-gnu.tar.gz",
+      "source": 0,
+      "size": 990430297,
+      "url": "https://github.com/EricLBuehler/mistral.rs/releases/download/v0.9.5/mistralrs-cuda130-sm100-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "976a5cf73ce92b60ae7a1e62e5664f59de1f15bf4ff4773ecdfb3c2ab64e58f4",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "mistral-gpu/mistralrs-cuda130-sm100-x86_64-unknown-linux-gnu.tar.gz",
+      "source": 0,
+      "size": 827524794,
+      "url": "https://github.com/EricLBuehler/mistral.rs/releases/download/v0.9.5/mistralrs-cuda130-sm100-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "0922184bca65267282c533df8e3ca084cec6e7e61853f9ad7d2b0cbfe2a4fb07",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "mistral-gpu/mistralrs-cuda130-sm120-x86_64-unknown-linux-gnu.tar.gz",
+      "source": 0,
+      "size": 825680799,
+      "url": "https://github.com/EricLBuehler/mistral.rs/releases/download/v0.9.5/mistralrs-cuda130-sm120-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "e3f586d701e641ff3c61fd1efb4059e3bb2bdf7af108976f7a88354b883d7aa6",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "mistral-gpu/mistralrs-cuda130-sm121-aarch64-unknown-linux-gnu.tar.gz",
+      "source": 0,
+      "size": 988417098,
+      "url": "https://github.com/EricLBuehler/mistral.rs/releases/download/v0.9.5/mistralrs-cuda130-sm121-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "89529af30e33c2e48007220e82ee46bf9c90c744aec9520fede7bd36a9ca3bed",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "mistral-gpu/mistralrs-cuda130-sm80-x86_64-unknown-linux-gnu.tar.gz",
+      "source": 0,
+      "size": 814620413,
+      "url": "https://github.com/EricLBuehler/mistral.rs/releases/download/v0.9.5/mistralrs-cuda130-sm80-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "9b3e92a2478ca203cd3627ac5e2822cf58016729b0d9da1aebb81a09afbd95fe",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "mistral-gpu/mistralrs-cuda130-sm86-x86_64-unknown-linux-gnu.tar.gz",
+      "source": 0,
+      "size": 813477683,
+      "url": "https://github.com/EricLBuehler/mistral.rs/releases/download/v0.9.5/mistralrs-cuda130-sm86-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "457f64d7f6f346a3c6f306ac6b46f7abde90818e327a5319a2a18bd5883c8892",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "mistral-gpu/mistralrs-cuda130-sm89-x86_64-unknown-linux-gnu.tar.gz",
+      "source": 0,
+      "size": 806593804,
+      "url": "https://github.com/EricLBuehler/mistral.rs/releases/download/v0.9.5/mistralrs-cuda130-sm89-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "c4e287c371b1a48090e5ce78b53bfc09ca52fc2689fa475dae73fb6c571e8deb",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "mistral-gpu/mistralrs-cuda130-sm90-aarch64-unknown-linux-gnu.tar.gz",
+      "source": 0,
+      "size": 977174795,
+      "url": "https://github.com/EricLBuehler/mistral.rs/releases/download/v0.9.5/mistralrs-cuda130-sm90-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "37880679220c1e7c3a7b6ee76d91f331d211f34e8f822d151725317d218b869b",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "mistral-gpu/mistralrs-cuda130-sm90-x86_64-unknown-linux-gnu.tar.gz",
+      "source": 0,
+      "size": 814271937,
+      "url": "https://github.com/EricLBuehler/mistral.rs/releases/download/v0.9.5/mistralrs-cuda130-sm90-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "84a4314967e6101bd303c80994650b73cb909ff0229acd8de8e5a56b10dc2a44",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    }
+  ],
+  "tags": [
+    "engine:mistral.rs",
+    "hardware:cuda"
+  ]
+}

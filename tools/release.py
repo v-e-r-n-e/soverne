@@ -27,7 +27,7 @@ SYSTEMS = {
     "linux-arm64": "Linux · ARM64",
 }
 LABELS = ["trial", "large", "extra-large", "ultra"]
-STAMP = (2026, 12, 17, 0, 0, 0)
+STAMP = (2026, 12, 18, 0, 0, 0)
 
 
 def sha(p):
@@ -37,6 +37,8 @@ def sha(p):
 def fmt(n):
     if n > 10**12:
         return f"{n / 1e12:.2f} TB"
+    if n >= 10**11:
+        return f"{n / 1e9:.0f} GB"
     if n > 10**9:
         return f"{n / 1e9:.1f} GB"
     if n > 10**8:
@@ -44,8 +46,17 @@ def fmt(n):
     return f"{n / 1e6:.2f} MB"
 
 
+def elapsed(n, megabits):
+    minutes = (8 * n + megabits * 60_000_000 - 1) // (megabits * 60_000_000)
+    hours, mins = divmod(minutes, 60)
+    days, hrs = divmod(hours, 24)
+    return f"{days} d {hrs} h" if days else f"{hours} h {mins} m"
+
+
 def pack(zpath, items):
-    with zipfile.ZipFile(zpath, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+    with zipfile.ZipFile(
+        zpath, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9
+    ) as z:
         for name, file, mode in items:
             info = zipfile.ZipInfo(name, STAMP)
             info.create_system = 3
@@ -82,6 +93,8 @@ def make(work, pins, art, only_web):
         "go.mod",
         "go.sum",
         "guide.html",
+        "serving.html",
+        "LICENSE",
         "README.md",
     ]
 
@@ -101,18 +114,15 @@ def make(work, pins, art, only_web):
         )
 
     if not only_web:
-        # Preserve the original public 1.0.0 archives, including their exact README.
-        # Subsequent releases include the license in both program and source archives.
-        if VERSION != "1.0.0":
-            sources.append("LICENSE")
         for name in sources:
             src = ROOT / "docs/BUILDER.md" if name == "README.md" else ROOT / name
             shutil.copyfile(src, stage / name)
         shutil.copyfile(pins / "catalog.json.gz", stage / "catalog.json.gz")
         run(["go", "mod", "verify"])
         run(["go", "mod", "vendor"])
-        run(["go", "test", "-count=1", "-trimpath", "-mod=vendor", "./..."])
-        run(["go", "vet", "-mod=vendor", "./..."])
+        for tags in ([], ["-tags", "compact"]):
+            run(["go", "test", "-count=1", "-trimpath", "-mod=vendor", *tags, "./..."])
+            run(["go", "vet", "-mod=vendor", *tags, "./..."])
         deps = sorted(p for p in (stage / "vendor").rglob("*") if p.is_file())
         assert all(not p.is_symlink() for p in deps)
         notices = "Third-party licenses for the Sovereign program\n\n"
@@ -127,27 +137,32 @@ def make(work, pins, art, only_web):
                 )
         assert notices.count("== vendor") >= 10
         (stage / "THIRD_PARTY_NOTICES.txt").write_text(notices)
-        common = [(n, stage / n, 0o644) for n in ["README.md", "THIRD_PARTY_NOTICES.txt"]]
-        if "LICENSE" in sources:
-            common.append(("LICENSE", stage / "LICENSE", 0o644))
+        common = [
+            (n, stage / n, 0o644) for n in ["README.md", "THIRD_PARTY_NOTICES.txt"]
+        ]
+        common.append(("LICENSE", stage / "LICENSE", 0o644))
         source = [
-            (p, stage / p, 0o644) for p in sources + ["catalog.json.gz", "THIRD_PARTY_NOTICES.txt"]
+            (p, stage / p, 0o644)
+            for p in sources + ["catalog.json.gz", "THIRD_PARTY_NOTICES.txt"]
         ]
         source += [(p.relative_to(stage).as_posix(), p, 0o644) for p in deps]
         pack(downloads / sourcefile, source)
-        binaries = []
+        binaries, compact = [], []
         bindir = work / "bin"
         bindir.mkdir(exist_ok=True)
-        for key, label in SYSTEMS.items():
+
+        def build_program(key, label, small):
+            asset = ("compact-" if small else "") + key
             plat, arch = key.split("-")
             fname = "sovereign.exe" if plat == "windows" else "sovereign"
-            target = bindir / key / fname
+            target = bindir / asset / fname
             target.parent.mkdir(exist_ok=True)
             run(
                 [
                     "go",
                     "build",
                     "-mod=vendor",
+                    *(["-tags", "compact"] if small else []),
                     "-buildvcs=false",
                     "-trimpath",
                     "-ldflags=-s -w -buildid=",
@@ -158,7 +173,10 @@ def make(work, pins, art, only_web):
                 GOOS=plat,
                 GOARCH=arch,
             )
-            instruction = """Sovereign • offline library | VERSION
+            instruction = (
+                """Sovereign • offline library | VERSION
+FLAVOR
+
 1. Extract the whole ZIP into a short, writable folder on the destination drive.
 2. Match the program SHA-256 to https://sovereign.verne.sh/downloads/ before use.
 3. Keep sovereign-plan.json beside the program. Plain ZIPs need a separate plan.
@@ -167,41 +185,60 @@ def make(work, pins, art, only_web):
    LAUNCH fetch
 5. Check the actual destination before typing DOWNLOAD.
 6. To pause, press Ctrl+C. Run the same fetch command to resume.
-7. Open Library/START.html and run LAUNCH verify to check all files.
+7. Open the START page in Library and run LAUNCH verify to check all files.
+8. For a second verified copy, run LAUNCH backup --to "/path/on/another/drive".
+   Restore from that copy with LAUNCH restore --from "/path/to/backup" --dir "/new/folder".
 If you have no plan, append --profile trial to each command for a small test.
 
 The ZIP contains no models. Downloads come directly from their publishers.
 See README.md for other commands, current limitations and offline recovery.
 https://sovereign.verne.sh/guide/
-""".replace("VERSION", VERSION).replace(
-                "LAUNCH", ".\\sovereign.exe" if plat == "windows" else "./sovereign"
-            )
-            z = downloads / ("sovereign-" + key + ".zip")
-            pack(
-                z,
-                [(fname, target, 0o755), ("OPEN FIRST.txt", instruction.encode(), 0o644), *common],
-            )
-            binaries.append(
-                dict(
-                    id=key,
-                    label=label,
-                    url=url + z.name,
-                    sha256=sha(z),
-                    size=z.stat().st_size,
-                    digest=sha(target),
+""".replace("VERSION", VERSION)
+                .replace(
+                    "FLAVOR",
+                    "Compact uses system curl for HTTPS transfers. Paper search requires the full build."
+                    if small
+                    else "Full includes its own HTTPS client and the local paper reader.",
+                )
+                .replace(
+                    "LAUNCH", ".\\sovereign.exe" if plat == "windows" else "./sovereign"
                 )
             )
-            print(key, fmt(z.stat().st_size), flush=True)
-        metadata = dict(
-            version=VERSION,
-            catalog=cfg["sha256"],
-            binaries=binaries,
-            source=dict(
-                url=url + sourcefile,
-                sha256=sha(downloads / sourcefile),
-                size=(downloads / sourcefile).stat().st_size,
-            ),
-        )
+            z = downloads / ("sovereign-" + asset + ".zip")
+            pack(
+                z,
+                [
+                    (fname, target, 0o755),
+                    ("OPEN FIRST.txt", instruction.encode(), 0o644),
+                    *common,
+                ],
+            )
+            (compact if small else binaries).append(
+                {
+                    "id": key,
+                    "label": label,
+                    "url": url + z.name,
+                    "sha256": sha(z),
+                    "size": z.stat().st_size,
+                    "digest": sha(target),
+                }
+            )
+            print(asset, fmt(z.stat().st_size), flush=True)
+
+        for key, label in SYSTEMS.items():
+            build_program(key, label, False)
+            build_program(key, label, True)
+        metadata = {
+            "version": VERSION,
+            "catalog": cfg["sha256"],
+            "binaries": binaries,
+            "compact": compact,
+            "source": {
+                "url": url + sourcefile,
+                "sha256": sha(downloads / sourcefile),
+                "size": (downloads / sourcefile).stat().st_size,
+            },
+        }
         (downloads / "release.json").write_text(
             json.dumps(metadata, indent=2, ensure_ascii=False) + "\n"
         )
@@ -209,11 +246,17 @@ https://sovereign.verne.sh/guide/
     assert rel["catalog"] == cfg["sha256"]
     cfg.update(release=rel, manifest=url + "catalog.json")
     shutil.copyfile(pins / "catalog.json", downloads / "catalog.json")
-    cards = ""
+    cards, times = "", ""
     for i, profile in enumerate(LABELS):
         gs = [g for g in cfg["groups"] if (g["tier"] <= i if i else g["trial"])]
         plan = {"format": 1, "catalog": cfg["sha256"], "groups": [g["id"] for g in gs]}
         fn = profile + "-plan.json"
+        if i:
+            payload = sum(g["bytes"] for g in gs)
+            times += (
+                f'<tr><td><a href="/?size={profile}">{profile.replace("-", " ")}</a></td>'
+                f"<td>{fmt(payload)}</td><td>{elapsed(payload, 100)}</td><td>{elapsed(payload, 1000)}</td></tr>"
+            )
         (downloads / fn).write_text(json.dumps(plan, indent=2) + "\n")
         cards += f'<a class="plan-card" href="{url + fn}" download="sovereign-plan.json"><span>{profile.replace("-", " ")}</span><strong>{fmt(sum(g["bytes"] for g in gs))}</strong><small>Save plan ↓</small></a>\n'
     budget = ""
@@ -232,17 +275,26 @@ https://sovereign.verne.sh/guide/
             size = sum(
                 g["bytes"]
                 for g in cfg["groups"]
-                if g["tier"] <= i and (section in ("all", "free") or section == g["section"])
+                if g["tier"] <= i
+                and (section in ("all", "free") or section == g["section"])
             )
             if section == "free":
                 size = capacity * 10**12 - size
             budget += "<td>" + (fmt(size) if size else "—") + "</td>"
         budget += "</tr>"
-    rows = ""
-    for a in rel["binaries"]:
-        rows += f'''<tr><td><a href="{a["url"]}" download>{escape(a["label"])} ↓</a><small>{fmt(a["size"])}</small></td><td><code>{a["digest"]}</code></td></tr>\n'''
+
+    def download_rows(builds):
+        return "".join(
+            f'<tr><td><a href="{a["url"]}" download>{escape(a["label"])} ↓</a><small>{fmt(a["size"])}</small></td><td><code>{a["digest"]}</code></td></tr>\n'
+            for a in builds
+        )
+
+    counts = sum(g["count"] for g in cfg["groups"])
+    ultra_free = 24 * 10**12 - sum(g["bytes"] for g in cfg["groups"])
     files = [p for p in sorted(downloads.iterdir()) if p.name != "SHA256SUMS.txt"]
-    (downloads / "SHA256SUMS.txt").write_text("".join(sha(p) + "  " + p.name + "\n" for p in files))
+    (downloads / "SHA256SUMS.txt").write_text(
+        "".join(sha(p) + "  " + p.name + "\n" for p in files)
+    )
     web = ROOT / "web"
     for n in [
         "app.js",
@@ -266,7 +318,9 @@ https://sovereign.verne.sh/guide/
     if (art / "cover.png").exists():
         shutil.copyfile(art / "cover.png", public / "cover.png")
     build = hashlib.sha256(
-        "".join(sha(public / n) for n in ["style.css", "app.js", "pack.js", "recovery.js"]).encode()
+        "".join(
+            sha(public / n) for n in ["style.css", "app.js", "pack.js", "recovery.js"]
+        ).encode()
     ).hexdigest()[:12]
     home = (web / "index.html").read_text()
     encoded = (
@@ -275,7 +329,11 @@ https://sovereign.verne.sh/guide/
         .replace(">", "\\u003e")
     )
     (public / "index.html").write_text(
-        home.replace("%%CONFIG%%", encoded).replace("%%BUILD%%", build)
+        home.replace("%%CONFIG%%", encoded)
+        .replace("%%BUILD%%", build)
+        .replace("%%EDITION%%", cfg["edition"])
+        .replace("%%FREE%%", fmt(ultra_free))
+        .replace("%%TOTAL%%", fmt(24 * 10**12 - ultra_free))
     )
     pages = {"home": (public / "index.html").read_text()}
     template = (web / "doc.html").read_text()
@@ -307,19 +365,30 @@ https://sovereign.verne.sh/guide/
         page = (
             template.replace("%%BODY%%", body)
             .replace("%%BUDGET%%", budget)
+            .replace("%%TIMES%%", times)
+            .replace("%%TOTAL%%", fmt(24 * 10**12 - ultra_free))
+            .replace("%%BINARY%%", f"{(24 * 10**12 - ultra_free) / 2**40:.2f} TiB")
             .replace("%%TITLE%%", title)
             .replace("%%BUILD%%", build)
             .replace("%%DESCRIPTION%%", subtitle)
             .replace("%%SLUG%%", name)
             .replace("%%URL%%", url)
-            .replace("%%ROWS%%", rows)
+            .replace("%%ROWS%%", download_rows(rel["binaries"]))
+            .replace("%%COMPACT%%", download_rows(rel["compact"]))
+            .replace("%%SERVING%%", (ROOT / "serving.html").read_text())
+            .replace("%%COUNT%%", f"{counts:,}")
+            .replace("%%EDITION%%", cfg["edition"])
+            .replace("%%COLLECTIONS%%", str(len(cfg["groups"])))
+            .replace("%%FREE%%", fmt(ultra_free))
             .replace("%%PLANS%%", cards)
             .replace("%%SOURCE%%", rel["source"]["url"])
             .replace("%%SOURCEHASH%%", rel["source"]["sha256"])
             .replace("%%VERSION%%", VERSION)
             .replace("%%CATALOG%%", cfg["sha256"])
         )
-        page = page.replace('href="/' + name + '/"', 'href="/' + name + '/" aria-current="page"')
+        page = page.replace(
+            'href="/' + name + '/"', 'href="/' + name + '/" aria-current="page"'
+        )
         if name != "downloads":
             assert "%%" not in page
         pages[name] = page

@@ -4,6 +4,7 @@ You can contribute without owning a large drive. A clear report about one file, 
 
 ## Without writing code
 
+- [Share a hardware result](https://github.com/v-e-r-n-e/sovereign/issues/new?template=hardware.yml) for one model, driver, runtime and offline setup. A failed attempt can reveal a missing dependency.
 - [Suggest a collection](https://github.com/v-e-r-n-e/sovereign/issues/new?template=collection.yml). Link the public source, explain one offline use and tell us what a reader needs to open it. A size estimate, license or version helps.
 - [Report an unavailable file](https://github.com/v-e-r-n-e/sovereign/issues/new?template=broken-file.yml). Include the edition and collection ID. A missing file and a checksum failure are different problems. Never replace a digest just to silence an error.
 - [Report a builder or website problem](https://github.com/v-e-r-n-e/sovereign/issues/new?template=bug.yml). A small reproduction on macOS, Windows or Linux is particularly helpful. You can test the plan command without downloading any models.
@@ -45,6 +46,9 @@ Use a short lowercase ID such as `paperback`. Match it to the filename and the f
 | `keywords` | Optional additional search terms |
 | `sources` | Array of name, public page URL, rights and version. Use an empty version only when the source offers no revision identifier |
 | `files` | Array of relative path, HTTPS URL, byte size, lowercase SHA-256 and a zero-based `source` index. Optional `name` and `mirrors` fields add a label and equivalent HTTPS links |
+| `systems`, `arches`, `tags` | Optional hints on a collection or file. The catalog derives purpose, format, OS, architecture and category for every asset. See [tagging and runtime conventions](docs/SOFTWARE.md) |
+| `serving` | Required for models and original weights. Include one hardware and software note per source. Use [a small model](collections/first.json) for the structure |
+| `locks` | Wheel environment IDs, with an exact package pin in `name`. Changes must include all dependencies on the target system |
 
 ### What makes an entry reviewable
 
@@ -58,7 +62,7 @@ Maintainers review the publisher, dependencies, terms, download behavior, file p
 
 ## Code changes
 
-Keep the network boundary clear. Plans select collection IDs. Dry runs, verification, offline browsing and local paper search must work without a network. Tests for download behavior should use small deterministic fixtures. Protect partial files and existing user data.
+Keep the network boundary clear. Plans select collection IDs and optional target operating systems. Dry runs, verification, backup, restore, offline browsing and local paper search must work without a network. Tests for download behavior should use small deterministic fixtures. Protect partial files and existing user data.
 
 Include a regression test for a bug when practical. Keep changes focused, use `gofmt` for Go and follow the style of the surrounding files. Keep keyboard focus and small screens in mind for site changes. Include screenshots for layout changes and note what you could not test.
 

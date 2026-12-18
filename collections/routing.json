@@ -1,0 +1,87 @@
+{
+  "id": "routing",
+  "title": "llama-swap",
+  "section": "tools",
+  "tier": 1,
+  "trial": false,
+  "note": "A local proxy that loads the selected server on demand.",
+  "use": "Bind to localhost and write your own configuration with absolute paths to trusted programs and local models.",
+  "sources": [
+    {
+      "name": "llama-swap",
+      "rights": "MIT and bundled component terms",
+      "version": "v284",
+      "url": "https://github.com/mostlygeek/llama-swap/releases/tag/v284"
+    }
+  ],
+  "files": [
+    {
+      "path": "routing/llama-swap_284_darwin_amd64.tar.gz",
+      "source": 0,
+      "size": 24927679,
+      "url": "https://github.com/mostlygeek/llama-swap/releases/download/v284/llama-swap_284_darwin_amd64.tar.gz",
+      "sha256": "3d5fecbee70b6767426eb84493933b1e9e7b249af09bdf5be21edb694bdeddf9",
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "routing/llama-swap_284_darwin_arm64.tar.gz",
+      "source": 0,
+      "size": 23908463,
+      "url": "https://github.com/mostlygeek/llama-swap/releases/download/v284/llama-swap_284_darwin_arm64.tar.gz",
+      "sha256": "02fb06ea0c9b1896a1582c32a39abd3117ddee372863c23c75313dde6db2978b",
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "routing/llama-swap_284_linux_amd64.tar.gz",
+      "source": 0,
+      "size": 25077679,
+      "url": "https://github.com/mostlygeek/llama-swap/releases/download/v284/llama-swap_284_linux_amd64.tar.gz",
+      "sha256": "206d5f22da8846188317d9ab05c387fb46c0ff9aa1e009d425f164de2bb4a4ea",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "routing/llama-swap_284_linux_arm64.tar.gz",
+      "source": 0,
+      "size": 23439156,
+      "url": "https://github.com/mostlygeek/llama-swap/releases/download/v284/llama-swap_284_linux_arm64.tar.gz",
+      "sha256": "22486a22c06a5df651124413868dc11338bf47b6d72ca800ea2d020be54683c0",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "routing/llama-swap_284_windows_amd64.zip",
+      "source": 0,
+      "size": 24999209,
+      "url": "https://github.com/mostlygeek/llama-swap/releases/download/v284/llama-swap_284_windows_amd64.zip",
+      "sha256": "8f9c9ce6a1890f8f9d5d60a313d7f97002a9fd17f2e63c998235dcc5ce2a5d4c",
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    }
+  ],
+  "tags": [
+    "engine:llama-swap"
+  ]
+}

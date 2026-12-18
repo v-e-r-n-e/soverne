@@ -1,0 +1,302 @@
+{
+  "id": "engine-source",
+  "title": "Inference engine source",
+  "section": "tools",
+  "tier": 1,
+  "trial": false,
+  "note": "Build references and offline documentation for serving engines, including Flare recipes, exo, OpenVINO and TensorRT alternatives.",
+  "use": "These are upstream source snapshots. Compiling can require submodules, SDKs, compilers or additional packages. Save a working installation separately.",
+  "sources": [
+    {
+      "name": "vllm-project/vllm",
+      "rights": "Apache-2.0 and included terms",
+      "version": "4cc0dd4cb95e7cbe783e2532778520cfda95b914",
+      "url": "https://github.com/vllm-project/vllm/tree/4cc0dd4cb95e7cbe783e2532778520cfda95b914"
+    },
+    {
+      "name": "sgl-project/sglang",
+      "rights": "Apache-2.0 and included terms",
+      "version": "168f85b3a1d85935da845cef2dd7fdd777329db1",
+      "url": "https://github.com/sgl-project/sglang/tree/168f85b3a1d85935da845cef2dd7fdd777329db1"
+    },
+    {
+      "name": "NVIDIA/hyperflare-inference",
+      "rights": "Apache-2.0 and included terms",
+      "version": "395a4a2185b16318098862e7cdcdc34799d68de8",
+      "url": "https://github.com/NVIDIA/hyperflare-inference/tree/395a4a2185b16318098862e7cdcdc34799d68de8"
+    },
+    {
+      "name": "local-inference-lab/hyperflare-recipes",
+      "rights": "Apache-2.0 and included terms",
+      "version": "5baddad9adf6d5600cd3d4d6cb7c9e0e5230977a",
+      "url": "https://github.com/local-inference-lab/hyperflare-recipes/tree/5baddad9adf6d5600cd3d4d6cb7c9e0e5230977a"
+    },
+    {
+      "name": "vllm-project/vllm-metal",
+      "rights": "Apache-2.0 and included terms",
+      "version": "a83db87d6868f71cd8db1282f0856088c62f3781",
+      "url": "https://github.com/vllm-project/vllm-metal/tree/a83db87d6868f71cd8db1282f0856088c62f3781"
+    },
+    {
+      "name": "Neywa-Labs/mlx-vlm",
+      "rights": "MIT and included terms",
+      "version": "ec9a754288d3d6eeca34777c38bc918b497b513b",
+      "url": "https://github.com/Neywa-Labs/mlx-vlm/tree/ec9a754288d3d6eeca34777c38bc918b497b513b"
+    },
+    {
+      "name": "ikawrakow/ik_llama.cpp",
+      "rights": "MIT and included terms",
+      "version": "91c0fc1397ad572b83b0e64a5a3e361e4ab398e5",
+      "url": "https://github.com/ikawrakow/ik_llama.cpp/tree/91c0fc1397ad572b83b0e64a5a3e361e4ab398e5"
+    },
+    {
+      "name": "openvinotoolkit/openvino.genai",
+      "rights": "Apache-2.0 and included terms",
+      "version": "92a4542e7521a6b1eb3afd10e2586e6b0034d4d5",
+      "url": "https://github.com/openvinotoolkit/openvino.genai/tree/92a4542e7521a6b1eb3afd10e2586e6b0034d4d5"
+    },
+    {
+      "name": "exo-explore/exo",
+      "rights": "Apache-2.0 and included terms",
+      "version": "a60b95698ca81737d367443674dd5563cbc9559b",
+      "url": "https://github.com/exo-explore/exo/tree/a60b95698ca81737d367443674dd5563cbc9559b"
+    },
+    {
+      "name": "turboderp-org/exllamav3",
+      "rights": "MIT and included terms",
+      "version": "01194eba7a506a160ec9e05c8e172f2361a0b519",
+      "url": "https://github.com/turboderp-org/exllamav3/tree/01194eba7a506a160ec9e05c8e172f2361a0b519"
+    },
+    {
+      "name": "theroyallab/tabbyAPI",
+      "rights": "AGPL-3.0 and included terms",
+      "version": "9c601088440e225979cc217473a767878beb024b",
+      "url": "https://github.com/theroyallab/tabbyAPI/tree/9c601088440e225979cc217473a767878beb024b"
+    },
+    {
+      "name": "mlc-ai/mlc-llm",
+      "rights": "Apache-2.0 and included terms",
+      "version": "f84d991c7da97a210af740e670f451b01662f5e1",
+      "url": "https://github.com/mlc-ai/mlc-llm/tree/f84d991c7da97a210af740e670f451b01662f5e1"
+    },
+    {
+      "name": "kvcache-ai/ktransformers",
+      "rights": "Apache-2.0 and included terms",
+      "version": "25986705630c4163684a8ea01101b5a31bd3f8b7",
+      "url": "https://github.com/kvcache-ai/ktransformers/tree/25986705630c4163684a8ea01101b5a31bd3f8b7"
+    },
+    {
+      "name": "mudler/LocalAI",
+      "rights": "MIT and included terms",
+      "version": "f4a1fa37f9052760ba139446fc92fbea0d013090",
+      "url": "https://github.com/mudler/LocalAI/tree/f4a1fa37f9052760ba139446fc92fbea0d013090"
+    },
+    {
+      "name": "jundot/omlx",
+      "rights": "Apache-2.0 and included terms",
+      "version": "77373c9fd207f787f75215e9900079a5dd9d6b4a",
+      "url": "https://github.com/jundot/omlx/tree/77373c9fd207f787f75215e9900079a5dd9d6b4a"
+    },
+    {
+      "name": "ml-explore/mlx-lm",
+      "rights": "MIT and included terms",
+      "version": "93e6d4a6447b3080861985947f0820e76fcb957d",
+      "url": "https://github.com/ml-explore/mlx-lm/tree/93e6d4a6447b3080861985947f0820e76fcb957d"
+    },
+    {
+      "name": "NVIDIA/TensorRT-LLM",
+      "rights": "NOASSERTION and included terms",
+      "version": "c66df86d8aab46949d25e072edce20a541f7aea6",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM/tree/c66df86d8aab46949d25e072edce20a541f7aea6"
+    },
+    {
+      "name": "google-ai-edge/LiteRT-LM",
+      "rights": "Apache-2.0 and included terms",
+      "version": "a38b9962f8f24a65b23d2d870770e43d7da2c8f6",
+      "url": "https://github.com/google-ai-edge/LiteRT-LM/tree/a38b9962f8f24a65b23d2d870770e43d7da2c8f6"
+    }
+  ],
+  "files": [
+    {
+      "path": "engine-source/vllm-4cc0dd4cb9.tar.gz",
+      "source": 0,
+      "url": "https://codeload.github.com/vllm-project/vllm/tar.gz/4cc0dd4cb95e7cbe783e2532778520cfda95b914",
+      "size": 54724950,
+      "sha256": "4ef3ca8ec4a0307a92ad7eccba618021da916bae3109505b9070c1fe7cf4b3ce",
+      "tags": [
+        "engine:vllm"
+      ]
+    },
+    {
+      "path": "engine-source/sglang-168f85b3a1.tar.gz",
+      "source": 1,
+      "url": "https://codeload.github.com/sgl-project/sglang/tar.gz/168f85b3a1d85935da845cef2dd7fdd777329db1",
+      "size": 46827958,
+      "sha256": "f238b43455d01887f40a5652c07e12cb4ca8903d7f4739662cebf99327cc2913",
+      "tags": [
+        "engine:sglang"
+      ]
+    },
+    {
+      "path": "engine-source/flare-395a4a2185.tar.gz",
+      "source": 2,
+      "url": "https://codeload.github.com/NVIDIA/hyperflare-inference/tar.gz/395a4a2185b16318098862e7cdcdc34799d68de8",
+      "size": 14989964,
+      "sha256": "afec89c9a547639a51db8846f1836105ea70b7f1c63671431facf916a66beac5",
+      "tags": [
+        "engine:flare"
+      ]
+    },
+    {
+      "path": "engine-source/flare-recipes-5baddad9ad.tar.gz",
+      "source": 3,
+      "url": "https://codeload.github.com/local-inference-lab/hyperflare-recipes/tar.gz/5baddad9adf6d5600cd3d4d6cb7c9e0e5230977a",
+      "size": 5734412,
+      "sha256": "ecf14857d8eb7f6fb073682a5baa2b450a697c29684446d1fa9f2d03b98e6824",
+      "tags": [
+        "engine:flare-recipes"
+      ]
+    },
+    {
+      "path": "engine-source/vllm-metal-a83db87d68.tar.gz",
+      "source": 4,
+      "url": "https://codeload.github.com/vllm-project/vllm-metal/tar.gz/a83db87d6868f71cd8db1282f0856088c62f3781",
+      "size": 1674411,
+      "sha256": "cf4215aba3ff8debce2b35af771d420a093b7101f98f9337885961e45a7ea013",
+      "tags": [
+        "engine:vllm-metal"
+      ]
+    },
+    {
+      "path": "engine-source/mlx-vlm-ec9a754288.tar.gz",
+      "source": 5,
+      "url": "https://codeload.github.com/Neywa-Labs/mlx-vlm/tar.gz/ec9a754288d3d6eeca34777c38bc918b497b513b",
+      "size": 28111176,
+      "sha256": "d68d9f26c1a93045bb7fe183597726c302af6652c6a7da09515bc8c612055fb8",
+      "tags": [
+        "engine:mlx-vlm"
+      ]
+    },
+    {
+      "path": "engine-source/ik-llama-91c0fc1397.tar.gz",
+      "source": 6,
+      "url": "https://codeload.github.com/ikawrakow/ik_llama.cpp/tar.gz/91c0fc1397ad572b83b0e64a5a3e361e4ab398e5",
+      "size": 35589589,
+      "sha256": "ca9044f77ac4eec62a4415bdaec32a313563297e516fd277ef4637553abc3f9d",
+      "tags": [
+        "engine:ik-llama"
+      ]
+    },
+    {
+      "path": "engine-source/openvino-92a4542e75.tar.gz",
+      "source": 7,
+      "url": "https://codeload.github.com/openvinotoolkit/openvino.genai/tar.gz/92a4542e7521a6b1eb3afd10e2586e6b0034d4d5",
+      "size": 3664141,
+      "sha256": "db0cc6f4f86f28bddc11880282ffda21cd7251394fa7df9f6ee84ca52c873146",
+      "tags": [
+        "engine:openvino"
+      ]
+    },
+    {
+      "path": "engine-source/exo-a60b95698c.tar.gz",
+      "source": 8,
+      "url": "https://codeload.github.com/exo-explore/exo/tar.gz/a60b95698ca81737d367443674dd5563cbc9559b",
+      "size": 3084147,
+      "sha256": "8039751e81e7b866e224a85829b160e0cd5a7e61c10a24010ef762b89e56dac5",
+      "tags": [
+        "engine:exo"
+      ]
+    },
+    {
+      "path": "engine-source/exllamav3-01194eba7a.tar.gz",
+      "source": 9,
+      "url": "https://codeload.github.com/turboderp-org/exllamav3/tar.gz/01194eba7a506a160ec9e05c8e172f2361a0b519",
+      "size": 10010455,
+      "sha256": "07397c2c1df0add77e735c222799ed3225d5473218a79e9b143637aa45a7d906",
+      "tags": [
+        "engine:exllamav3"
+      ]
+    },
+    {
+      "path": "engine-source/tabby-9c60108844.tar.gz",
+      "source": 10,
+      "url": "https://codeload.github.com/theroyallab/tabbyAPI/tar.gz/9c601088440e225979cc217473a767878beb024b",
+      "size": 870651,
+      "sha256": "0a1c1e1bbf9de9a703141c6cb27b3cdeee9fdbbb42d8f2aad13a04876976376b",
+      "tags": [
+        "engine:tabby"
+      ]
+    },
+    {
+      "path": "engine-source/mlc-llm-f84d991c7d.tar.gz",
+      "source": 11,
+      "url": "https://codeload.github.com/mlc-ai/mlc-llm/tar.gz/f84d991c7da97a210af740e670f451b01662f5e1",
+      "size": 15282936,
+      "sha256": "452cab4149db8fab594dc8cb9956dcf402e27e83f2d2b83b20435f9daa58adb4",
+      "tags": [
+        "engine:mlc-llm"
+      ]
+    },
+    {
+      "path": "engine-source/ktransformers-2598670563.tar.gz",
+      "source": 12,
+      "url": "https://codeload.github.com/kvcache-ai/ktransformers/tar.gz/25986705630c4163684a8ea01101b5a31bd3f8b7",
+      "size": 63983751,
+      "sha256": "5a36ead384bad1bf52df4a20e3216d969978b7038634c4902da84511684e87e5",
+      "tags": [
+        "engine:ktransformers"
+      ]
+    },
+    {
+      "path": "engine-source/localai-f4a1fa37f9.tar.gz",
+      "source": 13,
+      "url": "https://codeload.github.com/mudler/LocalAI/tar.gz/f4a1fa37f9052760ba139446fc92fbea0d013090",
+      "size": 74519317,
+      "sha256": "c42bb2a94cfd6660b1c8a9a7ccb9f7dff3334048c0d44afbfb3d8800c6659726",
+      "tags": [
+        "engine:localai"
+      ]
+    },
+    {
+      "path": "engine-source/omlx-77373c9fd2.tar.gz",
+      "source": 14,
+      "url": "https://codeload.github.com/jundot/omlx/tar.gz/77373c9fd207f787f75215e9900079a5dd9d6b4a",
+      "size": 61298229,
+      "sha256": "c5354a5809fe58e7ea45cadd24e0e54f952ebfaaabfb939e3d79d7cdaf7cb0ed",
+      "tags": [
+        "engine:omlx"
+      ]
+    },
+    {
+      "path": "engine-source/mlxlm-93e6d4a644.tar.gz",
+      "source": 15,
+      "url": "https://codeload.github.com/ml-explore/mlx-lm/tar.gz/93e6d4a6447b3080861985947f0820e76fcb957d",
+      "size": 466157,
+      "sha256": "8bf9e69c99cc4a0c5927f637b09d9538e0d6be867f52a4ce3c3fc756a3826743",
+      "tags": [
+        "engine:mlxlm"
+      ]
+    },
+    {
+      "path": "engine-source/tensorrt-c66df86d8a.tar.gz",
+      "source": 16,
+      "url": "https://codeload.github.com/NVIDIA/TensorRT-LLM/tar.gz/c66df86d8aab46949d25e072edce20a541f7aea6",
+      "size": 618126540,
+      "sha256": "6a60ab61b833a9ece14f166e0267724d924a065bb931ad82e801ad8233fe806c",
+      "tags": [
+        "engine:tensorrt"
+      ]
+    },
+    {
+      "path": "engine-source/litert-a38b9962f8.tar.gz",
+      "source": 17,
+      "url": "https://codeload.github.com/google-ai-edge/LiteRT-LM/tar.gz/a38b9962f8f24a65b23d2d870770e43d7da2c8f6",
+      "size": 331532164,
+      "sha256": "2807ce2bafc07b50bf719e5d5f08fcedd8e5076d6b1359f6d3bf17a4b23725e7",
+      "tags": [
+        "engine:litert"
+      ]
+    }
+  ],
+  "keywords": "Hyperflare NVIDIA SGLang vLLM Metal Intel GPU MLC LLM ik llama ExLlama TabbyAPI KTransformers LocalAI"
+}

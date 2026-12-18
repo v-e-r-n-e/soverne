@@ -2,7 +2,7 @@
   "id": "lectures",
   "title": "Lectures and simulations",
   "section": "reference",
-  "tier": 2,
+  "tier": 3,
   "trial": false,
   "note": "Multilingual TED and PhET archives, plus Crash Course and NCERT audio. Some PhET content overlaps with the English edition.",
   "use": "Open the ZIM file with Kiwix. Search titles first. Full-text search and embedded media vary by edition.",
@@ -78,5 +78,8 @@
       "source": 3,
       "url": "https://lb.download.kiwix.org/zim/ted/ted_mul_all_2026-09.zim"
     }
+  ],
+  "tags": [
+    "engine:kiwix"
   ]
 }

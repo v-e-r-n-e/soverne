@@ -78,5 +78,8 @@
       "source": 3,
       "url": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_en_all_nopic_2026-11.zim"
     }
+  ],
+  "tags": [
+    "engine:kiwix"
   ]
 }

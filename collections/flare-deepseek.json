@@ -1,0 +1,2174 @@
+{
+  "id": "flare-deepseek",
+  "title": "DeepSeek V4.1 Flash · RTX PRO",
+  "section": "models",
+  "tier": 3,
+  "trial": false,
+  "note": "A signed Flare core for 3 or 4 × RTX PRO 6000 Blackwell 96 GB. Includes compiled kernels and the publisher profile.",
+  "use": "Keep all files together. Confirm the publisher identity and signature before disconnecting. Run the matching number of GPUs with the included local model.safetensors.",
+  "sources": [
+    {
+      "name": "local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE",
+      "rights": "mit",
+      "version": "9248bf345088d0855741ce30da5bf848257ffff0",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/tree/9248bf345088d0855741ce30da5bf848257ffff0"
+    }
+  ],
+  "files": [
+    {
+      "path": "flare-deepseek/LICENSE",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/LICENSE",
+      "size": 1084,
+      "sha256": "f2c6c602815669d292889e5be8c802f2ed950653b77999b1584e8e6aed25d040",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/README.md",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/README.md",
+      "size": 19777,
+      "sha256": "9eaa1dd405f3d1f5f783626b5672cdb67b84d5c8051c3beb431774896b7ea2fd",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/config.json",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/config.json",
+      "size": 253,
+      "sha256": "86beeb541b2bed9b2950f8795d4cc7936b8e31e9b627dedf43655993f89351d3",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp3/rank-0/graphs.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp3/rank-0/graphs.safetensors",
+      "size": 2409861,
+      "sha256": "301abfaacc92939888a2d32a62b5f0ac5969986ffd6fe141f614917950051024",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp3/rank-0/initial-state.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp3/rank-0/initial-state.safetensors",
+      "size": 927123052,
+      "sha256": "aeefa08dd10532e3aa2888298755c8b8d8dc2852229e24053410fae56ad49ef9",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp3/rank-0/kernels.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp3/rank-0/kernels.safetensors",
+      "size": 21409683,
+      "sha256": "19647a63e526858888483746c1b2a4418afd90abd9e070b9f079c50af9b9837b",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp3/rank-1/graphs.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp3/rank-1/graphs.safetensors",
+      "size": 2405694,
+      "sha256": "12e81b19dba3f14e760ba8647c4f74247cef5dca67092c68f5b59734bc614c3a",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp3/rank-1/initial-state.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp3/rank-1/initial-state.safetensors",
+      "size": 927176976,
+      "sha256": "729b1671bcad5e9a4a968d6a771df48ce4c532f8224625a1b69ce300c7a2509e",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp3/rank-1/kernels.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp3/rank-1/kernels.safetensors",
+      "size": 21411971,
+      "sha256": "e7af1138e07a2c00c4d4772b33951c96140d7e160f1cdf38ea69611432f23a0e",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp3/rank-2/graphs.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp3/rank-2/graphs.safetensors",
+      "size": 2442295,
+      "sha256": "591775e8e8c9f335dc7f0d8cbde00fa755056a09de9d8dafaf0fcca59b72b894",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp3/rank-2/initial-state.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp3/rank-2/initial-state.safetensors",
+      "size": 938073248,
+      "sha256": "c4f68ad3b41815e227fc542834eaf50c84eb31d898a0a9e6cdab6d17609eef67",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp3/rank-2/kernels.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp3/rank-2/kernels.safetensors",
+      "size": 21413805,
+      "sha256": "dfe7913da4185f7bb8de95877ce6e86f983dd7ebd86c02cb38eb7be582195cf6",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp4/rank-0/graphs.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp4/rank-0/graphs.safetensors",
+      "size": 3399460,
+      "sha256": "f2b1d5a111668d5136e8b2ffa7afe386ea526f86abbe3a1029cde77fea2a4796",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp4/rank-0/initial-state.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp4/rank-0/initial-state.safetensors",
+      "size": 711557354,
+      "sha256": "591ebe80dcfa9d1508dcfb97afda7d18be39a654a54cc4457890e46096253ec0",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp4/rank-0/kernels.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp4/rank-0/kernels.safetensors",
+      "size": 28483669,
+      "sha256": "bf67952361161fe9d8c73352e081ca7085515d2f06a2ce8ef0342a88106d131a",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp4/rank-1/graphs.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp4/rank-1/graphs.safetensors",
+      "size": 3402196,
+      "sha256": "f7f83094f9066b5a6d027136fba456d3faad038ba0c39a9625da0b4bcea76290",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp4/rank-1/initial-state.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp4/rank-1/initial-state.safetensors",
+      "size": 711520350,
+      "sha256": "37405a44cc41060f8b727dbbb9df88160ca72699c0ba471015a336269d75f1bd",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp4/rank-1/kernels.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp4/rank-1/kernels.safetensors",
+      "size": 28486027,
+      "sha256": "8daf29408030de62aeb5b0a24f8b399bbac76b3721a132ace9f47003b8c170b4",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp4/rank-2/graphs.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp4/rank-2/graphs.safetensors",
+      "size": 3404389,
+      "sha256": "dab98d7319d54774c8b15e60987347e93a3a2f147e6c61df30d20a8c27fa80bb",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp4/rank-2/initial-state.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp4/rank-2/initial-state.safetensors",
+      "size": 711477950,
+      "sha256": "5cfcd15e81bd389da8b3e0c38a37eb259455f982e540071a3d2a8056088c1e11",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp4/rank-2/kernels.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp4/rank-2/kernels.safetensors",
+      "size": 28486337,
+      "sha256": "7273e74b6f174444da948096dd8e16d32e544021e5b2a0a095a05e81f88eed66",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp4/rank-3/graphs.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp4/rank-3/graphs.safetensors",
+      "size": 3440346,
+      "sha256": "f36e1dd55c8d1451c3bd1b55ca4c3478e4903dafef2a2a4ba429ae0468513596",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp4/rank-3/initial-state.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp4/rank-3/initial-state.safetensors",
+      "size": 711630734,
+      "sha256": "f3be62b6d0e472a9526836939d02c44180b346755df20a875e78549e755a947c",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/deployments/gb202-tp4/rank-3/kernels.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/deployments/gb202-tp4/rank-3/kernels.safetensors",
+      "size": 28485260,
+      "sha256": "63b7c100a643959a309aaa3edac2316c45eff6d38e7b30e9e647170409c40992",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/model.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/model.safetensors",
+      "size": 18634777,
+      "sha256": "342cec6bb320433370a5c8ed7bbdc92d54f3e052329c8c89c654d5b3d4d0f1f3",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/publisher.json",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/publisher.json",
+      "size": 480,
+      "sha256": "4ff839ee27c45bf97b479146e75ee226f152f65d24533a73b0b3af618c4838ad",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-00/engram-0-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-00/engram-0-scales.safetensors",
+      "size": 256006768,
+      "sha256": "2f03ef1df16ba038b9891c7bd26dec19d35c7181bc48e7256072312b25f8f43f",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-00/engram-0-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-00/engram-0-weights.safetensors",
+      "size": 8192089600,
+      "sha256": "265728045efac9fdacff8d4f1540d08ad301c1012205d8935dfc0f345f5804a2",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-00/engram-1-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-00/engram-1-scales.safetensors",
+      "size": 256013600,
+      "sha256": "419a0de430a95161dd863ef8d055fd67f1e8f892fc1e5de8fe45045cb34e3fec",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-00/engram-1-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-00/engram-1-weights.safetensors",
+      "size": 8192308224,
+      "sha256": "04a384c276232f6f42e9f6130f5ea7bff6c2080299bb3ca8cc5a7094eddd36b9",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-00/extents-experts-seg-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-00/extents-experts-seg-000.safetensors",
+      "size": 2146963456,
+      "sha256": "833994592ad97fd80521fcd3a39b8fce428033069e72f9fca233393908ce8363",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-00/extents-experts-seg-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-00/extents-experts-seg-001.safetensors",
+      "size": 2146963456,
+      "sha256": "d3f3f262dfbb95653273ed35b0037a27ccabaf2cfb3c9499faf4b9e08c64bf25",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-00/extents-experts-seg-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-00/extents-experts-seg-002.safetensors",
+      "size": 2146963456,
+      "sha256": "92ce362865de01637cedd72eeda18acf8b7ae070d0ae1ed32b10b9695eb88f9c",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-00/extents-experts-seg-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-00/extents-experts-seg-003.safetensors",
+      "size": 2146963456,
+      "sha256": "db36ad1990dd79b7451125e3d69440f13bff693b661ddb37f4a55a214da2a4a6",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-00/extents-experts-seg-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-00/extents-experts-seg-004.safetensors",
+      "size": 2146963456,
+      "sha256": "894ba3e4db02af2b40dbcc5865de9d342922d39a61c0ffcbe1015e8540efb8af",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-00/extents-experts-seg-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-00/extents-experts-seg-005.safetensors",
+      "size": 2146963456,
+      "sha256": "8a0bba443480d5bc53db2d7cb8fe7acfc26b531920f3640b6325dc09fa6eea31",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-00/extents-experts-seg-006.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-00/extents-experts-seg-006.safetensors",
+      "size": 2146963456,
+      "sha256": "5b85f9d5d0ccd3414be7ab84e8eb34fc78b6082f6f8573cb1228aa1219b8d57c",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-00/extents-experts-seg-007.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-00/extents-experts-seg-007.safetensors",
+      "size": 2146963456,
+      "sha256": "5a64cc9367b709fbb693ac3dcb971732765d873b398ee172b89d054c33987374",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-00/extents-experts-seg-008.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-00/extents-experts-seg-008.safetensors",
+      "size": 2146963456,
+      "sha256": "cf4203bb2ed8f5046d00c0b0ebf2784ac9690d9c49643177c8295f80279e3dfd",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-00/extents-experts-seg-009.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-00/extents-experts-seg-009.safetensors",
+      "size": 2146963456,
+      "sha256": "02699d8d26a88528af0ac7353bae8b16103eee70499add4ae4d79e11fa2a9062",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-00/extents-experts-seg-010.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-00/extents-experts-seg-010.safetensors",
+      "size": 1179652096,
+      "sha256": "6c386b2dc982e6c6dff503d83de776b0de7699106d6720dd486a38f862a3d514",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-00/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-00/group-000.safetensors",
+      "size": 126816256,
+      "sha256": "4ed7b8907b449baa1eaf390854c514feea3aef904f436a083b9e66b35dd2a9bb",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-01/engram-0-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-01/engram-0-scales.safetensors",
+      "size": 256007040,
+      "sha256": "94e456c7cf65199d386c3160523c6c0d89b6aeaedb1cb71936b7cc3a97d911d4",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-01/engram-0-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-01/engram-0-weights.safetensors",
+      "size": 8192098304,
+      "sha256": "299cacd56e5168e7b91630e7de86a1bab88cdf2b23598d84440c13bb40c3e74c",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-01/engram-1-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-01/engram-1-scales.safetensors",
+      "size": 256013824,
+      "sha256": "dc91dabe6409e9d933b26fec1c8450814e5f4f6a830899b5211a9fd13858c686",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-01/engram-1-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-01/engram-1-weights.safetensors",
+      "size": 8192315392,
+      "sha256": "0f5363ac39eef2895ca2a40641d4a06d272bb9f3c20b641ca52d3077e925d417",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-01/extents-experts-seg-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-01/extents-experts-seg-000.safetensors",
+      "size": 2146963456,
+      "sha256": "79938ddb0a3598d4a0fe7f0f10795737dadb53b1e55a5e0a883dbe08a78b9fdc",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-01/extents-experts-seg-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-01/extents-experts-seg-001.safetensors",
+      "size": 2146963456,
+      "sha256": "786d9df344a2d4973418f29d7dead6a69d680a24dd571c5fb8c1b4d4909cf67b",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-01/extents-experts-seg-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-01/extents-experts-seg-002.safetensors",
+      "size": 2146963456,
+      "sha256": "1c116728ff22a11ec1d1571d2b9d1cb3ccc9f4956b4a0d5bb47da38058c1fb4c",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-01/extents-experts-seg-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-01/extents-experts-seg-003.safetensors",
+      "size": 2146963456,
+      "sha256": "c478201de5937b9e195f980e04497bf091dac5d2aa5782be39b33574b971384b",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-01/extents-experts-seg-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-01/extents-experts-seg-004.safetensors",
+      "size": 2146963456,
+      "sha256": "c08fd3d574527f3fed4efa9a7f179df59e961c11baa8aa80764f6b79033cd3f2",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-01/extents-experts-seg-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-01/extents-experts-seg-005.safetensors",
+      "size": 2146963456,
+      "sha256": "38c93271869555d46924cfff6ccc7db802b3fe6846326fe3123c1b912784f926",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-01/extents-experts-seg-006.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-01/extents-experts-seg-006.safetensors",
+      "size": 2146963456,
+      "sha256": "d9885d1c7e3d000328bb9d31e48360ecd8fb46cec61f531fe08bd7ffab42a14e",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-01/extents-experts-seg-007.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-01/extents-experts-seg-007.safetensors",
+      "size": 2146963456,
+      "sha256": "153b81dafa46b23bb64b32021eda550b1429648552cc6539115760c32dd22744",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-01/extents-experts-seg-008.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-01/extents-experts-seg-008.safetensors",
+      "size": 2146963456,
+      "sha256": "b7a15b4e2a3d0df15f9572ab8c9032f0c47275e6348f8319c9528fad7366f0f4",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-01/extents-experts-seg-009.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-01/extents-experts-seg-009.safetensors",
+      "size": 2146963456,
+      "sha256": "2264de8996f73965072dd85607c5eac02276d947a4036b17cf9762b3dd930685",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-01/extents-experts-seg-010.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-01/extents-experts-seg-010.safetensors",
+      "size": 1179652096,
+      "sha256": "b03043744d416465fe87fd78830bde08cdaa9d2edc059e14f4879c7664149ab5",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-01/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-01/group-000.safetensors",
+      "size": 126816256,
+      "sha256": "289a90b6b002ff0189f50ef0f2f29eda96e5a4ee147c62f2592713df1a4b934c",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-02/engram-0-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-02/engram-0-scales.safetensors",
+      "size": 256007200,
+      "sha256": "d5ecaf1063e3c90925a806675766b4bd9e29e5cec8e6eeab6451761c1057fc3b",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-02/engram-0-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-02/engram-0-weights.safetensors",
+      "size": 8192103424,
+      "sha256": "0ffa723d4fe3a08c3bd49fa116d411f63226258836ad1c3280f805ae55fed100",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-02/engram-1-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-02/engram-1-scales.safetensors",
+      "size": 256014160,
+      "sha256": "f37a73c99c446d6e012020d06a71bca11cff19537821a41b7047e0def98681f8",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-02/engram-1-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-02/engram-1-weights.safetensors",
+      "size": 8192326144,
+      "sha256": "62a1dea754299b5c6e09cf3bcd6703031f88416c7c36d2e258da4f90dd36e863",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-02/extents-experts-seg-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-02/extents-experts-seg-000.safetensors",
+      "size": 2146963456,
+      "sha256": "c6b7f20e48ebaf60ad6459dd6b42af0c9efdb31f731f9392af022f5bbcc9b281",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-02/extents-experts-seg-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-02/extents-experts-seg-001.safetensors",
+      "size": 2146963456,
+      "sha256": "ef8bd6c9e36b84516eb7319e9741e3079fd3ccee82315fff3ecd759fca8a6469",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-02/extents-experts-seg-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-02/extents-experts-seg-002.safetensors",
+      "size": 2146963456,
+      "sha256": "a304fb34f9c4470e7677c73ff7b6d394dd328118760938761034849fd0bed45f",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-02/extents-experts-seg-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-02/extents-experts-seg-003.safetensors",
+      "size": 2146963456,
+      "sha256": "9b93a722159db6018a095846cc32524f997286ea4992163e6bfa8ec78a8ab6e7",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-02/extents-experts-seg-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-02/extents-experts-seg-004.safetensors",
+      "size": 2146963456,
+      "sha256": "fa90c83fbf70332354a4f2e0abfb67b7d1b845e8a97e27fc1e7fc487c6fe2acb",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-02/extents-experts-seg-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-02/extents-experts-seg-005.safetensors",
+      "size": 2146963456,
+      "sha256": "44a68ebfcf4428b273a1eec88d1f116db7d3c909ef9d644faab8de8b72411998",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-02/extents-experts-seg-006.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-02/extents-experts-seg-006.safetensors",
+      "size": 2146963456,
+      "sha256": "6a67add978d26310ab85b53615af546c58772a3165800e0c325e11374450f988",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-02/extents-experts-seg-007.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-02/extents-experts-seg-007.safetensors",
+      "size": 2146963456,
+      "sha256": "c29e2e11ffd82e58c82dc385287f00fbb31a62c00a35e0949cddb004f4d6b230",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-02/extents-experts-seg-008.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-02/extents-experts-seg-008.safetensors",
+      "size": 2146963456,
+      "sha256": "1d6becc2ec78317645e60b3a3bdebaedb5c50879e3ea8209fce15190fd110261",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-02/extents-experts-seg-009.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-02/extents-experts-seg-009.safetensors",
+      "size": 2146963456,
+      "sha256": "1d4235b1a6226fc424458778c110a4a2ddcb56adb27d00d7da704a5201a6fcb0",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-02/extents-experts-seg-010.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-02/extents-experts-seg-010.safetensors",
+      "size": 1179652096,
+      "sha256": "44abc298ca51c48b9227625bb4a44349196bdb6693ae8e31e550cf3e81d957d4",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-02/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-02/group-000.safetensors",
+      "size": 126816256,
+      "sha256": "84f292dd1572301cebb897a1da1009266984d33f4e737db282c0d669fa16eeab",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-03/engram-0-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-03/engram-0-scales.safetensors",
+      "size": 256007440,
+      "sha256": "854433ae7c8b50b7b3954a47988bc88b78606225e8cc7484a02899f1a620e7d9",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-03/engram-0-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-03/engram-0-weights.safetensors",
+      "size": 8192111104,
+      "sha256": "ded5b41f0007092ca6764a081fa2a932a5a471b4167aa61d4dc024b8a51b006b",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-03/engram-1-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-03/engram-1-scales.safetensors",
+      "size": 256014304,
+      "sha256": "d526670aa236b641cbd055f92a5539f54b950f0c8e1ccbc37bd358eb9e322b57",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-03/engram-1-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-03/engram-1-weights.safetensors",
+      "size": 8192330752,
+      "sha256": "ba1a7330b3449da818005f6e7201b2740dfa7d12801fbc25e2230078dd4a38dd",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-03/extents-experts-seg-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-03/extents-experts-seg-000.safetensors",
+      "size": 2146963456,
+      "sha256": "ef71f41e3aef4aa63f14a2399d8a3c2452f578745f26be156b4ef00486c794f1",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-03/extents-experts-seg-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-03/extents-experts-seg-001.safetensors",
+      "size": 2146963456,
+      "sha256": "819c715b9d98fb6dec7b327898be8288be471e63fd4422aa7614122b046f1c08",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-03/extents-experts-seg-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-03/extents-experts-seg-002.safetensors",
+      "size": 2146963456,
+      "sha256": "d27a7504cae3876aa53f60c5ae6d42b28d3a2817b44903d780712c290ff0b37f",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-03/extents-experts-seg-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-03/extents-experts-seg-003.safetensors",
+      "size": 2146963456,
+      "sha256": "fd47dc9df9bebbbd030e006e648c76acd61d80e8713290c0982d5fa1e453b523",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-03/extents-experts-seg-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-03/extents-experts-seg-004.safetensors",
+      "size": 2146963456,
+      "sha256": "61f4f9a6863f6e825b0665c0f8d6ed478fc0db24159c269726dbf275b0aa8af9",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-03/extents-experts-seg-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-03/extents-experts-seg-005.safetensors",
+      "size": 2146963456,
+      "sha256": "b8e49869c9fb4e97310678f94cbd98a67d6b121ad059d9a6b1ac2bb32066f04f",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-03/extents-experts-seg-006.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-03/extents-experts-seg-006.safetensors",
+      "size": 2146963456,
+      "sha256": "bb5a84edf8e93658d47cd32a59e7bd206355415122f66aae94188a1dab673fff",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-03/extents-experts-seg-007.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-03/extents-experts-seg-007.safetensors",
+      "size": 2146963456,
+      "sha256": "44231b49a371a7bda8aa76b825759aab0cfb05a0bc167a5487b5a750c4b55723",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-03/extents-experts-seg-008.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-03/extents-experts-seg-008.safetensors",
+      "size": 2146963456,
+      "sha256": "b85977c76ec0d6ff2acba329bc54a65e03531bcace11e280ccf3b5310ff6dd93",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-03/extents-experts-seg-009.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-03/extents-experts-seg-009.safetensors",
+      "size": 2146963456,
+      "sha256": "c633b93eebf59652f9b63b0c8cb1a444b514594780e8e69f7e3cceb8fb1d0843",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-03/extents-experts-seg-010.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-03/extents-experts-seg-010.safetensors",
+      "size": 1179652096,
+      "sha256": "cd6d5b116fb15ece19472dadfc4535f706aa5efa8911e1fda671d27724cb1d33",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-03/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-03/group-000.safetensors",
+      "size": 126816256,
+      "sha256": "de50ea537b87b3336919653288c5f6a72f06be079c2e7fde92e0922de31ec1ab",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-04/engram-0-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-04/engram-0-scales.safetensors",
+      "size": 256007776,
+      "sha256": "9f8d4812805639b70d0cbb186c8ec954d684bb6061106f17d24d11ebe3aa140a",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-04/engram-0-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-04/engram-0-weights.safetensors",
+      "size": 8192121856,
+      "sha256": "4b336e6d6b0dc4663cb1bb957c50cd3cf1802aef1b3990847aa6c42109bf13d0",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-04/engram-1-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-04/engram-1-scales.safetensors",
+      "size": 256014432,
+      "sha256": "d8735609491792151a4d65bb862da5c6e6204c2444125ad2dc6fe4b4e5b73029",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-04/engram-1-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-04/engram-1-weights.safetensors",
+      "size": 8192334848,
+      "sha256": "04fa23dab7e1bad1956c8bbe0d651f20b5801637aa0cec8144a2339c7b5083c0",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-04/extents-experts-seg-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-04/extents-experts-seg-000.safetensors",
+      "size": 2146963456,
+      "sha256": "8c1053480dc0af79d9243a28036a4eada86a9f5c77ad441769ee108ff3346ec8",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-04/extents-experts-seg-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-04/extents-experts-seg-001.safetensors",
+      "size": 2146963456,
+      "sha256": "fb29d7d5df0ef4965629cad76c4f87ec02236ef49719deaacf7dba34e9e04957",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-04/extents-experts-seg-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-04/extents-experts-seg-002.safetensors",
+      "size": 2146963456,
+      "sha256": "314c231227e2c07ead9976f3ced6a030533ba594046f12979c3552b29ec25164",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-04/extents-experts-seg-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-04/extents-experts-seg-003.safetensors",
+      "size": 2146963456,
+      "sha256": "43d2f7a4a577563eb35e098e4bc76d43477d987f3edf46383b7b82f252006a70",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-04/extents-experts-seg-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-04/extents-experts-seg-004.safetensors",
+      "size": 2146963456,
+      "sha256": "14f594f2e93dae1292509bb18bf546cf2a10353672335460e9899e16a5c0fd45",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-04/extents-experts-seg-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-04/extents-experts-seg-005.safetensors",
+      "size": 2146963456,
+      "sha256": "9ca31bef7fab22d3991378d68a6432213c1092a455d0474774922b4402709dfc",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-04/extents-experts-seg-006.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-04/extents-experts-seg-006.safetensors",
+      "size": 2146963456,
+      "sha256": "2f6fe0186c6b16600d71449ff09199111916b3b37d73249de4a49caa4240b038",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-04/extents-experts-seg-007.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-04/extents-experts-seg-007.safetensors",
+      "size": 2146963456,
+      "sha256": "c001cda334d657ed22e3a4c50b2287e727354a98875b13d88534a7baaf69f7e5",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-04/extents-experts-seg-008.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-04/extents-experts-seg-008.safetensors",
+      "size": 2146963456,
+      "sha256": "703f87dc3f3c7dcc3b51da725e8cdb606ecfaa99b57a3c09985752ab2c12b4c5",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-04/extents-experts-seg-009.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-04/extents-experts-seg-009.safetensors",
+      "size": 2146963456,
+      "sha256": "49de134e63d783ed6844606bae5926972762a2aa5160e91d9c3d8a3ff7bc5030",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-04/extents-experts-seg-010.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-04/extents-experts-seg-010.safetensors",
+      "size": 1179652096,
+      "sha256": "77eaa777b227f427eaa17b93147872b4b31f25ebf699b0a494e92773fbdc86a5",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-04/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-04/group-000.safetensors",
+      "size": 126816256,
+      "sha256": "a4e17972913139aa2720f9edf2c1b02a5419a249e87037417c31ce4ddf46e20b",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-05/engram-0-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-05/engram-0-scales.safetensors",
+      "size": 256008176,
+      "sha256": "074a6967863407216e0b9c665d9a8cdfd1b45baa73d7ab31e6e4464f36aa4686",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-05/engram-0-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-05/engram-0-weights.safetensors",
+      "size": 8192134656,
+      "sha256": "ebe85074ec91d1c05c44f7f5a406f2ed325f50e53fbe2aabad81233e1f6cb1a4",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-05/engram-1-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-05/engram-1-scales.safetensors",
+      "size": 256015072,
+      "sha256": "1fd5ef291e61b775fc588657224afcb141830b5ed97a49ad68258068dca8fd55",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-05/engram-1-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-05/engram-1-weights.safetensors",
+      "size": 8192355328,
+      "sha256": "1ad5e36e7c1a7e89bf8dc6bc6aaab1c2b39562a6f73d3ea364a71f5492921ef4",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-05/extents-experts-seg-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-05/extents-experts-seg-000.safetensors",
+      "size": 2146963456,
+      "sha256": "d66d9b24a69479ec8785615cff20de64147d39f9cb454455ab49e5fc5f6f31e5",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-05/extents-experts-seg-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-05/extents-experts-seg-001.safetensors",
+      "size": 2146963456,
+      "sha256": "b2c2fe82319ae03edd15f255f58d53f3e3cc4edf18c32fd20a25d422fb9583fe",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-05/extents-experts-seg-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-05/extents-experts-seg-002.safetensors",
+      "size": 2146963456,
+      "sha256": "df79cbd173b1fbc72d0c98a23f4e37a382a59b733c41bf444405f5c82e43b546",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-05/extents-experts-seg-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-05/extents-experts-seg-003.safetensors",
+      "size": 2146963456,
+      "sha256": "52ac314aa732624ed4d201850b0162d180e4d8f78766ddc04434ac445015c4fb",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-05/extents-experts-seg-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-05/extents-experts-seg-004.safetensors",
+      "size": 2146963456,
+      "sha256": "c2c9a95b07d03002507ce8658987d536fd93d82a393016710b7587dba4ec307e",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-05/extents-experts-seg-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-05/extents-experts-seg-005.safetensors",
+      "size": 2146963456,
+      "sha256": "6d50ecb39a358065ee47799da7c8f02f1a64d01a639a2814d8487dae0b550044",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-05/extents-experts-seg-006.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-05/extents-experts-seg-006.safetensors",
+      "size": 2146963456,
+      "sha256": "80e8106e26af5ae6ee52daae717178c17fcd3dda31bdb87a3e9570e376ce29d4",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-05/extents-experts-seg-007.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-05/extents-experts-seg-007.safetensors",
+      "size": 2146963456,
+      "sha256": "b5c5ebe47da84b59316187dd5ff753c70102529d7fae7c3c9e37cc11f3c9feba",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-05/extents-experts-seg-008.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-05/extents-experts-seg-008.safetensors",
+      "size": 2146963456,
+      "sha256": "1a3511da9d38c3b28811ee04203c3bd55981f0c2aae49459d4f25ec62f878bd8",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-05/extents-experts-seg-009.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-05/extents-experts-seg-009.safetensors",
+      "size": 2146963456,
+      "sha256": "73655232db8d3dc113d985577edd0992765233b853c4b37a65832c993c996182",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-05/extents-experts-seg-010.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-05/extents-experts-seg-010.safetensors",
+      "size": 1179652096,
+      "sha256": "921d51f381c4a312a66fb617132aff8f8e995302aafe8939b98985f6d38d411f",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-05/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-05/group-000.safetensors",
+      "size": 126816256,
+      "sha256": "254b2a1b198f9d24e2e8640f897f525ee2b9555450250ada1b2396446b1e1a75",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-06/engram-0-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-06/engram-0-scales.safetensors",
+      "size": 256008304,
+      "sha256": "23517e607e095fbe46c5778e31bf6ac63b88b6e13312336d1be784a3749940f6",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-06/engram-0-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-06/engram-0-weights.safetensors",
+      "size": 8192138752,
+      "sha256": "b15b8aa4e7c26be295ea6b59e30a763dc65008c96d0f305850140f6aec25dc27",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-06/engram-1-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-06/engram-1-scales.safetensors",
+      "size": 256015472,
+      "sha256": "f0e03db52e10271f7355c735ee0dedbcc6d9326b18bf4bb0ea8396d4671ec1c7",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-06/engram-1-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-06/engram-1-weights.safetensors",
+      "size": 8192368128,
+      "sha256": "a7f1cab86650e9b13dbde6e345829366b05cdfd7c7613b6638c073d3a67a239c",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-06/extents-experts-seg-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-06/extents-experts-seg-000.safetensors",
+      "size": 2146963456,
+      "sha256": "4d1d79706fc7fb304b0b0a617779805c82f98e8cb751fe757f45d428fddeb4f4",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-06/extents-experts-seg-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-06/extents-experts-seg-001.safetensors",
+      "size": 2146963456,
+      "sha256": "4b5744cb74ca117646e7bbbcd366d7884ac912946acb60e796a8a5ce8eeecc7f",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-06/extents-experts-seg-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-06/extents-experts-seg-002.safetensors",
+      "size": 2146963456,
+      "sha256": "e9baacb2853607b03319e437d4982a35ad4cb06ed28df33a4a335c783d3e6e59",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-06/extents-experts-seg-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-06/extents-experts-seg-003.safetensors",
+      "size": 2146963456,
+      "sha256": "844ea4ce7fde6522e312534ffff1eb00fd23a738c7be40aa85b1fd42992f017d",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-06/extents-experts-seg-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-06/extents-experts-seg-004.safetensors",
+      "size": 2146963456,
+      "sha256": "b8290f6cd5df439b2529051b8ed9a86bc192e71cd4e0ceab54604ac4931584a2",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-06/extents-experts-seg-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-06/extents-experts-seg-005.safetensors",
+      "size": 2146963456,
+      "sha256": "9d75aec8ad2926a924be18b2ce456da418c1f6dd65db6041d83a8c1b97221bba",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-06/extents-experts-seg-006.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-06/extents-experts-seg-006.safetensors",
+      "size": 2146963456,
+      "sha256": "f5d12be7d79f161391ad98da44295d99405eb4225557e4bc11e24b7baa0a1c14",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-06/extents-experts-seg-007.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-06/extents-experts-seg-007.safetensors",
+      "size": 2146963456,
+      "sha256": "8640d12adf6bae7c1966d87dca2bc62a0393c4fb8d65623f0fe8f9a64cf9aeab",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-06/extents-experts-seg-008.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-06/extents-experts-seg-008.safetensors",
+      "size": 2146963456,
+      "sha256": "b1d381facea2648af78baa6694c14df90fcc49c20a1097e404b8c88d6f32d573",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-06/extents-experts-seg-009.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-06/extents-experts-seg-009.safetensors",
+      "size": 2146963456,
+      "sha256": "82f816ae594b7a20649ec4aa7e05fcfeaf2308b0de39f079e9ac68bec2fc9d5e",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-06/extents-experts-seg-010.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-06/extents-experts-seg-010.safetensors",
+      "size": 1179652096,
+      "sha256": "68373aad7aca642502950e66aa5963c9f808f432834fe9fbf6232f035c200eb5",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-06/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-06/group-000.safetensors",
+      "size": 126816256,
+      "sha256": "a357b2541486739a106ab0fa6fac520031bffdcef30c2ff7f1c03460a0081675",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-07/engram-0-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-07/engram-0-scales.safetensors",
+      "size": 256008752,
+      "sha256": "dd8f131e443279d77470bc99293c252acf6df5ce75f3f8d467bcecffe5b714c8",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-07/engram-0-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-07/engram-0-weights.safetensors",
+      "size": 8192153088,
+      "sha256": "cff6eb26ce7ba811eff87ce845517b57a332c36b6ea23f1a22a3f55fb81dc5ef",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-07/engram-1-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-07/engram-1-scales.safetensors",
+      "size": 256015664,
+      "sha256": "813309845b18b66af0f34761780cd27dfad4e63cf8c7bd30f977f8699f24cfb9",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-07/engram-1-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-07/engram-1-weights.safetensors",
+      "size": 8192374272,
+      "sha256": "1765590c5c4329827591551bb8e4fe2388d1c2ae287cc7c2f975655cabe3a5ea",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-07/extents-experts-seg-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-07/extents-experts-seg-000.safetensors",
+      "size": 2146963456,
+      "sha256": "ce8437dd2aa6bc699906a8f893113408243c4635643da18e2c681f851c079378",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-07/extents-experts-seg-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-07/extents-experts-seg-001.safetensors",
+      "size": 2146963456,
+      "sha256": "e101e40e866227eec8fe692ff49a3cf3aa8e0d70e8235f71c85c89cf78a305f1",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-07/extents-experts-seg-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-07/extents-experts-seg-002.safetensors",
+      "size": 2146963456,
+      "sha256": "3738233b2547d5fa9e246c4097f74e333d1b6507619b1a80490f4fb1347bfb37",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-07/extents-experts-seg-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-07/extents-experts-seg-003.safetensors",
+      "size": 2146963456,
+      "sha256": "5ab93206fb965d1e54bd2265ad168e184bf3c7c5d2d8345ea64b565e1b2dface",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-07/extents-experts-seg-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-07/extents-experts-seg-004.safetensors",
+      "size": 2146963456,
+      "sha256": "171292f44f338dff39e49e717cf8e01bbd9aac9dccf7724d6a313969981d07a7",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-07/extents-experts-seg-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-07/extents-experts-seg-005.safetensors",
+      "size": 2146963456,
+      "sha256": "0322a226cf7891d7659bd0def1f14f351d3a0aab64747a801d012da2eac1cf5e",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-07/extents-experts-seg-006.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-07/extents-experts-seg-006.safetensors",
+      "size": 2146963456,
+      "sha256": "250494dd2e00762ee662323615bdf033babe17ac0bb00565fa0a5079219c448f",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-07/extents-experts-seg-007.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-07/extents-experts-seg-007.safetensors",
+      "size": 2146963456,
+      "sha256": "284fdcd873e11d09c43261e875023403bbabead439a664f7ce3adde43c89a9f8",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-07/extents-experts-seg-008.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-07/extents-experts-seg-008.safetensors",
+      "size": 2146963456,
+      "sha256": "e064aa4dc609cb208369d13559e253eb7a0aa49870c5fcae95bab6d91b93135f",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-07/extents-experts-seg-009.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-07/extents-experts-seg-009.safetensors",
+      "size": 2146963456,
+      "sha256": "0f3320fd42b6c212b6793bfca8cfbe9c0cec95425907e26acd80bb740505295b",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-07/extents-experts-seg-010.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-07/extents-experts-seg-010.safetensors",
+      "size": 1179652096,
+      "sha256": "52ec17fad5b42de1baf42b4a94e724246b7694ff4125964cba9536afd097624a",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-07/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-07/group-000.safetensors",
+      "size": 126816256,
+      "sha256": "a7c8b76b98596cad1bffcccc89001a44787ee291a0bba369d509b04838f6ea96",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-08/engram-0-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-08/engram-0-scales.safetensors",
+      "size": 256008832,
+      "sha256": "16686a480efd17de14d08d25c09c29ad9e1325e58df54af1d380f494c3f8e640",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-08/engram-0-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-08/engram-0-weights.safetensors",
+      "size": 8192155648,
+      "sha256": "0895c5d9a2fd75dad6622d08cf2527bf8f43a3cd388aee652b4dcbba443c8fe8",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-08/engram-1-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-08/engram-1-scales.safetensors",
+      "size": 256016160,
+      "sha256": "7cd7207cccc3ca1443287fdd81652413046f56d058cb8f54026d60411b51f5e1",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-08/engram-1-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-08/engram-1-weights.safetensors",
+      "size": 8192390144,
+      "sha256": "dcd1047be65b20173dea7a7352167076abf9ec6e4885a86ca33cdc78e21a051d",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-08/extents-experts-seg-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-08/extents-experts-seg-000.safetensors",
+      "size": 2146963456,
+      "sha256": "1d628d28325f94528ed12c13c8a224fa1df29911dc48889f1bf62b5d75443934",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-08/extents-experts-seg-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-08/extents-experts-seg-001.safetensors",
+      "size": 2146963456,
+      "sha256": "d7c9d04c9472ea3d45c08ff3d47a02e47a766dc6fa52d8549a027ac1ee7958df",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-08/extents-experts-seg-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-08/extents-experts-seg-002.safetensors",
+      "size": 2146963456,
+      "sha256": "2e136d98422f82b42af1b6ee0642cb62dc031ecbed0629f90dd5ae021684ce87",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-08/extents-experts-seg-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-08/extents-experts-seg-003.safetensors",
+      "size": 2146963456,
+      "sha256": "a4d18eed2c18af1e47a5f05aaa1b26ea64e9bb3711f082b9e00e22c1da043e3e",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-08/extents-experts-seg-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-08/extents-experts-seg-004.safetensors",
+      "size": 2146963456,
+      "sha256": "4f6af39f25befa3e22cc290fe47bee1d7f15876423620ede401cd079a030f1c7",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-08/extents-experts-seg-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-08/extents-experts-seg-005.safetensors",
+      "size": 2146963456,
+      "sha256": "14d998f7770c6e3d7fff62e117a418533c1952605d71a4ef0b24f03b238f1712",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-08/extents-experts-seg-006.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-08/extents-experts-seg-006.safetensors",
+      "size": 2146963456,
+      "sha256": "ebda7da1b0417edfb128628372eda84af2d7d7c24f6d1f09408a7d743ad822bd",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-08/extents-experts-seg-007.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-08/extents-experts-seg-007.safetensors",
+      "size": 2146963456,
+      "sha256": "15d4c738c19006b8d1c82c8c3777a15e2e3cbd421070c856950763a6ab061a10",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-08/extents-experts-seg-008.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-08/extents-experts-seg-008.safetensors",
+      "size": 2146963456,
+      "sha256": "da1a1243fccab12f4f788d34181d00de140f7b8e521606ba32a7787253e67b6a",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-08/extents-experts-seg-009.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-08/extents-experts-seg-009.safetensors",
+      "size": 2146963456,
+      "sha256": "0752c34767533a1239f0947bdc7178b7f36fe2192cf646a8c55e6d87abaa6969",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-08/extents-experts-seg-010.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-08/extents-experts-seg-010.safetensors",
+      "size": 1179652096,
+      "sha256": "b8004cf2b99b1de5b9601f5efd1c9f596467ec42370da4db5aacf820394df4e0",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-08/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-08/group-000.safetensors",
+      "size": 126816256,
+      "sha256": "63d693ba0bd0319370c5cef467ac250cad0fdee0bfb6f25e7eadbe3211221858",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-09/engram-0-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-09/engram-0-scales.safetensors",
+      "size": 256009024,
+      "sha256": "eaf50583ef2dd69e27fc732c5e41b671c8b773fcd18da9857ede7ff2c326483a",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-09/engram-0-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-09/engram-0-weights.safetensors",
+      "size": 8192161792,
+      "sha256": "08e0672c7dcdfb847d771b1bc776c55c46ab827acbe651220c00ade4473063a8",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-09/engram-1-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-09/engram-1-scales.safetensors",
+      "size": 256016464,
+      "sha256": "c3f0d62fb2874d7797ed114f08aa74106a0e921667c1084ecaaeea40c19a6876",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-09/engram-1-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-09/engram-1-weights.safetensors",
+      "size": 8192399872,
+      "sha256": "35c7daab8b9299541a866176713a703831da3944eaa028128f812211e4ef3bc9",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-09/extents-experts-seg-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-09/extents-experts-seg-000.safetensors",
+      "size": 2146963456,
+      "sha256": "840fdebebde2c41bcfa040d4f8e8efaafc1d51182e6dcb7862a6636b82c2a98d",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-09/extents-experts-seg-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-09/extents-experts-seg-001.safetensors",
+      "size": 2146963456,
+      "sha256": "f2d47828d52ebe8a6be1e1a20839bc09439658ee258160d5327d1cf607dccc41",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-09/extents-experts-seg-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-09/extents-experts-seg-002.safetensors",
+      "size": 2146963456,
+      "sha256": "20386ecfcecfb9346d06edc8b424eb79083f05fc21dcd77ba9a7f02d52ee6a3c",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-09/extents-experts-seg-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-09/extents-experts-seg-003.safetensors",
+      "size": 2146963456,
+      "sha256": "22fb0cd0ce1c8aa412594e12810ea7a8a9c23b7d34950461ae38aec6bc1390a1",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-09/extents-experts-seg-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-09/extents-experts-seg-004.safetensors",
+      "size": 2146963456,
+      "sha256": "063a94834b59bcf960b80cb830f3d71aad753f5feb05f38cf94fcde70f44d6e4",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-09/extents-experts-seg-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-09/extents-experts-seg-005.safetensors",
+      "size": 2146963456,
+      "sha256": "9b03de746bcb09627529e58e4a00a9bcb5da0957366371f9e5690585b8efac80",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-09/extents-experts-seg-006.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-09/extents-experts-seg-006.safetensors",
+      "size": 2146963456,
+      "sha256": "a79f9b4382cd2cbcc651f7acfcc2d1d616c5909028b6781bc347767b786b1af0",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-09/extents-experts-seg-007.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-09/extents-experts-seg-007.safetensors",
+      "size": 2146963456,
+      "sha256": "6021421de0d0cb1c5a9541746aae61ef392ec96cefd1e26794a4c42981a561b5",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-09/extents-experts-seg-008.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-09/extents-experts-seg-008.safetensors",
+      "size": 2146963456,
+      "sha256": "9da4f2a0db3512ba6f5213a7716fa32ceb5dd39d79dd7ad78a2b6eaba6f19d06",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-09/extents-experts-seg-009.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-09/extents-experts-seg-009.safetensors",
+      "size": 2146963456,
+      "sha256": "9c4be731a40d744305be08c06b202f6cfd7f19f0f73487f75bdf33aa5b24aa79",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-09/extents-experts-seg-010.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-09/extents-experts-seg-010.safetensors",
+      "size": 1179652096,
+      "sha256": "adaf9cae59b2b6af30ca73deebdd8d45890055b1632e0c3cf45d39a53fe65d60",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-09/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-09/group-000.safetensors",
+      "size": 126816256,
+      "sha256": "c45f402162ea091a24334429d8d3c5d872d40c490425d4aa236e86a43da0c8ab",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-10/engram-0-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-10/engram-0-scales.safetensors",
+      "size": 256009360,
+      "sha256": "5451e520c4c530b25447b607e6e8dbaea080d54415df0b4ff3c8998aff633a62",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-10/engram-0-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-10/engram-0-weights.safetensors",
+      "size": 8192172544,
+      "sha256": "3fba5fda800bd7405434bc87a9604c5f045d014f79a8a69e8d3ee9428bdf2be5",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-10/engram-1-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-10/engram-1-scales.safetensors",
+      "size": 256016672,
+      "sha256": "93d9c7652da37a6d5f0892ae7c005ee37833b8ec60d3d988e0cefb727c48027b",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-10/engram-1-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-10/engram-1-weights.safetensors",
+      "size": 8192406528,
+      "sha256": "0043ef150df91d42af11739b97e90a7a0d909364107428566fc6934ea2324454",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-10/extents-experts-seg-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-10/extents-experts-seg-000.safetensors",
+      "size": 2146963456,
+      "sha256": "7069d48dae3a92fe2aef1a90c29e4de2d72bde8fbae5dda931b41ca582ca9e1d",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-10/extents-experts-seg-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-10/extents-experts-seg-001.safetensors",
+      "size": 2146963456,
+      "sha256": "a11f597e2378e77687db58f709ccdbd9fcf0d66cc34341c6ad18c31a5a176887",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-10/extents-experts-seg-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-10/extents-experts-seg-002.safetensors",
+      "size": 2146963456,
+      "sha256": "b562bf26ad1e120c643421fa304d55c35579d33ae032d722bd1d576d9a9b3cc9",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-10/extents-experts-seg-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-10/extents-experts-seg-003.safetensors",
+      "size": 2146963456,
+      "sha256": "09707e169cdaebdde067448878f08e2d066c90f98bf7badc2f7113f8128a7229",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-10/extents-experts-seg-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-10/extents-experts-seg-004.safetensors",
+      "size": 2146963456,
+      "sha256": "9debaf53432a1bc04f2ff181898ed1c4cb731e1f6d22ff603c5a7382e5815db4",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-10/extents-experts-seg-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-10/extents-experts-seg-005.safetensors",
+      "size": 2146963456,
+      "sha256": "0df6144c421d7a0695bd31dc365c5b31f3c2015075ef56337dd3de405b232454",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-10/extents-experts-seg-006.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-10/extents-experts-seg-006.safetensors",
+      "size": 2146963456,
+      "sha256": "ff54b70bbb2cf545846a7c294a99e1abc9ebe9f22b46f342e69cf7d373b69ab7",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-10/extents-experts-seg-007.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-10/extents-experts-seg-007.safetensors",
+      "size": 2146963456,
+      "sha256": "6b19b5b7ef5232bba9181b5cfef7bfaa018b861e5bb312bfb0641a66e77f4f75",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-10/extents-experts-seg-008.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-10/extents-experts-seg-008.safetensors",
+      "size": 2146963456,
+      "sha256": "2c5084544d5723d8d227d8a02ba1f332ca33720d24de3fedd4d5f8c3661a165b",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-10/extents-experts-seg-009.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-10/extents-experts-seg-009.safetensors",
+      "size": 2146963456,
+      "sha256": "6a51b8bb69297312ab584c96ac204f4bef3d63c816d66f21c694126acca17b63",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-10/extents-experts-seg-010.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-10/extents-experts-seg-010.safetensors",
+      "size": 1179652096,
+      "sha256": "7edde046e3a7e3f6d28b737e314e97ffeb500a907422bde6882cb60e5bdcbcbf",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-10/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-10/group-000.safetensors",
+      "size": 126816256,
+      "sha256": "5eb4b2d340825c2b9b7984f07c3a0d0f983925bebe9b1e8117154b82991001c2",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-11/engram-0-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-11/engram-0-scales.safetensors",
+      "size": 256009824,
+      "sha256": "2015fd0440b040c67fda11ed45ddd1288a1d957930fb2ef858987d4df379802e",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-11/engram-0-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-11/engram-0-weights.safetensors",
+      "size": 8192187392,
+      "sha256": "9d598ac496309045708b06b2cfd40cf62140ace2b9a2ac00c6f2416419886262",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-11/engram-1-scales.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-11/engram-1-scales.safetensors",
+      "size": 256016784,
+      "sha256": "b179a4fd40356a2829aae4fd5eb00236d7a7660d7fb25f9612a7ed4849a0649e",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-11/engram-1-weights.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-11/engram-1-weights.safetensors",
+      "size": 8192410112,
+      "sha256": "a4a9c8940bd88712fdc989435582d78f6e1ca5b1000f282ea3b46fa435c91059",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-11/extents-experts-seg-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-11/extents-experts-seg-000.safetensors",
+      "size": 2146963456,
+      "sha256": "d6d4c21c5523d5c69073c46808e2189224164b73308ef5b95686a29f05cb214e",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-11/extents-experts-seg-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-11/extents-experts-seg-001.safetensors",
+      "size": 2146963456,
+      "sha256": "f8e16746068aa8da814c3aedb164cc5268c1b872a65dfd1563e4f17556300d8c",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-11/extents-experts-seg-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-11/extents-experts-seg-002.safetensors",
+      "size": 2146963456,
+      "sha256": "f0eb9e880abf131a55ca2f01bdfe6a0f1393b27030451514ffd8136a6444510e",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-11/extents-experts-seg-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-11/extents-experts-seg-003.safetensors",
+      "size": 2146963456,
+      "sha256": "a3426aa6268060627f261ea27424d55356e6b4aa95bef6f89a7ca88ee79314d3",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-11/extents-experts-seg-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-11/extents-experts-seg-004.safetensors",
+      "size": 2146963456,
+      "sha256": "1da6fd169afa0b85ba02632967ae2451403963ba2781e66e07c8caa7bbe8c939",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-11/extents-experts-seg-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-11/extents-experts-seg-005.safetensors",
+      "size": 2146963456,
+      "sha256": "c0cea19725cf542256f9d8b7caab7263f1d337cdce30d2944859c54e9dd8e792",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-11/extents-experts-seg-006.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-11/extents-experts-seg-006.safetensors",
+      "size": 2146963456,
+      "sha256": "3b960a369bcebb6cac08e1172291b0d60b98269935d9556cb631f8e80a245ee9",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-11/extents-experts-seg-007.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-11/extents-experts-seg-007.safetensors",
+      "size": 2146963456,
+      "sha256": "3aed96ddc7dfcbee8eb18c65da58f7525b68138ab1a8da3a30ec48c550584d3c",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-11/extents-experts-seg-008.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-11/extents-experts-seg-008.safetensors",
+      "size": 2146963456,
+      "sha256": "2640f4d01357093dee51e4d38a917297411909f1e9be856945f3eabe4ada7ba4",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-11/extents-experts-seg-009.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-11/extents-experts-seg-009.safetensors",
+      "size": 2146963456,
+      "sha256": "e36a3a7837962ec5a331f7e20a8e0e4082b0bd0066caf9188c19c4078970bd65",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-11/extents-experts-seg-010.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-11/extents-experts-seg-010.safetensors",
+      "size": 1179652096,
+      "sha256": "450926b2ac28d483e153789b99af451ab46fcdf3224c2315dba4027220c1013e",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shard-11/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shard-11/group-000.safetensors",
+      "size": 126816256,
+      "sha256": "914faccda468416b1c44684e033ffc3c932c492b10ae4621cf6df2685bbe2567",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shared/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shared/group-000.safetensors",
+      "size": 534908104,
+      "sha256": "5e41b453c813f3594a075a689c09bbaa9c6851b5accff29e9ebae2fecb345060",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shared/group-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shared/group-001.safetensors",
+      "size": 361032076,
+      "sha256": "e099602b3f66b9434034b15d0f898a1f43406dd6c0e7abd4b05d6b459a356e74",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shared/group-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shared/group-002.safetensors",
+      "size": 1323831296,
+      "sha256": "313830aacb49f6da6eeaaa88b8893bc2d362228732bb0a335a3b46bda66b95a4",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shared/group-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shared/group-003.safetensors",
+      "size": 534512640,
+      "sha256": "31468fe75973c5eb1f18d5fbd76b92b30109cd5bf37392231c8d58765d8bc00e",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shared/group-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shared/group-004.safetensors",
+      "size": 436047872,
+      "sha256": "3395804fb446e7e493b1d7d57fb89eec3d0540e57197ed6bc7db40c886a07cc2",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/shared/w4a8-repack-flag.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/shared/w4a8-repack-flag.safetensors",
+      "size": 4100,
+      "sha256": "253e7d15325b4728bc846c056f4b726849326fcff070cc9a6dafd2a1d9ab0d67",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-0/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-0/group-000.safetensors",
+      "size": 525390784,
+      "sha256": "46fc7643d98f9b44c7155bf661e14749b8e0472a9d97ce94f5078355319d4e33",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-0/group-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-0/group-001.safetensors",
+      "size": 528143296,
+      "sha256": "273b58ffb6a1765f83a8703acbe70abeb2e9c0343a87c32241a938b1ab4c3402",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-0/group-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-0/group-002.safetensors",
+      "size": 533206144,
+      "sha256": "b70d4abb9c1964994023bf043150e8d74efc46d18288c1a26b1726c55e126cc3",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-0/group-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-0/group-003.safetensors",
+      "size": 522466144,
+      "sha256": "7a6059418544083df636b62fbe27ec517d83529654448c0e47710b70ede9a9d5",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-0/group-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-0/group-004.safetensors",
+      "size": 503320576,
+      "sha256": "57f4296a973773575868b482eba407db46fc9037e51d00260e423235cbe41c98",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-0/group-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-0/group-005.safetensors",
+      "size": 297447520,
+      "sha256": "21b243027b86bc6b2de2f660e96b4476c0aa2c8aa2ca390e49f222c533644666",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-0/group-006.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-0/group-006.safetensors",
+      "size": 503320576,
+      "sha256": "f5c2b3d62123300833ac0c6369ed2e227f88c5ce5ed972c2af5a3bffa4e5d24a",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-0/group-007.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-0/group-007.safetensors",
+      "size": 297447520,
+      "sha256": "55741446bf13daf935f2fc0071a919f55933f13aedf5d34357441f18f3c2ccbe",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-0/group-008.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-0/group-008.safetensors",
+      "size": 503320576,
+      "sha256": "2563d01b6f6e1aeef89fca8bfce336ea9657ac342256f5ca6374cfe955341cad",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-0/group-009.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-0/group-009.safetensors",
+      "size": 263246336,
+      "sha256": "50ce34669a0807652c421ecc5e6e76ae56c8cfea6682c4fcd840ce1b38a27a78",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-0/group-010.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-0/group-010.safetensors",
+      "size": 441716736,
+      "sha256": "d6c205533066f300e1584ac4b9e0ddc354d81a0300dfb494d0be8eaf1bcadb92",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-1/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-1/group-000.safetensors",
+      "size": 525390784,
+      "sha256": "f13c9d329418e8c19e2a379789727f564bc4416ef791fb6156fc908df1604d3f",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-1/group-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-1/group-001.safetensors",
+      "size": 528143296,
+      "sha256": "db3f64f5a45ee371348e3a23bf86347df5b894092bda8ae3f420ce33be684d86",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-1/group-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-1/group-002.safetensors",
+      "size": 533206144,
+      "sha256": "7ee381a4f24a3184421f67a32dd2fb20849bba4222b75212a29ca91c4c2effc3",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-1/group-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-1/group-003.safetensors",
+      "size": 522466144,
+      "sha256": "5e27ded7f593f6eb6e0a9c84bac1d76bb85a1b5ae844df842f882eb46b6a8128",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-1/group-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-1/group-004.safetensors",
+      "size": 503320576,
+      "sha256": "a77bbcc2afba47ce7d3dea79f96e3d48fc07fffc300d19b20cb3aa05511fc45c",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-1/group-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-1/group-005.safetensors",
+      "size": 297447520,
+      "sha256": "c2a4d042fd8f074c8c7c477be47d0fe6e4dfc0b5a49fc9e73d780c679bee9bf5",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-1/group-006.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-1/group-006.safetensors",
+      "size": 503320576,
+      "sha256": "b266971c184796f9352f8c44c9b1fd30528c8df6a8d9e1ffb161dd8a925b2710",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-1/group-007.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-1/group-007.safetensors",
+      "size": 297447520,
+      "sha256": "1801f41a15a3827a172176ea184627e2fa21d1ff6f1e4c39b69e6cd13e06d085",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-1/group-008.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-1/group-008.safetensors",
+      "size": 503320576,
+      "sha256": "81cbe7e2b150f71d34a1e9c5906fb6518ff90ac52709c7f6e40816b35ef1fb6b",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-1/group-009.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-1/group-009.safetensors",
+      "size": 263246336,
+      "sha256": "32e1efde1cf2a774852158a8017493c8cf5fbfedc05871698f356d9937631cd3",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-1/group-010.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-1/group-010.safetensors",
+      "size": 441716736,
+      "sha256": "5cf6152c6094ca50ce2dd69b467359c31c1e8ba6e814d9af5bea20054a4b1488",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-2/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-2/group-000.safetensors",
+      "size": 525390784,
+      "sha256": "88850ff612c50abd745136a704b0573e003918f8aa4abe3e96495690a4d5d610",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-2/group-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-2/group-001.safetensors",
+      "size": 528143296,
+      "sha256": "ec11feeefbd429dd4ba7ce8222bb4c0a1662f85d73606529bd5eed853528ee29",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-2/group-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-2/group-002.safetensors",
+      "size": 533206144,
+      "sha256": "8c4894fbb0922bb19ec2e2a7971d7f7053713b99032e8419411d5c58d8425d51",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-2/group-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-2/group-003.safetensors",
+      "size": 522466144,
+      "sha256": "974fcf9cabf8f2f59c6460d9ecbe3ac7bea21e6fcf68bc53d1ef7293d476c471",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-2/group-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-2/group-004.safetensors",
+      "size": 503320576,
+      "sha256": "66649ba67ed2ab9f705fbc94be93ef1724cbb9e1b72705599da2c796bc20e145",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-2/group-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-2/group-005.safetensors",
+      "size": 297447520,
+      "sha256": "872706230c7745aca05b800cba875115ba5e5f41414ea91c97ea485004a78f79",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-2/group-006.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-2/group-006.safetensors",
+      "size": 503320576,
+      "sha256": "1d71f656a30c8b02057b73986d45f981a83fb621efd98e507d9f7aa772f506a3",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-2/group-007.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-2/group-007.safetensors",
+      "size": 297447520,
+      "sha256": "e77eab085fd1be3fa6f21379da2bc4f8b0bffc4566046d7c7f1833db713ac311",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-2/group-008.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-2/group-008.safetensors",
+      "size": 503320576,
+      "sha256": "632412957e0eedbc020f98813442cd2f459930caf04b2867b01e86b68587c506",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-2/group-009.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-2/group-009.safetensors",
+      "size": 263246336,
+      "sha256": "64f877291a8f3b16f86583ecf77bc66bfccbc018d10c5af03e3fec33a0892645",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/rank-2/group-010.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/rank-2/group-010.safetensors",
+      "size": 441716736,
+      "sha256": "61341b88879841cd5e2eff004e21a59d442633736b3771a011cf38e509ee53dd",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp3/shared/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp3/shared/group-000.safetensors",
+      "size": 81104896,
+      "sha256": "444650c4e8f213d0e27aff544592fd378b2a30e93988f70b35bfb4da054ba141",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-0/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-0/group-000.safetensors",
+      "size": 499962816,
+      "sha256": "319b09debbf745e0d8120a05b93cd87974da91fce52209ba3d24b14383027d25",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-0/group-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-0/group-001.safetensors",
+      "size": 528905216,
+      "sha256": "b64ebc8e86e22376c8c82d93bbe265cd94b467692742d88f95e21898965fd23a",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-0/group-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-0/group-002.safetensors",
+      "size": 398201476,
+      "sha256": "fb40723e07c7449eec452707403e671fe360173df3ca0d3c86bbefed40b437ab",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-0/group-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-0/group-003.safetensors",
+      "size": 377491456,
+      "sha256": "95c1c338356539ab7c89d27fbb8086e1ad0798b2967ab5226e1791893edaf6cc",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-0/group-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-0/group-004.safetensors",
+      "size": 219312192,
+      "sha256": "0b35a8d5ba4a1857a2ee13dedebadef2a5be194dfc9041deb00e37621b082134",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-0/group-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-0/group-005.safetensors",
+      "size": 377491456,
+      "sha256": "f70878c36758fb129331ea3f3ab7d677f00b965c08d22026f1543378bd5ff3dd",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-0/group-006.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-0/group-006.safetensors",
+      "size": 219312192,
+      "sha256": "80e2c1c7d074189cf5a6093405062cee75ef7862d4b9d49f9694eff7f3bc7bb2",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-0/group-007.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-0/group-007.safetensors",
+      "size": 377491456,
+      "sha256": "64ed57c54a7c4ee64976069b34d98e2cbd2da7961fd89c7e44e47decc4d9c1ab",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-0/group-008.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-0/group-008.safetensors",
+      "size": 217712896,
+      "sha256": "5ce81acc2e4f68a4d71bc1f3dd325ac8275f3efde35ba6de35393c68b27d714d",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-0/group-009.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-0/group-009.safetensors",
+      "size": 330960896,
+      "sha256": "57bfa82deb12df42b9582a7181aa3097aa41ff724171c7aaab2cd9c23322df8f",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-1/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-1/group-000.safetensors",
+      "size": 499962816,
+      "sha256": "27b572031bc1de26af5c5b93ef31be88c97080648d78367891be923ea57956ee",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-1/group-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-1/group-001.safetensors",
+      "size": 528905216,
+      "sha256": "462238a9d466e9e270b1801025b0cff713d2412ea33d93821126dec663575de5",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-1/group-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-1/group-002.safetensors",
+      "size": 398201472,
+      "sha256": "4ccde06ec2684eba01ac4aee34c36299c4e2128f55478945c215f4ed6f8d80ad",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-1/group-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-1/group-003.safetensors",
+      "size": 377491456,
+      "sha256": "9170eb240357073a660713dbf71e20844df6e1f64e900a6ee5a62e8e9d3f233d",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-1/group-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-1/group-004.safetensors",
+      "size": 219312192,
+      "sha256": "cff364f4c153f027d7bb780cbb1eab75e1a3802adbff314f56e0b94d2799697a",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-1/group-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-1/group-005.safetensors",
+      "size": 377491456,
+      "sha256": "4446c59821c4492c6e48406c10011166da91adc5841b98b51b3c40dea03d389d",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-1/group-006.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-1/group-006.safetensors",
+      "size": 219312192,
+      "sha256": "67df92b1ad884eaeeea45285f7dcccf1105fad4e230d2ab0c31b1291af0dd4d8",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-1/group-007.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-1/group-007.safetensors",
+      "size": 377491456,
+      "sha256": "b038340176e4ea390e7ace220760c275b77a538948fe8f380bccff379f0944dc",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-1/group-008.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-1/group-008.safetensors",
+      "size": 217712896,
+      "sha256": "e5caad28cbfd9f3fe9ab6629d5b3151d6ec36dc0c3862be6f949b259039487a0",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-1/group-009.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-1/group-009.safetensors",
+      "size": 330960896,
+      "sha256": "bfcfd95e4bc26c392f270025a0ae9138b15fc8a1c29eecc5462f1f0008e77c8b",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-2/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-2/group-000.safetensors",
+      "size": 499962816,
+      "sha256": "287b1f803ba457339f3040107c5b01446c16afa3f8a26793a327517507585fe3",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-2/group-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-2/group-001.safetensors",
+      "size": 528905216,
+      "sha256": "4467dacf4e020ca6e96e5170772f64fa4efb1b4a3e11f8a48002a1f7cc57fd51",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-2/group-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-2/group-002.safetensors",
+      "size": 398201472,
+      "sha256": "16297c208a935b17cab321a555417779cb5b19f25cac4f2dfee3e005fd152bc4",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-2/group-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-2/group-003.safetensors",
+      "size": 377491456,
+      "sha256": "ac31430b5f38ca1aed5b6c60b4541100e18f21ef893fbf2a64d8607ce543e264",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-2/group-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-2/group-004.safetensors",
+      "size": 219312192,
+      "sha256": "4f27dadf37ea38331475bcd18ae54c06e70ce312d13463a56f0c62b18e92a2d0",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-2/group-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-2/group-005.safetensors",
+      "size": 377491456,
+      "sha256": "7b78f3c7c7b142eaa4fd81487ac22ce5b5a616ac64002902ff2c4c8a5f409ead",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-2/group-006.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-2/group-006.safetensors",
+      "size": 219312192,
+      "sha256": "5c0a8de155fde9a2e8fbb76a055f5a69e44408b669b2beed469a2b72112883fd",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-2/group-007.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-2/group-007.safetensors",
+      "size": 377491456,
+      "sha256": "980ff6eaedb30bae1c318bad7fe4e6fc8a5f3bdb98936fb2e3a70268f52ed756",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-2/group-008.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-2/group-008.safetensors",
+      "size": 217712896,
+      "sha256": "7ae056355859152e52daf6d8dbabe513752f82af5382bedc379debdd62e41db9",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-2/group-009.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-2/group-009.safetensors",
+      "size": 330960896,
+      "sha256": "3d64725052e31f868d68b6b2694717386fc9ae61c4703eb086852c8aab2960fb",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-3/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-3/group-000.safetensors",
+      "size": 499962816,
+      "sha256": "a024e989271c9a07caf5b4a7b1ece5dbcd825ca6670414e2bd43af97efdc31e9",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-3/group-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-3/group-001.safetensors",
+      "size": 528905216,
+      "sha256": "16caff5c66ec0eb2208dec08b9f6a5e6836705ab3ebad3f01ffb6d69939df6a9",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-3/group-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-3/group-002.safetensors",
+      "size": 398201472,
+      "sha256": "0126168b927298f1de53785e9aa638012b92a885b8d34da29b2fbcb47b7b8f52",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-3/group-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-3/group-003.safetensors",
+      "size": 377491456,
+      "sha256": "29aa977a513e03d7ed5feba99a88c17c96df564f4526f2199d066ce2575fdcdd",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-3/group-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-3/group-004.safetensors",
+      "size": 219312192,
+      "sha256": "245045ed9ca6b6c38b8257a2a75e48b08bdc582847182003cd52e902c61af79c",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-3/group-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-3/group-005.safetensors",
+      "size": 377491456,
+      "sha256": "c0061cc3926d09ee8b4bf43f12a72fc6f92a3856435bce2d6feddd0dfe83d70c",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-3/group-006.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-3/group-006.safetensors",
+      "size": 219312192,
+      "sha256": "99849296e17f56d1115609a7c8bcb7cfdec4276e09b1f811ba1f4cc4d5a2047d",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-3/group-007.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-3/group-007.safetensors",
+      "size": 377491456,
+      "sha256": "571b33fff7cf904cc9a05b19276d6d5ba4ba69e8769a7f2bb44ecf61c78d02b7",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-3/group-008.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-3/group-008.safetensors",
+      "size": 217712896,
+      "sha256": "ef48d0c5e4cf54caeb9bd79529d0138be2cb17767dad6bbec5c2d93bb9d82165",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/rank-3/group-009.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/rank-3/group-009.safetensors",
+      "size": 330960896,
+      "sha256": "aea1f74f203908527e97e07293fea402d2f1cedc0f955b5b0f03b74658597fdd",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/shared/group-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/shared/group-000.safetensors",
+      "size": 524685312,
+      "sha256": "d9cde2f21f5e0e5db38f8e771b795c2f9e9eb2f891cacfb81eae83980f934df1",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/shared/group-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/shared/group-001.safetensors",
+      "size": 527437824,
+      "sha256": "ebaed84a6520b6d80d6138f19114896a14b5487ab058647edc92f83cd4dcb0ff",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/shared/group-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/shared/group-002.safetensors",
+      "size": 519311360,
+      "sha256": "e362ff6e9b53c75312c2a760fea4b7c44f6a95f4666aeb38c82df4aaaa4c3046",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/shared/group-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/shared/group-003.safetensors",
+      "size": 527699968,
+      "sha256": "228a7e91c6d5b0a6a0e8a6994c418f8972a7036beaebcb3c732e0b297cdda428",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/shared/group-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/shared/group-004.safetensors",
+      "size": 527437824,
+      "sha256": "392d2319e0d691f105258a94d721a22294788fbb82598406de6de228eec9496d",
+      "source": 0
+    },
+    {
+      "path": "flare-deepseek/weights/tp4/shared/group-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE/resolve/9248bf345088d0855741ce30da5bf848257ffff0/weights/tp4/shared/group-005.safetensors",
+      "size": 120066048,
+      "sha256": "210e8ac7d0b15d3d312334241cf10297ef4a93889f4fddc6f23683e375772424",
+      "source": 0
+    }
+  ],
+  "tags": [
+    "engine:flare",
+    "hardware:cuda",
+    "hardware:blackwell",
+    "hardware:gb202"
+  ],
+  "systems": [
+    "linux"
+  ],
+  "arches": [
+    "x64"
+  ],
+  "serving": [
+    {
+      "source": 0,
+      "engine": "Flare 0.7.5",
+      "systems": [
+        "linux"
+      ],
+      "hardware": "Linux x64 · 3 or 4 × RTX PRO 6000 Blackwell 96 GB",
+      "status": "documented",
+      "needs": [
+        "flare"
+      ],
+      "note": "Use the signed core for this topology and its publisher.json. Verify trust on the target while online."
+    }
+  ]
+}

@@ -20,42 +20,99 @@
       "sha256": "9c1068ed3402dffdea1e91656ca65b4f4d7be9360702275b5cba1a6337479eea",
       "size": 594379621,
       "source": 0,
-      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13435/cudart-llama-b13435-bin-ubuntu-cuda-12.8-x64.tar.gz"
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13435/cudart-llama-b13435-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "hardware:cuda"
+      ]
     },
     {
       "path": "acceleration/llama.cpp/cudart-llama-bin-win-cuda-12.4-x64.zip",
       "sha256": "8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6",
       "size": 391443627,
       "source": 0,
-      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13435/cudart-llama-bin-win-cuda-12.4-x64.zip"
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13435/cudart-llama-bin-win-cuda-12.4-x64.zip",
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "hardware:cuda"
+      ]
     },
     {
       "path": "acceleration/llama.cpp/llama-b13435-bin-ubuntu-cuda-12.8-x64.tar.gz",
       "sha256": "1d675766960981da835b23a5ef0031a2d86992b3782572a0123f34157f18ac52",
       "size": 243208307,
       "source": 0,
-      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13435/llama-b13435-bin-ubuntu-cuda-12.8-x64.tar.gz"
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13435/llama-b13435-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "hardware:cuda"
+      ]
     },
     {
       "path": "acceleration/llama.cpp/llama-b13435-bin-ubuntu-vulkan-x64.tar.gz",
       "sha256": "ee501b9984abf969c13f98bf05b71046f8d15020fcf7049af11bc17769afc2e4",
       "size": 29285949,
       "source": 0,
-      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13435/llama-b13435-bin-ubuntu-vulkan-x64.tar.gz"
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13435/llama-b13435-bin-ubuntu-vulkan-x64.tar.gz",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "hardware:vulkan"
+      ]
     },
     {
       "path": "acceleration/llama.cpp/llama-b13435-bin-win-cuda-12.4-x64.zip",
       "sha256": "e40bfae9707afcbc0fb2568e51aa475be055bee84f2c80c09da86b1fc11c59a5",
       "size": 390527720,
       "source": 0,
-      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13435/llama-b13435-bin-win-cuda-12.4-x64.zip"
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13435/llama-b13435-bin-win-cuda-12.4-x64.zip",
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "hardware:cuda"
+      ]
     },
     {
       "path": "acceleration/llama.cpp/llama-b13435-bin-win-vulkan-x64.zip",
       "sha256": "3944d9c22ea564b768eff65086dd701686912b9d4c4f88306dff6fe9c35fffc4",
       "size": 30929806,
       "source": 0,
-      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13435/llama-b13435-bin-win-vulkan-x64.zip"
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13435/llama-b13435-bin-win-vulkan-x64.zip",
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "hardware:vulkan"
+      ]
     }
+  ],
+  "tags": [
+    "engine:llama.cpp"
   ]
 }

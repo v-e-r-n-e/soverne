@@ -1,0 +1,78 @@
+{
+  "id": "ds4-next",
+  "title": "DeepSeek V4.1 Flash · DwarfStar",
+  "section": "models",
+  "tier": 3,
+  "trial": false,
+  "note": "The 1214 two-bit GGUF and its matching vision encoder. Use fast local SSD storage.",
+  "use": "Build the pinned ds4 source and point ds4-server at this exact main GGUF. Check docs/MODELS.md before choosing the context, streaming or multi-GPU settings.",
+  "sources": [
+    {
+      "name": "antirez/deepseek-v4.1-flash-gguf",
+      "rights": "mit",
+      "version": "430c6440ef58ddb561e43d8e7b13ecc0e4a8cc2a",
+      "url": "https://huggingface.co/antirez/deepseek-v4.1-flash-gguf/tree/430c6440ef58ddb561e43d8e7b13ecc0e4a8cc2a"
+    }
+  ],
+  "files": [
+    {
+      "path": "ds4-next/DeepSeek-V4.1-Flash-1214-IQ2_XXS-Q2_K-imatrix.gguf",
+      "url": "https://huggingface.co/antirez/deepseek-v4.1-flash-gguf/resolve/430c6440ef58ddb561e43d8e7b13ecc0e4a8cc2a/DeepSeek-V4.1-Flash-1214-IQ2_XXS-Q2_K-imatrix.gguf",
+      "size": 365713686528,
+      "sha256": "72090daaef7e4337a7a2800cb9cc5a4293feadac97215a7bae8746ee4bc474c9",
+      "source": 0
+    },
+    {
+      "path": "ds4-next/DeepSeek-V4.1-Flash-1214-Vision.gguf",
+      "url": "https://huggingface.co/antirez/deepseek-v4.1-flash-gguf/resolve/430c6440ef58ddb561e43d8e7b13ecc0e4a8cc2a/DeepSeek-V4.1-Flash-1214-Vision.gguf",
+      "size": 970555552,
+      "sha256": "3e31d657b6c4a45ecabc46a836abaaa32b8ef0700e6d467f3f5de04ffe968ee8",
+      "source": 0
+    },
+    {
+      "path": "ds4-next/LICENSE",
+      "url": "https://huggingface.co/antirez/deepseek-v4.1-flash-gguf/resolve/430c6440ef58ddb561e43d8e7b13ecc0e4a8cc2a/LICENSE",
+      "size": 1084,
+      "sha256": "f2c6c602815669d292889e5be8c802f2ed950653b77999b1584e8e6aed25d040",
+      "source": 0
+    },
+    {
+      "path": "ds4-next/README.md",
+      "url": "https://huggingface.co/antirez/deepseek-v4.1-flash-gguf/resolve/430c6440ef58ddb561e43d8e7b13ecc0e4a8cc2a/README.md",
+      "size": 4016,
+      "sha256": "6acd07d692f56005456518dc2fc7da14db043d41f90bd5c9e25a662b6bef01b8",
+      "source": 0
+    }
+  ],
+  "tags": [
+    "engine:dwarfstar",
+    "hardware:metal",
+    "hardware:cuda"
+  ],
+  "systems": [
+    "linux",
+    "macos"
+  ],
+  "arches": [
+    "arm64",
+    "x64"
+  ],
+  "keywords": "ds4 antirez GGUF",
+  "serving": [
+    {
+      "source": 0,
+      "engine": "DwarfStar",
+      "systems": [
+        "linux",
+        "macos"
+      ],
+      "hardware": "128 GB Mac or Spark with SSD streaming · larger memory for resident weights",
+      "status": "documented",
+      "needs": [
+        "dwarfstar",
+        "compile"
+      ],
+      "note": "Use the 1214 Q2 main file with the documented SSD mode. Check backend support for the vision encoder. Build ds4 for the target first."
+    }
+  ]
+}

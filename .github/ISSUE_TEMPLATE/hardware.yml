@@ -1,0 +1,55 @@
+name: Share a hardware result
+description: Document a working setup, missing package or incompatible checkpoint.
+title: "[Hardware] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Real offline results help readers choose the right software. This is a public issue. Remove personal paths, machine names, serial numbers, credentials and private data. Please report security concerns [privately](https://github.com/v-e-r-n-e/sovereign/security/advisories/new).
+  - type: input
+    id: version
+    attributes:
+      label: Downloader version and catalog edition
+      description: Run sovereign version to get both.
+    validations:
+      required: true
+  - type: input
+    id: collection
+    attributes:
+      label: Collection ID, model and file
+      description: Include the quantization and source revision when relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: target
+    attributes:
+      label: Hardware and operating system
+      description: Give CPU architecture, system memory, GPU model and count, VRAM or unified memory, OS release and driver version. Mention SSD or disk streaming where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Software and setup
+      description: Include runtime and version, lock filename, local arguments, context length, extra packages and any first-run downloads.
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: What happened?
+      options:
+        - Worked offline in a clean environment
+        - Worked offline after initial online preparation
+        - Worked only with internet access
+        - Failed to install, load or run
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Reproduction and observations
+      description: Include the smallest public example, redacted error, peak memory and time to first response if known. Describe how you disconnected the network.
+    validations:
+      required: true

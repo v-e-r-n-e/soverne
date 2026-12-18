@@ -18,7 +18,7 @@ async function test(b, origin) {
   });
   p.setDefaultTimeout(10000);
   async function save(btn, output) {
-    const wait = p.waitForEvent('download', { timeout: 25000 });
+    const wait = p.waitForEvent('download', { timeout: 90000 });
     await p.locator(btn).click();
     const dl = await wait;
     await dl.saveAs(path.join(dir, output));
@@ -47,9 +47,9 @@ async function test(b, origin) {
     await p.evaluate(() => document.fonts.ready);
     assert.ok((await p.locator('h1').innerText()).length > 3);
   }
-  assert.equal(await p.locator('#planned').textContent(), '22.30 TB');
+  assert.equal(await p.locator('#planned').textContent(), '23.49 TB');
   await p.locator('input[value="1"]').check();
-  assert.equal(await p.locator('#planned').textContent(), '910 GB');
+  assert.equal(await p.locator('#planned').textContent(), '915 GB');
   await p.locator('.cta [data-build]').click();
   await save('#download', 'local-plan.json');
   await p.locator('#bundle .close').click();
@@ -59,6 +59,18 @@ async function test(b, origin) {
   await p.locator('.actions button').first().click();
   await p.locator('.file-row').first().waitFor();
   assert.equal(await p.locator('.file-row .report').count(), 0);
+  await p.locator('#files .close').click();
+  for (const id of ['linux', 'android', 'windows'])
+    await p.locator('input[name=target][value="' + id + '"]').uncheck();
+  await p.locator('.cta [data-build]').click();
+  await p.locator('#os').selectOption('darwin-arm64');
+  assert.match(await p.locator('#os-tip a').getAttribute('href'), /compact-darwin-arm64/);
+  await p.locator('#flavor').selectOption('binaries');
+  assert.match(await p.locator('#os-tip a').getAttribute('href'), /sovereign-darwin-arm64/);
+  await save('#download', 'mac.json');
+  const mac = JSON.parse(fs.readFileSync(dir + '/mac.json'));
+  assert.deepEqual(mac.systems, ['macos']);
+  assert.ok(mac.groups.includes('mlx-first') && !mac.groups.includes('flare-rtx'));
   console.log(
     'Offline picker',
     local.groups.length,

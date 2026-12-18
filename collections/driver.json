@@ -1,0 +1,46 @@
+{
+  "id": "driver",
+  "title": "NVIDIA Linux driver archive",
+  "section": "tools",
+  "tier": 1,
+  "trial": false,
+  "note": "NVIDIA 595.58.03 redistributable archives for Linux x64 and SBSA.",
+  "use": "Check kernel, headers and hardware support. Prefer the driver qualified by your machine vendor. These files do not cover every NVIDIA product or operating system.",
+  "sources": [
+    {
+      "name": "NVIDIA Linux Driver",
+      "rights": "NVIDIA driver terms",
+      "version": "595.58.03",
+      "url": "https://developer.download.nvidia.com/compute/cuda/redist/redistrib_13.2.1.json"
+    }
+  ],
+  "files": [
+    {
+      "path": "driver/nvidia_driver-linux-x86_64-595.58.03-archive.tar.xz",
+      "source": 0,
+      "url": "https://developer.download.nvidia.com/compute/cuda/redist/nvidia_driver/linux-x86_64/nvidia_driver-linux-x86_64-595.58.03-archive.tar.xz",
+      "sha256": "b9d37e76ec810456d877ba63cffdc470f0e73f706ebd97a37faee02b7c64f52f",
+      "size": 520211200,
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "driver/nvidia_driver-linux-sbsa-595.58.03-archive.tar.xz",
+      "source": 0,
+      "url": "https://developer.download.nvidia.com/compute/cuda/redist/nvidia_driver/linux-sbsa/nvidia_driver-linux-sbsa-595.58.03-archive.tar.xz",
+      "sha256": "8d93da9dc25fc64dea72582bf0f0ef1971971783243bd4167215322c2229a303",
+      "size": 374728672,
+      "arches": [
+        "arm64"
+      ]
+    }
+  ],
+  "tags": [
+    "engine:cuda",
+    "hardware:cuda"
+  ],
+  "systems": [
+    "linux"
+  ]
+}

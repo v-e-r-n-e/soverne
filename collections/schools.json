@@ -210,5 +210,8 @@
       "source": 3,
       "url": "https://lb.download.kiwix.org/zim/phet/phet_en_all_2026-11.zim"
     }
+  ],
+  "tags": [
+    "engine:kiwix"
   ]
 }

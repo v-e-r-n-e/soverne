@@ -1,0 +1,235 @@
+{
+  "id": "gguf-tools",
+  "title": "KoboldCpp and mistral.rs",
+  "section": "tools",
+  "tier": 1,
+  "trial": false,
+  "note": "Additional local servers for GGUF and compatible original weights.",
+  "use": "Use a build for your operating system and processor. Check support for the exact model architecture before choosing a file.",
+  "sources": [
+    {
+      "name": "KoboldCpp",
+      "rights": "AGPL-3.0 and bundled component terms",
+      "version": "v1.126.2",
+      "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2"
+    },
+    {
+      "name": "mistral.rs",
+      "rights": "MIT and bundled component terms",
+      "version": "v0.9.5",
+      "url": "https://github.com/EricLBuehler/mistral.rs/releases/tag/v0.9.5"
+    }
+  ],
+  "files": [
+    {
+      "path": "gguf-tools/koboldcpp-linux-x64",
+      "source": 0,
+      "size": 668218528,
+      "url": "https://github.com/LostRuins/koboldcpp/releases/download/v1.126.2/koboldcpp-linux-x64",
+      "sha256": "13c5fc9bb3b389a1b6faf390a08c8c6eb7447e161b02b00161919dbfebdd654d",
+      "tags": [
+        "engine:koboldcpp",
+        "hardware:cpu",
+        "hardware:cuda"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "gguf-tools/koboldcpp-linux-x64-nocuda",
+      "source": 0,
+      "size": 109352008,
+      "url": "https://github.com/LostRuins/koboldcpp/releases/download/v1.126.2/koboldcpp-linux-x64-nocuda",
+      "sha256": "cbb0007d7b96ae6dc030af947601cf30f3ac1128f1c08eea9f6f96e80b1ea269",
+      "tags": [
+        "engine:koboldcpp",
+        "hardware:cpu",
+        "hardware:vulkan"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "gguf-tools/koboldcpp-linux-x64-oldpc",
+      "source": 0,
+      "size": 505101536,
+      "url": "https://github.com/LostRuins/koboldcpp/releases/download/v1.126.2/koboldcpp-linux-x64-oldpc",
+      "sha256": "f1c42c30d43dc7ba7434fd612e8b40f68ccd327edbf6d951d2aab240eb35ce9e",
+      "tags": [
+        "engine:koboldcpp",
+        "hardware:cpu",
+        "hardware:cuda"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "gguf-tools/koboldcpp-mac-arm64",
+      "source": 0,
+      "size": 71515536,
+      "url": "https://github.com/LostRuins/koboldcpp/releases/download/v1.126.2/koboldcpp-mac-arm64",
+      "sha256": "46fdb957b6fd4313c8c4286229814f6339d1d6e3cf76ab2c369bafea88560472",
+      "tags": [
+        "engine:koboldcpp",
+        "hardware:metal"
+      ],
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "gguf-tools/koboldcpp-nocuda.exe",
+      "source": 0,
+      "size": 91750726,
+      "url": "https://github.com/LostRuins/koboldcpp/releases/download/v1.126.2/koboldcpp-nocuda.exe",
+      "sha256": "6943814a54ffdbf7b28d9097882cce866bbca237c35598ba91881932bf2234ac",
+      "tags": [
+        "engine:koboldcpp",
+        "hardware:cpu",
+        "hardware:vulkan"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "gguf-tools/koboldcpp-oldpc.exe",
+      "source": 0,
+      "size": 508263164,
+      "url": "https://github.com/LostRuins/koboldcpp/releases/download/v1.126.2/koboldcpp-oldpc.exe",
+      "sha256": "17d58a64624270fb1789b10ee753f5a0bd93f5bb176ea43840c942b91a873ebc",
+      "tags": [
+        "engine:koboldcpp",
+        "hardware:cpu",
+        "hardware:cuda"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "gguf-tools/koboldcpp.exe",
+      "source": 0,
+      "size": 660626255,
+      "url": "https://github.com/LostRuins/koboldcpp/releases/download/v1.126.2/koboldcpp.exe",
+      "sha256": "2307290b5dd7d8a2c37975344627a10af892393c8dcf9a565ebe49b3e4406847",
+      "tags": [
+        "engine:koboldcpp",
+        "hardware:cpu",
+        "hardware:cuda"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "gguf-tools/mistralrs-cpu-aarch64-unknown-linux-gnu-v8_0.tar.gz",
+      "source": 1,
+      "size": 36307919,
+      "url": "https://github.com/EricLBuehler/mistral.rs/releases/download/v0.9.5/mistralrs-cpu-aarch64-unknown-linux-gnu-v8_0.tar.gz",
+      "sha256": "9419764cb21c990b7778de62a3a9e23c16bd6c9ee33e7ac5149cf4bd720ecd98",
+      "tags": [
+        "engine:mistral.rs",
+        "hardware:cpu"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "gguf-tools/mistralrs-cpu-aarch64-unknown-linux-gnu.tar.gz",
+      "source": 1,
+      "size": 36234428,
+      "url": "https://github.com/EricLBuehler/mistral.rs/releases/download/v0.9.5/mistralrs-cpu-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "760f10bf201a1b26ce6b1caa6cd9f09b091f7ba3252af40493975ab50312ec1a",
+      "tags": [
+        "engine:mistral.rs",
+        "hardware:cpu"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "gguf-tools/mistralrs-cpu-x86_64-pc-windows-msvc.zip",
+      "source": 1,
+      "size": 34199612,
+      "url": "https://github.com/EricLBuehler/mistral.rs/releases/download/v0.9.5/mistralrs-cpu-x86_64-pc-windows-msvc.zip",
+      "sha256": "64d567c299a5c97ef265aa0362649aafb968af47706810df640f74fe8ea4702a",
+      "tags": [
+        "engine:mistral.rs",
+        "hardware:cpu"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "gguf-tools/mistralrs-cpu-x86_64-unknown-linux-gnu.tar.gz",
+      "source": 1,
+      "size": 36346799,
+      "url": "https://github.com/EricLBuehler/mistral.rs/releases/download/v0.9.5/mistralrs-cpu-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "9b542da90b6541abd599ff275e3246fa6e144885bdcd67d1f0aefdba1729f7b5",
+      "tags": [
+        "engine:mistral.rs",
+        "hardware:cpu"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "gguf-tools/mistralrs-metal-aarch64-apple-darwin.tar.gz",
+      "source": 1,
+      "size": 50526033,
+      "url": "https://github.com/EricLBuehler/mistral.rs/releases/download/v0.9.5/mistralrs-metal-aarch64-apple-darwin.tar.gz",
+      "sha256": "dcfb2e6c43692e391e3bfa8a0f1e3140447a492d5af0ae00731476eb67641815",
+      "tags": [
+        "engine:mistral.rs",
+        "hardware:metal"
+      ],
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    }
+  ]
+}

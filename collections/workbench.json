@@ -5,7 +5,7 @@
   "tier": 1,
   "trial": false,
   "note": "Standalone Python, uv, 7-Zip, Pandoc and ripgrep for common computers.",
-  "use": "Extract on a native filesystem. Save local copies of any Python wheels your own projects need before disconnecting.",
+  "use": "Extract Python 3.12.16 and uv for the target system. Use the matching locked requirements in the offline guide to create a separate environment for each server.",
   "sources": [
     {
       "name": "python",
@@ -44,210 +44,480 @@
       "sha256": "036a00d478ef81f4b4b85fb37b0f934d558341f3f51aa7d36d2a26454740e625",
       "size": 1589681,
       "source": 2,
-      "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm64.exe"
+      "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm64.exe",
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "arm64"
+      ],
+      "tags": [
+        "engine:7zip"
+      ]
     },
     {
       "path": "workbench/7zip/7z2606-linux-arm64.tar.xz",
       "sha256": "edcc408aacce77da5223728f2eceb5e9f6dc713b8a9df934ad21e2a7f7560627",
       "size": 1326668,
       "source": 2,
-      "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-arm64.tar.xz"
+      "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-arm64.tar.xz",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ],
+      "tags": [
+        "engine:7zip"
+      ]
     },
     {
       "path": "workbench/7zip/7z2606-linux-x64.tar.xz",
       "sha256": "2b539cf067b2ad48e1baa5093dbaa8818b73542d1222a0ffde9dc5f2922ea62e",
       "size": 1575552,
       "source": 2,
-      "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-x64.tar.xz"
+      "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-x64.tar.xz",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "engine:7zip"
+      ]
     },
     {
       "path": "workbench/7zip/7z2606-mac.tar.xz",
       "sha256": "b6f17920b4240940461dac8ef4009891881ac44d2a5ead625ede2ec8472185dd",
       "size": 965712,
       "source": 2,
-      "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-mac.tar.xz"
+      "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-mac.tar.xz",
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "universal"
+      ],
+      "tags": [
+        "engine:7zip"
+      ]
     },
     {
       "path": "workbench/7zip/7z2606-x64.exe",
       "sha256": "9b697f65ecc2d9b0152f5ee96d72dde522a7827690349d9307935dacf40f42ec",
       "size": 1659704,
       "source": 2,
-      "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe"
+      "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "engine:7zip"
+      ]
     },
     {
       "path": "workbench/ripgrep/ripgrep-16.0.0-aarch64-apple-darwin.tar.gz",
       "sha256": "5a145656d5067144001bfce6648767fd3254599aa736f1ffdb7fb907760b8ca1",
       "size": 1750703,
       "source": 4,
-      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-aarch64-apple-darwin.tar.gz"
+      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-aarch64-apple-darwin.tar.gz",
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "arm64"
+      ],
+      "tags": [
+        "engine:ripgrep"
+      ]
     },
     {
       "path": "workbench/ripgrep/ripgrep-16.0.0-aarch64-pc-windows-msvc.zip",
       "sha256": "3302ede09745d33ca2b287bf3c6434c54cb35c3b408a7d3a265939961add5a1a",
       "size": 1672586,
       "source": 4,
-      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-aarch64-pc-windows-msvc.zip"
+      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-aarch64-pc-windows-msvc.zip",
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "arm64"
+      ],
+      "tags": [
+        "engine:ripgrep"
+      ]
     },
     {
       "path": "workbench/ripgrep/ripgrep-16.0.0-aarch64-unknown-linux-gnu.tar.gz",
       "sha256": "0b0bddcfaf42be1f3c56bf929d70defd1a2d96f2577aecbd7029a3734ddb4740",
       "size": 1857628,
       "source": 4,
-      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-aarch64-unknown-linux-gnu.tar.gz"
+      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-aarch64-unknown-linux-gnu.tar.gz",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ],
+      "tags": [
+        "engine:ripgrep"
+      ]
     },
     {
       "path": "workbench/ripgrep/ripgrep-16.0.0-aarch64-unknown-linux-musl.tar.gz",
       "sha256": "374f1886be881e8e8683d7107278f7af1b6017fda75eb97de71f5783f42b0110",
       "size": 1988157,
       "source": 4,
-      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-aarch64-unknown-linux-musl.tar.gz"
+      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-aarch64-unknown-linux-musl.tar.gz",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ],
+      "tags": [
+        "engine:ripgrep"
+      ]
     },
     {
       "path": "workbench/ripgrep/ripgrep-16.0.0-x86_64-apple-darwin.tar.gz",
       "sha256": "aa9183b0e0bfac03c5818895ad18b75001c402d230063898abfe5a58cd413caa",
       "size": 1855282,
       "source": 4,
-      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-apple-darwin.tar.gz"
+      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-apple-darwin.tar.gz",
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "engine:ripgrep"
+      ]
     },
     {
       "path": "workbench/ripgrep/ripgrep-16.0.0-x86_64-pc-windows-msvc.zip",
       "sha256": "f418ae83e63046a94a7b5f3a44bf3a169f66e689164856ecee02547131c73931",
       "size": 1782487,
       "source": 4,
-      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-pc-windows-msvc.zip"
+      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-pc-windows-msvc.zip",
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "engine:ripgrep"
+      ]
     },
     {
       "path": "workbench/ripgrep/ripgrep-16.0.0-x86_64-unknown-linux-gnu.tar.gz",
       "sha256": "165451eaf35f977c0bd6cff1fb93e4fcce0ebd87e90a4b5e976507baf50f4a03",
       "size": 1970751,
       "source": 4,
-      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-unknown-linux-gnu.tar.gz"
+      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-unknown-linux-gnu.tar.gz",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "engine:ripgrep"
+      ]
     },
     {
       "path": "workbench/ripgrep/ripgrep-16.0.0-x86_64-unknown-linux-musl.tar.gz",
       "sha256": "54268ab4643c00a290a29b0086066d64b3f56236dd805ec64629a86f9bd29fd0",
       "size": 2230229,
       "source": 4,
-      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-unknown-linux-musl.tar.gz"
+      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-unknown-linux-musl.tar.gz",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "engine:ripgrep"
+      ]
     },
     {
       "path": "workbench/pandoc/pandoc-3.15-arm64-macOS.zip",
       "sha256": "71b87dae3a842e217588afcc2a263562eed7e97c262b15793721d7a687f17903",
       "size": 46507246,
       "source": 3,
-      "url": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-arm64-macOS.zip"
+      "url": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-arm64-macOS.zip",
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "arm64"
+      ],
+      "tags": [
+        "engine:pandoc"
+      ]
     },
     {
       "path": "workbench/pandoc/pandoc-3.15-linux-amd64.tar.gz",
       "sha256": "b1b952cf00581713d9141f571b1855bc40fc766061ea97e51bba6f48efa0ddac",
       "size": 38867415,
       "source": 3,
-      "url": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-linux-amd64.tar.gz"
+      "url": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-linux-amd64.tar.gz",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "engine:pandoc"
+      ]
     },
     {
       "path": "workbench/pandoc/pandoc-3.15-linux-arm64.tar.gz",
       "sha256": "715e5137b7594c243c4f5462ebae6d62d9d3f5bfa826f4ae833ade5e40a07052",
       "size": 41672664,
       "source": 3,
-      "url": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-linux-arm64.tar.gz"
+      "url": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-linux-arm64.tar.gz",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ],
+      "tags": [
+        "engine:pandoc"
+      ]
     },
     {
       "path": "workbench/pandoc/pandoc-3.15-windows-x86_64.zip",
       "sha256": "e2a4ef90759932b574f4e4afcf624b7f8b9b14cbba8744e86266a9096d351247",
       "size": 46261717,
       "source": 3,
-      "url": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-windows-x86_64.zip"
+      "url": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-windows-x86_64.zip",
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "engine:pandoc"
+      ]
     },
     {
       "path": "workbench/pandoc/pandoc-3.15-x86_64-macOS.zip",
       "sha256": "90e0c66d00fb4dd2333c11d26498f57093548a68e58a1d0f5ffe874dd8624ca8",
       "size": 30539068,
       "source": 3,
-      "url": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-x86_64-macOS.zip"
+      "url": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-x86_64-macOS.zip",
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "engine:pandoc"
+      ]
     },
     {
       "path": "workbench/python/cpython-3.12.16+20261215-aarch64-apple-darwin-install_only.tar.gz",
       "sha256": "8f49cf65aeaf5f9e412ba809c8fd298bdd062e51995dcbe68fc566d70495ead4",
       "size": 22885300,
       "source": 0,
-      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-aarch64-apple-darwin-install_only.tar.gz"
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-aarch64-apple-darwin-install_only.tar.gz",
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "arm64"
+      ],
+      "tags": [
+        "engine:python"
+      ]
     },
     {
       "path": "workbench/python/cpython-3.12.16+20261215-aarch64-pc-windows-msvc-install_only.tar.gz",
       "sha256": "a842b95eceea309be6ab2bafc75c53babf777b8a587ea77d972bca227305e64c",
       "size": 44880407,
       "source": 0,
-      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-aarch64-pc-windows-msvc-install_only.tar.gz"
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-aarch64-pc-windows-msvc-install_only.tar.gz",
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "arm64"
+      ],
+      "tags": [
+        "engine:python"
+      ]
     },
     {
       "path": "workbench/python/cpython-3.12.16+20261215-aarch64-unknown-linux-gnu-install_only.tar.gz",
       "sha256": "71bdb4f0109369e12e46517eaf12b0b665164afa7742845e7bca9344ae66e7ae",
       "size": 47456695,
       "source": 0,
-      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-aarch64-unknown-linux-gnu-install_only.tar.gz"
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-aarch64-unknown-linux-gnu-install_only.tar.gz",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ],
+      "tags": [
+        "engine:python"
+      ]
     },
     {
       "path": "workbench/python/cpython-3.12.16+20261215-x86_64-apple-darwin-install_only.tar.gz",
       "sha256": "b97d29d167d50b9e266b853edfcf8a2ff7923fb063cdf72c7e8f62e4ea9fc2f6",
       "size": 22417057,
       "source": 0,
-      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-x86_64-apple-darwin-install_only.tar.gz"
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-x86_64-apple-darwin-install_only.tar.gz",
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "engine:python"
+      ]
     },
     {
       "path": "workbench/python/cpython-3.12.16+20261215-x86_64-pc-windows-msvc-install_only.tar.gz",
       "sha256": "b5bd28026facbca690b9bd546d98e638a1fa9351298de0896f0d31073c4e7a81",
       "size": 47572318,
       "source": 0,
-      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-x86_64-pc-windows-msvc-install_only.tar.gz"
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-x86_64-pc-windows-msvc-install_only.tar.gz",
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "engine:python"
+      ]
     },
     {
       "path": "workbench/python/cpython-3.12.16+20261215-x86_64-unknown-linux-gnu-install_only.tar.gz",
       "sha256": "bcf13b51a5db1de95ae4e72498c0d46f14dd79a7fee55b58cb7f4166687b9093",
       "size": 59846364,
       "source": 0,
-      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-x86_64-unknown-linux-gnu-install_only.tar.gz"
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-x86_64-unknown-linux-gnu-install_only.tar.gz",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "engine:python"
+      ]
     },
     {
       "path": "workbench/uv/uv-aarch64-apple-darwin.tar.gz",
       "sha256": "12d7e5283a4107716389940d8b7b9eff3e5e8152edf3cf51b26d3a7b6736b4ab",
       "size": 15030232,
       "source": 1,
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-aarch64-apple-darwin.tar.gz"
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-aarch64-apple-darwin.tar.gz",
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "arm64"
+      ],
+      "tags": [
+        "engine:uv"
+      ]
     },
     {
       "path": "workbench/uv/uv-aarch64-pc-windows-msvc.zip",
       "sha256": "7f95115162af9e345304e9b4e3c7a24e0d0e1601220103b4fbffb7c1dd6adfe9",
       "size": 16357402,
       "source": 1,
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-aarch64-pc-windows-msvc.zip"
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-aarch64-pc-windows-msvc.zip",
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "arm64"
+      ],
+      "tags": [
+        "engine:uv"
+      ]
     },
     {
       "path": "workbench/uv/uv-aarch64-unknown-linux-gnu.tar.gz",
       "sha256": "2eefc2d3869caf3d37b709ac7c06b5edf41fedae286a0c0d98f62ee20f8980b4",
       "size": 16788505,
       "source": 1,
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-aarch64-unknown-linux-gnu.tar.gz"
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-aarch64-unknown-linux-gnu.tar.gz",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ],
+      "tags": [
+        "engine:uv"
+      ]
     },
     {
       "path": "workbench/uv/uv-x86_64-apple-darwin.tar.gz",
       "sha256": "eb37547e938896bcaa35fb0d7e52b41cb5f62cf4e41f5ea5cc676216e8ef25ff",
       "size": 17971446,
       "source": 1,
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-x86_64-apple-darwin.tar.gz"
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-x86_64-apple-darwin.tar.gz",
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "engine:uv"
+      ]
     },
     {
       "path": "workbench/uv/uv-x86_64-pc-windows-msvc.zip",
       "sha256": "36f0b1614657755db8782842a627bc56f293a6275cfc5d14fa2d62b215646a55",
       "size": 16144625,
       "source": 1,
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-x86_64-pc-windows-msvc.zip"
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-x86_64-pc-windows-msvc.zip",
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "engine:uv"
+      ]
     },
     {
       "path": "workbench/uv/uv-x86_64-unknown-linux-gnu.tar.gz",
       "sha256": "aed32e5d7f83da8d91dc5cd266791282eb2c4d0393ae825d26786d1cf72ac55c",
       "size": 17621584,
       "source": 1,
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-x86_64-unknown-linux-gnu.tar.gz"
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-x86_64-unknown-linux-gnu.tar.gz",
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "tags": [
+        "engine:uv"
+      ]
     }
   ]
 }

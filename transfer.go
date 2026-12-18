@@ -7,28 +7,10 @@ import (
 	"fmt"
 	"hash"
 	"io"
-	"net"
-	"net/http"
-	"net/url"
 	"os"
 	"path/filepath"
-	"strconv"
 	"time"
 )
-
-func makeClient() *http.Client {
-	tr := http.DefaultTransport.(*http.Transport).Clone()
-	tr.DisableCompression = true
-	tr.ResponseHeaderTimeout = 90 * time.Second
-	tr.DialContext = (&net.Dialer{Timeout: 30 * time.Second, KeepAlive: 30 * time.Second}).DialContext
-	return &http.Client{Transport: tr, CheckRedirect: func(req *http.Request, prior []*http.Request) error {
-		if len(prior) >= 10 || req.URL.Scheme != "https" || req.URL.User != nil {
-			return errors.New("insecure or excessive redirects refused")
-		}
-		req.Header.Del("Referer")
-		return nil
-	}}
-}
 
 type serverError struct {
 	code int
@@ -36,71 +18,39 @@ type serverError struct {
 }
 
 func (e serverError) Error() string { return fmt.Sprintf("publisher returned HTTP %d", e.code) }
-func pauseFor(retry string) time.Duration {
-	if n, err := strconv.Atoi(retry); err == nil && n > 0 && n <= 86400 {
-		return time.Duration(n) * time.Second
-	}
-	if t, err := http.ParseTime(retry); err == nil && t.After(time.Now()) {
-		return time.Until(t)
-	}
-	return 0
-}
-
-func stream(ctx context.Context, client *http.Client, target string, f File, out *os.File, h hash.Hash, position int64, p *progress) error {
-	ctx, cancel := context.WithCancel(ctx)
-	defer cancel()
-	req, err := http.NewRequestWithContext(ctx, http.MethodGet, target, nil)
-	if err != nil {
-		return err
-	}
-	if req.URL.Scheme != "https" || req.URL.User != nil {
-		return errors.New("only HTTPS publisher URLs are permitted")
-	}
-	req.Header.Set("User-Agent", "Sovereign/"+version+" (https://sovereign.verne.sh)")
-	req.Header.Set("Accept-Encoding", "identity")
-	if position > 0 {
-		req.Header.Set("Range", fmt.Sprintf("bytes=%d-", position))
-	}
-	resp, err := client.Do(req)
-	if err != nil {
-		var e *url.Error
-		if errors.As(err, &e) {
-			return fmt.Errorf("transfer failed (%w)", e.Err)
-		}
-		return err
-	}
-	defer resp.Body.Close()
-	if enc := resp.Header.Get("Content-Encoding"); enc != "" && enc != "identity" {
+func consume(ctx context.Context, code int, length int64, cr, enc string, wait time.Duration, body io.Reader, f File, out io.Writer, h hash.Hash, position int64, p *progress, timeout *time.Timer) error {
+	if enc != "" && enc != "identity" {
 		return errors.New("unexpected content encoding")
 	}
 	remaining := f.Size - position
-	switch resp.StatusCode {
-	case http.StatusPartialContent:
+	switch code {
+	case 206:
 		expected := fmt.Sprintf("bytes %d-%d/%d", position, f.Size-1, f.Size)
-		if resp.Header.Get("Content-Range") != expected {
+		if cr != expected {
 			return errors.New("publisher sent a different byte range")
 		}
-		if resp.ContentLength >= 0 && resp.ContentLength != remaining {
+		if length >= 0 && length != remaining {
 			return errors.New("partial size changed")
 		}
-	case http.StatusOK:
-		if resp.ContentLength >= 0 && resp.ContentLength != f.Size {
+	case 200:
+		if length >= 0 && length != f.Size {
 			return errors.New("published file size changed")
 		}
 	default:
-		return serverError{resp.StatusCode, pauseFor(resp.Header.Get("Retry-After"))}
+		return serverError{code, wait}
 	}
-	timeout := time.AfterFunc(2*time.Minute, cancel)
-	defer timeout.Stop()
+
 	buf := make([]byte, 512*1024)
 	copyN := func(dst io.Writer, limit int64) error {
 		for limit > 0 {
 			if err := ctx.Err(); err != nil {
 				return err
 			}
-			n, e := resp.Body.Read(buf[:min(limit, int64(len(buf)))])
+			n, e := body.Read(buf[:min(limit, int64(len(buf)))])
 			if n > 0 {
-				timeout.Reset(2 * time.Minute)
+				if timeout != nil {
+					timeout.Reset(2 * time.Minute)
+				}
 				p.network.Add(int64(n))
 				written, we := dst.Write(buf[:n])
 				if we != nil {
@@ -123,21 +73,21 @@ func stream(ctx context.Context, client *http.Client, target string, f File, out
 		}
 		return nil
 	}
-	if position > 0 && resp.StatusCode == http.StatusOK {
+	if position > 0 && code == 200 {
 		// Some publishers do not implement Range. Check the prefix before appending.
 		before := sha256.New()
-		if err = copyN(before, position); err != nil {
+		if err := copyN(before, position); err != nil {
 			return err
 		}
 		if !hashEqual(before, h) {
 			return errors.New("saved partial file differs from the publisher. Move it aside to start over")
 		}
 	}
-	if err = copyN(io.MultiWriter(out, h), remaining); err != nil {
+	if err := copyN(out, remaining); err != nil {
 		return err
 	}
-	if resp.ContentLength < 0 {
-		if n, end := io.ReadFull(resp.Body, buf[:1]); n != 0 || end != io.EOF {
+	if length < 0 || timeout == nil {
+		if n, end := io.ReadFull(body, buf[:1]); n != 0 || end != io.EOF {
 			return errors.New("publisher sent unexpected extra data")
 		}
 	}
@@ -145,7 +95,10 @@ func stream(ctx context.Context, client *http.Client, target string, f File, out
 }
 func hashEqual(a, b hash.Hash) bool { return string(a.Sum(nil)) == string(b.Sum(nil)) }
 
-func receive(ctx context.Context, r *os.Root, f File, log *journal, client *http.Client, p *progress) (bool, error) {
+func receive(ctx context.Context, r *os.Root, f File, log *journal, client *httpClient, p *progress) (bool, error) {
+	return transfer(ctx, r, f, log, client, p, nil)
+}
+func transfer(ctx context.Context, r *os.Root, f File, log *journal, client *httpClient, p *progress, local *os.Root) (bool, error) {
 	path := filepath.FromSlash(f.Path)
 	if err := safeDirs(r, path, true); err != nil {
 		return false, err
@@ -155,7 +108,7 @@ func receive(ctx context.Context, r *os.Root, f File, log *journal, client *http
 		return false, err
 	}
 	if info != nil {
-		if log.matches(f, info) {
+		if local == nil && log.matches(f, info) {
 			return true, nil
 		}
 		err := checkLocal(ctx, r, f)
@@ -169,7 +122,9 @@ func receive(ctx context.Context, r *os.Root, f File, log *journal, client *http
 	if err != nil {
 		return false, err
 	}
-	flags := os.O_RDWR | os.O_APPEND
+	// Windows append-only handles cannot truncate uncommitted bytes. The
+	// library lock serializes writers. resumeWriter sets the write position.
+	flags := os.O_RDWR
 	if st == nil {
 		flags |= os.O_CREATE | os.O_EXCL
 	}
@@ -192,10 +147,15 @@ func receive(ctx context.Context, r *os.Root, f File, log *journal, client *http
 	if pos > f.Size {
 		return false, errors.New("partial file is too large")
 	}
-	h := sha256.New()
-	if err = hashPrefix(ctx, out, h, pos); err != nil {
+	w, err := resumeWriter(ctx, r, partial, out, f, pos)
+	if err != nil {
 		return false, err
 	}
+	if w.ledger != nil {
+		defer w.ledger.Close()
+	}
+	h := w.h
+	pos = w.pos
 	targets := append([]string{f.URL}, f.Mirrors...)
 	for attempt := 0; pos < f.Size; attempt++ {
 		if err = ctx.Err(); err != nil {
@@ -205,12 +165,22 @@ func receive(ctx context.Context, r *os.Root, f File, log *journal, client *http
 			return false, errors.New("transfer retry limit reached")
 		}
 		target := targets[attempt%len(targets)]
-		err = stream(ctx, client, target, f, out, h, pos, p)
+		if local != nil {
+			err = readLocal(ctx, local, f, w, p)
+		} else {
+			err = stream(ctx, client, target, f, w, h, pos, p)
+		}
+		if flushErr := w.commit(); flushErr != nil {
+			return false, flushErr
+		}
 		now, e := out.Stat()
 		if e != nil {
 			return false, e
 		}
 		pos = now.Size()
+		if pos != w.pos {
+			return false, errors.New("partial length changed while saving")
+		}
 		if err == nil {
 			if pos != f.Size {
 				return false, errors.New("saved file length changed unexpectedly")
@@ -220,7 +190,9 @@ func receive(ctx context.Context, r *os.Root, f File, log *journal, client *http
 		if ctx.Err() != nil {
 			return false, ctx.Err()
 		}
-		_ = out.Sync()
+		if local != nil {
+			return false, err
+		}
 		var pathErr *os.PathError
 		if errors.As(err, &pathErr) || pos >= f.Size || attempt == 5 {
 			return false, err
@@ -243,13 +215,33 @@ func receive(ctx context.Context, r *os.Root, f File, log *journal, client *http
 			return false, ctx.Err()
 		}
 	}
-	if err = out.Sync(); err != nil {
+	if err = w.commit(); err != nil {
 		return false, err
 	}
 	if err = out.Close(); err != nil {
 		return false, err
 	}
 	got := fmt.Sprintf("%x", h.Sum(nil))
+	if got == f.SHA {
+		// Validate the stored bytes even if the transport hash was correct.
+		back, err := r.Open(partial)
+		if err != nil {
+			return false, err
+		}
+		st, e := back.Stat()
+		if e != nil || !os.SameFile(st, actual) || st.Size() != f.Size {
+			back.Close()
+			return false, errors.New("partial file changed before read-back")
+		}
+		got, err = digest(ctx, back, f.Size)
+		back.Close()
+		if err != nil {
+			return false, err
+		}
+	}
+	if err := w.finish(r, partial); err != nil {
+		return false, err
+	}
 	if got != f.SHA {
 		damaged := partial + ".rejected-" + got[:12]
 		if old, e := inspect(r, damaged); old == nil && e == nil && r.Rename(partial, damaged) == nil {

@@ -1,0 +1,202 @@
+{
+  "id": "copies",
+  "title": "Restic and rclone",
+  "section": "tools",
+  "tier": 1,
+  "trial": false,
+  "note": "Independent local backup and copy programs for a second disk.",
+  "use": "Use Sovereign backup for a verified library copy. For personal files or encrypted snapshots, read the restic and rclone instructions first. Save encryption keys separately.",
+  "sources": [
+    {
+      "name": "rclone",
+      "rights": "MIT and bundled component terms",
+      "version": "v1.76.1",
+      "url": "https://github.com/rclone/rclone/releases/tag/v1.76.1"
+    },
+    {
+      "name": "restic",
+      "rights": "BSD-2-Clause and bundled component terms",
+      "version": "v0.20.0",
+      "url": "https://github.com/restic/restic/releases/tag/v0.20.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "copies/rclone-v1.76.1-linux-amd64.zip",
+      "source": 0,
+      "size": 31742532,
+      "url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-amd64.zip",
+      "sha256": "76e009a1d5d9325eeec3f9e0f6140c48f7b06a8cc66cec4d8ce8f1024ffa6c31",
+      "tags": [
+        "engine:rclone"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "copies/rclone-v1.76.1-linux-arm64.zip",
+      "source": 0,
+      "size": 28776577,
+      "url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm64.zip",
+      "sha256": "3eef4b7ed3f71f9d8c37ab63939caafb35f61441819bb91c53b4ce5c1181c698",
+      "tags": [
+        "engine:rclone"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "copies/rclone-v1.76.1-osx-amd64.zip",
+      "source": 0,
+      "size": 35322313,
+      "url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-osx-amd64.zip",
+      "sha256": "e87e6578a46f1f4fc6c47f06cc998b738c6ef4499ead8409f1a85fef63386213",
+      "tags": [
+        "engine:rclone"
+      ],
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "copies/rclone-v1.76.1-osx-arm64.zip",
+      "source": 0,
+      "size": 32753681,
+      "url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-osx-arm64.zip",
+      "sha256": "f8a11796fca19cf93e8f2ea9975c63ce976b48975af3f3ccf734441479eac292",
+      "tags": [
+        "engine:rclone"
+      ],
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "copies/rclone-v1.76.1-windows-amd64.zip",
+      "source": 0,
+      "size": 31728496,
+      "url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-windows-amd64.zip",
+      "sha256": "dd427474e0cdb8bf1461c742340c893f153ec7bede92e5c1c80659248ec1dfa8",
+      "tags": [
+        "engine:rclone"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "copies/rclone-v1.76.1-windows-arm64.zip",
+      "source": 0,
+      "size": 28584004,
+      "url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-windows-arm64.zip",
+      "sha256": "66b5f01604aa913284689a6b0c1111523c4d8317d47650232cf995a9fe50f805",
+      "tags": [
+        "engine:rclone"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "copies/restic_0.20.0_darwin_amd64.bz2",
+      "source": 1,
+      "size": 13119441,
+      "url": "https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_darwin_amd64.bz2",
+      "sha256": "21f0070ef2bc6f3da2e33c070628e3e026e5237ba5fcddb1f9e0e8cabdd809d5",
+      "tags": [
+        "engine:restic"
+      ],
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "copies/restic_0.20.0_darwin_arm64.bz2",
+      "source": 1,
+      "size": 12147949,
+      "url": "https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_darwin_arm64.bz2",
+      "sha256": "0962c515acd9fb6937a658e9d8505200f72a6a0c6a2d334c0290b8002377dfb7",
+      "tags": [
+        "engine:restic"
+      ],
+      "systems": [
+        "macos"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "copies/restic_0.20.0_linux_amd64.bz2",
+      "source": 1,
+      "size": 12639573,
+      "url": "https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_linux_amd64.bz2",
+      "sha256": "0ccd9fa7885074a24603b051e01bf9bd8b5e45d6a1791e9d9887e9e9372107f7",
+      "tags": [
+        "engine:restic"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "x64"
+      ]
+    },
+    {
+      "path": "copies/restic_0.20.0_linux_arm64.bz2",
+      "source": 1,
+      "size": 11274882,
+      "url": "https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_linux_arm64.bz2",
+      "sha256": "1188daded239bccb5952a01d2ad33e77a0d3dc34f9d9fc1e7fdda618d44938ef",
+      "tags": [
+        "engine:restic"
+      ],
+      "systems": [
+        "linux"
+      ],
+      "arches": [
+        "arm64"
+      ]
+    },
+    {
+      "path": "copies/restic_0.20.0_windows_amd64.zip",
+      "source": 1,
+      "size": 13944434,
+      "url": "https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_windows_amd64.zip",
+      "sha256": "bba9061c3dce081701ab353ec8cb73a78be73b71a538aad560f2d1067602b7fe",
+      "tags": [
+        "engine:restic"
+      ],
+      "systems": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ]
+    }
+  ],
+  "keywords": "backup restore snapshots"
+}

@@ -29,5 +29,19 @@
       "source": 0,
       "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.7/whisperfile-0.10.7"
     }
+  ],
+  "tags": [
+    "engine:llamafile",
+    "engine:whisperfile",
+    "hardware:cpu"
+  ],
+  "systems": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "arches": [
+    "x64",
+    "arm64"
   ]
 }

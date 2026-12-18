@@ -1,0 +1,277 @@
+{
+  "id": "flare-spark",
+  "title": "Inkling 2 Mini · DGX Spark",
+  "section": "models",
+  "tier": 1,
+  "trial": false,
+  "note": "A signed Flare core for 1 × DGX Spark GB10. Includes compiled kernels and the publisher profile.",
+  "use": "Keep all files together. Confirm the publisher identity and signature before disconnecting. Run the matching number of GPUs with the included local model.safetensors.",
+  "sources": [
+    {
+      "name": "local-inference-lab/Inkling-2-Mini-FLARE",
+      "rights": "apache-2.0",
+      "version": "e264413992f49c4e55b3b44d552014b819a60be8",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/tree/e264413992f49c4e55b3b44d552014b819a60be8"
+    }
+  ],
+  "files": [
+    {
+      "path": "flare-spark/LICENSE",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/LICENSE",
+      "size": 11432,
+      "sha256": "4f321b887d0350e672e06c8a8bc85cff17ee2d1f3c360617079041ceee324c81",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/README.md",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/README.md",
+      "size": 5128,
+      "sha256": "0a972b632924bb181f6f291aae3374611acb6f6853bcba1f2534b149701b8b3e",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/deployments/gb10-tp1/rank-0/graphs.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/deployments/gb10-tp1/rank-0/graphs.safetensors",
+      "size": 4503793,
+      "sha256": "1d98565fcba413508a232bb1cd69aa559d783765236a541fa0c0cf74bf26240b",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/deployments/gb10-tp1/rank-0/initial-state-globals.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/deployments/gb10-tp1/rank-0/initial-state-globals.safetensors",
+      "size": 760377,
+      "sha256": "1711c6e419a3ab5540893f6790da3fb3abadc69171f2b67b7de33e912e6b69e8",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/deployments/gb10-tp1/rank-0/initial-state.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/deployments/gb10-tp1/rank-0/initial-state.safetensors",
+      "size": 125535141,
+      "sha256": "e5f9abb3018cb1b6b2a9fba2c726ec6107f18a3e666994fe90521640307d4eba",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/deployments/gb10-tp1/rank-0/kernels.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/deployments/gb10-tp1/rank-0/kernels.safetensors",
+      "size": 60862032,
+      "sha256": "67299fa8ce68addc8adc4e7d8e5cf6a7f5394f7ae722661e0a18e06fb658fe7b",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/model.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/model.safetensors",
+      "size": 33035847,
+      "sha256": "c233ef2ab1900365f4f5f3ad87b8f6a7e373b8727cc4549fd7ff4f206989a2bd",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/publisher.json",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/publisher.json",
+      "size": 480,
+      "sha256": "4ff839ee27c45bf97b479146e75ee226f152f65d24533a73b0b3af618c4838ad",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-000.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-000.safetensors",
+      "size": 597240180,
+      "sha256": "ebbd9db24a246839817d4b7606d61182c3bc51aa0151c484c4d40a2bcb3af68a",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-001.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-001.safetensors",
+      "size": 597283516,
+      "sha256": "d9e1e427765052021039d0a25ce66a3f93096935cdcf9851636652fcb6bddc77",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-002.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-002.safetensors",
+      "size": 597321060,
+      "sha256": "f402e15c7b68f73ca1fba5930989017baf6264c978b8e1632db0f6f344994b49",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-003.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-003.safetensors",
+      "size": 597310676,
+      "sha256": "8cf978be9f2e4bf558662c24d0d9dd0e5ba8b3a5a604b49809e5ecd53d4e3bf6",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-004.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-004.safetensors",
+      "size": 597287404,
+      "sha256": "9df4271f2f5e05131ab3add49ae9417666b3ed78b401e6a5033e70ea1e1b31d0",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-005.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-005.safetensors",
+      "size": 597690356,
+      "sha256": "50b0901d0f144e2d285a33abd981942d2ef00412ce6d484b83c4ef935074191c",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-006.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-006.safetensors",
+      "size": 604352144,
+      "sha256": "fd9d575dd77d17bc19a1d2e0f2790e8d5853023d8b61b4b568bc0d2237248528",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-007.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-007.safetensors",
+      "size": 604339200,
+      "sha256": "5a631c22095ca822690bd3c3387e6ab819336a62ddf8b327973daadc2899a6c3",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-008.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-008.safetensors",
+      "size": 604347012,
+      "sha256": "2419b0d89624d39621035dbb36446846d53e6649739fb52dc7acf488bf1d8a0f",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-009.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-009.safetensors",
+      "size": 604366552,
+      "sha256": "586d877399d0b81f410213ba14a507e7f3b1e06bde7cd59269a5972c7208fa0b",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-010.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-010.safetensors",
+      "size": 604468776,
+      "sha256": "8335d3f42093e2f34eae991a1de7410b19def92ed8274e3daf173d63ad3d0820",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-011.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-011.safetensors",
+      "size": 604868528,
+      "sha256": "cc1baa2813f5e293e448abd6a2f89019ffe693743c045c710fda5ec180e5a6b0",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-012.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-012.safetensors",
+      "size": 604410736,
+      "sha256": "e7d9af79a2317ca924c1ba87d99651eb598e00de03149eac7e290426684c06bd",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-013.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-013.safetensors",
+      "size": 604418732,
+      "sha256": "0f8df8694e44ffdfbf22b6de3305604745746ee0b2bcf0360ef45b6a47d6a3c7",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-014.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-014.safetensors",
+      "size": 604519952,
+      "sha256": "55ac99ece35dfaeee71b7217e1ee7e75fe3800721eefaf5f458c575566dc262d",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-015.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-015.safetensors",
+      "size": 604641204,
+      "sha256": "95f8b709ec0f6238624d063037578c226eaeac334a1d79ab41179372c3beafe5",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-016.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-016.safetensors",
+      "size": 604979784,
+      "sha256": "85a1192ab81bc20fbbf4ebcf4c0828d7dd58259e542a15577d4086ec32249458",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-017.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-017.safetensors",
+      "size": 605497260,
+      "sha256": "5576f96c7b7abc2846183958e5be4854750f8eb578802a0568413c41ec9cf807",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-018.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-018.safetensors",
+      "size": 597256864,
+      "sha256": "a3a2e23917acf85742643968976457f34be2b7443ba4c591a77361aea30a0939",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-019.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-019.safetensors",
+      "size": 597228240,
+      "sha256": "a2861c41491a6d79cba01eb57ace61957f3fd854c947dcb7b17c6bca07c0fd4e",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-020.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-020.safetensors",
+      "size": 1105599744,
+      "sha256": "ccbb72306dc434ffbd74996c0880d09407e2996796d087862490991e05e46032",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-021.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-021.safetensors",
+      "size": 1105599744,
+      "sha256": "692bb5baa340b8f28b9afa2b044d3b2daeb0369012110310da0ea12545a6c1b4",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-022.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-022.safetensors",
+      "size": 1105599744,
+      "sha256": "d4c6d7910e4d44afcc088ee0cb0e652c70e9fc12fb10cf818085e910921a1df5",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/layer-023.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/layer-023.safetensors",
+      "size": 1105922304,
+      "sha256": "4bb61bd22a4d62ec612835339bde591b9fd3b3acc3bb839f7bf7900ebc896488",
+      "source": 0
+    },
+    {
+      "path": "flare-spark/weights/misc.safetensors",
+      "url": "https://huggingface.co/local-inference-lab/Inkling-2-Mini-FLARE/resolve/e264413992f49c4e55b3b44d552014b819a60be8/weights/misc.safetensors",
+      "size": 3201871012,
+      "sha256": "a014e40c3fe0df6990636b4f231a3eb528ea4c869f1fcc8f38b999f8e2da48fa",
+      "source": 0
+    }
+  ],
+  "tags": [
+    "engine:flare",
+    "hardware:cuda",
+    "hardware:blackwell",
+    "hardware:gb10"
+  ],
+  "systems": [
+    "linux"
+  ],
+  "arches": [
+    "arm64"
+  ],
+  "serving": [
+    {
+      "source": 0,
+      "engine": "Flare 0.7.5",
+      "systems": [
+        "linux"
+      ],
+      "hardware": "Linux ARM64 · 1 × DGX Spark GB10",
+      "status": "documented",
+      "needs": [
+        "flare"
+      ],
+      "note": "Use the signed core for this topology and its publisher.json. Verify trust on the target while online."
+    }
+  ]
+}

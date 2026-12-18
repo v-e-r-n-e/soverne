@@ -44,35 +44,50 @@
       "sha256": "25d0854db05420514e047bdbd671a55b9e64f15475417eb2113d68f298a43cf1",
       "size": 2312784,
       "source": 2,
-      "url": "https://codeload.github.com/allenai/OLMo-core/tar.gz/adeccd3654097d6b8541f65fce5de53b68551c95"
+      "url": "https://codeload.github.com/allenai/OLMo-core/tar.gz/adeccd3654097d6b8541f65fce5de53b68551c95",
+      "tags": [
+        "engine:olmo-core"
+      ]
     },
     {
       "path": "source/llama.cpp-b13435.tar.gz",
       "sha256": "cc167f4585c7953ce26d81f749b9985a1cecfc5c6c7ef4b0b202972270c36b18",
       "size": 41461030,
       "source": 0,
-      "url": "https://codeload.github.com/ggml-org/llama.cpp/tar.gz/0c93da0d76cbbb62489684e048407cfeff73bd31"
+      "url": "https://codeload.github.com/ggml-org/llama.cpp/tar.gz/0c93da0d76cbbb62489684e048407cfeff73bd31",
+      "tags": [
+        "engine:llama.cpp"
+      ]
     },
     {
       "path": "source/open-instruct.tar.gz",
       "sha256": "f93ca741a1abffd994cb68cf87ca17770da20d24dcf5a7d94afc37c764442663",
       "size": 34683491,
       "source": 3,
-      "url": "https://codeload.github.com/allenai/open-instruct/tar.gz/3aa5cf96060c54662434795138b8224d12b4c50e"
+      "url": "https://codeload.github.com/allenai/open-instruct/tar.gz/3aa5cf96060c54662434795138b8224d12b4c50e",
+      "tags": [
+        "engine:open-instruct"
+      ]
     },
     {
       "path": "source/peft.tar.gz",
       "sha256": "3eb1f38d5d8a8dbb896846fdb69c0326cea6571b815dfa155e384e8b20d8f6cb",
       "size": 11495323,
       "source": 4,
-      "url": "https://codeload.github.com/huggingface/peft/tar.gz/f65931fd144f37ceb796831e6acefd99402a32bb"
+      "url": "https://codeload.github.com/huggingface/peft/tar.gz/f65931fd144f37ceb796831e6acefd99402a32bb",
+      "tags": [
+        "engine:peft"
+      ]
     },
     {
       "path": "source/whisper.cpp-b5907.tar.gz",
       "sha256": "2779bca626cadd18674fdd41ffa73e4fbf2dd90df5977d96fd36c97c1c9b68c9",
       "size": 10070607,
       "source": 1,
-      "url": "https://codeload.github.com/ggml-org/whisper.cpp/tar.gz/5eaee0cc9024eb9e9a99469199920c8b7f5cb9ec"
+      "url": "https://codeload.github.com/ggml-org/whisper.cpp/tar.gz/5eaee0cc9024eb9e9a99469199920c8b7f5cb9ec",
+      "tags": [
+        "engine:whisper.cpp"
+      ]
     }
   ]
 }

@@ -5,7 +5,7 @@
   "tier": 3,
   "trial": false,
   "note": "An additional mixture-of-experts family from inclusionAI.",
-  "use": "Preservation copy for a server or future hardware. Check the publisher’s memory, runtime and license requirements. Disk space alone cannot run it.",
+  "use": "Keep tokenizer, configuration, model card and all weight shards together. Use the hardware notes for each model below. Check any additional dependencies before going offline.",
   "sources": [
     {
       "name": "inclusionAI/Ling-3.2-flash",
@@ -20,490 +20,858 @@
       "sha256": "17f1c36d83972601bf457ba53f3ea2db2253bf3f53cc9138b28484bd5c6848c5",
       "size": 7879,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/README.md"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/README.md",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/bailingmm_utils.py",
       "sha256": "6b2ad6f64ec44fe2703f381ce01c12495aefc51d49a0d5061f8db5cd7d735792",
       "size": 19139,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/bailingmm_utils.py"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/bailingmm_utils.py",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/bailingmm_utils_video.py",
       "sha256": "1aeddd5dd416b8a95c5a3c95b4ebb04afd7fb3559fa806f9d5e3fb11c8c6bb2e",
       "size": 26869,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/bailingmm_utils_video.py"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/bailingmm_utils_video.py",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/chat_template.jinja",
       "sha256": "3f0d3cb22b37ffe44b03317f1124d531386f9983a5c7ef41f127f314596d78b5",
       "size": 8667,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/chat_template.jinja"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/chat_template.jinja",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/config.json",
       "sha256": "89928926dad988661c68cb24cf4b5e4e5090fc00ca11449d76afa6892e4d62cf",
       "size": 8922,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/config.json"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/config.json",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/configuration_bailing_moe_v3_vl.py",
       "sha256": "7a0d4c326a7ee01ba18636f4c307c7427c5a4c208bcb179ba9764703e8b92373",
       "size": 8874,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/configuration_bailing_moe_v3_vl.py"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/configuration_bailing_moe_v3_vl.py",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/generation_config.json",
       "sha256": "cb4256a3513dc362a0c36a454fe20f716873cf462adcd5ac394f43aec165c395",
       "size": 178,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/generation_config.json"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/generation_config.json",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/image_processing_bailingmm2.py",
       "sha256": "8a9d98a542b8173cb5cf35922e0724cb9cc40a4094b3cae170e3c48508bdc051",
       "size": 33161,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/image_processing_bailingmm2.py"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/image_processing_bailingmm2.py",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/modeling_bailing_moe_v3_vl.py",
       "sha256": "7f6599cc435175ec768569d638fe9b75c0fe1cf6641e6f58eda6bcd3c1fab69d",
       "size": 107292,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/modeling_bailing_moe_v3_vl.py"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/modeling_bailing_moe_v3_vl.py",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/preprocessor_config.json",
       "sha256": "0fdc784342f69c14842adfe84db08347ee2d195232dca6ae54286fcce52fd59f",
       "size": 696,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/preprocessor_config.json"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/preprocessor_config.json",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/processing_bailingmm2.py",
       "sha256": "97c1ace460a3178b81a9224d9a57959f89ad5a0eec7bfd9897e65ac3b4219cae",
       "size": 29411,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/processing_bailingmm2.py"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/processing_bailingmm2.py",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/special_tokens_map.json",
       "sha256": "2c91e1d7a5d6bed30d67a5beb0300f329e527290f75e26ac7a4141ef93b08d36",
       "size": 456,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/special_tokens_map.json"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/special_tokens_map.json",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/tokenization_bailing.py",
       "sha256": "9475171491f0c6ebfd65c3097f9aa6dc57f377cba4fdb502c1ddd36248c8d439",
       "size": 43938,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/tokenization_bailing.py"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/tokenization_bailing.py",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/tokenizer_config.json",
       "sha256": "3d602f0df2c84027494469b21fbed457b9427729d2da1e2baaf170ee74a66f0b",
       "size": 9652,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/tokenizer_config.json"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/tokenizer_config.json",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00001-of-00054.safetensors",
       "sha256": "ad49ef27df2d0ea5ba750d2a1cccab6b3ce5643d029dbeeaad266d4400259d82",
       "size": 10704585765,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00001-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00001-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00002-of-00054.safetensors",
       "sha256": "e420fa4fb70fdc94779548d10f71dd378e8424774e589de74a4fea70f473ebef",
       "size": 10672356167,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00002-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00002-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00003-of-00054.safetensors",
       "sha256": "8a7ab3a7534610684bf11bc2cc13ef16ecd119181e966016d84fa3a35cb912bb",
       "size": 10698613146,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00003-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00003-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00004-of-00054.safetensors",
       "sha256": "892a47e4b87b7019d7a9ad25508d6695b1cb5178a22a2d982846cbe119ee74f0",
       "size": 10698613146,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00004-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00004-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00005-of-00054.safetensors",
       "sha256": "7b301cf16caaa2ce94f365957f5b6cfc6a8a71efee2a320b16e2bbdf69b7644b",
       "size": 10698612486,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00005-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00005-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00006-of-00054.safetensors",
       "sha256": "9134bbcbd52fb1fe70303f764caceee354c8829e9daae2412935bb93ee597ca4",
       "size": 10698613146,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00006-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00006-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00007-of-00054.safetensors",
       "sha256": "9e4b128148a9f47374da3c72630f05b274e8a248824c4e4ab8c5ca0623723456",
       "size": 10698616074,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00007-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00007-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00008-of-00054.safetensors",
       "sha256": "96d85479f6b4c31c3418396586c3bf8c01ead124dbcaf3b102823125618b5ac0",
       "size": 10698616566,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00008-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00008-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00009-of-00054.safetensors",
       "sha256": "34987704149b383a03552c5782233a640942440760db59623cbb96a55e5e28fd",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00009-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00009-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00010-of-00054.safetensors",
       "sha256": "0afd6520c231a81889301226699aa9baa8795a1877add593aae99b787a590764",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00010-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00010-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00011-of-00054.safetensors",
       "sha256": "48a584e4159a9a41791617984b39e7dd6876321d1576e7948980dcb96a8f6e05",
       "size": 10698616566,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00011-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00011-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00012-of-00054.safetensors",
       "sha256": "e3f89641b4ecc5cf4b0a2a48d7ebdb88317ddd1fd46e19551dd91b2ef2991277",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00012-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00012-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00013-of-00054.safetensors",
       "sha256": "e12550e77b6b780fa17b90c5a1e8ab2530a066dc90cb7e13cc70df4161b26cec",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00013-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00013-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00014-of-00054.safetensors",
       "sha256": "7dc190575235e38151a31fb6846f889bc5b7ee1703417d5698bc63a22f84ba96",
       "size": 10698616566,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00014-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00014-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00015-of-00054.safetensors",
       "sha256": "e228a7128e6994bb549b23d4ea62154798d42520a4c08dbf1aff01f1b353889f",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00015-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00015-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00016-of-00054.safetensors",
       "sha256": "bcc401178c1f635d351da4e88ad613358af201091f60ffc890092da61fe1b97e",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00016-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00016-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00017-of-00054.safetensors",
       "sha256": "cb6011cc010a6251f062de93fe3cc2befe62505239f0ed8746234d886825edda",
       "size": 10698616566,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00017-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00017-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00018-of-00054.safetensors",
       "sha256": "a273d8138a19228267f9c3c2b606085144335c96d4d45e65902b3e651dc056e9",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00018-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00018-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00019-of-00054.safetensors",
       "sha256": "bc29e5b319dcb49b8a790ab363d134a45077117b3ecda22c8fa55df18c15f281",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00019-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00019-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00020-of-00054.safetensors",
       "sha256": "2f38fec76edd62a536279192fa0fddfb10b1b86c9187506ab7ccfc594b256ef3",
       "size": 10698616566,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00020-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00020-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00021-of-00054.safetensors",
       "sha256": "1e0941c66ee982ceeb3222c238dc2c201fb5cf4e8110d70cb103e4e6a13bacc9",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00021-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00021-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00022-of-00054.safetensors",
       "sha256": "d10a514f23fddd9660bfc1139f0650ce8f4aaa6cd5254dd1a5aa2e87ad1507a3",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00022-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00022-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00023-of-00054.safetensors",
       "sha256": "26cd27e644cf2b0ef2d105d24e2b53c27be5aabe777b844fc9ed6dd7b9d8cbba",
       "size": 10698616566,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00023-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00023-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00024-of-00054.safetensors",
       "sha256": "9b0c1582d158f32dc8e38bfc53892d63cf9bdee50614277337452dc72aa1a9d9",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00024-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00024-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00025-of-00054.safetensors",
       "sha256": "33b3035422c149c5c3eb1722d6bd3cbfba737d8b33a7eb3198915da8e666195b",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00025-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00025-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00026-of-00054.safetensors",
       "sha256": "06039171ace413ffd9c1ad7059eb78685c7a8dd97ce7e01f9c081ae7a4ef89f0",
       "size": 10698616590,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00026-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00026-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00027-of-00054.safetensors",
       "sha256": "a247fae98c2c264761433819c848820c5fc3d1ac7b2bf8fb883f26fc271a92cc",
       "size": 10698617202,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00027-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00027-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00028-of-00054.safetensors",
       "sha256": "250b2f6566a078de09b7fabc59d772000601f314a3257fae646227cdc7dcb6a2",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00028-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00028-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00029-of-00054.safetensors",
       "sha256": "153885227622c784114469677efc6df6e0dd049ebd9e12a213067704d45d49c2",
       "size": 10698616638,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00029-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00029-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00030-of-00054.safetensors",
       "sha256": "9182a5226c0fd35b836dfc4789c65ecde3330cbb976b1ab3685a9e2adc5dbd53",
       "size": 10698617154,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00030-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00030-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00031-of-00054.safetensors",
       "sha256": "0cafefdd241cee58c128743dfde8f6bafc2200d12bd14076473ec0f57702afe6",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00031-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00031-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00032-of-00054.safetensors",
       "sha256": "92a55980be68eafbde9e782dd79a28422708d89e088f5ca8a13693d6719b9329",
       "size": 10698616686,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00032-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00032-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00033-of-00054.safetensors",
       "sha256": "1b428cb17f6330838bbe443b08eaaee386e6f78a24c9d3d1e3796b5a162cc7ed",
       "size": 10698617106,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00033-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00033-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00034-of-00054.safetensors",
       "sha256": "b530bcea16e575da7887776f960c154ffda657810c734f30ad5b767101266fd2",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00034-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00034-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00035-of-00054.safetensors",
       "sha256": "daec2f974585bf61b5b0e792a8d4e7b142cbf906e6e4fb005e9d71d68ed64963",
       "size": 10698616734,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00035-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00035-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00036-of-00054.safetensors",
       "sha256": "6439edf9bfee69606759ae16bb6ddbda1be541a805b0b156dc1d33c427b22912",
       "size": 10698617058,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00036-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00036-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00037-of-00054.safetensors",
       "sha256": "cf8941eb0fbad879d9ad5aad4b2a2f9472316f49b29e38c7355deafcd6e96ca8",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00037-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00037-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00038-of-00054.safetensors",
       "sha256": "1aefffa1315e876a1ef40df3ef6fd08490e26ebd7fd2ac027b60d30f00677e18",
       "size": 10698616782,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00038-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00038-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00039-of-00054.safetensors",
       "sha256": "5f158cf06b36f9bc39908572dd0c107ec877220a911e093654e9bc32fc867058",
       "size": 10698617010,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00039-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00039-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00040-of-00054.safetensors",
       "sha256": "08382cd909b0f63c0751bcff5e57ab7805845cdf343a6d0f4f8ee61b63d38a9a",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00040-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00040-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00041-of-00054.safetensors",
       "sha256": "c398cb2d0fad4222507527c92445c1160392ed0f8f0830e27a7893f74cde924f",
       "size": 10698616830,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00041-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00041-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00042-of-00054.safetensors",
       "sha256": "caf0d921c26f4a4a6b13b712bf317d74b2371bf78638b1227521ae397dc2dca8",
       "size": 10698616962,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00042-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00042-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00043-of-00054.safetensors",
       "sha256": "a75e01533fdf1910738cbe5e166258a9bf8581d9c4c2caca3b28ed3c194e9d47",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00043-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00043-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00044-of-00054.safetensors",
       "sha256": "127fef49efea9b5f3f5b3baf0de7fec74c67e5403703c9c34f9d3755aea020f0",
       "size": 10698616878,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00044-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00044-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00045-of-00054.safetensors",
       "sha256": "d36c9a5bd2a126ccdcc3172af810fd0b6e3c0f17db9d784a0a2bded2cbffca2e",
       "size": 10698616914,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00045-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00045-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00046-of-00054.safetensors",
       "sha256": "80305734b7ce1416c4ce4183006976bbff2e7a1cfd2280c5a6998b9732b01513",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00046-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00046-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00047-of-00054.safetensors",
       "sha256": "b127f5ac3cff39a8ac52adb38ccd2aa2ffa10373f5ba8a1c4371be7387cfc2c0",
       "size": 10698616926,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00047-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00047-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00048-of-00054.safetensors",
       "sha256": "d2e4d3781ad978c52d8fa20052c08dc226e7f5ebef102a4f625101dc92becdb9",
       "size": 10698616866,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00048-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00048-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00049-of-00054.safetensors",
       "sha256": "cde91fe5cbd04843f94fb1aca39c2d34c23d3066960969ac2d41fafa1d835614",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00049-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00049-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00050-of-00054.safetensors",
       "sha256": "bc28965b1242c2e2785897b55b02ecea7647c675c762a6fc7b561259f9c00e1d",
       "size": 10698616974,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00050-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00050-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00051-of-00054.safetensors",
       "sha256": "f75aad02fdeea21a9ce980c59c270988963f78385d3a69c7b77472a4498ed6dd",
       "size": 10698616818,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00051-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00051-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00052-of-00054.safetensors",
       "sha256": "a2d7c3cec3f8c43e9b12afaa67508110131e88b212be5ec1e7304561c6ae8b86",
       "size": 10698617226,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00052-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00052-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00053-of-00054.safetensors",
       "sha256": "f2e9e1b6e2c6642c154d23f6d022ea564965ea0247f8915ff755e0f3b3a2ec3d",
       "size": 10698617022,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00053-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00053-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model-00054-of-00054.safetensors",
       "sha256": "ff304e4b1d9b5c95013d9d60a4d8038e29259f4d3ca2c323040c5af0461fad02",
       "size": 7677830591,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00054-of-00054.safetensors"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model-00054-of-00054.safetensors",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/model.safetensors.index.json",
       "sha256": "46a6a6a82accec4ee1e84ee0297d5af8aa3ba042056c5d9528672d6f184d71d1",
       "size": 20564028,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model.safetensors.index.json"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/model.safetensors.index.json",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
     },
     {
       "path": "ling/Ling-3.2-flash/tokenizer.json",
       "sha256": "e4089d45b9ad65634649f4d15733bd7c50cff78b8e2b42dbc150f2d60bebe050",
       "size": 7668416,
       "source": 0,
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/tokenizer.json"
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/resolve/e3042e5f03c61d012b1574a0956bb03b16f464fc/tokenizer.json",
+      "tags": [
+        "engine:sglang",
+        "engine:vllm",
+        "hardware:cuda"
+      ]
+    }
+  ],
+  "serving": [
+    {
+      "source": 0,
+      "engine": "vLLM / SGLang",
+      "systems": [
+        "linux"
+      ],
+      "hardware": "Linux CUDA · plan 640 GiB aggregate memory across server GPUs",
+      "status": "candidate",
+      "needs": [
+        "serve-python",
+        "workbench",
+        "gpu-kernels",
+        "host-tools"
+      ],
+      "note": "Check BailingMoeV3VLForConditionalGeneration and the publisher’s recipe. The vLLM registry lists this architecture. Validate the exact format and context."
     }
   ]
 }
