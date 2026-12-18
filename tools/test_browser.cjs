@@ -199,6 +199,16 @@ module.exports = async function smoke(browser, origin, out) {
         );
         assert.equal(await p.locator('#filter-menu').isVisible(), w <= 960);
       }
+      if (w === 375 && ['/guide/', '/sources/'].includes(path1)) {
+        const table = p.locator('.table-scroll');
+        assert.ok(await table.getAttribute('aria-label'));
+        assert.equal(await table.evaluate((el) => el.tabIndex), 0);
+        await table.focus();
+        await p.keyboard.press('ArrowRight');
+        await p.waitForFunction(() => document.querySelector('.table-scroll').scrollLeft > 0);
+        await table.evaluate((el) => (el.scrollLeft = 0));
+        await p.evaluate(() => window.scrollTo(0, 0));
+      }
       if ([390, 1280].includes(w)) await shot((path1.replaceAll('/', '') || 'home') + w);
     }
   }
